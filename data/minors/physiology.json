@@ -1,0 +1,107 @@
+{
+  "id": "physiology",
+  "kind": "minor",
+  "name": "Physiology",
+  "degree": "Minor in Physiology",
+  "college": "College of Sciences",
+  "school": "School of Biological Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-physiology/"
+  ],
+  "notes": [
+    "Footnote 1: at least 6 hours of the electives must be BIOS courses; the remaining 3 elective hours may be from the non-BIOS list or from the BIOS list (maximum 3 hours from the non-BIOS list).",
+    "Footnote 2: at most 6 hours of Special Topics may count, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research. 6 hours of Special Problems or of Undergraduate Research may not be used. BIOS 4699 and BIOS 4803 must be approved by the minor advisor.",
+    "Catalog title for BIOS 3753 is \"Human Anatomy\" (course index title may differ).",
+    "The catalog table header reads \"Biological Sciences Electives 9\" and the two bullet rules define the split; encoded as 6 hours of BIOS electives plus 3 more hours from either list."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "BIOS 3753"
+        },
+        {
+          "type": "course",
+          "course": "BIOS 3755"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Biological Sciences Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "BIOS electives (minimum 6 hours)",
+          "credits": 6,
+          "options": [
+            "BIOS 2500",
+            "BIOS 3000",
+            "BIOS 3450",
+            "BIOS 3451",
+            "BIOS 3754",
+            "BIOS 3756",
+            "BIOS 4100",
+            "BIOS 4200",
+            "BIOS 4238",
+            "BIOS 4400",
+            "BIOS 4440",
+            "BIOS 4418",
+            "BIOS 4464",
+            "BIOS 4540",
+            "BIOS 4699",
+            "BIOS 4803"
+          ],
+          "description": "Select a minimum of six credit hours from the BIOS list"
+        },
+        {
+          "type": "credits",
+          "label": "3 further elective hours",
+          "credits": 3,
+          "options": [
+            "BIOS 2500",
+            "BIOS 3000",
+            "BIOS 3450",
+            "BIOS 3451",
+            "BIOS 3754",
+            "BIOS 3756",
+            "BIOS 4100",
+            "BIOS 4200",
+            "BIOS 4238",
+            "BIOS 4400",
+            "BIOS 4440",
+            "BIOS 4418",
+            "BIOS 4464",
+            "BIOS 4540",
+            "BIOS 4699",
+            "BIOS 4803",
+            "BMED 3100",
+            "ECE 4781",
+            "LMC 3318",
+            "ME 4757",
+            "ME 4758",
+            "PSYC 2230",
+            "PSYC 4020",
+            "PSYC 4090",
+            "PSYC 4100",
+            "NEUR 3001"
+          ],
+          "description": "3 more hours from the BIOS list above or (maximum 3 credits total) from the non-BIOS list: BMED 3100, ECE 4781, LMC 3318, ME 4757, ME 4758, PSYC 2230, PSYC 4020, PSYC 4090, PSYC 4100, NEUR 3001"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "BIOS 3000": {
+      "title": "Survey of Medicine",
+      "credits": 3,
+      "note": "Unverified: course not found in the catalog course listing or schedule data; credits assumed 3."
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "sustainable-business",
+  "kind": "minor",
+  "name": "Sustainable Business",
+  "degree": "Minor in Sustainable Business",
+  "college": "Scheller College of Business",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-sustainablebusiness/"
+  ],
+  "notes": [
+    "The catalog page does not name an offering unit; filed under Scheller College of Business (inferred from the MGT courses).",
+    "Group A requires a minimum of 6 hours and Group B a minimum of 3 hours, but the total is 15. The page does not say where the other 6 hours come from; encoded as 6 additional hours from Group A or Group B (\"minimum\" wording). Confirm with the program.",
+    "Special-topics numbers count only for the named topic: MGT 4803 (Building Sustainable Business Models) or (Accounting & Reporting for Sustainable Business) in Group A; ARCH 4833 (Design and Climate Change), ARCH 4843 (Ecological Practices), EAS 4803 (Georgia Climate Project), CS 4803 (Computing and Sustainability), ME 4803 (Electric Vehicles and the Grid) in Group B.",
+    "INTA 4745 and CS 4745 are listed separately on the page (same title, cross-listed)."
+  ],
+  "groups": [
+    {
+      "id": "group-a",
+      "name": "Required Courses - Group A",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group A (minimum 6 hours)",
+          "credits": 6,
+          "options": [
+            "SLS 3120",
+            "MGT 3607",
+            "MGT 3770",
+            "MGT 4182",
+            "MGT 4369",
+            "MGT 4803"
+          ],
+          "description": "Select a minimum of 6 credit hours from Group A. MGT 4803 counts only as Special Topics in Management (Building Sustainable Business Models) or (Accounting & Reporting for Sustainable Business)."
+        }
+      ]
+    },
+    {
+      "id": "group-b",
+      "name": "Required Courses - Group B",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group B (minimum 3 hours)",
+          "credits": 3,
+          "options": [
+            "ARCH 4833",
+            "ARCH 4843",
+            "EAS 4803",
+            "BC 4270",
+            "BC 4710",
+            "BIOS 4432",
+            "BIOS 4515",
+            "BIOS 4651",
+            "BIOS 4740",
+            "CEE 2090",
+            "CEE 4150",
+            "CEE 4300",
+            "CHBE 4535",
+            "CHBE 4743",
+            "CHEM 3700",
+            "CP 2233",
+            "CP 2235",
+            "CP 4030",
+            "CS 4745",
+            "CS 4803",
+            "EAS 3110",
+            "ECON 3300",
+            "ECON 4210",
+            "ECON 4440",
+            "ECON 4460",
+            "HTS 2017",
+            "HTS 2018",
+            "HTS 3005",
+            "HTS 3064",
+            "HTS 3081",
+            "ID 3301",
+            "INTA 2050",
+            "INTA 3040",
+            "INTA 3232",
+            "INTA 4040",
+            "INTA 4050",
+            "INTA 4745",
+            "ISYE 4501",
+            "ME 4171",
+            "ME 4332",
+            "ME 4803",
+            "MGT 3150",
+            "MGT 3743",
+            "MGT 4189",
+            "MGT 4194",
+            "PHIL 4176",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350"
+          ],
+          "description": "Select a minimum of 3 credit hours from Group B. Special-topics numbers (ARCH 4833, ARCH 4843, EAS 4803, CS 4803, ME 4803) count only for the topic named on the catalog page."
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "name": "Additional courses to reach 15 hours",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Additional hours from Group A or Group B",
+          "credits": 6,
+          "options": [
+            "SLS 3120",
+            "MGT 3607",
+            "MGT 3770",
+            "MGT 4182",
+            "MGT 4369",
+            "MGT 4803",
+            "ARCH 4833",
+            "ARCH 4843",
+            "EAS 4803",
+            "BC 4270",
+            "BC 4710",
+            "BIOS 4432",
+            "BIOS 4515",
+            "BIOS 4651",
+            "BIOS 4740",
+            "CEE 2090",
+            "CEE 4150",
+            "CEE 4300",
+            "CHBE 4535",
+            "CHBE 4743",
+            "CHEM 3700",
+            "CP 2233",
+            "CP 2235",
+            "CP 4030",
+            "CS 4745",
+            "CS 4803",
+            "EAS 3110",
+            "ECON 3300",
+            "ECON 4210",
+            "ECON 4440",
+            "ECON 4460",
+            "HTS 2017",
+            "HTS 2018",
+            "HTS 3005",
+            "HTS 3064",
+            "HTS 3081",
+            "ID 3301",
+            "INTA 2050",
+            "INTA 3040",
+            "INTA 3232",
+            "INTA 4040",
+            "INTA 4050",
+            "INTA 4745",
+            "ISYE 4501",
+            "ME 4171",
+            "ME 4332",
+            "ME 4803",
+            "MGT 3150",
+            "MGT 3743",
+            "MGT 4189",
+            "MGT 4194",
+            "PHIL 4176",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350"
+          ],
+          "description": "Remaining 6 hours to reach 15. The catalog says Group A \"minimum 6\" and Group B \"minimum 3\" without stating the source of the other 6 hours; assumed to come from either group."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3
+    },
+    "INTA 3232": {
+      "title": "Sustainable Megaregion",
+      "credits": 3
+    }
+  }
+}

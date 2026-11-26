@@ -1,0 +1,98 @@
+{
+  "id": "collaborative-social-innovation",
+  "kind": "minor",
+  "name": "Collaborative Social Innovation",
+  "degree": "Minor in Collaborative Social Innovation",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Public Policy",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-collaborative-social-innovation/"
+  ],
+  "notes": [
+    "The catalog page does not name the offering college or school; Ivan Allen College / School of Public Policy is inferred from the PUBP course list (COE 1201 is a College of Engineering course). The page states no eligibility, grade, overlap or transfer rules beyond the institute-wide ones.",
+    "The page gives Micro Focus 6-9 hours (at least two courses) and Macro Focus 6-9 hours (at least two courses) with a 15-hour total. Encoded as 6 + 6 hours plus 3 more hours from either list, which is the only way to reach 15 hours given every course is 3 hours.",
+    "COE 1201 is a 1000-level course; the institute rule of at least 9 upper-division hours still applies, so the 15 hours need at least three 3000+ courses."
+  ],
+  "groups": [
+    {
+      "id": "micro-focus",
+      "name": "Micro Focus (at least two courses from this list)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Micro Focus",
+          "credits": 6,
+          "options": [
+            "PUBP 1142",
+            "PUBP 3141",
+            "PUBP 4140"
+          ],
+          "description": "At least two courses (6 hours) from the Micro Focus list; a third may be used toward the 15-hour total."
+        }
+      ]
+    },
+    {
+      "id": "macro-focus",
+      "name": "Macro Focus (at least two courses from this list)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Macro Focus",
+          "credits": 6,
+          "options": [
+            "COE 1201",
+            "PUBP 3201",
+            "PUBP 3210",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 3502",
+            "PUBP 3600",
+            "PUBP 4200",
+            "PUBP 4211",
+            "PUBP 4212",
+            "PUBP 4214",
+            "PUBP 4414",
+            "PUBP 4726"
+          ],
+          "description": "At least two courses (6 hours) from the Macro Focus list; additional courses may be used toward the 15-hour total."
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "name": "Additional Course (Micro or Macro list)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Third course from Micro or Macro list",
+          "credits": 3,
+          "options": [
+            "PUBP 1142",
+            "PUBP 3141",
+            "PUBP 4140",
+            "COE 1201",
+            "PUBP 3201",
+            "PUBP 3210",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 3502",
+            "PUBP 3600",
+            "PUBP 4200",
+            "PUBP 4211",
+            "PUBP 4212",
+            "PUBP 4214",
+            "PUBP 4414",
+            "PUBP 4726"
+          ],
+          "description": "One more course from either the Micro Focus or Macro Focus list (a course already used above cannot be counted twice), bringing the total to 15 hours."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

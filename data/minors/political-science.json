@@ -1,0 +1,73 @@
+{
+  "id": "political-science",
+  "kind": "minor",
+  "name": "Political Science",
+  "degree": "Minor in Political Science",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Public Policy / Sam Nunn School of International Affairs (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-political-science/"
+  ],
+  "notes": [
+    "At least 15 semester hours, of which at least 12 must be upper-division (3000 or above); the three lower-level courses on the list are INTA 2210, POL 2101 and PUBP 2012, so at most one of them can be used.",
+    "The School of Public Policy may give permission for 3 hours of relevant upper-division coursework taught outside the School to count.",
+    "A course may not be used to satisfy the requirements of more than one minor or certificate (stricter than the institute-wide 3-hour sharing allowance).",
+    "Maximum of 6 hours of Special Topics, or 3 hours Special Topics plus 3 hours Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone are not allowed.",
+    "Transfer credit (including AP/IB) limited to 3 credit hours.",
+    "PUBP 4120 and PUBP 4416 are listed on the catalog page with no title and could not be found in the catalog PUBP course listing (unverified; credits assumed 3)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Select five of the following",
+          "credits": 15,
+          "options": [
+            "INTA 2210",
+            "POL 2101",
+            "PHIL 3050",
+            "PUBP 2012",
+            "PUBP 3000",
+            "PUBP 3016",
+            "PUBP 3201",
+            "PUBP 3214",
+            "PUBP 4120",
+            "PUBP 4200",
+            "PUBP 4212",
+            "PUBP 4226",
+            "PUBP 4410",
+            "PUBP 4416",
+            "PUBP 4514"
+          ],
+          "description": "Select five of the listed courses (15 hours), at least 12 hours upper-division (3000 or above)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "INTA 2210": {
+      "title": "Comparative Political Philosophies and Ideologies",
+      "credits": 3
+    },
+    "PUBP 4514": {
+      "title": "Mass Communication Policy",
+      "credits": 3
+    },
+    "PUBP 4120": {
+      "title": "Title not given in catalog",
+      "credits": 3,
+      "note": "Unverified: listed without a title on the minor page and not found in the catalog PUBP course listing; credits assumed 3."
+    },
+    "PUBP 4416": {
+      "title": "Title not given in catalog",
+      "credits": 3,
+      "note": "Unverified: listed without a title on the minor page and not found in the catalog PUBP course listing; credits assumed 3."
+    }
+  }
+}

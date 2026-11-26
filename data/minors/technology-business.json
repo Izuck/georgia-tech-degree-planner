@@ -1,0 +1,63 @@
+{
+  "id": "technology-business",
+  "kind": "minor",
+  "name": "Technology and Business",
+  "degree": "Minor in Technology and Business",
+  "college": "Scheller College of Business / College of Design / College of Sciences / Ivan Allen College of Liberal Arts (joint)",
+  "school": "Denning Technology & Management (T&M) Program",
+  "catalogYear": "2026-2027",
+  "totalCredits": 22,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-technology-business/"
+  ],
+  "notes": [
+    "Competitive admission: students apply to the Denning Technology & Management Program (applications accepted in October). The minor is offered to undergraduates of the Scheller College of Business, College of Design, College of Sciences and Ivan Allen College of Liberal Arts (Engineering and Computing are not named).",
+    "Minimum cumulative GPA for applicants is 3.0 based on at least 12 hours earned at Georgia Tech. Accepted students must keep a 3.0 GPA in the courses required by the T&M curriculum.",
+    "The curriculum requires completing 22 semester credit hours after acceptance to the T&M Program; all 22 hours are required (more than the 15-18 hours of a typical minor). All courses must be taken for a letter grade with a C (2.00) or better.",
+    "Special topics limit 6 hours; transfer credit at most 3 hours (including AP/IB).",
+    "Admission and curriculum details: scheller.gatech.edu Denning T&M Program pages linked from the catalog page."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Program of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "MGT 3743"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3744"
+        },
+        {
+          "type": "course",
+          "course": "MGT 4741"
+        },
+        {
+          "type": "course",
+          "course": "MGT 4742"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3300"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3000"
+        },
+        {
+          "type": "choose",
+          "label": "Finance",
+          "count": 1,
+          "options": [
+            "MGT 3078",
+            "MGT 3062"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

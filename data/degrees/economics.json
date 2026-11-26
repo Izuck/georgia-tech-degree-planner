@@ -1,0 +1,243 @@
+{
+  "id": "economics",
+  "name": "Economics",
+  "degree": "B.S. in Economics",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/economics-bs/"
+  ],
+  "notes": [
+    "Pass/fail is allowed for Free Electives only.",
+    "At least 39 hours of upper-level (3000/4000-level) courses are required. This may be satisfied by any combination of major requirements, ECON electives, Non-Major Cluster courses and/or free electives.",
+    "Minimum grade of C is required in ECON 3110, ECON 3120, ECON 3161 and in the ECON electives (catalog footnote 2).",
+    "ECON electives (24 hours): no more than 9 hours may come from the independent research courses ECON 2698, 2699, 4698, 4699, 4901 or 4910 (catalog footnote 3).",
+    "Catalog oddity: footnote 3 (the cap on independent-research hours) is also printed on ECON 2105 and ECON 2106 in the course table, where it makes no sense; it is most likely a typo for footnote 2 (minimum grade C), but the catalog does not say so. This file does not apply a minimum grade to ECON 2105/2106; confirm with the School of Economics advisor.",
+    "STEM, Business or Policy Courses (9 hours, Field of Study): courses must be selected from the Colleges of Business, Engineering, Computing or Sciences, or the Schools of Math, International Affairs, Public Policy, or History and Sociology; consult an advisor. MATH 2551 is strongly advised. The catalog gives no course list, so this requirement is modeled as an open (any course) pool and eligibility is not checked.",
+    "Lab Science (two 4-hour courses): the catalog does not enumerate a list; it is modeled as an open pool of lab-science subjects (PHYS, CHEM, BIOS, EAS, PSYC, NEUR), which is an approximation.",
+    "MATH 1551 + MATH 1553 (2 + 2 hours) is the alternative to MATH 1711 (4 hours) for the Technology, Mathematics, and Sciences math requirement.",
+    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours (state Communication and Quantitative Outcomes rule), and the Georgia legislative requirements (US/Georgia history and constitution) before 90 hours; the Political Science and U.S. History item covers them.",
+    "Optional extras described on the catalog page, not required for the degree: International Plan designation (general Global Economics course, a region-specific course, a capstone, language proficiency and 26 weeks abroad); UROP Research Option (9 hours of research, LMC 4701 and LMC 4702, thesis); BS/MS in Economics (ECON GPA of 3.25 or higher; 6 hours of 6000-level ECON electives count toward the BS ECON electives, after ECON 3110, 3120 and 3161).",
+    "Free Electives: 25 hours (catalog total 122)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1315",
+            "CS 1301"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (first)",
+          "credits": 4,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science course (4 hours)."
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (second)",
+          "credits": 4,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "A second approved lab science course (4 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Finite Mathematics / Differential Calculus + Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)",
+          "note": "The catalog lists ECON 2105/2106 separately under Field of Study; whether they may also double count as Social Science is not stated."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2105"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2106"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2250"
+        },
+        {
+          "type": "credits",
+          "label": "STEM, Business or Policy Courses",
+          "credits": 9,
+          "description": "9 hours of courses from the Colleges of Business, Engineering, Computing or Sciences, or the Schools of Math, International Affairs, Public Policy, or History and Sociology. Consult an advisor; MATH 2551 strongly advised.",
+          "pool": {
+            "any": true
+          },
+          "note": "Approximation: the catalog gives no course list (eligibility is by college/school), so this is modeled as an open pool; check eligibility with an advisor."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 3110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3120",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3161",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 4010"
+        }
+      ]
+    },
+    {
+      "id": "econ-electives",
+      "name": "ECON Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "ECON Electives",
+          "credits": 24,
+          "pool": {
+            "subjects": [
+              "ECON"
+            ]
+          },
+          "description": "24 hours of any ECON courses. Minimum grade of C. No more than 9 hours from independent research courses ECON 2698, 2699, 4698, 4699, 4901, 4910.",
+          "note": "Courses already required above (ECON 2105, 2106, 2250, 3110, 3120, 3161, 4010) cannot be counted twice."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 25,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (pass/fail allowed)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

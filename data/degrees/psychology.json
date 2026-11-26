@@ -1,0 +1,780 @@
+{
+  "id": "psychology",
+  "name": "Psychology",
+  "degree": "B.S. in Psychology",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/psychology-bs/",
+    "https://catalog.gatech.edu/programs/psychology-general-bs/",
+    "https://catalog.gatech.edu/programs/psychology-business-option-bs/",
+    "https://psychology.gatech.edu/undergraduate/requirements",
+    "https://psychology.gatech.edu/courses-semester-syllabi"
+  ],
+  "notes": [
+    "Pass/fail is allowed for Free Electives only. At least 39 hours of upper division (3000/4000-level) coursework are required, and at least 21 hours of 3000/4000-level PSYC courses summed across major requirements and PSYC electives.",
+    "Minimum grade of C is required in PSYC 1101, PSYC 2020, the core Psychology course, PSYC 2015, the two advanced core courses, the capstone and PSYC electives.",
+    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours (state Communication and Quantitative Outcomes rule). At least 39 hours must be upper division (3000-level or higher).",
+    "Georgia Legislative Requirements (US/Georgia history and constitution) must be met before 90 credit hours: HIST 2111 or HIST 2112 covers US and Georgia History; INTA 1200, POL 1101 or PUBP 3000 covers US and Georgia Constitution (or Canvas module exams, which carry no credit). Students must complete one of HIST 2111/2112, INTA 1200, POL 1101, PUBP 3000 to satisfy Political Science & US History.",
+    "Offering information comes from the School of Psychology 3-year course planning grid 2024-2027 (xlsx linked from psychology.gatech.edu/courses-semester-syllabi; unofficial). Cells are colour-coded only: yellow=frequent offering, green=1x per year, blue=infrequent. Courses with no shaded term (e.g. PSYC 4100) are not given an offering entry. The grid has no summer columns for 3000/4000-level rows after PSYC 3012.",
+    "Free Electives: 28 hours (General) or 16 hours (Business Option); the Business Option adds 15 hours of which ECON 2106 also counts as 3 Social Science hours.",
+    "The Business Option catalog page lists a shorter PSYC elective list than the General page (it ends at PSYC 4200 \"Advanced Topics in Cognitive Psychology\" and omits PSYC 2220, 4260, 4270, 4600, 4690, 4695, 4697, 4699, 4740, 4745, 4803); the lists below follow each page as published (the Business page text may be truncated in the catalog)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315",
+            "CS 1371"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours)."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "choose",
+          "label": "Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)",
+          "note": "Business Option: ECON 2106 supplies 3 of these hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Biological Principles I + lab",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 1107",
+              "BIOS 1107L"
+            ]
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Biological Principles II + lab",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 1108",
+              "BIOS 1108L"
+            ]
+          ]
+        },
+        {
+          "type": "course",
+          "course": "PSYC 1101",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PSYC 2020",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Core Psychology course",
+          "count": 1,
+          "options": [
+            "PSYC 2103",
+            "PSYC 2210",
+            "PSYC 2230",
+            "PSYC 2240"
+          ],
+          "note": "Minimum grade of C."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Option",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General",
+        "sources": [
+          "https://catalog.gatech.edu/programs/psychology-general-bs/"
+        ],
+        "notes": [
+          "Standard Psychology degree: 28 hours of free electives."
+        ],
+        "groups": [
+          {
+            "id": "major",
+            "name": "Major Requirements",
+            "notes": [
+              "At least 21 hours of 3000/4000-level psychology courses must be taken summed across major requirements and PSYC electives."
+            ],
+            "items": [
+              {
+                "type": "course",
+                "course": "PSYC 2015",
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Advanced core Psychology courses (choose two)",
+                "credits": 8,
+                "options": [
+                  "PSYC 4011",
+                  "PSYC 4020",
+                  "PSYC 4025",
+                  "PSYC 4041"
+                ],
+                "description": "Choose two of PSYC 4011, 4020, 4025, 4041 (8 credits).",
+                "note": "Minimum grade of C. If the chosen courses total fewer than 8 credits, the remaining credits may be satisfied by PSYC electives."
+              },
+              {
+                "type": "choose",
+                "label": "Capstone",
+                "count": 1,
+                "options": [
+                  "PSYC 4031",
+                  "PSYC 4601"
+                ],
+                "note": "Minimum grade of C."
+              },
+              {
+                "type": "credits",
+                "label": "PSYC Electives",
+                "credits": 15,
+                "options": [
+                  "PSYC 2005",
+                  "PSYC 2103",
+                  "PSYC 2130",
+                  "PSYC 2210",
+                  "PSYC 2220",
+                  "PSYC 2230",
+                  "PSYC 2240",
+                  "PSYC 2270",
+                  "PSYC 2280",
+                  "PSYC 2695",
+                  "PSYC 2699",
+                  "PSYC 2760",
+                  "PSYC 2803",
+                  "PSYC 3000",
+                  "PSYC 3005",
+                  "PSYC 3009",
+                  "PSYC 3031",
+                  "PSYC 3100",
+                  "PSYC 3750",
+                  "PSYC 3790",
+                  "PSYC 3803",
+                  "PSYC 3873",
+                  "PSYC 4010",
+                  "PSYC 4011",
+                  "PSYC 4020",
+                  "PSYC 4025",
+                  "PSYC 4041",
+                  "PSYC 4050",
+                  "PSYC 4090",
+                  "PSYC 4100",
+                  "PSYC 4260",
+                  "PSYC 4270",
+                  "PSYC 4600",
+                  "PSYC 4690",
+                  "PSYC 4695",
+                  "PSYC 4697",
+                  "PSYC 4699",
+                  "PSYC 4740",
+                  "PSYC 4745",
+                  "PSYC 4803"
+                ],
+                "description": "15 credits of PSYC electives from the catalog list. Minimum grade of C.",
+                "note": "Maximum of 6 credit hours across PSYC 2695, 2699, 4695, 4699 may count toward PSYC electives (extra hours count as free electives); maximum 12 hours across these courses toward the degree."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 28,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/psychology-business-option-bs/"
+        ],
+        "notes": [
+          "Adds 15 hours of business coursework; ECON 2106 also satisfies 3 hours of Core IMPACTS Social Science. PSYC 2220 can be used as the Business Option management course or a PSYC elective, not both.",
+          "Business Option catalog page allows MATH 1555 (Calculus for Life Sciences) as an alternative to MATH 1552 for Mathematics and Quantitative Skills."
+        ],
+        "groups": [
+          {
+            "id": "major",
+            "name": "Major Requirements",
+            "notes": [
+              "At least 21 hours of 3000/4000-level psychology courses must be taken summed across major requirements and PSYC electives."
+            ],
+            "items": [
+              {
+                "type": "course",
+                "course": "PSYC 2015",
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Advanced core Psychology courses (choose two)",
+                "credits": 8,
+                "options": [
+                  "PSYC 4011",
+                  "PSYC 4020",
+                  "PSYC 4025",
+                  "PSYC 4041"
+                ],
+                "description": "Choose two of PSYC 4011, 4020, 4025, 4041 (8 credits).",
+                "note": "Minimum grade of C. If the chosen courses total fewer than 8 credits, the remaining credits may be satisfied by PSYC electives."
+              },
+              {
+                "type": "choose",
+                "label": "Capstone",
+                "count": 1,
+                "options": [
+                  "PSYC 4031",
+                  "PSYC 4601"
+                ],
+                "note": "Minimum grade of C."
+              },
+              {
+                "type": "credits",
+                "label": "PSYC Electives",
+                "credits": 15,
+                "options": [
+                  "PSYC 2005",
+                  "PSYC 2103",
+                  "PSYC 2130",
+                  "PSYC 2210",
+                  "PSYC 2230",
+                  "PSYC 2240",
+                  "PSYC 2270",
+                  "PSYC 2280",
+                  "PSYC 2695",
+                  "PSYC 2699",
+                  "PSYC 2760",
+                  "PSYC 2803",
+                  "PSYC 3000",
+                  "PSYC 3005",
+                  "PSYC 3009",
+                  "PSYC 3031",
+                  "PSYC 3100",
+                  "PSYC 3750",
+                  "PSYC 3790",
+                  "PSYC 3803",
+                  "PSYC 3873",
+                  "PSYC 4010",
+                  "PSYC 4011",
+                  "PSYC 4020",
+                  "PSYC 4025",
+                  "PSYC 4041",
+                  "PSYC 4050",
+                  "PSYC 4090",
+                  "PSYC 4100",
+                  "PSYC 4200"
+                ],
+                "description": "15 credits of PSYC electives from the catalog list. Minimum grade of C.",
+                "note": "Maximum of 6 credit hours across PSYC 2695, 2699, 4695, 4699 may count toward PSYC electives (extra hours count as free electives); maximum 12 hours across these courses toward the degree. PSYC 2220 cannot count both here and as the Business Option management course."
+              }
+            ]
+          },
+          {
+            "id": "business-option",
+            "name": "Business Option",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECON 2106",
+                "shared": true,
+                "note": "Also counts for 3 hours of Core IMPACTS Social Science."
+              },
+              {
+                "type": "choose",
+                "label": "Accounting",
+                "count": 1,
+                "options": [
+                  "ACCT 2101",
+                  "MGT 3000"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Management",
+                "count": 1,
+                "options": [
+                  "MGT 3101",
+                  "MGT 3150",
+                  "PSYC 2220"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Business Option electives",
+                "count": 2,
+                "options": [
+                  "MGT 3062",
+                  "MGT 3078",
+                  "MGT 3300",
+                  "MGT 3660",
+                  "MGT 4015",
+                  "MGT 4026",
+                  "MGT 4029",
+                  "MGT 4030",
+                  "MGT 4190",
+                  "MGT 4191",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4307",
+                  "MGT 4335",
+                  "MGT 4610",
+                  "MGT 4670"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 16,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "PSYC 1101": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2005": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2012": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2015": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2020": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2103": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2130": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)",
+      "title": "Introduction to Educational Psychology",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "PSYC 2210": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2220": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Fall 2025 (frequent), Fall 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)",
+      "note": "Business Option: may count as the management course or as a PSYC elective, not both."
+    },
+    "PSYC 2230": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2240": {
+      "offered": [
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (frequent), Spring 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2270": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2280": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (infrequent), Spring 2027 (infrequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 2760": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 3000": {
+      "offered": [
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 3005": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 3009": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 3012": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 3040": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4010": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2025 (infrequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)",
+      "title": "Human Abilities",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "PSYC 4011": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4020": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)",
+      "note": "Credit is not allowed for both NEUR 3003 and PSYC 4020."
+    },
+    "PSYC 4025": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4041": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4031": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4050": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (infrequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4090": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4260": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4270": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (infrequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "PSYC 4740": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
+    },
+    "BIOS 1107": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1107L": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1108": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1108L": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4190": {
+      "title": "Strategic Quality Management and Competitiveness",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4307": {
+      "title": "Strategic Marketing",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4610": {
+      "title": "Law, Management, and Economics",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "PSYC 2695": {
+      "title": "Internship",
+      "credits": 1,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 1)."
+    },
+    "PSYC 3031": {
+      "title": "Experimental Analysis of Behavior",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "PSYC 4200": {
+      "title": "Advanced Topics in Cognitive Psychology",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    }
+  }
+}

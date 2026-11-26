@@ -1,0 +1,943 @@
+{
+ "id": "chemical-biomolecular-engineering",
+ "name": "Chemical and Biomolecular Engineering",
+ "degree": "B.S. in Chemical and Biomolecular Engineering",
+ "college": "College of Engineering",
+ "catalogYear": "2026-2027",
+ "totalCredits": 129,
+ "sources": [
+  "https://catalog.gatech.edu/programs/chemical-biomolecular-bs/",
+  "https://catalog.gatech.edu/programs/chemical-biomolecular-standard-bs/",
+  "https://catalog.gatech.edu/programs/chemical-biomolecular-biotechnology-option-bs/",
+  "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf",
+  "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf",
+  "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/BioTech%20Electives%202026-27.pdf"
+ ],
+ "notes": [
+  "Both options total 129 credit hours. Pass/fail is allowed only for Free Electives.",
+  "Minimum grade of C is required in the courses the catalog flags (MATH 1551/1552/1553/2551/2552 and the core CHBE courses listed per option).",
+  "Students may graduate with one D in a senior-level core CHBE course per the ChBE Student Handbook.",
+  "Economics: one of ECON 2100/2101/2105/2106, also counting for 3 hours of Core IMPACTS Social Sciences.",
+  "Optional designators: Cooperative Option, International Plan, Research Option (undergraduate thesis), BS/MS (3.5 GPA, after 30 hours)."
+ ],
+ "groups": [
+  {
+   "id": "wellness",
+   "name": "Wellness",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Wellness",
+     "count": 1,
+     "options": [
+      "APPH 1040",
+      "APPH 1050",
+      "APPH 1060"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "institutional-priority",
+   "name": "Core IMPACTS: Institutional Priority",
+   "items": [
+    {
+     "type": "course",
+     "course": "CS 1371"
+    }
+   ]
+  },
+  {
+   "id": "math-quant",
+   "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+   "items": [
+    {
+     "type": "course",
+     "course": "MATH 1552",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "polisci",
+   "name": "Core IMPACTS: Political Science and U.S. History",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Political Science and U.S. History",
+     "count": 1,
+     "options": [
+      "HIST 2111",
+      "HIST 2112",
+      "INTA 1200",
+      "POL 1101",
+      "PUBP 3000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arts-hum",
+   "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Humanities (Any HUM)",
+     "credits": 6,
+     "pool": {
+      "flag": "humanities"
+     },
+     "description": "Any course carrying the HUM (Arts, Humanities, and Ethics) attribute"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "name": "Core IMPACTS: Communicating in Writing",
+   "items": [
+    {
+     "type": "course",
+     "course": "ENGL 1101"
+    },
+    {
+     "type": "course",
+     "course": "ENGL 1102"
+    }
+   ]
+  },
+  {
+   "id": "tms",
+   "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+   "notes": "PHYS 2231/2232 may replace PHYS 2211/2212; if taken, the extra hour goes to Free Electives. PHYS 2XXX (AP credit) is not allowed.",
+   "items": [
+    {
+     "type": "course",
+     "course": "PHYS 2211"
+    },
+    {
+     "type": "course",
+     "course": "PHYS 2212"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1551",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1553",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "name": "Core IMPACTS: Social Sciences",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Social Sciences (Any SS)",
+     "credits": 9,
+     "pool": {
+      "flag": "social-science"
+     },
+     "description": "Any course carrying the SS (Social Sciences) attribute"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "name": "Field of Study",
+   "notes": "BIOS 1107 and BIOS 1107L are listed together (4 hours).",
+   "items": [
+    {
+     "type": "course",
+     "course": "BIOS 1107"
+    },
+    {
+     "type": "course",
+     "course": "BIOS 1107L"
+    },
+    {
+     "type": "choose",
+     "label": "General chemistry",
+     "count": 1,
+     "options": [
+      "CHEM 1211K",
+      "CHEM 1310"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "CHEM 2380"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2551",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2552",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "economics",
+   "name": "Economics Requirement",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Economics requirement",
+     "count": 1,
+     "options": [
+      "ECON 2100",
+      "ECON 2101",
+      "ECON 2105",
+      "ECON 2106"
+     ],
+     "shared": true,
+     "note": "Engineering students must complete one of these; it also satisfies 3 hours of Core IMPACTS Social Sciences."
+    }
+   ]
+  },
+  {
+   "id": "other-common",
+   "name": "Other Engineering and Science Requirements",
+   "items": [
+    {
+     "type": "course",
+     "course": "CHEM 1212K"
+    },
+    {
+     "type": "course",
+     "course": "CHEM 2311"
+    },
+    {
+     "type": "choose",
+     "label": "Organic chemistry II",
+     "count": 1,
+     "options": [
+      "CHEM 2312",
+      "CHEM 2313"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "MSE 2001"
+    }
+   ]
+  }
+ ],
+ "concentrations": {
+  "label": "Option",
+  "pick": 1,
+  "required": true,
+  "options": [
+   {
+    "id": "standard",
+    "name": "Standard Option",
+    "sources": [
+     "https://catalog.gatech.edu/programs/chemical-biomolecular-standard-bs/"
+    ],
+    "notes": [
+     "129 credit hours. The Standard Option provides the basics of biomolecular engineering but allows much more flexibility to pursue other areas of chemical engineering."
+    ],
+    "groups": [
+     {
+      "id": "chbe-core",
+      "name": "Major Requirements",
+      "notes": "Students can graduate with one D in a senior-level core CHBE course per the ChBE Student Handbook (https://sites.gatech.edu/chbe-handbook/graduation/). Minimum grade C applies to the courses flagged in the catalog.",
+      "items": [
+       {
+        "type": "course",
+        "course": "CHBE 2100",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 2140"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3205"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3215"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3225",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3300"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4200",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4320"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4411",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4412",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4510",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4515",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4520",
+        "minGrade": "C"
+       }
+      ]
+     },
+     {
+      "id": "chbe-electives",
+      "name": "CHBE Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "CHBE Electives",
+        "credits": 6,
+        "options": [
+         "CHBE 4020",
+         "CHBE 4030",
+         "CHBE 4050",
+         "CHBE 4310",
+         "CHBE 4535",
+         "CHBE 4610",
+         "CHBE 4710",
+         "CHBE 4720",
+         "CHBE 4730",
+         "CHBE 4743",
+         "CHBE 4745",
+         "CHBE 4746",
+         "CHBE 4757",
+         "CHBE 4759",
+         "CHBE 4760",
+         "CHBE 4762",
+         "CHBE 4765",
+         "CHBE 4775",
+         "CHBE 4776",
+         "CHBE 4782",
+         "CHBE 4791",
+         "CHBE 4793"
+        ],
+        "pool": {
+         "subjects": [
+          "CHBE"
+         ],
+         "minLevel": 6000
+        },
+        "description": "Choose from the catalog CHBE elective list or any 6000-level or higher CHBE course. Special Topics/Special Problems must be approved by the ChBE Academic Committee."
+       }
+      ]
+     },
+     {
+      "id": "eng-electives",
+      "name": "Engineering Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "2000-level Engineering Elective or higher",
+        "credits": 3,
+        "options": [
+         "AE 4699",
+         "BMED 2400",
+         "BMED 3520",
+         "BMED 4699",
+         "BMED 4751",
+         "CEE 2040",
+         "CEE 2300",
+         "CEE 4330",
+         "CEE 4620",
+         "CEE 4699",
+         "CHBE 2699",
+         "CHBE 4020",
+         "CHBE 4030",
+         "CHBE 4050",
+         "CHBE 4310",
+         "CHBE 4535",
+         "CHBE 4601",
+         "CHBE 4610",
+         "CHBE 4699",
+         "CHBE 4710",
+         "CHBE 4720",
+         "CHBE 4730",
+         "CHBE 4743",
+         "CHBE 4745",
+         "CHBE 4746",
+         "CHBE 4757",
+         "CHBE 4759",
+         "CHBE 4760",
+         "CHBE 4762",
+         "CHBE 4765",
+         "CHBE 4767",
+         "CHBE 4775",
+         "CHBE 4776",
+         "CHBE 4782",
+         "CHBE 4791",
+         "CHBE 4793",
+         "CHBE 6120",
+         "CHBE 6794",
+         "COE 2001",
+         "COE 3001",
+         "COE 3002",
+         "ECE 2020",
+         "ECE 2026",
+         "ECE 3025",
+         "ECE 3040",
+         "ECE 3043",
+         "ECE 3072",
+         "ECE 3710",
+         "ECE 3741",
+         "ECE 4350",
+         "ECE 4699",
+         "ISYE 2027",
+         "ISYE 2028",
+         "ISYE 3025",
+         "ISYE 3039",
+         "ISYE 3232",
+         "ME 2202",
+         "ME 3210",
+         "ME 4699",
+         "MSE 2021",
+         "MSE 3005",
+         "MSE 3720",
+         "MSE 4140",
+         "MSE 4751",
+         "MSE 4330",
+         "MSE 4740",
+         "MSE 4699",
+         "NRE 3301",
+         "NRE 4610",
+         "NRE 4699"
+        ],
+        "description": "From the catalog Engineering Electives list (consult advisor). Special Topics/Special Problems must be approved by the ChBE Academic Committee."
+       },
+       {
+        "type": "credits",
+        "label": "3000-level Engineering Elective or higher",
+        "credits": 3,
+        "options": [
+         "AE 4699",
+         "BMED 3520",
+         "BMED 4699",
+         "BMED 4751",
+         "CEE 4330",
+         "CEE 4620",
+         "CEE 4699",
+         "CHBE 4020",
+         "CHBE 4030",
+         "CHBE 4050",
+         "CHBE 4310",
+         "CHBE 4535",
+         "CHBE 4601",
+         "CHBE 4610",
+         "CHBE 4699",
+         "CHBE 4710",
+         "CHBE 4720",
+         "CHBE 4730",
+         "CHBE 4743",
+         "CHBE 4745",
+         "CHBE 4746",
+         "CHBE 4757",
+         "CHBE 4759",
+         "CHBE 4760",
+         "CHBE 4762",
+         "CHBE 4765",
+         "CHBE 4767",
+         "CHBE 4775",
+         "CHBE 4776",
+         "CHBE 4782",
+         "CHBE 4791",
+         "CHBE 4793",
+         "CHBE 6120",
+         "CHBE 6794",
+         "COE 3001",
+         "COE 3002",
+         "ECE 3025",
+         "ECE 3040",
+         "ECE 3043",
+         "ECE 3072",
+         "ECE 3710",
+         "ECE 3741",
+         "ECE 4350",
+         "ECE 4699",
+         "ISYE 3025",
+         "ISYE 3039",
+         "ISYE 3232",
+         "ME 3210",
+         "ME 4699",
+         "MSE 3005",
+         "MSE 3720",
+         "MSE 4140",
+         "MSE 4751",
+         "MSE 4330",
+         "MSE 4740",
+         "MSE 4699",
+         "NRE 3301",
+         "NRE 4610",
+         "NRE 4699"
+        ],
+        "description": "From the same list, 3000-level or higher."
+       }
+      ]
+     },
+     {
+      "id": "other-std",
+      "name": "Other Requirements (Standard)",
+      "items": [
+       {
+        "type": "choose",
+        "label": "Advanced chemistry",
+        "count": 1,
+        "options": [
+         "CHEM 3111",
+         "CHEM 3412",
+         "CHEM 3511",
+         "CHEM 3521",
+         "CHEM 3522",
+         "CHEM 4311",
+         "CHEM 4341"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "Free Electives",
+        "credits": 6,
+        "pool": {
+         "any": true
+        },
+        "description": "6 hours of free electives. Pass/fail is allowed only for Free Electives. PHYS 2XXX (AP credit) not allowed. Five or fewer VIP credits can be applied as Free Electives. For six or more VIP credits, ChBE Academic Committee approval is needed to apply up to 3 hours as Engineering Electives; the balance goes to Free Electives. At least 2 credit hours of Free Electives must be at the 3000-level or higher."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biotechnology",
+    "name": "Biotechnology Option",
+    "sources": [
+     "https://catalog.gatech.edu/programs/chemical-biomolecular-biotechnology-option-bs/",
+     "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/BioTech%20Electives%202026-27.pdf"
+    ],
+    "notes": [
+     "129 credit hours. Focuses on biomolecular aspects: core ChBE courses, specialized biomolecular engineering courses, biochemistry and biotechnology-focused electives.",
+     "On the catalog page the footnote markers beside the CHBE Electives, Biotechnology Electives and Engineering Electives lines look misaligned with the footnote text; CHBE Electives is read here as using footnote 4 (CHBE elective list). The Engineering Electives heading carries no hours in this option."
+    ],
+    "groups": [
+     {
+      "id": "chbe-core",
+      "name": "Major Requirements",
+      "notes": "Students can graduate with one D in a senior-level core CHBE course per the ChBE Student Handbook (https://sites.gatech.edu/chbe-handbook/graduation/). Minimum grade C applies to the courses flagged in the catalog (CHBE 4310 carries only the senior-core D footnote).",
+      "items": [
+       {
+        "type": "course",
+        "course": "CHBE 2100",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 2140",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3205",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3215",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3225",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 3300",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4210",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4310"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4320",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4411",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4412",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4510",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4515",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CHBE 4520",
+        "minGrade": "C"
+       }
+      ]
+     },
+     {
+      "id": "chbe-electives",
+      "name": "CHBE Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "CHBE Electives",
+        "credits": 3,
+        "options": [
+         "CHBE 4020",
+         "CHBE 4030",
+         "CHBE 4050",
+         "CHBE 4310",
+         "CHBE 4535",
+         "CHBE 4610",
+         "CHBE 4710",
+         "CHBE 4720",
+         "CHBE 4730",
+         "CHBE 4743",
+         "CHBE 4745",
+         "CHBE 4746",
+         "CHBE 4757",
+         "CHBE 4759",
+         "CHBE 4760",
+         "CHBE 4762",
+         "CHBE 4765",
+         "CHBE 4775",
+         "CHBE 4776",
+         "CHBE 4782",
+         "CHBE 4791",
+         "CHBE 4793"
+        ],
+        "pool": {
+         "subjects": [
+          "CHBE"
+         ],
+         "minLevel": 6000
+        },
+        "description": "Choose from the catalog CHBE elective list or any 6000-level or higher CHBE course. Special Topics/Special Problems must be approved by the ChBE Academic Committee."
+       }
+      ]
+     },
+     {
+      "id": "biotech-electives",
+      "name": "Biotechnology Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "Biotechnology electives",
+        "credits": 3,
+        "options": [
+         "CHBE 4757",
+         "CHBE 4710",
+         "CHBE 4760",
+         "CHBE 4762",
+         "CHBE 4765",
+         "CHBE 4782",
+         "CHBE 6777",
+         "CHBE 6782",
+         "CHBE 6794",
+         "BMED 3520",
+         "BMED 4477",
+         "BMED 4751",
+         "BMED 4783",
+         "BMED 4784"
+        ],
+        "description": "3 hours from the ChBE Biotechnology Electives list (revised 3/27/2026): CHBE 4757, 4710, 4760, 4762, 4765, 4782, CHBE 4803 special topics (Renewable Biochemistry; Interfacial and Biomolecular Engineering; Engineering of Next-Generation Medical Devices; Biomolecular Systems Engineering), graduate CHBE 6777/6782/6794 (permits required), BMED 3520, 4477, 4751, 4783, 4784 (BMED permit required). Or approved 4000-level biotechnology research (XXXX 4699) with Associate Chair approval. No two courses with more than 20% content overlap."
+       }
+      ]
+     },
+     {
+      "id": "other-bio",
+      "name": "Other Requirements (Biotechnology)",
+      "items": [
+       {
+        "type": "course",
+        "course": "BIOS 3450"
+       },
+       {
+        "type": "course",
+        "course": "CHEM 3521"
+       },
+       {
+        "type": "course",
+        "course": "CHEM 3522"
+       }
+      ]
+     },
+     {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+       {
+        "type": "credits",
+        "label": "Free Electives",
+        "credits": 3,
+        "pool": {
+         "any": true
+        },
+        "description": "3 hours of free electives. Pass/fail is allowed only for Free Electives. PHYS 2XXX (AP credit) not allowed. Five or fewer VIP credits can be applied as Free Electives. For six or more VIP credits, ChBE Academic Committee approval is needed to apply up to 3 hours as Engineering Electives; the balance goes to Free Electives."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "courseInfo": {
+  "CHBE 2100": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 3 sections Fall, 2 Spring, 1 Summer",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 2140": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 2 Fall, 2 Spring; summer section is GT Europe only",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 3205": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 2 Fall, 2 Spring; summer section is GT Europe only",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 3215": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 2 Fall, 2 Spring, 1 Summer",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 3225": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 Fall, 2 Spring, 1 Summer",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 3300": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 2 Fall, 2 Spring, 1 Summer",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4200": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): CHBE 4200/4210 Unit Ops Lab: 1 section each in Summer, Fall, Spring",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4210": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): CHBE 4200/4210 Unit Ops Lab: 1 section each in Summer, Fall, Spring",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4310": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): Bioprocess Engineering: 1 section, in the Fall column only (also listed under Fall 2026 in the ChBE Electives 2026-27 PDF)",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf",
+   "note": "Also a listed CHBE elective for the Standard option (required in the Biotechnology option)."
+  },
+  "CHBE 4320": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 Summer, 1 Fall, 2 Spring",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4411": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 Fall, 1 Spring; no summer section",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4412": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 section each in Summer, Fall, Spring",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4510": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 Fall, 1 Spring; no summer section",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4515": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ChBE \"Schedule of ChBE Core Course Offerings for 2026-2027\" (updated 3/26/2026; same pattern shown for 2027-2028): 1 section each in Summer, Fall, Spring",
+   "offeredSource": "https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHBE 4520": {
+   "note": "Schedule PDF lists \"CHBE 4520/4530 Capstone Design: 1 (combined)\" and \"2 (separate)\" sections; which terms they fall in is ambiguous in the extracted PDF text (appears to be Summer combined, Spring separate) - check the PDF at https://www.chbe.gatech.edu/sites/default/files/file/2026/04/Schedule%20of%20ChBE%20Core%20Courses%20Future%20Offerings%202026-03-27.pdf"
+  },
+  "CHEM 2313": {
+   "title": "Organic and Bioorganic Chemistry",
+   "credits": 3,
+   "note": "Listed in the catalog as an alternative to CHEM 2312; not scheduled in the last 11 terms. Title/credits from the catalog course listing (credits as printed on the course page: 3)."
+  },
+  "CHBE 4757": {
+   "note": "ChBE Electives 2026-27 PDF: listed for Spring 2027 (tentative schedule), taught by non-ChBE faculty, priority enrollment to Biotechnology students. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4050": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Microelectronics Fabrication\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4730": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Emerging Technology in Forest Bioproducts\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4743": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Fundamentals of Sustainable Chemical Industry\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4746": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Data-Driven Process Systems Engineering\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4765": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Drug Design, Development & Delivery\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4775": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Polymer Science & Engineering I\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4782": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Biosystems Analysis\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "CHBE 4793": {
+   "note": "ChBE Electives 2026-27 PDF (updated 3/27/2026): \"Composite Materials & Processes\" appears in the Spring 2027 (tentative schedule) block. Source: https://www.chbe.gatech.edu/sites/default/files/file/2026/04/ChBE%20Electives%202026-27.pdf"
+  },
+  "BMED 4477": {
+   "title": "Biological Networks and Genomics",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 4020": {
+   "title": "Chemical Engineering in Nanoscale Systems",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 4610": {
+   "title": "Complex Fluids - Microstructure and Mechanical Properties",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 4710": {
+   "title": "Microfluidics and Bio Applications",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 4760": {
+   "title": "Biocatalysis and Metabolic Engineering",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 4776": {
+   "title": "Polymer Science and Engineering II: Analysis, Processing and Laboratory",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "CHBE 6120": {
+   "title": "Molecular Modeling",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "ISYE 2028": {
+   "title": "Basic Statistical Methods",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  },
+  "MSE 3720": {
+   "title": "Introduction to Polymer/Fiber Enterprise",
+   "credits": 3,
+   "note": "Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  }
+ }
+}

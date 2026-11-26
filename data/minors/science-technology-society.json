@@ -1,0 +1,142 @@
+{
+  "id": "science-technology-society",
+  "kind": "minor",
+  "name": "Science, Technology, and Society",
+  "degree": "Minor in Science, Technology, and Society",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of History and Sociology / School of Literature, Media, and Communication (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-science-technology-society/"
+  ],
+  "notes": [
+    "Multi-disciplinary minor of at least 15 hours, at least 9 of which are upper-division (3000 or above).",
+    "A multidisciplinary minor may contain courses in the major field of study: at most 6 hours of such courses may count, provided they are not also used for any requirement of the major degree program.",
+    "Three credit hours taken outside of STS courses may count toward the minor, with approval of the HTS minor advisor.",
+    "The catalog lists HTS 3001, HTS 3083 and HTS 3085 with no title, and they do not appear in the undergraduate course listing; they are kept as published (credits and titles unverified).",
+    "The page does not say what the final 3 hours (\"any of the above courses\") must be beyond coming from either list; it is encoded as one extra course from the combined lists.",
+    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
+    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select two HTS courses",
+          "count": 2,
+          "options": [
+            "HTS 1081",
+            "HTS 2080",
+            "HTS 2081",
+            "HTS 2082",
+            "HTS 2084",
+            "HTS 2100",
+            "HTS 3001",
+            "HTS 3007",
+            "HTS 3020",
+            "HTS 3021",
+            "HTS 3046",
+            "HTS 3076",
+            "HTS 3080",
+            "HTS 3081",
+            "HTS 3082",
+            "HTS 3083",
+            "HTS 3084",
+            "HTS 3085",
+            "HTS 3086",
+            "HTS 3087"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Select two LMC courses",
+          "count": 2,
+          "options": [
+            "LMC 3102",
+            "LMC 3104",
+            "LMC 3106",
+            "LMC 3112",
+            "LMC 3214",
+            "LMC 3219",
+            "LMC 3302",
+            "LMC 3304",
+            "LMC 3306",
+            "LMC 3308",
+            "LMC 3318",
+            "LMC 3352"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "One additional course from either list above",
+          "credits": 3,
+          "options": [
+            "HTS 1081",
+            "HTS 2080",
+            "HTS 2081",
+            "HTS 2082",
+            "HTS 2084",
+            "HTS 2100",
+            "HTS 3001",
+            "HTS 3007",
+            "HTS 3020",
+            "HTS 3021",
+            "HTS 3046",
+            "HTS 3076",
+            "HTS 3080",
+            "HTS 3081",
+            "HTS 3082",
+            "HTS 3083",
+            "HTS 3084",
+            "HTS 3085",
+            "HTS 3086",
+            "HTS 3087",
+            "LMC 3102",
+            "LMC 3104",
+            "LMC 3106",
+            "LMC 3112",
+            "LMC 3214",
+            "LMC 3219",
+            "LMC 3302",
+            "LMC 3304",
+            "LMC 3306",
+            "LMC 3308",
+            "LMC 3318",
+            "LMC 3352"
+          ],
+          "description": "Any one more course (3 hours) from the two lists above."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "HTS 3001": {
+      "title": "Title not published in catalog",
+      "credits": 3,
+      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+    },
+    "HTS 3083": {
+      "title": "Title not published in catalog",
+      "credits": 3,
+      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+    },
+    "HTS 3085": {
+      "title": "Title not published in catalog",
+      "credits": 3,
+      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+    },
+    "HTS 3076": {
+      "title": "History of Intelligence and National Security",
+      "credits": 3
+    },
+    "HTS 3080": {
+      "title": "History of Rocketry",
+      "credits": 3
+    }
+  }
+}

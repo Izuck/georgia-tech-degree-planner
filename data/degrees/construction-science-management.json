@@ -1,0 +1,138 @@
+{
+  "id": "construction-science-management",
+  "name": "Construction Science and Management",
+  "degree": "B.S. in Construction Science and Management",
+  "college": "College of Design",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/construction-science-and-management-bs/"
+  ],
+  "notes": [
+    "Catalog page lists no concentrations, tracks or options; the program is a single curriculum (122 credit hours).",
+    "Catalog footnote: ECON 2100 is preferred for the Field of Study economics requirement; see an advisor for other options (the catalog does not name the alternatives).",
+    "Catalog footnote on the Field of Study heading: 'One hour from Core IMPACTS will count in the Field of Study.' The catalog does not say which course or how this changes the totals; the listed hours already add up to 122 (45 Wellness/Core IMPACTS + 17 Field of Study + 51 Major + 9 Free Electives), so no adjustment is made here.",
+    "The catalog page states no minimum-grade, GPA or pass/fail rules for this major; see the general Georgia Tech undergraduate degree requirements for institute-wide rules.",
+    "Credit check: 2 wellness + 3 computing + 4 math + 3 history/government + 6 HUM + 6 ENGL + 12 TMS (MATH 1551 + MATH 1553 + 8 lab science) + 9 SS + 17 field of study + 51 major + 9 free = 122.",
+    "The 'Any HUM', 'Any SS' and Lab Science Elective (8 hours) lines have no course list on the catalog page; the lab-science subject pool is an approximation of approved Core IMPACTS lab science courses."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": ["APPH 1040", "APPH 1050", "APPH 1060"]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": ["CS 1301", "CS 1315"]
+        },
+        { "type": "course", "course": "MATH 1552" },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": ["HIST 2111", "HIST 2112", "INTA 1200", "POL 1101", "PUBP 3000"]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": { "flag": "humanities" },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        { "type": "course", "course": "ENGL 1101" },
+        { "type": "course", "course": "ENGL 1102" },
+        { "type": "course", "course": "MATH 1551" },
+        { "type": "course", "course": "MATH 1553" },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": { "subjects": ["PHYS", "CHEM", "BIOS", "EAS"] },
+          "description": "Lab Science Elective (8 hours): approved Core IMPACTS Technology, Mathematics & Sciences lab science courses."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": { "flag": "social-science" },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "notes": "Catalog footnote: One hour from Core IMPACTS will count in the Field of Study.",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2100",
+          "note": "ECON 2100 is preferred. See advisor for other options."
+        },
+        { "type": "course", "course": "BC 2610" },
+        { "type": "course", "course": "BC 2620" },
+        { "type": "course", "course": "BC 2631" },
+        { "type": "course", "course": "BC 2632" },
+        { "type": "course", "course": "BC 2634" }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        { "type": "course", "course": "BC 2636" },
+        { "type": "course", "course": "BC 3600" },
+        { "type": "course", "course": "BC 3610" },
+        { "type": "course", "course": "BC 3630" },
+        { "type": "course", "course": "BC 3640" },
+        { "type": "course", "course": "BC 4050" },
+        { "type": "course", "course": "BC 4130" },
+        { "type": "course", "course": "BC 4600" },
+        { "type": "course", "course": "BC 4630" },
+        { "type": "course", "course": "BC 4660" },
+        { "type": "course", "course": "BC 4672" },
+        { "type": "course", "course": "BC 4680" },
+        { "type": "course", "course": "BC 4710" },
+        { "type": "course", "course": "MGT 2106" },
+        { "type": "course", "course": "MGT 3000" },
+        { "type": "course", "course": "MGT 3078" },
+        { "type": "course", "course": "MGT 3101" }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 9,
+          "pool": { "any": true },
+          "description": "Any courses (9 hours)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

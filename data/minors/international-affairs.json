@@ -1,0 +1,67 @@
+{
+  "id": "international-affairs",
+  "kind": "minor",
+  "name": "International Affairs",
+  "degree": "Minor in International Affairs",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "Sam Nunn School of International Affairs",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-international-affairs/"
+  ],
+  "notes": [
+    "The page states that students must follow the Institute minor guidelines (see the general minor rules).",
+    "The 9 elective hours must be INTA courses numbered 3000 or above (catalog footnote 1).",
+    "A student may seek permission from the School to count 3 credit hours of upper-division, non-INTA coursework that is clearly relevant to International Affairs (catalog footnote 2; the page does not attach the footnote marker to a specific row)."
+  ],
+  "groups": [
+    {
+      "id": "required-courses",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "INTA 1110"
+        },
+        {
+          "type": "credits",
+          "label": "2000-level INTA course",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "minLevel": 2000,
+            "maxLevel": 2999,
+            "exclude": [
+              "INTA 2010"
+            ]
+          },
+          "description": "One INTA course at the 2000 level, not INTA 2010."
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "INTA electives",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Nine credit hours of INTA courses numbered 3000 or above. With School permission, 3 of these hours may be upper-division non-INTA coursework clearly relevant to International Affairs."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

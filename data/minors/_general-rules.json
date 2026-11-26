@@ -1,0 +1,22 @@
+{
+  "about": "Institute-wide rules for every Georgia Tech undergraduate minor. Individual minors (the other files in this folder) may be exempt from, exceed, or add to these; a minor's own notes take precedence.",
+  "catalogYear": "2026-2027",
+  "source": "https://catalog.gatech.edu/academics/minors/",
+  "rules": [
+    "A minor program of study must contain 15 to 18 credit hours of coursework.",
+    "A minor must include at least 9 credit hours of courses numbered 3000 or above.",
+    "By default there is no restriction on a course satisfying both minor requirements and major degree requirements, but some minors have breadth requirements that limit double-counting with the major. Core IMPACTS courses may not be counted toward a minor (USG rule).",
+    "Minors may specify course substitutions or exclusions to prevent overlap with particular majors; these are listed in the minor's own catalog description.",
+    "Some minors are open only to certain majors, and some are closed to closely aligned majors.",
+    "Each minor decides how many credits of special-topics or project classes (Special Problems, Undergraduate Research, VIP, etc.) can count; in general 6 or fewer.",
+    "Each minor decides how much transfer credit can count; in general up to 3 hours, including AP/IB credit.",
+    "A maximum of 3 credit hours can be shared with another minor.",
+    "All courses counting toward a minor must be taken on a letter-grade basis.",
+    "All courses used for a minor must be completed with a grade of C or above."
+  ],
+  "otherGuidelines": [
+    "A minor can be declared at any time, but no later than when the student applies to graduate.",
+    "The minor is conferred at the same time as the major degree and appears on the transcript, not the diploma.",
+    "Minors are not conferred retroactively after graduation."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "physics",
+  "kind": "minor",
+  "name": "Physics",
+  "degree": "Minor in Physics",
+  "college": "College of Sciences",
+  "school": "School of Physics",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-physics/"
+  ],
+  "notes": [
+    "Intended for non-physics majors. Elective PHYS courses are 3000- and 4000-level courses chosen to reach the 15 credit hour requirement."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2213"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3143"
+        },
+        {
+          "type": "choose",
+          "label": "Select one of the following",
+          "count": 1,
+          "options": [
+            "PHYS 3201",
+            "PHYS 3122",
+            "PHYS 3141"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "PHYS electives (3000/4000-level)",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "PHYS"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Elective PHYS courses at the 3000 and 4000 level to fulfill the 15 credit hour requirement (6 hours beyond the required courses)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

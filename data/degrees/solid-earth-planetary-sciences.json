@@ -1,0 +1,366 @@
+{
+  "id": "solid-earth-planetary-sciences",
+  "name": "Solid Earth and Planetary Sciences",
+  "degree": "B.S. in Solid Earth and Planetary Sciences",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "concentrations": null,
+  "sources": [
+    "https://catalog.gatech.edu/programs/solid-earth-planetary-sciences-bs/",
+    "https://eas.gatech.edu/undergraduate-courses"
+  ],
+  "notes": [
+    "Pass/Fail allowed only for Free electives.",
+    "Catalog does not itemize the 8-hour Lab Science requirement; consult an advisor.",
+    "EAS 4803 SEP electives named in the catalog: Earth Evolution, Ice Sheet Dynamics, Geologic History.",
+    "Capstone Credits (7 hours): catalog lists EAS 4610 Earth System Modeling, EAS 4814 Special Topics-Lab (Geophysical Field Methods) \"or\" EAS 4420 Environmental Field Methods; exact combination is ambiguous in the catalog text (EAS 4610 is 3 hrs + EAS 4814 or 4420 at 4 hrs = 7).",
+    "Validator minimum of 121 vs catalog total 122: the structural/surface choice includes EAS 4380 (3 hrs) alongside EAS 4200/4205 (4 hrs); the catalog table lists 4 credits for that line, so choosing EAS 4380 requires one more hour elsewhere to reach 122."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-institutional",
+      "name": "Core IMPACTS - Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1371"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-math",
+      "name": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "core-pol",
+      "name": "Core IMPACTS - Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "INTA 1200",
+            "POL 1101",
+            "HIST 2111",
+            "HIST 2112",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-hum",
+      "name": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM course (6 hours)"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "core-tms",
+      "name": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS"
+            ]
+          },
+          "description": "Catalog lists \"Lab Science 8\" under Technology, Mathematics, and Sciences without naming the courses (8 hours of lab science)"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        }
+      ]
+    },
+    {
+      "id": "core-ss",
+      "name": "Core IMPACTS - Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2212"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552"
+        },
+        {
+          "type": "course",
+          "course": "EAS 1601"
+        },
+        {
+          "type": "course",
+          "course": "EAS 2600"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "EAS 2655"
+        },
+        {
+          "type": "course",
+          "course": "EAS 3603"
+        },
+        {
+          "type": "course",
+          "course": "EAS 3610"
+        },
+        {
+          "type": "course",
+          "course": "EAS 4370"
+        },
+        {
+          "type": "choose",
+          "label": "Structural/surface processes",
+          "count": 1,
+          "options": [
+            "EAS 4200",
+            "EAS 4205",
+            "EAS 4380"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "EAS 4801",
+          "note": "Special Topics (Career Development Seminar)"
+        },
+        {
+          "type": "credits",
+          "label": "Capstone Credits",
+          "credits": 7,
+          "options": [
+            "EAS 4610",
+            "EAS 4814",
+            "EAS 4420"
+          ],
+          "description": "7 hours: EAS 4610 plus EAS 4814 or EAS 4420 (as printed in catalog)"
+        }
+      ]
+    },
+    {
+      "id": "sep-electives",
+      "name": "SEP Technical Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "SEP Technical Electives",
+          "credits": 12,
+          "options": [
+            "EAS 4200",
+            "EAS 4205",
+            "EAS 4312",
+            "EAS 4314",
+            "EAS 4316",
+            "EAS 4360",
+            "EAS 4375",
+            "EAS 4380",
+            "EAS 4420",
+            "EAS 4480",
+            "EAS 4520",
+            "EAS 4610",
+            "EAS 4651",
+            "EAS 4699",
+            "EAS 4803"
+          ],
+          "description": "12 hours from the catalog SEP Technical Electives list"
+        }
+      ]
+    },
+    {
+      "id": "ud",
+      "name": "Upper Division Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Upper Division Electives",
+          "credits": 6,
+          "pool": {
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "6 hours of 3000/4000-level courses (catalog gives no further restriction)"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 15,
+          "pool": {
+            "any": true
+          },
+          "description": "15 hours; Pass/Fail allowed"
+        }
+      ]
+    }
+  ],
+  "courseInfo": {
+    "EAS 1601": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall, spring, & summer)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 2600": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall & spring) (majors section fall only)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Majors section is fall only."
+    },
+    "EAS 2655": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 3603": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 3610": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4200": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(odd springs with next offering Spring 2027)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Offered only in odd-numbered springs (next: Spring 2027)."
+    },
+    "EAS 4420": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4610": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4814": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS course list shows \"Geophysical Field Methods\" as EAS 4490: \"(even springs with next offering Spring 2028)\"; catalog lists it as EAS 4814 Special Topics-Lab (Geophysical Field Methods)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Department page lists this under number EAS 4490, even-numbered springs only (next: Spring 2028). Matching it to catalog EAS 4814 is by title."
+    },
+    "EAS 4360": {
+      "title": "Space Physics and Space Instrumentation",
+      "credits": 3
+    },
+    "EAS 4520": {
+      "title": "Seismic Methods in Exploration Geophysics",
+      "credits": 3
+    }
+  }
+}

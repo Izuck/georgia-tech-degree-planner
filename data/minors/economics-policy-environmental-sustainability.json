@@ -1,0 +1,98 @@
+{
+  "id": "economics-policy-environmental-sustainability",
+  "kind": "minor",
+  "name": "Economics and Policy of Environmental Sustainability",
+  "degree": "Minor in Economics and Policy of Environmental Sustainability",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Economics / School of Public Policy (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-economics-policy-environmental-sustainability/"
+  ],
+  "notes": [
+    "All courses must be taken for a letter grade (not Pass/Fail) with an overall GPA of at least 2.0 in the minor courses.",
+    "Students majoring in Economics or Public Policy must take at least 9 credit hours from courses outside their major to fulfill the minor, not counting cross-listed ECON/PUBP courses.",
+    "Elective 3 may be any course on its list not already used for Elective 1 or 2 (PUBP 3320, PUBP 3350, ECON 3300 and ECON 4210 appear on that list too); the five courses total 15 hours.",
+    "The catalog page does not name an offering school; it is built from School of Public Policy (PUBP) and School of Economics (ECON) courses, so it is recorded as joint.",
+    "PUBP 4338 is listed by the catalog but could not be found in the undergraduate PUBP course listing (unverified)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PUBP 3600"
+        },
+        {
+          "type": "course",
+          "course": "ECON 4440"
+        }
+      ]
+    },
+    {
+      "id": "elective-1",
+      "name": "Elective 1",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Elective 1",
+          "count": 1,
+          "options": [
+            "PUBP 3320",
+            "PUBP 3350"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elective-2",
+      "name": "Elective 2",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Elective 2",
+          "count": 1,
+          "options": [
+            "ECON 3300",
+            "ECON 4210"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elective-3",
+      "name": "Elective 3",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Elective 3",
+          "count": 1,
+          "options": [
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 4338",
+            "PUBP 4620",
+            "ECON 3300",
+            "ECON 4210",
+            "ECON 4370",
+            "ECON 4460",
+            "PHIL 4176",
+            "INTA 3042"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PUBP 4338": {
+      "title": "Environmental Impact Assessment",
+      "credits": 3,
+      "note": "Unverified: listed on the minor page but not found in the catalog PUBP course listing; credits assumed 3."
+    }
+  }
+}

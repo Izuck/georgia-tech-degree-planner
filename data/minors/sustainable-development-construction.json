@@ -1,0 +1,81 @@
+{
+  "id": "sustainable-development-construction",
+  "kind": "minor",
+  "name": "Sustainable Development and Construction",
+  "degree": "Minor in Sustainable Development and Construction",
+  "college": "College of Design",
+  "school": "School of Building Construction",
+  "catalogYear": "2026-2027",
+  "totalCredits": 17,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-sustainable-development-construction/"
+  ],
+  "notes": [
+    "Total is 17 credit hours: 14 required (BC 2631 is 2 credits, the other four are 3) plus a 3-hour elective.",
+    "The page lists no excluded majors or special-topics limits beyond the institute-wide rules; maximum 3 hours of transfer credit (including AP/IB).",
+    "The catalog lists BC 4270/6270 as one cross-listed row; encoded as BC 4270 (BC 6270 is the graduate number). BC 6675 is a graduate-numbered elective, listed as published.",
+    "Elective BC 4610 Value Engineering and Building Economics was not found in the course index or the catalog course listing; credits unverified (assumed 3)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "BC 2631"
+        },
+        {
+          "type": "course",
+          "course": "BC 2634"
+        },
+        {
+          "type": "course",
+          "course": "BC 3620"
+        },
+        {
+          "type": "course",
+          "course": "BC 3630"
+        },
+        {
+          "type": "course",
+          "course": "BC 4735"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one of the following",
+          "count": 1,
+          "options": [
+            "BC 2636",
+            "BC 3600",
+            "BC 3610",
+            "BC 4050",
+            "BC 4110",
+            "BC 4130",
+            "BC 4270",
+            "BC 4600",
+            "BC 4610",
+            "BC 4660",
+            "BC 4672",
+            "BC 4710",
+            "BC 6675"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "BC 4610": {
+      "title": "Value Engineering and Building Economics",
+      "credits": 3,
+      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+    }
+  }
+}

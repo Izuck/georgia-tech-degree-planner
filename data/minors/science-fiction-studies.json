@@ -1,0 +1,69 @@
+{
+  "id": "science-fiction-studies",
+  "kind": "minor",
+  "name": "Science Fiction Studies",
+  "degree": "Minor in Science Fiction Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-science-fiction-studies/"
+  ],
+  "notes": [
+    "Not allowed for BS Literature, Media, and Communication (LMC) or BS Computational Media (CM) students; they should consult advisors about an equivalent degree thread or a science fiction studies concentration.",
+    "At least 15 credit hours, of which at least 9 must be upper-division (3000 or above).",
+    "Maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone may not be used. Permission from an LMC advisor, the LMC DUS or ADUS is required to use a special-topics course toward the minor.",
+    "Maximum 3 hours of transfer credit (including AP/IB).",
+    "The catalog has a footnote (\"with approval of the Director of Undergraduate Studies\") not attached to any listed course; ask the LMC DUS about electives not in the list."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "LMC 3214"
+        },
+        {
+          "type": "course",
+          "course": "LMC 3215"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select three of the following",
+          "count": 3,
+          "options": [
+            "LMC 3112",
+            "LMC 3219",
+            "LMC 3234",
+            "LMC 3302",
+            "LMC 3304",
+            "LMC 3306",
+            "LMC 3308",
+            "LMC 3310",
+            "LMC 3316",
+            "LMC 3352",
+            "LMC 3453",
+            "LMC 3459"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "LMC 3459": {
+      "title": "Afrofuturism and the Anthropocene",
+      "credits": 3,
+      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+    }
+  }
+}

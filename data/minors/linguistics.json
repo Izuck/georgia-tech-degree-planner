@@ -1,0 +1,52 @@
+{
+  "id": "linguistics",
+  "kind": "minor",
+  "name": "Linguistics",
+  "degree": "Minor in Linguistics",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Modern Languages",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-linguistics/"
+  ],
+  "notes": [
+    "Interdisciplinary minor delivered by the Schools of Modern Languages, Psychology, and Computer Science; housed in and advised by the School of Modern Languages (Linguistics advisor).",
+    "At most two Special Topics courses can count toward the minor, and they require approval from the Linguistics Advisor.",
+    "At least 9 of the 15 credits (3 courses) must be 3000-level or above.",
+    "All courses must be taken for a letter grade with a grade of C or better.",
+    "Electives may come from: any LING course; any foreign-language Modern Languages course (3000-level or above) substantially involving linguistics (e.g. German/Japanese Applied Linguistics, French Phonetics, Spanish Sociolinguistics, Kaleidoscope of Chinese Languages), with approval of the Program Coordinator (some 3000-level foreign-language courses may require a placement test); at most one Psychology course substantially involving language (e.g. Human Language Processing, Introduction to Cognitive Science), with approval; at most one Computer Science course substantially involving language (e.g. Natural Language Processing, Natural Language Understanding), with approval (CS courses may have prerequisites); at most one LING course taught at Emory, Georgia State, or another accredited university, with approval of the Program Coordinator.",
+    "The approval-based electives (Modern Languages, PSYC, CS, outside-university) have no finite course list in the catalog, so the pool covers only LING courses and the rest is described in text. The catalog page does not state a transfer-credit limit (institute default applies)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Course",
+      "items": [
+        {
+          "type": "course",
+          "course": "LING 2100"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Linguistics electives (4 courses)",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "LING"
+            ]
+          },
+          "description": "Choose 4 electives (12 hours): any LING course; plus, with Program Coordinator approval, a 3000+ Modern Languages foreign-language course substantially involving linguistics, at most one PSYC course substantially involving language, at most one CS course substantially involving language, and at most one LING course from Emory, Georgia State or another accredited university. At least 9 of the 15 total hours must be 3000-level or above."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

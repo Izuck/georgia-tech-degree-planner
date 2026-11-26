@@ -1,0 +1,397 @@
+{
+  "id": "artificial-intelligence-machine-learning",
+  "kind": "minor",
+  "name": "Applications of Artificial Intelligence and Machine Learning",
+  "degree": "Minor in Applications of Artificial Intelligence and Machine Learning",
+  "college": "Ivan Allen College of Liberal Arts / College of Engineering / Scheller College of Business / College of Sciences (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
+  ],
+  "notes": [
+    "Interdisciplinary minor open to students in the Ivan Allen College of Liberal Arts, College of Engineering, Scheller College of Business and College of Sciences. Eligible majors and advisers are listed at https://sites.gatech.edu/apps-ai-ml-minor/ (not part of the catalog; check there).",
+    "The minor has four tracks (Engineering, Ivan Allen College, Scheller College, College of Sciences). Any admitted student may choose any track; no mix-and-match between tracks. Each track = 3 core courses (9 hours) + 2 electives (6 hours) = 15 hours.",
+    "At least two courses must be taken outside the student's home school; cross-listed courses do not count as outside the home school for students of any school that cross-lists the course. Courses must be taken from two or more schools.",
+    "All courses must be passed with a grade of C or higher; at least 9 credits must be 3000-level or above.",
+    "No course counted toward this minor may be used for any other undergraduate minor or certificate. Beyond the Institute rules there are no additional restrictions on double-counting between the minor and the major.",
+    "Research credits must be AI/ML related and approved by a designated unit reviewer; only 3 credit hours of research may count, as an elective.",
+    "IAC and Scheller students choosing the Engineering track and taking BMED 2400 may satisfy its prerequisites with MATH 1712 and CS 1315 or CS 1301.",
+    "Scheller track students must take CS 1301 or an equivalent approved programming course to satisfy the prerequisite for \"AI in Business\" (MGT 4803).",
+    "Several options are cross-listed or special-topics topics; each is encoded by course number(s) and the approved topic is in the course notes. Combined entries such as \"CEE 4803/LMC 4813\", \"ISYE/CEE 3770\", \"ME/MSE 4710\", \"BMED/ECE 4783\", \"BIOS/CHEM 4710\", \"MATH/PHYS 4782\", \"PHYS/PSYC 4745\" list both course numbers as alternatives. In the Sciences track the entries \"NEUR/PSYC 3803\" and \"NEUR 4740/PSYC 3803\" are both listed as published with the topic \"The Math of the Mind: An Introduction to Computational Cognitive Neuroscience\" (encoded as NEUR 3803, PSYC 3803 and NEUR 4740)."
+  ],
+  "groups": [],
+  "concentrations": {
+    "label": "Track",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "engineering",
+        "name": "Engineering Track",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
+        ],
+        "groups": [
+          {
+            "id": "core",
+            "name": "Core Courses",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Core Course 1 (probability/statistics)",
+                "count": 1,
+                "options": [
+                  "BMED 2400",
+                  "ISYE 3770",
+                  "CEE 3770",
+                  "ISYE 3030",
+                  "ECE 3077",
+                  "MATH 3670",
+                  "MSE 3025"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Core Course 2 (machine learning)",
+                "count": 1,
+                "options": [
+                  "ME 4710",
+                  "MSE 4710",
+                  "CHBE 4745",
+                  "ECE 4252",
+                  "BMED 3201",
+                  "AE 4803",
+                  "CEE 3090",
+                  "ISYE 4031",
+                  "ISYE 4600"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "PHIL 3101"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Elective courses",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Select two electives",
+                "credits": 6,
+                "options": [
+                  "BMED 4478",
+                  "BMED 4783",
+                  "ECE 4783",
+                  "BMED 3211",
+                  "CEE 4803",
+                  "LMC 4813",
+                  "CEE 4161",
+                  "CHBE 4746",
+                  "CHBE 4803",
+                  "ECE 2026",
+                  "ECE 2028",
+                  "ECE 3251",
+                  "ECE 4258",
+                  "ECE 4270",
+                  "ECE 4271",
+                  "ECON 4161",
+                  "LING 3100",
+                  "LING 4100",
+                  "INTA 2040",
+                  "INTA 4050",
+                  "LMC 3451",
+                  "LMC 3813",
+                  "ME 4012",
+                  "ME 4451",
+                  "ME 4853",
+                  "ISYE 4134",
+                  "ISYE 4601",
+                  "ISYE 4803"
+                ],
+                "description": "Select two of the listed courses (6 hours). Research credit (XXXX 4699, 3 hours max) counts only with approval and if AI/ML related."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ivan-allen",
+        "name": "Ivan Allen College Track",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
+        ],
+        "groups": [
+          {
+            "id": "core",
+            "name": "Core Courses",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Core Course 1 (statistics)",
+                "count": 1,
+                "options": [
+                  "ECON 2250",
+                  "PUBP 3120"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Core Course 2 (data science)",
+                "count": 1,
+                "options": [
+                  "ECON 4803",
+                  "PUBP 3042",
+                  "INTA 4803"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "PHIL 3101"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Elective Courses",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Select two electives",
+                "credits": 6,
+                "options": [
+                  "ECON 4161",
+                  "LING 3100",
+                  "LING 4100",
+                  "INTA 2040",
+                  "INTA 4050",
+                  "LMC 3451",
+                  "LMC 3813",
+                  "LMC 4813",
+                  "CEE 4803",
+                  "HTS 2087",
+                  "HTS 3007"
+                ],
+                "description": "Select 2 of the listed courses (6 hours). Research credit (3 hours max, with approval) may count."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scheller",
+        "name": "Scheller College Track",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
+        ],
+        "groups": [
+          {
+            "id": "core",
+            "name": "Core Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 2250"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4803",
+                "note": "Special Topics: AI in Business"
+              },
+              {
+                "type": "course",
+                "course": "PHIL 3101"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Elective Courses",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Select two electives",
+                "credits": 6,
+                "options": [
+                  "ECON 4161",
+                  "LING 3100",
+                  "LING 4100",
+                  "INTA 2040",
+                  "HTS 3007",
+                  "MGT 3310",
+                  "MGT 4046",
+                  "MGT 4050",
+                  "MGT 4314",
+                  "MGT 4370",
+                  "MGT 4452",
+                  "MGT 4803"
+                ],
+                "description": "Select 2 of the listed courses (6 hours). MGT 4803 counts as an elective only for the topics \"AI and ML in Finance\" and \"NLP and GenAI in Finance\". Research credit (XXXX 4699, 3 hours max, with approval) may count."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sciences",
+        "name": "College of Sciences Track",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
+        ],
+        "groups": [
+          {
+            "id": "core",
+            "name": "Core Courses",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Core Course 1 (statistics)",
+                "count": 1,
+                "options": [
+                  "BIOS 4401",
+                  "EAS 2655",
+                  "EAS 4480",
+                  "MATH 3215",
+                  "MATH 3670",
+                  "MATH 3740",
+                  "NEUR 4808",
+                  "PHYS 4803",
+                  "PSYC 2020"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Core Course 2 (data science / ML)",
+                "count": 1,
+                "options": [
+                  "CHEM 4414",
+                  "MATH 4210",
+                  "MATH 4740",
+                  "PSYC 4803"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "PHIL 3101"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Elective Courses",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Select two electives",
+                "credits": 6,
+                "options": [
+                  "BIOS 4710",
+                  "CHEM 4710",
+                  "CHEM 4803",
+                  "EAS 4610",
+                  "EAS 4803",
+                  "MATH 4782",
+                  "PHYS 4782",
+                  "PHYS 3120",
+                  "PHYS 4745",
+                  "PSYC 4745",
+                  "PSYC 2760",
+                  "NEUR 3803",
+                  "PSYC 3803",
+                  "NEUR 4740",
+                  "PSYC 4270",
+                  "PSYC 4690",
+                  "ECON 4161",
+                  "INTA 2040",
+                  "LING 3100",
+                  "LING 4100",
+                  "INTA 4050",
+                  "LMC 3451",
+                  "LMC 3813",
+                  "LMC 4813",
+                  "CEE 4803",
+                  "PUBP 3042"
+                ],
+                "description": "Select two of the listed courses (6 hours). Research credit (XXXX 4699, 3 hours max, with approval) may count."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "AE 4803": {
+      "note": "Approved topic: Foundations of Scientific Machine Learning."
+    },
+    "ECON 4803": {
+      "note": "Approved topic: Introduction to Data Science for Economics."
+    },
+    "INTA 4803": {
+      "note": "Approved topic: Data Analytics and Security."
+    },
+    "MGT 4803": {
+      "note": "Approved topics: AI in Business (Scheller core); AI and ML in Finance; NLP and GenAI in Finance (electives)."
+    },
+    "NEUR 4808": {
+      "note": "Approved topic: Applied Statistics for Neuroscientists."
+    },
+    "PHYS 4803": {
+      "note": "Approved topic: Data Science for Physicists."
+    },
+    "PSYC 4803": {
+      "note": "Approved topic: AI for Cognitive Science."
+    },
+    "CEE 4803": {
+      "note": "Approved topics: Art and Generative AI (cross-listed LMC 4813); Complex Systems in CEE and AI Control (Engineering track only)."
+    },
+    "LMC 4813": {
+      "note": "Approved topic: Art and Generative AI (cross-listed CEE 4803)."
+    },
+    "CHBE 4803": {
+      "note": "Approved topic: AI for Experimental Chemical Engineering."
+    },
+    "LMC 3813": {
+      "note": "Approved topic: Responsible AI in Communication."
+    },
+    "ME 4853": {
+      "note": "Approved topics: AI for Design and Manufacturing; Machine Learning Methods for Mechanical Engineering."
+    },
+    "ISYE 4803": {
+      "note": "Approved topic: Foundations of Modern Data Science."
+    },
+    "CHEM 4803": {
+      "note": "Approved topic: Nanosensors in Biomedicine."
+    },
+    "EAS 4803": {
+      "note": "Approved topic: Machine Learning in Earth and Environmental Sciences."
+    },
+    "NEUR 3803": {
+      "note": "Approved topic: The Math of the Mind: An Introduction to Computational Cognitive Neuroscience."
+    },
+    "PSYC 3803": {
+      "note": "Approved topic: The Math of the Mind: An Introduction to Computational Cognitive Neuroscience."
+    },
+    "CEE 4161": {
+      "title": "AI For Smart Cities",
+      "credits": 3,
+      "note": "Not in recent schedule data; from the catalog course listing."
+    },
+    "ECE 2028": {
+      "title": "AI Foundations",
+      "credits": 3,
+      "note": "Not in recent schedule data; from the catalog course listing."
+    },
+    "ECE 4258": {
+      "title": "Digital Image Processing",
+      "credits": 3,
+      "note": "Not in recent schedule data; from the catalog course listing."
+    }
+  }
+}

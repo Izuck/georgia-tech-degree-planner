@@ -1,0 +1,66 @@
+{
+  "id": "real-estate",
+  "kind": "minor",
+  "name": "Real Estate",
+  "degree": "Minor in Real Estate",
+  "college": "College of Design / Scheller College of Business (joint)",
+  "school": "School of Building Construction",
+  "catalogYear": "2026-2027",
+  "totalCredits": 18,
+  "sources": [
+    "https://catalog.gatech.edu/programs/real-estate-minor/"
+  ],
+  "notes": [
+    "The catalog page does not name an offering unit; it is filed as joint between the School of Building Construction (BC courses) and Scheller College of Business (MGT courses) - inferred from the course list.",
+    "Total is 18 hours (9 required + 9 electives), the maximum allowed for a minor.",
+    "Special-topics numbers count only for the named topic: BC 4803 (Real Estate Market Analysis) is required; MGT 4803 (Real Estate Capital Markets) is required; elective topics are MGT 4803 (Real Estate Development Practicum), BC 4803 (Residential Design and Construction) and MGT 4803 (Financial Aspects of Commercial Real Estate).",
+    "Footnote: other electives may be approved by the Faculty Curriculum Coordinator."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "BC 4803",
+          "note": "Must be Special Topics (Real Estate Market Analysis)."
+        },
+        {
+          "type": "course",
+          "course": "BC 4735"
+        },
+        {
+          "type": "course",
+          "course": "MGT 4803",
+          "note": "Must be Special Topics in Management (Real Estate Capital Markets)."
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Choose three courses from the following",
+          "count": 3,
+          "options": [
+            "BC 3610",
+            "MGT 4803",
+            "MGT 3082",
+            "BC 3620",
+            "BC 4270",
+            "BC 4803",
+            "MGT 4068",
+            "MGT 4074",
+            "CEE 4180"
+          ],
+          "note": "MGT 4803 counts only as (Real Estate Development Practicum) or (Financial Aspects of Commercial Real Estate); BC 4803 only as (Residential Design and Construction). Other electives may be approved by the Faculty Curriculum Coordinator."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

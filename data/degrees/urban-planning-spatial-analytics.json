@@ -1,0 +1,326 @@
+{
+  "id": "urban-planning-spatial-analytics",
+  "name": "Urban Planning and Spatial Analytics",
+  "degree": "B.S. in Urban Planning and Spatial Analytics",
+  "college": "College of Design",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/urban-planning-and-spatial-analytics-bs/",
+    "https://catalog.gatech.edu/courses-undergrad/cp/",
+    "https://catalog.gatech.edu/courses-undergrad/bc/"
+  ],
+  "notes": [
+    "The catalog page lists no concentrations, tracks or options; it encourages students to self-design a specialized focus area (environment, climate, land use, transportation, economic development, community development, housing, urban design, urban analytics, GIS) but none is a formal requirement.",
+    "Catalog footnote 1: students must complete 12 credits of CP-prefix courses at the 4000-level or higher, plus 9 more credits of CP-prefix courses or courses from an approved list (footnote 2).",
+    "Catalog footnote 2 (approved non-CP list for the second 9 CP-elective credits): ARCH 4107, ARCH 4151, ARCH 4320, BC 4120, BC 4270, CEE 4160, CEE 4600, CEE 4610, CEE 4620, EAS 3110, EAS 4410, EAS 4480, ECON 4421, ECON 4440, HTS 3012, HTS 3011, HTS 3081, PUBP 4803 (Public Finance & Policy), PUBP 3315, PUBP 3320, PUBP 3350, PUBP 3600, PUBP 4211.",
+    "Catalog inconsistency: ARCH 4320 and ECON 4421 appear in the approved list but do not exist in the 2026-2027 ARCH/ECON course listings or in the course index (likely typos); they are kept as written. PUBP 4803 is a Special Topics course; only the 'Public Finance & Policy' topic is named in the catalog.",
+    "Catalog ambiguity: the 'Field of Study' heading carries a superscript 2, but footnote 2 describes the CP elective list, so the marker appears misplaced. The Field of Study section is encoded literally: CP 2020, CP 2233, CP 2030, CP 2040, one 1000/2000-level course from the Colleges of Sciences, Computing or Engineering, and one 1000/2000-level course from ARCH, BC, ID, PUBP, ECON, INTA or HTS.",
+    "The catalog page does not state minimum-grade, pass/fail or GPA rules for this program; standard Georgia Tech rules apply (see the general catalog).",
+    "The catalog lists the Core IMPACTS lab science only as 'Lab Science Elective, 8 hours' and does not say whether it must be a sequence.",
+    "Credit total check: 2 wellness + 3 computing + 4 calculus + 3 POL/HIST + 6 HUM + 6 ENGL + 4 math + 8 lab + 9 SS + 18 field of study + 18 major + 21 CP electives + 20 free electives = 122."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "choose",
+          "label": "Technology, Mathematics, and Sciences: Math",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science Elective (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Lab Science Elective (8 hours): approved Core IMPACTS Technology, Mathematics & Sciences lab science courses."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "CP 2020"
+        },
+        {
+          "type": "course",
+          "course": "CP 2233"
+        },
+        {
+          "type": "course",
+          "course": "CP 2030"
+        },
+        {
+          "type": "course",
+          "course": "CP 2040"
+        },
+        {
+          "type": "credits",
+          "label": "1000/2000-level Sciences, Computing or Engineering course",
+          "credits": 3,
+          "pool": {
+            "minLevel": 1000,
+            "maxLevel": 2999
+          },
+          "description": "Any 1000- or 2000-level course from the Colleges of Sciences, Computing, or Engineering (3 hours).",
+          "note": "The data format cannot restrict a pool by college; only courses from the Colleges of Sciences, Computing or Engineering qualify."
+        },
+        {
+          "type": "credits",
+          "label": "1000/2000-level ARCH, BC, ID, PUBP, ECON, INTA or HTS course",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "ARCH",
+              "BC",
+              "ID",
+              "PUBP",
+              "ECON",
+              "INTA",
+              "HTS"
+            ],
+            "minLevel": 1000,
+            "maxLevel": 2999
+          },
+          "description": "Any 1000- or 2000-level course from ARCH, BC, ID, PUBP, ECON, INTA, or HTS (3 hours)."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "CP 3024"
+        },
+        {
+          "type": "course",
+          "course": "CP 3025"
+        },
+        {
+          "type": "course",
+          "course": "CP 4190"
+        },
+        {
+          "type": "course",
+          "course": "CP 4510"
+        },
+        {
+          "type": "course",
+          "course": "CP 4060"
+        },
+        {
+          "type": "course",
+          "course": "CP 4052"
+        }
+      ]
+    },
+    {
+      "id": "cp-electives",
+      "name": "City and Regional Planning Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "4000-level or higher CP courses",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "CP"
+            ],
+            "minLevel": 4000,
+            "maxLevel": 4999,
+            "exclude": [
+              "CP 4190",
+              "CP 4510",
+              "CP 4060",
+              "CP 4052"
+            ]
+          },
+          "description": "12 credits of CP-prefix courses at the 4000-level or higher (not counting the required CP courses above)."
+        },
+        {
+          "type": "credits",
+          "label": "4000-level or higher CP courses or approved other electives",
+          "credits": 9,
+          "options": [
+            "ARCH 4107",
+            "ARCH 4151",
+            "ARCH 4320",
+            "BC 4120",
+            "BC 4270",
+            "CEE 4160",
+            "CEE 4600",
+            "CEE 4610",
+            "CEE 4620",
+            "EAS 3110",
+            "EAS 4410",
+            "EAS 4480",
+            "ECON 4421",
+            "ECON 4440",
+            "HTS 3012",
+            "HTS 3011",
+            "HTS 3081",
+            "PUBP 4803",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 3600",
+            "PUBP 4211"
+          ],
+          "pool": {
+            "subjects": [
+              "CP"
+            ],
+            "minLevel": 4000,
+            "maxLevel": 4999,
+            "exclude": [
+              "CP 4190",
+              "CP 4510",
+              "CP 4060",
+              "CP 4052"
+            ]
+          },
+          "description": "9 credits of 4000-level or higher CP-prefix courses, or courses from the approved list in the catalog footnote."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 20,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CP 4052": {
+      "title": "Sustainable Cities Studio",
+      "credits": 3,
+      "note": "Capstone senior studio. Credits from the catalog course listing; not in the schedule-based course index."
+    },
+    "BC 4120": {
+      "title": "Community Design & Construction",
+      "credits": 3,
+      "note": "Credits from the catalog course listing; not in the schedule-based course index."
+    },
+    "ARCH 4320": {
+      "title": "Unknown (listed in program footnote)",
+      "credits": 3,
+      "note": "Listed in the program footnote but no ARCH 4320 exists in the 2026-2027 catalog course listing; credits assumed 3 - unverified. Probably a catalog typo."
+    },
+    "ECON 4421": {
+      "title": "Unknown (listed in program footnote)",
+      "credits": 3,
+      "note": "Listed in the program footnote but no ECON 4421 exists in the 2026-2027 catalog course listing; credits assumed 3 - unverified. Probably a catalog typo."
+    }
+  }
+}

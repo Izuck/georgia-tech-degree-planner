@@ -1,0 +1,100 @@
+{
+  "id": "people-analytics",
+  "kind": "minor",
+  "name": "People Analytics",
+  "degree": "Minor in People Analytics",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-peopleanalytics/"
+  ],
+  "notes": [
+    "The catalog page does not name an offering unit; filed under the College of Sciences (School of Psychology) because the required courses are PSYC courses (inferred).",
+    "Psychology majors may count up to 6 credit hours from either the Field of Study or the Psychology electives of the major toward this minor; the remaining minor hours must come from courses that would count as free electives for the major.",
+    "PSYC 4803 counts only as Special Topics (Science of Team Dynamics) or (Technology and The Future of Work); PSYC 3803 is required as Special Topics (People Analytics in the Workplace). Other topics do not count.",
+    "A course counts once: the same course cannot satisfy both a category (Organizational Sciences or Analytics) and the Electives requirement.",
+    "Total is 15 hours: 3+3 required, 3 Organizational Sciences, 3 Analytics, 3 elective."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PSYC 2220"
+        },
+        {
+          "type": "course",
+          "course": "PSYC 3803",
+          "note": "Counts only as Special Topics (People Analytics in the Workplace)."
+        }
+      ]
+    },
+    {
+      "id": "org-sciences",
+      "name": "Organizational Sciences (choose at least one course)",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Organizational Sciences",
+          "count": 1,
+          "options": [
+            "PSYC 4270",
+            "PSYC 4803",
+            "MGT 3101",
+            "MGT 3607",
+            "MGT 4119"
+          ],
+          "note": "PSYC 4803 counts only as (Science of Team Dynamics) or (Technology and The Future of Work)."
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics (choose at least one course)",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Analytics",
+          "count": 1,
+          "options": [
+            "PSYC 2020",
+            "PSYC 2760",
+            "MGT 3745"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Elective",
+          "count": 1,
+          "options": [
+            "PSYC 4270",
+            "PSYC 4803",
+            "MGT 3101",
+            "MGT 3607",
+            "PSYC 2020",
+            "PSYC 2760",
+            "PSYC 4010",
+            "MGT 3745"
+          ],
+          "note": "PSYC 4803 counts only as (Science of Team Dynamics) or (Technology and The Future of Work). MGT 4119 is listed under Organizational Sciences only, not under Electives."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PSYC 4010": {
+      "title": "Human Abilities",
+      "credits": 3
+    }
+  }
+}

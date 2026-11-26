@@ -1,0 +1,373 @@
+{
+  "id": "economics-international-affairs",
+  "name": "Economics and International Affairs",
+  "degree": "B.S. in Economics and International Affairs",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/economics-international-affairs-bs/"
+  ],
+  "notes": [
+    "Minimum grade of C is required in ECON 2105, ECON 2106, ECON 3110, ECON 3120, ECON 3161, ECON 4351/4352, INTA 3203, INTA 4740/ECON 4740, the Modern Language courses, and the ECON and INTA electives (catalog footnote 2).",
+    "At least 39 hours of the degree must be upper division (3000/4000-level). 15 hours of the Cluster, Free electives, ECON/INTA electives, or Technology requirement must be upper division (3000/4000 level). (The catalog mentions a 'Cluster' that does not appear in this degree's table.)",
+    "Modern Language: 12 hours, all in the same language, minimum grade C. The catalog gives no list of languages or courses; the course pool here is an approximation (CHIN, FREN, GRMN, JAPN, KOR, RUSS, SPAN) - confirm with the School of Economics / Sam Nunn School advisors which courses (and whether placement/transfer credit or other languages) count.",
+    "The 'Any ECON or INTA' elective (3 hours) must be 3000-level or higher.",
+    "Technical Requirement: approved instances of CS 2803 may be applied by advisor (catalog footnote 3).",
+    "The catalog gives Core IMPACTS Lab Science as '4 + 4' hours with no course list (see the Core IMPACTS Technology, Mathematics & Sciences list for approved courses); the lab science subject pool here is an approximation.",
+    "Optional designators and programs on the catalog page (not modeled as options): Research Option (9 hours of undergraduate research incl. LMC 4701 and LMC 4702, thesis), International Plan (requires a general Global Economics course - ECON 2101 - a region-specific INTA course, an international capstone, language proficiency and 26 weeks abroad), and BS/MS programs (BS EIA/MS ECON requires 6 hours of 6000-level ECON electives that replace the required ECON electives; BS/MS International Affairs).",
+    "Georgia Legislative Requirements (US/Georgia history and constitution) are satisfied by the Political Science and U.S. History course choice (HIST 2111, HIST 2112, INTA 1200, POL 1101 or PUBP 3000)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1315",
+            "CS 1301"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses of 4 hours each (8 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Finite Mathematics / Calculus-Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2105",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2106",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Modern Language",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "CHIN",
+              "FREN",
+              "GRMN",
+              "JAPN",
+              "KOR",
+              "RUSS",
+              "SPAN"
+            ]
+          },
+          "description": "12 hours of Modern Language courses, all in the same language (minimum grade C).",
+          "note": "Catalog: 'Modern Language 12' with footnotes 'Modern Language courses must be in the same language' and 'Minimum grade of C required'. No course list is given; the pool is an approximation."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2250"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3120",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3161",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "International Economics",
+          "count": 1,
+          "options": [
+            "ECON 4351",
+            "ECON 4352"
+          ],
+          "note": "Minimum grade of C."
+        },
+        {
+          "type": "course",
+          "course": "INTA 1110"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2040"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2001"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3203",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3110"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3301"
+        },
+        {
+          "type": "choose",
+          "label": "Seminar in Political Economy",
+          "count": 1,
+          "options": [
+            "INTA 4740",
+            "ECON 4740"
+          ],
+          "note": "Minimum grade of C."
+        }
+      ]
+    },
+    {
+      "id": "eia-electives",
+      "name": "EIA Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "ECON electives",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "ECON"
+            ]
+          },
+          "description": "Any ECON courses (6 hours), minimum grade C."
+        },
+        {
+          "type": "credits",
+          "label": "INTA electives",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ]
+          },
+          "description": "Any INTA courses (6 hours), minimum grade C."
+        },
+        {
+          "type": "credits",
+          "label": "ECON or INTA elective (3000+)",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "ECON",
+              "INTA"
+            ],
+            "minLevel": 3000
+          },
+          "description": "Any ECON or INTA course at the 3000 level or higher (3 hours), minimum grade C."
+        },
+        {
+          "type": "choose",
+          "label": "HTS Elective (non-US History)",
+          "count": 1,
+          "options": [
+            "HTS 1031",
+            "HTS 2036",
+            "HTS 2037",
+            "HTS 2040",
+            "HTS 2041",
+            "HTS 2061",
+            "HTS 2062",
+            "HTS 3028",
+            "HTS 3029",
+            "HTS 3030",
+            "HTS 3031",
+            "HTS 3032",
+            "HTS 3033",
+            "HTS 3035",
+            "HTS 3036",
+            "HTS 3038",
+            "HTS 3039",
+            "HTS 3041",
+            "HTS 3046",
+            "HTS 3051",
+            "HTS 3061",
+            "HTS 3062",
+            "HTS 3064",
+            "HTS 3065",
+            "HTS 3067"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "name": "Technical Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Technical Requirement",
+          "count": 1,
+          "options": [
+            "BMED 2400",
+            "CP 4510",
+            "CS 1301",
+            "CS 2316",
+            "CS 1331",
+            "EAS 3110",
+            "EAS 4480",
+            "ID 3103",
+            "ME 2016",
+            "MGT 2210",
+            "MGT 4052"
+          ],
+          "note": "Approved instances of CS 2803 may be applied by advisor."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 4,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (4 hours)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "ECON 4740": {
+      "title": "Seminar in Political Economy",
+      "credits": 3
+    },
+    "HTS 3031": {
+      "title": "European Labor History",
+      "credits": 3
+    },
+    "HTS 3035": {
+      "title": "Britain from 1815-1914",
+      "credits": 3
+    },
+    "HTS 3062": {
+      "title": "Modern Japan",
+      "credits": 3
+    },
+    "HTS 3067": {
+      "title": "Revolutionary Movements in the Modern World",
+      "credits": 3
+    }
+  }
+}

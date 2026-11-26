@@ -1,0 +1,82 @@
+{
+  "id": "health-policy-economics",
+  "kind": "minor",
+  "name": "Health Policy and Economics",
+  "degree": "Minor in Health Policy and Economics",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Economics / School of Public Policy (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-health-policy-economics/"
+  ],
+  "notes": [
+    "Courses that fulfill requirements for majors in the School of Public Policy or School of Economics may also be used toward this minor.",
+    "Electives: 9 hours from Groups 1 and 2, of which at least 6 hours must come from Group 1 (so 6-9 hours from Group 1 and 0-3 hours from Group 2).",
+    "PUBP 4813 and ECON 4803 are Special Topics courses and count only for the listed topics: Group 1 PUBP 4813 (Health Disparities), PUBP 4813 (Public Health Policy in Practice), ECON 4803 (Artificial Intelligence in Healthcare), ECON 4803 (The Economics of Risky Health Behaviors); Group 2 PUBP 4813 (Cost-Benefit Analysis for Policy), which is an alternative to ECON 4412 Cost-Benefit Analysis.",
+    "Maximum of 6 hours of Special Topics, or 3 hours Special Topics plus 3 hours Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone are not allowed.",
+    "Transfer credit (including AP/IB) limited to 3 credit hours.",
+    "The catalog names no excluded majors. The offering school is not stated on the page; recorded as joint from the course mix."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PUBP 3210"
+        },
+        {
+          "type": "course",
+          "course": "ECON 4510"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "notes": "9 hours total; at least 6 from Group 1.",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group 1 electives (minimum 6 hours)",
+          "credits": 6,
+          "options": [
+            "PHIL 3180",
+            "PUBP 3244",
+            "PUBP 4630",
+            "ECON 4401",
+            "PUBP 4813",
+            "ECON 4803"
+          ],
+          "description": "At least 6 hours from Group 1: PHIL 3180, PUBP 3244, PUBP 4630, ECON 4401, or the listed Special Topics (PUBP 4813 Health Disparities / Public Health Policy in Practice; ECON 4803 Artificial Intelligence in Healthcare / Economics of Risky Health Behaviors)."
+        },
+        {
+          "type": "credits",
+          "label": "Remaining 3 hours from Group 1 or Group 2 (Methods)",
+          "credits": 3,
+          "options": [
+            "PHIL 3180",
+            "PUBP 3244",
+            "PUBP 4630",
+            "ECON 4401",
+            "PUBP 4813",
+            "ECON 4803",
+            "PUBP 3030",
+            "ECON 3161",
+            "ECON 4412"
+          ],
+          "description": "Any further Group 1 course, or a Group 2 Methods course: PUBP 3030, ECON 3161, or Cost-Benefit Analysis (PUBP 4813 Special Topics, or ECON 4412)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "ECON 4412": {
+      "title": "Cost-Benefit Analysis",
+      "credits": 3
+    }
+  }
+}

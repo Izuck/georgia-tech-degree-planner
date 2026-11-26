@@ -1,0 +1,127 @@
+{
+  "id": "biomedical-engineering",
+  "kind": "minor",
+  "name": "Biomedical Engineering",
+  "degree": "Minor in Biomedical Engineering",
+  "college": "College of Engineering",
+  "school": "Wallace H. Coulter Department of Biomedical Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-biomedical-engineering/"
+  ],
+  "notes": [
+    "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). All courses must be letter-graded with a C (2.00) or better.",
+    "The minor page does not name a restricted or required major; its stated goal is to apply engineering fundamentals to biology and medicine.",
+    "Special Topics: a maximum of 6 credit hours of approved Special Topics courses may be included. Transfer credit (including AP/IB): at most 3 hours.",
+    "Cross-listed courses appear under every cross-listed number the catalog gives (e.g. \"BMED/ME 4757\" is listed as both BMED 4757 and ME 4757); take only one number. BMED 4783 / ECE 4783 is listed twice in the catalog table. \"BMED/CHBE/ECE/ME 4781\" and \"4782\" are listed under all four subjects.",
+    "Total: 3 (required anatomy/physiology) + 3 (Biosciences) + 9 (Biomedical Engineering) = 15 hours."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Choose one",
+          "count": 1,
+          "options": [
+            "BIOS 3753",
+            "BMED 3100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biosciences",
+      "name": "Biosciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Biosciences (at least one course)",
+          "credits": 3,
+          "options": [
+            "BIOS 4100",
+            "BIOS 4200",
+            "BIOS 3755",
+            "BIOS 1107",
+            "BIOS 2600",
+            "BIOS 4570",
+            "CHEM 3511",
+            "CHEM 4511",
+            "CHEM 4512"
+          ],
+          "description": "Select at least one of the listed courses (3 hours)."
+        }
+      ]
+    },
+    {
+      "id": "biomedical-engineering",
+      "name": "Biomedical Engineering",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Biomedical Engineering courses",
+          "credits": 9,
+          "options": [
+            "BMED 4757",
+            "ME 4757",
+            "BMED 4758",
+            "ME 4758",
+            "BMED 4400",
+            "BMED 4477",
+            "BMED 4500",
+            "BMED 4783",
+            "ECE 4783",
+            "BMED 4765",
+            "CHBE 4765",
+            "CHEM 4765",
+            "BMED 4784",
+            "ECE 4784",
+            "BMED 4751",
+            "BMED 4750",
+            "BMED 4781",
+            "CHBE 4781",
+            "ECE 4781",
+            "ME 4781",
+            "BMED 4782",
+            "CHBE 4782",
+            "ECE 4782",
+            "ME 4782"
+          ],
+          "description": "Select at least 9 credit hours from the listed courses."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CHEM 4511": {
+      "title": "Biochemistry I",
+      "credits": 3
+    },
+    "CHEM 4512": {
+      "title": "Biochemistry II",
+      "credits": 3
+    },
+    "BMED 4400": {
+      "title": "Neuroengineering Fundamentals",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "BMED 4477": {
+      "title": "Biological Networks and Genomics",
+      "credits": 3
+    },
+    "BMED 4750": {
+      "title": "Diagnostic Imaging Physics",
+      "credits": 3
+    },
+    "CHBE 4781": {
+      "title": "Biomedical Instrumentation",
+      "credits": 3,
+      "note": "Cross-listed per the minor page; not in the CHBE course listing or data/course_index.txt; credits assumed 3 (same as BMED/ECE/ME 4781)."
+    }
+  }
+}

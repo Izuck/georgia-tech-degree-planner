@@ -1,0 +1,102 @@
+{
+  "id": "robotics",
+  "kind": "minor",
+  "name": "Robotics",
+  "degree": "Minor in Robotics",
+  "college": "College of Engineering / College of Computing (joint)",
+  "school": "Schools of Aerospace Engineering, Biomedical Engineering, Electrical and Computer Engineering, Interactive Computing, and Mechanical Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-robotics/"
+  ],
+  "notes": [
+    "Open to students majoring in any discipline. Total 15 hours: 3 hours Required Robotics Course + 12 hours of electives drawn from the four core categories (Autonomy, Controls, Mechanics, Perception).",
+    "ELECTIVE RULE: choose at least one course from 2 of the 4 core categories. Autonomy: AE 4552, CS 3600, CS 4641, CS 4649, ECE 4555. Controls: AE 3531 / ECE 3550 / ME 4452 (alternatives), ECE 4550, ME 4012, ME 4405. Mechanics: AE 2220 / CEE 2040 / ME 2202 (alternatives), AE 3530, ME 4189. Perception: BMED 3500, BMED/ECE 4781, BMED/ECE 4783, CS 4476, CS 4616, ECE 2026, ECE 4180, ECE 4271. The category rule cannot be expressed as an item; the elective item is one pool of the union of these courses (approximation).",
+    "Undergraduate research (AE/BMED/ME/ECE/CS 4699, 3 hours) in robotics or autonomous systems may fulfil ONE of the 4 core requirements; it must be done with a robotics faculty member and needs a final report linking it to the chosen core category.",
+    "Restrictions on the 15 hours: at least two courses must be taken outside the student's home school (cross-listed courses do not count as outside for students of any school that cross-lists them); courses must come from two or more schools; no more than one 2000-level course may count; no course required by name and number in the major (or equivalent to one) may count; no course counted toward the Robotics minor may be used for any other undergraduate minor or certificate. All courses need a C or higher.",
+    "The catalog marks cross-listed courses with an asterisk; the markers are lost in the extracted text. BMED/ECE 4781 and BMED/ECE 4783 are listed as cross-listed (ME and CHBE also cross-list 4781 per the Biomedical Engineering minor).",
+    "A course cannot count twice, so the Required Robotics course cannot also be one of the electives."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Robotics Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Required Robotics course",
+          "count": 1,
+          "options": [
+            "CS 3630",
+            "ECE 4560",
+            "ME 4451",
+            "BMED 4739"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Elective Courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Robotics core electives",
+          "credits": 12,
+          "options": [
+            "AE 4552",
+            "CS 3600",
+            "CS 4641",
+            "CS 4649",
+            "ECE 4555",
+            "AE 3531",
+            "ECE 3550",
+            "ME 4452",
+            "ECE 4550",
+            "ME 4012",
+            "ME 4405",
+            "AE 2220",
+            "CEE 2040",
+            "ME 2202",
+            "AE 3530",
+            "ME 4189",
+            "BMED 3500",
+            "BMED 4781",
+            "ECE 4781",
+            "BMED 4783",
+            "ECE 4783",
+            "CS 4476",
+            "CS 4616",
+            "ECE 2026",
+            "ECE 4180",
+            "ECE 4271",
+            "AE 4699",
+            "BMED 4699",
+            "ME 4699",
+            "ECE 4699",
+            "CS 4699"
+          ],
+          "description": "12 hours, with at least one course from 2 of the 4 core categories (Autonomy, Controls, Mechanics, Perception; see notes). One 3-hour 4699 robotics research course may fulfil one category. At least 2 courses outside the home school, courses from 2+ schools, max one 2000-level course."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "AE 4552": {
+      "title": "Introduction to Humans & Autonomy",
+      "credits": 3
+    },
+    "ECE 4555": {
+      "title": "Embedded and Hybrid Control Systems",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "CS 4616": {
+      "title": "Pattern Recognition",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    }
+  }
+}

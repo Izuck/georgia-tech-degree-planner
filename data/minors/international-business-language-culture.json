@@ -1,0 +1,386 @@
+{
+  "id": "international-business-language-culture",
+  "kind": "minor",
+  "name": "International Business, Language, and Culture",
+  "degree": "Minor in International Business, Language, and Culture",
+  "college": "Ivan Allen College of Liberal Arts / Scheller College of Business (joint)",
+  "school": "School of Modern Languages",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-international-business-language-culture/"
+  ],
+  "notes": [
+    "Interdisciplinary minor offered by the School of Modern Languages and the Scheller College of Business, housed in the School of Modern Languages. Available in Chinese, French, German, Japanese, Korean, Russian and Spanish; business and non-business majors are both welcome. Declare via the minor change form with the Student Advisor in Modern Languages.",
+    "There are two programs of study: Business Majors (2 MGT courses + 3 language courses) and Non-Business Majors (MGT 3000 + MGT 3660 + 1 MGT elective + 2 language courses). Pick the one that matches your major; the requirements are inside each option below.",
+    "The language courses must all be 3000/4000-level courses in the SAME language, and at least one must come from the listed IBLC language/culture courses.",
+    "Transfer credit: no more than 3 hours may be completed at another university, and it must be approved by the advisor.",
+    "MGT 4803 counts only as Special Topics in Industrial Management (Global Strategy).",
+    "The language-list row \"Special Topics\" abbreviates CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 3813, 3823, 3833, 4813, 4823, 4833; only course numbers that exist in the course index or catalog listing are included as options. The catalog does not restrict the Special Topics topic."
+  ],
+  "groups": [],
+  "concentrations": {
+    "label": "Program of Study",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "business-majors",
+        "name": "Business Majors",
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-international-business-language-culture/"
+        ],
+        "notes": [
+          "15 credit hours: two MGT courses (6) and three 3000/4000-level courses in the same language (9)."
+        ],
+        "groups": [
+          {
+            "id": "business-majors-requirements",
+            "name": "Business Majors Requirements",
+            "items": [
+              {
+                "type": "credits",
+                "label": "International business courses",
+                "credits": 6,
+                "options": [
+                  "MGT 3118",
+                  "MGT 3606",
+                  "MGT 3661",
+                  "MGT 4030",
+                  "MGT 4070",
+                  "MGT 4116",
+                  "MGT 4335",
+                  "MGT 4803"
+                ],
+                "description": "Select two of the listed MGT courses.",
+                "note": "MGT 4803 counts only as Special Topics in Industrial Management (Global Strategy)."
+              },
+              {
+                "type": "credits",
+                "label": "Language course from the IBLC list",
+                "credits": 3,
+                "options": [
+                  "CHIN 3021",
+                  "CHIN 3022",
+                  "CHIN 3692",
+                  "CHIN 3696",
+                  "FREN 3011",
+                  "FREN 3012",
+                  "FREN 3014",
+                  "FREN 3061",
+                  "FREN 3062",
+                  "FREN 3551",
+                  "FREN 3691",
+                  "FREN 3692",
+                  "FREN 3693",
+                  "FREN 3694",
+                  "FREN 4300",
+                  "GRMN 3011",
+                  "GRMN 3071",
+                  "GRMN 3695",
+                  "GRMN 3696",
+                  "GRMN 4061",
+                  "GRMN 4693",
+                  "JAPN 3692",
+                  "JAPN 3693",
+                  "JAPN 4123",
+                  "KOR 3691",
+                  "KOR 3692",
+                  "RUSS 3691",
+                  "RUSS 3692",
+                  "RUSS 4340",
+                  "SPAN 3211",
+                  "SPAN 3235",
+                  "SPAN 3590",
+                  "SPAN 3592",
+                  "SPAN 3690",
+                  "SPAN 3691",
+                  "SPAN 3692",
+                  "SPAN 3693",
+                  "SPAN 4251",
+                  "SPAN 4693",
+                  "CHIN 4695",
+                  "FREN 4695",
+                  "GRMN 4695",
+                  "JAPN 4695",
+                  "RUSS 4695",
+                  "SPAN 4695",
+                  "CHIN 3813",
+                  "CHIN 4813",
+                  "FREN 3813",
+                  "FREN 3823",
+                  "FREN 4813",
+                  "GRMN 3813",
+                  "GRMN 4813",
+                  "JAPN 3813",
+                  "JAPN 4813",
+                  "KOR 3813",
+                  "KOR 4813",
+                  "RUSS 3813",
+                  "RUSS 4813",
+                  "SPAN 3813",
+                  "SPAN 4813"
+                ],
+                "description": "One course from the IBLC language list (same language as the other language courses).",
+                "note": "Study abroad courses: CHIN 3696, FREN 3014, FREN 3691, FREN 3692, FREN 3693, FREN 3694, GRMN 3695, GRMN 3696, GRMN 4693, JAPN 3692, JAPN 3693, KOR 3691, KOR 3692, RUSS 3691, RUSS 3692, SPAN 3590, SPAN 3592, SPAN 3690, SPAN 3691, SPAN 3692, SPAN 3693, SPAN 4693. The catalog Special Topics row covers CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 3813, 3823, 3833, 4813, 4823, 4833 - only numbers that exist in the course index or catalog listing are offered as options. The internship row is CHIN/FREN/GRMN/JAPN/RUSS/SPAN 4695 (no KOR)."
+              },
+              {
+                "type": "credits",
+                "label": "Two more 3000/4000-level courses in the same language",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "RUSS",
+                    "SPAN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "Courses in the SAME language (Chinese, French, German, Japanese, Korean, Russian or Spanish) as the listed IBLC course, numbered 3000/4000."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non-business-majors",
+        "name": "Non-Business Majors",
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-international-business-language-culture/"
+        ],
+        "notes": [
+          "15 credit hours: MGT 3000, MGT 3660, one MGT elective (9) and two 3000/4000-level courses in the same language (6)."
+        ],
+        "groups": [
+          {
+            "id": "non-business-majors-requirements",
+            "name": "Non-Business Majors Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 3000"
+              },
+              {
+                "type": "course",
+                "course": "MGT 3660"
+              },
+              {
+                "type": "choose",
+                "label": "Business elective",
+                "count": 1,
+                "options": [
+                  "MGT 2210",
+                  "MGT 3078",
+                  "MGT 3300",
+                  "MGT 3150",
+                  "MGT 3661",
+                  "MGT 3606"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Language course from the IBLC list",
+                "credits": 3,
+                "options": [
+                  "CHIN 3021",
+                  "CHIN 3022",
+                  "CHIN 3692",
+                  "CHIN 3696",
+                  "FREN 3011",
+                  "FREN 3012",
+                  "FREN 3014",
+                  "FREN 3061",
+                  "FREN 3062",
+                  "FREN 3551",
+                  "FREN 3691",
+                  "FREN 3692",
+                  "FREN 3693",
+                  "FREN 3694",
+                  "FREN 4300",
+                  "GRMN 3011",
+                  "GRMN 3071",
+                  "GRMN 3695",
+                  "GRMN 3696",
+                  "GRMN 4061",
+                  "GRMN 4693",
+                  "JAPN 3692",
+                  "JAPN 3693",
+                  "JAPN 4123",
+                  "KOR 3691",
+                  "KOR 3692",
+                  "RUSS 3691",
+                  "RUSS 3692",
+                  "RUSS 4340",
+                  "SPAN 3211",
+                  "SPAN 3235",
+                  "SPAN 3590",
+                  "SPAN 3592",
+                  "SPAN 3690",
+                  "SPAN 3691",
+                  "SPAN 3692",
+                  "SPAN 3693",
+                  "SPAN 4251",
+                  "SPAN 4693",
+                  "CHIN 4695",
+                  "FREN 4695",
+                  "GRMN 4695",
+                  "JAPN 4695",
+                  "RUSS 4695",
+                  "SPAN 4695",
+                  "CHIN 3813",
+                  "CHIN 4813",
+                  "FREN 3813",
+                  "FREN 3823",
+                  "FREN 4813",
+                  "GRMN 3813",
+                  "GRMN 4813",
+                  "JAPN 3813",
+                  "JAPN 4813",
+                  "KOR 3813",
+                  "KOR 4813",
+                  "RUSS 3813",
+                  "RUSS 4813",
+                  "SPAN 3813",
+                  "SPAN 4813"
+                ],
+                "description": "One course from the IBLC language list (same language as the other language courses).",
+                "note": "Study abroad courses: CHIN 3696, FREN 3014, FREN 3691, FREN 3692, FREN 3693, FREN 3694, GRMN 3695, GRMN 3696, GRMN 4693, JAPN 3692, JAPN 3693, KOR 3691, KOR 3692, RUSS 3691, RUSS 3692, SPAN 3590, SPAN 3592, SPAN 3690, SPAN 3691, SPAN 3692, SPAN 3693, SPAN 4693. The catalog Special Topics row covers CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 3813, 3823, 3833, 4813, 4823, 4833 - only numbers that exist in the course index or catalog listing are offered as options. The internship row is CHIN/FREN/GRMN/JAPN/RUSS/SPAN 4695 (no KOR)."
+              },
+              {
+                "type": "credits",
+                "label": "One more 3000/4000-level course in the same language",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "RUSS",
+                    "SPAN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "Courses in the SAME language (Chinese, French, German, Japanese, Korean, Russian or Spanish) as the listed IBLC course, numbered 3000/4000."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "CHIN 4695": {
+      "title": "Chinese Internship",
+      "credits": 3,
+      "note": "Variable credit (1-3); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3011": {
+      "title": "France Today I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3012": {
+      "title": "France Today II",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3691": {
+      "title": "Business Communication and Correspondence in France",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 3692": {
+      "title": "French for Business and Technology I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 4300": {
+      "title": "France and Globalization",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 4695": {
+      "title": "French Internship",
+      "credits": 3,
+      "note": "Variable credit (1-3); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 3695": {
+      "title": "German Business and Technology: Structure, Communication and Correspondence",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 3813": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "JAPN 4695": {
+      "title": "Japanese Internship",
+      "credits": 3,
+      "note": "Variable credit (1-3); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "MGT 3606": {
+      "title": "International Business Law",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "MGT 4116": {
+      "title": "The Role of Gender, Race and Ethnicity in Organizational Behavior",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 3813": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 4340": {
+      "title": "Invention of Business Discourse in Russia (1990-)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4695": {
+      "title": "Russian Internship",
+      "credits": 3,
+      "note": "Variable credit (1-3); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 3590": {
+      "title": "Issues of Sustainable Development in the Andean Region",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 3592": {
+      "title": "Culture and Commerce in the Andes",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 3691": {
+      "title": "Business Communication and Correspondence in the Hispanic",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    }
+  }
+}

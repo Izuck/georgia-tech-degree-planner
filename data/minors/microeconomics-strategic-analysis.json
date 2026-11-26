@@ -1,0 +1,56 @@
+{
+  "id": "microeconomics-strategic-analysis",
+  "kind": "minor",
+  "name": "Microeconomics of Strategic Analysis",
+  "degree": "Minor in Microeconomics of Strategic Analysis",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Economics",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-microeconomics-strategic-analysis/"
+  ],
+  "notes": [
+    "Students who major in Economics are not eligible for the MESA minor.",
+    "Courses that fulfill economics requirements for a major may not be used toward the MESA minor; courses that fulfill elective requirements may.",
+    "All courses must be taken for a letter grade with an overall GPA of at least 2.0.",
+    "The catalog lists \"ECON 4803 Behavioral Economics\" as an elective (a Special Topics number); the separate course ECON 4401 Behavioral Economics is not on the list. Encoded as published."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 3110"
+        },
+        {
+          "type": "course",
+          "course": "ECON 4180"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Select nine hours",
+          "credits": 9,
+          "options": [
+            "ECON 4170",
+            "ECON 4190",
+            "ECON 4340",
+            "ECON 4360",
+            "ECON 4803"
+          ],
+          "description": "Select nine (9) hours from: ECON 4170, ECON 4190, ECON 4340, ECON 4360, ECON 4803 (Behavioral Economics)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

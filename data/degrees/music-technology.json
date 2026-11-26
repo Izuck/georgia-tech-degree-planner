@@ -1,0 +1,573 @@
+{
+  "id": "music-technology",
+  "name": "Music Technology",
+  "degree": "B.S. in Music Technology",
+  "college": "College of Design",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/music-technology-bs/",
+    "https://catalog.gatech.edu/programs/music-technology-gen-bs/",
+    "https://catalog.gatech.edu/programs/music-technology-ece-bs/",
+    "https://catalog.gatech.edu/programs/music-technology-me-av-bs/",
+    "https://catalog.gatech.edu/programs/music-technology-me-cr-bs/",
+    "https://catalog.gatech.edu/search/?P=MUSI%203411",
+    "https://catalog.gatech.edu/search/?P=MUSI%203541"
+  ],
+  "notes": [
+    "A portfolio is required for admission into the BSMT program. Students consult the School of Music undergraduate advisor to choose a concentration or minor.",
+    "All four concentration pages total 122 credit hours. The 4-course music ensemble requirement lists no credit hours in the catalog tables: the footnote says ensemble courses may be used as Core IMPACTS Arts, Humanities, and Ethics (if approved for Humanities credit) and/or as free electives, so their hours are counted inside those requirements. Ensemble courses are mostly 1 credit (MUSI 3018 Marching Band is 2).",
+    "VIP Elective Pathway (catalog footnote): a music technology major may choose one pathway to use VIP participation. Any VIP team qualifies and no advisor approval is needed. Five or fewer credits in the same VIP team count as that many free-elective credits; 6 or more credits in the same team count as 3 credits of upper-division Music Technology elective plus 3 credits of free electives, and any additional credits are free electives.",
+    "Students are highly encouraged to take PHYS 2211 and PHYS 2212 to satisfy the 8-hour lab science requirement.",
+    "The catalog pages state no minimum grades, pass/fail limits or GPA rules for this degree; check with the School of Music advisor and the general Institute rules.",
+    "Catalog footnote numbering is inconsistent between the concentration pages (e.g. the ensemble footnote is [1] on the General page and [2] on the others, and the VIP footnote is only referenced on non-General pages); the text of each footnote is encoded as published.",
+    "Georgia Legislative Requirements (US/Georgia history and constitution) are met through the Political Science and U.S. History choice."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours). Ensemble courses approved for Humanities credit may be used here."
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours).",
+          "note": "Students are highly encouraged to enroll in PHYS 2211 and PHYS 2212."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "MUSI 2010"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2011"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2012"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2013"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2015"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2525"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "MUSI Ensemble Requirement (4 courses)",
+          "count": 4,
+          "options": [
+            "MUSI 3018",
+            "MUSI 3019",
+            "MUSI 3121",
+            "MUSI 3131",
+            "MUSI 3231",
+            "MUSI 3241",
+            "MUSI 3251",
+            "MUSI 3261",
+            "MUSI 3311",
+            "MUSI 3321",
+            "MUSI 3411",
+            "MUSI 3511",
+            "MUSI 3531",
+            "MUSI 3541",
+            "MUSI 3551",
+            "MUSI 3611"
+          ],
+          "shared": true,
+          "description": "Any four ensemble courses from the catalog list.",
+          "note": "Ensemble courses may also be used as Core IMPACTS Arts, Humanities, and Ethics (if approved for Humanities credit) and/or as free electives; the catalog lists no separate hours for this requirement."
+        },
+        {
+          "type": "course",
+          "course": "MUSI 2526"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 4630"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 3770"
+        },
+        {
+          "type": "course",
+          "course": "MUSI 4677"
+        },
+        {
+          "type": "credits",
+          "label": "MUSI Upper Division (4000-level) Elective",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "MUSI"
+            ],
+            "minLevel": 4000,
+            "maxLevel": 4999
+          },
+          "description": "Any MUSI 4000-level courses (6 hours).",
+          "note": "VIP Elective Pathway: 6 or more credits in the same VIP team give 3 credits of upper-division Music Technology elective."
+        },
+        {
+          "type": "course",
+          "course": "MUSI 4705"
+        },
+        {
+          "type": "credits",
+          "label": "MUSI Additional Electives",
+          "credits": 5,
+          "options": [
+            "MUSI 3018",
+            "MUSI 3019",
+            "MUSI 3121",
+            "MUSI 3131",
+            "MUSI 3231",
+            "MUSI 3241",
+            "MUSI 3251",
+            "MUSI 3261",
+            "MUSI 3311",
+            "MUSI 3321",
+            "MUSI 3411",
+            "MUSI 3511",
+            "MUSI 3531",
+            "MUSI 3541",
+            "MUSI 3551",
+            "MUSI 3611"
+          ],
+          "pool": {
+            "subjects": [
+              "MUSI"
+            ],
+            "minLevel": 4000,
+            "maxLevel": 4999
+          },
+          "description": "Any MUSI 4000-level courses or ensemble courses (5 hours).",
+          "note": "Ensemble courses beyond the four required ensembles may count here."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General",
+        "notes": [
+          "Intended for students who use the Non-Major Cluster (Breadth Block) to pursue a minor, e.g. Computing and People (15 hours, College of Computing) or Industrial Design (15 hours, School of Industrial Design); other minors such as Film and Media Studies or Technology and Business are possible.",
+          "General track students must have Non-Major Cluster courses approved by an advisor. If a student completes a minor in this area that requires more than 15 hours, the overage hours may be used toward free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/music-technology-gen-bs/"
+        ],
+        "groups": [
+          {
+            "id": "core-impacts-computing",
+            "name": "Institutional Priority: Computing",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Institutional Priority: Computing",
+                "count": 1,
+                "options": [
+                  "CS 1371",
+                  "CS 1301",
+                  "CS 1315"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "non-major-cluster",
+            "name": "Non-Major Cluster",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Non-Major Cluster",
+                "credits": 15,
+                "pool": {
+                  "any": true
+                },
+                "description": "Advisor-approved courses (15 hours), typically a minor outside the School of Music. Must be approved by the undergraduate advisor."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 16,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ece-signal-processing",
+        "name": "Electrical and Computer Engineering: Signal Processing",
+        "notes": [
+          "The ECE track uses the Breadth Block for prescribed School of ECE coursework (audio engineering / signal processing)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/music-technology-ece-bs/"
+        ],
+        "groups": [
+          {
+            "id": "core-impacts-computing",
+            "name": "Institutional Priority: Computing",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Institutional Priority: Computing",
+                "count": 1,
+                "options": [
+                  "CS 1371",
+                  "CS 1301",
+                  "CS 1315"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "concentration",
+            "name": "Concentration: ECE/Signal Processing",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2552"
+              },
+              {
+                "type": "course",
+                "course": "ECE 2026"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3084"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3710"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3741"
+              },
+              {
+                "type": "course",
+                "course": "ECE 4270"
+              },
+              {
+                "type": "course",
+                "course": "ECE 4271"
+              },
+              {
+                "type": "course",
+                "course": "ECE 4445"
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 8,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "me-acoustics-vibrations",
+        "name": "Mechanical Engineering: Acoustics and Vibrations",
+        "notes": [
+          "The ME track uses the Breadth Block for prescribed School of Mechanical Engineering coursework. The catalog lists ME 4189 as \"Structural Vibrations\" (the registration index titles it \"Mechanical Vibrations\")."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/music-technology-me-av-bs/"
+        ],
+        "groups": [
+          {
+            "id": "core-impacts-computing",
+            "name": "Institutional Priority: Computing",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Institutional Priority: Computing",
+                "count": 1,
+                "options": [
+                  "CS 1371",
+                  "CS 1301",
+                  "CS 1315"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "concentration",
+            "name": "Concentration: ME/Acoustics and Vibration",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2552"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3710"
+              },
+              {
+                "type": "course",
+                "course": "COE 2001"
+              },
+              {
+                "type": "course",
+                "course": "ME 2202"
+              },
+              {
+                "type": "course",
+                "course": "ME 2016"
+              },
+              {
+                "type": "course",
+                "course": "ME 4760"
+              },
+              {
+                "type": "course",
+                "course": "ME 3017"
+              },
+              {
+                "type": "course",
+                "course": "ME 4189"
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 8,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "me-controls-robotics",
+        "name": "Mechanical Engineering: Controls and Robotics",
+        "notes": [
+          "The ME track uses the Breadth Block for prescribed School of Mechanical Engineering coursework.",
+          "On this page the Institutional Priority computing requirement lists only CS 1371 (no CS 1301/CS 1315 alternatives, unlike the other concentrations)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/music-technology-me-cr-bs/"
+        ],
+        "groups": [
+          {
+            "id": "core-impacts-computing",
+            "name": "Institutional Priority: Computing",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 1371"
+              }
+            ]
+          },
+          {
+            "id": "concentration",
+            "name": "Concentration: ME/Controls and Robotics",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2552"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3710"
+              },
+              {
+                "type": "course",
+                "course": "COE 2001"
+              },
+              {
+                "type": "course",
+                "course": "ME 2202"
+              },
+              {
+                "type": "course",
+                "course": "ME 3017"
+              },
+              {
+                "type": "course",
+                "course": "ME 4189"
+              },
+              {
+                "type": "choose",
+                "label": "Robotics / Motion control (choose one)",
+                "count": 1,
+                "options": [
+                  "ME 4451",
+                  "ME 4012",
+                  "ME 4405"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "ME 4452"
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 8,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "MUSI 3411": {
+      "title": "Chamber Ensemble",
+      "credits": 1,
+      "note": "Not in the recent-schedule index; credits from catalog course search. Audition and permit required."
+    },
+    "MUSI 3541": {
+      "title": "Electronic Percussion Ensemble",
+      "credits": 1,
+      "note": "Not in the recent-schedule index; credits from catalog course search. Audition required."
+    }
+  }
+}

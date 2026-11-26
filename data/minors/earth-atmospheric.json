@@ -1,0 +1,455 @@
+{
+  "id": "earth-atmospheric",
+  "kind": "minor",
+  "name": "Earth and Atmospheric Sciences",
+  "degree": "Minor in Earth and Atmospheric Sciences",
+  "college": "College of Sciences",
+  "school": "School of Earth and Atmospheric Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+  ],
+  "notes": [
+    "Seven tracks; the student picks one. Each track is for students in majors outside of EAS (see the track notes for any further major restrictions).",
+    "All tracks total 15 credit hours with at least 9 at 3000 level or above. Some elective lists ask for a number of courses and some for a number of hours; because several courses are 3 or 4 hours, the actual total can exceed 15."
+  ],
+  "groups": [],
+  "concentrations": {
+    "label": "Track",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "climate-change",
+        "name": "Climate Change",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS interested in climate change and related issues.",
+          "Electives: three electives (9 hours) with at least 3 credit hours from the EAS Electives list and at least 3 credit hours from the Approved (non-EAS) Electives list; the remaining hours may come from either list."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 2750"
+              },
+              {
+                "type": "course",
+                "course": "EAS 4410"
+              }
+            ]
+          },
+          {
+            "id": "eas-electives",
+            "name": "EAS Electives (at least 3 hours)",
+            "items": [
+              {
+                "type": "credits",
+                "label": "EAS elective",
+                "credits": 3,
+                "options": [
+                  "EAS 3110",
+                  "EAS 3620",
+                  "EAS 4350",
+                  "EAS 4655",
+                  "EAS 4656",
+                  "EAS 4670",
+                  "EAS 4699",
+                  "EAS 4740"
+                ],
+                "description": "At least 3 credit hours from the EAS Electives list. EAS 4699 limited to 3 hours."
+              }
+            ]
+          },
+          {
+            "id": "approved-electives",
+            "name": "Approved Electives (at least 3 hours)",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Approved elective",
+                "credits": 3,
+                "options": [
+                  "ECON 2101",
+                  "ECON 4440",
+                  "PUBP 3315"
+                ],
+                "description": "At least 3 credit hours from the Approved Electives list."
+              }
+            ]
+          },
+          {
+            "id": "additional-electives",
+            "name": "Additional elective hours",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Additional elective",
+                "credits": 3,
+                "options": [
+                  "EAS 3110",
+                  "EAS 3620",
+                  "EAS 4350",
+                  "EAS 4655",
+                  "EAS 4656",
+                  "EAS 4670",
+                  "EAS 4699",
+                  "EAS 4740",
+                  "ECON 2101",
+                  "ECON 4440",
+                  "PUBP 3315"
+                ],
+                "description": "Third elective (3 hours) from either the EAS Electives or Approved Electives list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "earth-system-physics",
+        "name": "Earth System Physics",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS interested in applying physical and mathematical principles to environmental problems.",
+          "Three electives are required (9 hours counting 3-hour courses). The planner counts a 1-credit EAS 4699 as 1 hour, which is why a validator total can read below 15; the catalog table totals 15."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 3610"
+              },
+              {
+                "type": "course",
+                "course": "EAS 4655"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Select three of the following",
+                "count": 3,
+                "options": [
+                  "EAS 2750",
+                  "EAS 3603",
+                  "EAS 4312",
+                  "EAS 4331",
+                  "EAS 4360",
+                  "EAS 4370",
+                  "EAS 4410",
+                  "EAS 4450",
+                  "EAS 4470",
+                  "EAS 4699"
+                ],
+                "note": "EAS 4699 is listed with a 3-hour maximum."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "environmental-chemistry",
+        "name": "Environmental Chemistry",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS who want to address environmental problems in the context of chemical systems.",
+          "EAS 4795 Groundwater Hydrology is not in the recent-schedule index and its credit hours could not be verified in the catalog course listing; 3 credits assumed (unverified)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 3620"
+              },
+              {
+                "type": "course",
+                "course": "EAS 4740"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Electives (8 credit hours)",
+                "credits": 8,
+                "options": [
+                  "EAS 3110",
+                  "EAS 4420",
+                  "EAS 4602",
+                  "EAS 4610",
+                  "EAS 4699",
+                  "EAS 4795"
+                ],
+                "description": "Select 8 credit hours from the list (EAS 4699 limited to 3 hours)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "environmental-science",
+        "name": "Environmental Science",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS interested in the environment and related issues."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Course",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Introductory course",
+                "count": 1,
+                "options": [
+                  "EAS 1600",
+                  "EAS 1601"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Electives (11 credit hours)",
+                "credits": 11,
+                "options": [
+                  "EAS 2600",
+                  "EAS 2750",
+                  "EAS 3110",
+                  "EAS 3620",
+                  "EAS 4410",
+                  "EAS 4420",
+                  "EAS 4300",
+                  "EAS 4350",
+                  "EAS 4699",
+                  "EAS 4740"
+                ],
+                "description": "Select 11 credit hours from the list (EAS 4699 limited to 3 hours)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geophysics",
+        "name": "Geophysics",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS majoring in science and engineering.",
+          "EAS 4795 Groundwater Hydrology is not in the recent-schedule index and its credit hours could not be verified in the catalog course listing; 3 credits assumed (unverified)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 2600"
+              },
+              {
+                "type": "course",
+                "course": "EAS 3610"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Electives (8 credit hours)",
+                "credits": 8,
+                "options": [
+                  "EAS 4312",
+                  "EAS 4314",
+                  "EAS 4331",
+                  "EAS 4360",
+                  "EAS 4370",
+                  "EAS 4699",
+                  "EAS 4795"
+                ],
+                "description": "Select 8 credit hours from the list (EAS 4699 limited to 3 hours)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meteorology",
+        "name": "Meteorology",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "Intended for students in majors outside of EAS majoring in science and engineering."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 2551"
+              },
+              {
+                "type": "course",
+                "course": "EAS 2750"
+              },
+              {
+                "type": "course",
+                "course": "EAS 4655"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Electives (8 credit hours)",
+                "credits": 8,
+                "options": [
+                  "EAS 3603",
+                  "EAS 4410",
+                  "EAS 4450",
+                  "EAS 4460",
+                  "EAS 4470",
+                  "EAS 4480",
+                  "EAS 4610",
+                  "EAS 4656",
+                  "EAS 4670",
+                  "EAS 4699"
+                ],
+                "description": "Select 8 credit hours from the list (EAS 4699 limited to 3 hours)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ocean-sciences",
+        "name": "Ocean Sciences",
+        "notes": [
+          "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). Prerequisites are required for some of the listed classes.",
+          "A maximum of 3 credit hours of EAS 4699 may be included in the EAS minor program.",
+          "The catalog describes this track as for students in majors outside of EAS majoring in Biology, Civil and Environmental Engineering, Chemistry and Biochemistry, and Chemical and Biomolecular Engineering.",
+          "The catalog prints these two electives as \"BIOL 4221\" and \"BIOL 4417\" with no titles (the old BIOL prefix). They are encoded here as BIOS 4221 Biological Oceanography and BIOS 4417 Marine Ecology, the current course numbers - confirm with the EAS minor advisor."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-earth-atmospheric/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "EAS 4300"
+              },
+              {
+                "type": "choose",
+                "label": "Select one of the following",
+                "count": 1,
+                "options": [
+                  "EAS 1600",
+                  "EAS 1601",
+                  "EAS 2600"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Electives (8 credit hours)",
+                "credits": 8,
+                "options": [
+                  "EAS 3620",
+                  "EAS 4350",
+                  "EAS 4410",
+                  "EAS 4420",
+                  "EAS 4480",
+                  "EAS 4610",
+                  "EAS 4655",
+                  "EAS 4699",
+                  "BIOS 4221",
+                  "BIOS 4417"
+                ],
+                "description": "Select 8 credit hours from the list (EAS 4699 limited to 3 hours)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "EAS 4360": {
+      "title": "Space Physics and Space Instrumentation",
+      "credits": 3,
+      "note": "Not in the recent-schedule index; catalog course listing gives 3 credit hours."
+    },
+    "EAS 3620": {
+      "title": "Geochemistry",
+      "credits": 4,
+      "note": "Not in the recent-schedule index; credits taken from the minor page (4); not found in the catalog course listing."
+    },
+    "EAS 4795": {
+      "title": "Groundwater Hydrology",
+      "credits": 3,
+      "note": "unverified: not in the recent-schedule index or the catalog course listing; 3 credits assumed."
+    }
+  }
+}

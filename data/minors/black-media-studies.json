@@ -1,0 +1,87 @@
+{
+  "id": "black-media-studies",
+  "kind": "minor",
+  "name": "Black Media Studies",
+  "degree": "Minor in Black Media Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-black-media-studies/"
+  ],
+  "notes": [
+    "Students who are Computational Media or Literature, Media, & Communication majors may not share minor courses with major requirements; see a minor advisor.",
+    "ENGL 1101 and ENGL 1102 must be completed before the minor courses (they do not count toward the 15 minor hours).",
+    "All minor courses must be completed with a grade of C or higher.",
+    "The page states no special-topics or transfer-credit limits beyond the institute-wide rules."
+  ],
+  "groups": [
+    {
+      "id": "prerequisites",
+      "name": "Prerequisites (not counted toward minor hours)",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101",
+          "shared": true
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102",
+          "shared": true
+        }
+      ]
+    },
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "LMC 2450"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select 4 courses",
+          "count": 4,
+          "options": [
+            "LMC 3450",
+            "LMC 3451",
+            "LMC 3452",
+            "LMC 3453",
+            "LMC 3454",
+            "LMC 3455",
+            "LMC 3456",
+            "LMC 3457",
+            "LMC 3459"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "LMC 3456": {
+      "title": "Technoculture",
+      "credits": 3,
+      "note": "Credits per catalog course listing (course not in course index)."
+    },
+    "LMC 3457": {
+      "title": "Black Cultural Politics and the Southern Experience",
+      "credits": 3,
+      "note": "Credits per catalog course listing (course not in course index)."
+    },
+    "LMC 3459": {
+      "title": "Afrofuturism and the Anthropocene",
+      "credits": 3,
+      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+    }
+  }
+}

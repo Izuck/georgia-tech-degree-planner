@@ -1,0 +1,1225 @@
+{
+ "id": "computer-engineering",
+ "name": "Computer Engineering",
+ "degree": "B.S. in Computer Engineering",
+ "college": "College of Engineering",
+ "catalogYear": "2026-2027",
+ "totalCredits": 129,
+ "sources": [
+  "https://catalog.gatech.edu/programs/computer-engineering-bs/",
+  "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+ ],
+ "notes": [
+  "Thread-based degree: each student picks two of nine threads. The catalog publishes 21 valid thread pairs (one page each); every pair totals 129 credit hours. Valid pairs: Cybersecurity with each of the 8 other threads; Computing Hardware & Emerging Architectures with Signal & Information Processing, Telecommunications, Robotics & Autonomous Systems, Systems & Architecture, Embedded Devices, Information Internetworks; Distributed System & Software Design with Telecommunications, Systems & Architecture, Signal & Information Processing, Robotics & Autonomous Systems, Information Internetworks, Computing Hardware & Emerging Architectures, Embedded Devices. Other combinations (e.g. Embedded Devices + Telecommunications) are not published and are not valid.",
+  "Thread overlap rule (footnote 6): no single course may satisfy requirements in both selected threads. A course required in both threads is completed once and the second occurrence is replaced by an equal number of ECE/CS 3000/4000 elective hours (excluding senior design and probability/statistics courses). A course required in one thread and optional in the other must be used as the required one. A course optional in both counts toward only one thread.",
+  "Minimum grade of C is required in courses marked with footnote 2 (math, science, programming, ECE core and all thread courses).",
+  "Pass/fail is allowed only for Core IMPACTS Arts/Humanities/Ethics electives, Social Sciences electives, Free Electives, ECE 1100 and ECE 3005 (the wording of this line varies slightly between pair pages; ECE 1100, ECE 3005 and Free Electives appear on all).",
+  "Courses cross-listed with ECE must be taken under the ECE number.",
+  "Hours satisfying Probability & Statistics and thread requirements may be shared with minor requirements (footnote 9 on the pair pages).",
+  "Free elective hours per thread pair: Cyber+Distributed 14; Cyber+CHEA 10; Cyber+SIP 11; Cyber+Telecom 11; Cyber+Robotics 10; Cyber+Systems&Arch 8; Cyber+Embedded 10; Cyber+InfoNet 11; CHEA+SIP 8; CHEA+Telecom 8; CHEA+Robotics 7; CHEA+Systems&Arch 5; CHEA+Embedded 7; CHEA+InfoNet 8; Distributed+Telecom 12; Distributed+Systems&Arch 9; Distributed+SIP 12; Distributed+Robotics 11; Distributed+InfoNet 12; Distributed+CHEA 11; Distributed+Embedded 11. These equal 129 minus the common 90 hours (87 + 3 capstone) minus the two thread totals (Cyber 13, CHEA 16, Distributed 12, Embedded 16, InfoNet 15, Robotics 16, SIP 15, Systems&Arch 18, Telecom 15)."
+ ],
+ "groups": [
+  {
+   "id": "wellness",
+   "name": "Wellness Requirement",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Wellness",
+     "count": 1,
+     "options": [
+      "APPH 1040",
+      "APPH 1050",
+      "APPH 1060"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "institutional-priority",
+   "name": "Core IMPACTS - Institutional Priority",
+   "items": [
+    {
+     "type": "course",
+     "course": "CS 1301",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "math-quant",
+   "name": "Core IMPACTS - Mathematics and Quantitative Skills",
+   "items": [
+    {
+     "type": "course",
+     "course": "MATH 1552",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "polisci-history",
+   "name": "Core IMPACTS - Political Science and U.S. History",
+   "items": [
+    {
+     "type": "choose",
+     "label": "U.S. history / government",
+     "count": 1,
+     "options": [
+      "HIST 2111",
+      "HIST 2112",
+      "INTA 1200",
+      "POL 1101",
+      "PUBP 3000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arts-humanities",
+   "name": "Core IMPACTS - Arts, Humanities, and Ethics",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Humanities (Any HUM)",
+     "credits": 6,
+     "pool": {
+      "flag": "humanities"
+     },
+     "description": "Any 6 hours of Core IMPACTS Arts, Humanities, and Ethics (HUM) courses. Pass/fail is allowed for these electives."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "name": "Core IMPACTS - Communicating in Writing",
+   "items": [
+    {
+     "type": "course",
+     "course": "ENGL 1101"
+    },
+    {
+     "type": "course",
+     "course": "ENGL 1102"
+    }
+   ]
+  },
+  {
+   "id": "tms",
+   "name": "Core IMPACTS - Technology, Mathematics, and Sciences",
+   "items": [
+    {
+     "type": "course",
+     "course": "PHYS 2211",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "PHYS 2212",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1551",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1554",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "social-sciences",
+   "name": "Core IMPACTS - Social Sciences",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Economics (engineering economics requirement)",
+     "count": 1,
+     "options": [
+      "ECON 2100",
+      "ECON 2101",
+      "ECON 2105",
+      "ECON 2106"
+     ],
+     "note": "Catalog footnote 9: engineering students must complete one of these economics classes; it also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+     "type": "credits",
+     "label": "Social Sciences (Any SS)",
+     "credits": 6,
+     "pool": {
+      "flag": "social-science"
+     },
+     "description": "Any 6 further hours of Core IMPACTS Social Sciences (SS) courses (9 SS hours in total including the economics course). Pass/fail is allowed for these electives."
+    }
+   ]
+  },
+  {
+   "id": "field-of-study",
+   "name": "Field of Study",
+   "items": [
+    {
+     "type": "course",
+     "course": "ECE 2020",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "CS 1331",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "CS 1332",
+     "minGrade": "C"
+    },
+    {
+     "type": "choose",
+     "label": "Discrete mathematics",
+     "count": 1,
+     "options": [
+      "CS 2050",
+      "CS 2051"
+     ],
+     "minGrade": "C",
+     "note": "Minimum grade of C required (catalog footnote 2)."
+    },
+    {
+     "type": "course",
+     "course": "MATH 2550",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2552",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "major-requirements",
+   "name": "Major Requirements",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Ethics course",
+     "credits": 3,
+     "pool": {
+      "flag": "ethics"
+     },
+     "description": "Complete one course on the GT Ethics attribute list during the program (catalog footnote 1); it may also count toward another requirement.",
+     "shared": true
+    },
+    {
+     "type": "choose",
+     "label": "Probability and Statistics",
+     "count": 1,
+     "options": [
+      "ECE 3077",
+      "CEE 3770",
+      "ISYE 3770",
+      "MATH 3670"
+     ],
+     "note": "Must be taken on a letter-grade basis (catalog footnote 4). Hours satisfying this requirement may be shared with minor requirements."
+    },
+    {
+     "type": "choose",
+     "label": "Chemistry",
+     "count": 1,
+     "options": [
+      "CHEM 1310",
+      "CHEM 1211K"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "ECE 1100",
+     "note": "Pass/fail allowed."
+    },
+    {
+     "type": "course",
+     "course": "ECE 2031",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "ECE 2035",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "ECE 2040",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "ECE 3005",
+     "note": "Pass/fail allowed."
+    },
+    {
+     "type": "course",
+     "course": "ECE 3058",
+     "minGrade": "C"
+    }
+   ]
+  },
+  {
+   "id": "capstone",
+   "name": "Culminating Senior Design (Capstone)",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Senior design",
+     "count": 1,
+     "options": [
+      [
+       "ECE 4013",
+       "ECE 4014"
+      ],
+      "ECE 4015"
+     ],
+     "note": "Catalog footnote 5: either the two-semester ECE Culminating Design I + II, or an approved single-semester capstone (the ECE-only single-semester capstone ECE 4015 requires the junior ECE Design Fundamentals course ECE 3011, which counts as a free elective). Both routes are 3 credit hours. Students may be able to use a VIP project to satisfy Senior Design (see https://vip.gatech.edu/how-vip-credits-count). The ECE projected schedule also lists ECE 4723 (Interdisciplinary Capstone Design) among the senior design courses; confirm with the ECE advising office which single-semester capstones are approved."
+    }
+   ]
+  },
+  {
+   "id": "free-electives",
+   "name": "Free Electives",
+   "items": [
+    {
+     "type": "fill",
+     "label": "Free Electives",
+     "description": "Enough hours to reach 129 total. The count depends on the thread pair and capstone route (5 to 14 hours across the 21 pairs). Not allowed: HPS 1XXX, PHYS 2XXX (AP credit), ECE 3710, ECE 3741, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113. At most 6 hours of Special Problems or research. Pass/fail allowed. ECE 3011 (if used for the single-semester capstone) counts here, as do hours beyond the 6-hour minimum in the Cybersecurity topics list."
+    }
+   ]
+  }
+ ],
+ "concentrations": {
+  "label": "Thread",
+  "pick": 2,
+  "required": true,
+  "options": [
+   {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "notes": [
+     "13 credit hours (ECE 4115 + one networking course + 6 hours of topics).",
+     "On the Cybersecurity + Embedded Devices page ECE 4156 is not listed among the topics (the other pair pages that include Cybersecurity list it)."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-cybersecurity",
+      "name": "Cybersecurity thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "ECE 4115",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Networking",
+        "count": 1,
+        "options": [
+         "CS 3251",
+         "ECE 3600"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "credits",
+        "label": "Cybersecurity Topics",
+        "credits": 6,
+        "options": [
+         "ECE 3170",
+         "ECE 4112",
+         "ECE 4117",
+         "ECE 4147",
+         "ECE 4156"
+        ],
+        "description": "Select two of the Cybersecurity Topics courses (minimum 6 hours; any hours over 6 may count toward free electives - catalog footnote 10)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "computing-hardware",
+    "name": "Computing Hardware & Emerging Architectures",
+    "notes": [
+     "16 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-chea",
+      "name": "Computing Hardware & Emerging Architectures thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "ECE 3150",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "ECE 3030",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Select three",
+        "count": 3,
+        "options": [
+         "CS 4220",
+         "ECE 4180",
+         "ECE 4130",
+         "ECE 4420",
+         "ECE 4452",
+         "ECE 4460",
+         "ECE 4100",
+         "ECE 4150"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "distributed-systems",
+    "name": "Distributed System & Software Design",
+    "notes": [
+     "12 credit hours (as published on every pair page in the current catalog)."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-dssd",
+      "name": "Distributed System & Software Design thread",
+      "items": [
+       {
+        "type": "choose",
+        "label": "Networking",
+        "count": 1,
+        "options": [
+         "CS 3251",
+         "ECE 3600"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Advanced Software",
+        "count": 2,
+        "options": [
+         "CS 4220",
+         "ECE 4122",
+         "ECE 4795",
+         "ECE 4150",
+         "ECE 4180",
+         "CS 4605",
+         "CS 3651"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "credits",
+        "label": "ECE or CS 3000/4000-level elective",
+        "credits": 3,
+        "pool": {
+         "subjects": [
+          "ECE",
+          "CS"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 4999
+        },
+        "description": "Any ECE or CS course at the 3000/4000 level (School approval; footnote 8 exclusions apply)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "embedded-devices",
+    "name": "Embedded Devices",
+    "notes": [
+     "16 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-embedded",
+      "name": "Embedded Devices thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "CS 2340",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CS 3251",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Algorithms",
+        "count": 1,
+        "options": [
+         "CS 3510",
+         "CS 3511"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Building Devices (4 hours)",
+        "count": 1,
+        "options": [
+         "CS 3651",
+         "ECE 4180"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Devices in the Real World",
+        "count": 1,
+        "options": [
+         "CS 3630",
+         "CS 4261",
+         "CS 4476",
+         "CS 4605"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "information-internetworks",
+    "name": "Information Internetworks",
+    "notes": [
+     "15 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-internetworks",
+      "name": "Information Internetworks thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "CS 2340",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Algorithms",
+        "count": 1,
+        "options": [
+         "CS 3510",
+         "CS 3511"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Introduction to Information Management",
+        "count": 2,
+        "options": [
+         "CS 3251",
+         "CS 3235",
+         "CS 4400"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Advanced Information Management",
+        "count": 1,
+        "options": [
+         "CS 4262",
+         "CS 4251",
+         "CS 4261",
+         "CS 4365",
+         "CS 4420",
+         "CS 4440",
+         "CS 4675"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "robotics-autonomous",
+    "name": "Robotics & Autonomous Systems",
+    "notes": [
+     "16 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-robotics",
+      "name": "Robotics & Autonomous Systems thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "ECE 2026",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "ECE 3550",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "ECE 4550",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Robotics & Autonomous Systems Topics",
+        "count": 1,
+        "options": [
+         "ECE 3084",
+         "ECE 4252",
+         "ECE 4560",
+         "ECE 4570",
+         "ECE 4580"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "credits",
+        "label": "Robotics & Autonomous Systems Elective",
+        "credits": 3,
+        "pool": {
+         "subjects": [
+          "ECE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 4999
+        },
+        "description": "Any ECE course at the 3000 level or higher (catalog footnote 8: subject to School approval; excludes ECE 3011 Junior Design/Design Fundamentals and ECE 3077; special problems/research generally excluded except 3 hours of one ECE undergraduate research sequence, ECE 3951+3952 or ECE 4951+4952, or ECE 4699 for Research Option students)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "signal-information",
+    "name": "Signal & Information Processing",
+    "notes": [
+     "15 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-sip",
+      "name": "Signal & Information Processing thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "ECE 2026",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Signal & Information Processing Topics",
+        "count": 1,
+        "options": [
+         "ECE 3251",
+         "ECE 4252",
+         "ECE 4270"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Select two",
+        "count": 2,
+        "options": [
+         "ECE 3084",
+         "ECE 3251",
+         "ECE 4122",
+         "ECE 4180",
+         "ECE 4252",
+         "ECE 4258",
+         "ECE 4260",
+         "ECE 4270",
+         "ECE 4271",
+         "ECE 4783"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "credits",
+        "label": "Signal & Information Processing Elective",
+        "credits": 3,
+        "pool": {
+         "subjects": [
+          "ECE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 4999
+        },
+        "description": "Any ECE course at the 3000 level or higher (catalog footnote 8: subject to School approval; excludes ECE 3011 Junior Design/Design Fundamentals and ECE 3077; special problems/research generally excluded except 3 hours of one ECE undergraduate research sequence, ECE 3951+3952 or ECE 4951+4952, or ECE 4699 for Research Option students)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "systems-architecture",
+    "name": "Systems & Architecture",
+    "notes": [
+     "18 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-sa",
+      "name": "Systems & Architecture thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "CS 2340",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CS 3210",
+        "minGrade": "C"
+       },
+       {
+        "type": "course",
+        "course": "CS 3220",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Algorithms",
+        "count": 1,
+        "options": [
+         "CS 3510",
+         "CS 3511"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Systems Software Tools",
+        "count": 1,
+        "options": [
+         "CS 3300",
+         "CS 4240"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Advanced Systems & Architecture",
+        "count": 1,
+        "options": [
+         "CS 4210",
+         "CS 4220",
+         "ECE 4100"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "telecommunications",
+    "name": "Telecommunications",
+    "notes": [
+     "15 credit hours."
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+    ],
+    "groups": [
+     {
+      "id": "thread-telecom",
+      "name": "Telecommunications thread",
+      "items": [
+       {
+        "type": "course",
+        "course": "ECE 2026",
+        "minGrade": "C"
+       },
+       {
+        "type": "choose",
+        "label": "Networking",
+        "count": 1,
+        "options": [
+         "ECE 3600",
+         "CS 3251"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Communications",
+        "count": 1,
+        "options": [
+         "ECE 4601",
+         "ECE 4606"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "choose",
+        "label": "Telecommunications Topics",
+        "count": 1,
+        "options": [
+         "ECE 3084",
+         "ECE 4350",
+         "ECE 4370",
+         "ECE 4500",
+         "ECE 4601",
+         "ECE 4605",
+         "ECE 4606",
+         "ECE 4607",
+         "ECE 4612"
+        ],
+        "note": "Minimum grade of C in every thread course (catalog footnote 2)."
+       },
+       {
+        "type": "credits",
+        "label": "Telecommunications Elective",
+        "credits": 3,
+        "pool": {
+         "subjects": [
+          "ECE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 4999
+        },
+        "description": "Any ECE course at the 3000 level or higher (catalog footnote 8: subject to School approval; excludes ECE 3011 Junior Design/Design Fundamentals and ECE 3077; special problems/research generally excluded except 3 hours of one ECE undergraduate research sequence, ECE 3951+3952 or ECE 4951+4952, or ECE 4699 for Research Option students)."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "courseInfo": {
+  "ECE 1100": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 2020": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 2026": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 2031": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 2035": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 2040": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3005": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3058": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3011": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). Listed as \"Junior Design\". The schedule states the required culminating design courses are not offered in summer terms.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4013": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). The schedule states the required culminating design courses are not offered in summer terms.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Two-semester senior design sequence with ECE 4014 (catalog footnote 5)."
+  },
+  "ECE 4014": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). The schedule states the required culminating design courses are not offered in summer terms.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Two-semester senior design sequence with ECE 4013 (catalog footnote 5)."
+  },
+  "ECE 4015": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). The schedule states the required culminating design courses are not offered in summer terms.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Single-semester capstone: requires the junior ECE Design Fundamentals course (ECE 3011), which counts as a free elective (catalog footnote 5)."
+  },
+  "ECE 4723": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). The schedule states the required culminating design courses are not offered in summer terms.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3030": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3150": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4100": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4130": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4150": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4180": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). No Fall 2027 / Spring 2028 entry is listed.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4452": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4115": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3600": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3170": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4112": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028). No Spring 2027 or Fall 2027 entry is listed.",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4117": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4147": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4156": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4122": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4795": {
+   "offered": [
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Summer 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Only a Summer 2027 offering is projected."
+  },
+  "ECE 3550": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4550": {
+   "offered": [
+    "Fall",
+    "Spring",
+    "Summer"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 3084": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4252": {
+   "offered": [
+    "Spring",
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4560": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4570": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4580": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Only a Fall 2026 offering is projected."
+  },
+  "ECE 3251": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4270": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4258": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+   "note": "Only a Fall 2027 offering is projected.",
+   "title": "Digital Image Processing",
+   "credits": 3
+  },
+  "ECE 4260": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4271": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4601": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4606": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4350": {
+   "offered": [
+    "Fall",
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Spring 2027, Fall 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4370": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4500": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4607": {
+   "offered": [
+    "Fall"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Fall 2026, Fall 2027 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4612": {
+   "offered": [
+    "Spring"
+   ],
+   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): projected in Spring 2027, Spring 2028 (the schedule covers Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028).",
+   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  },
+  "ECE 4420": {
+   "title": "Digital Integrated Circuits",
+   "credits": 3,
+   "note": "Listed in the CHEA thread pick list but absent from the ECE projected schedule and recent registration data."
+  },
+  "ECE 4605": {
+   "title": "Topics in Networks",
+   "credits": 4,
+   "note": "Listed in the Telecommunications thread pick list but absent from the ECE projected schedule and recent registration data."
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "philosophy",
+  "kind": "minor",
+  "name": "Philosophy",
+  "degree": "Minor in Philosophy",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-philosophy/"
+  ],
+  "notes": [
+    "Nine elective hours, at least 6 of which are upper-division (3000 or above). The lower-level electives are INTA 2030, PHIL 2010 and PHIL 2025.",
+    "Maximum of 6 hours of Special Topics (PHIL 4803), or 3 hours Special Topics plus 3 hours Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone are not allowed.",
+    "Transfer credit (including AP/IB) limited to 3 credit hours.",
+    "The catalog page shows no total-hours row; 15 hours = 6 required + 9 electives. The page does not name an offering school."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHIL 3103"
+        },
+        {
+          "type": "course",
+          "course": "PHIL 3115"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Electives",
+          "credits": 9,
+          "options": [
+            "INTA 2030",
+            "PHIL 2010",
+            "PHIL 2025",
+            "PHIL 3050",
+            "PHIL 3102",
+            "PHIL 3105",
+            "PHIL 3109",
+            "PHIL 3113",
+            "PHIL 3127",
+            "PHIL 3135",
+            "PHIL 3140",
+            "PHIL 4110",
+            "PHIL 4176",
+            "PHIL 4803"
+          ],
+          "description": "Select 9 credit hours of the listed electives, at least 6 of which are upper-division (3000 or above)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PHIL 3140": {
+      "title": "Philosophy of Food",
+      "credits": 3
+    }
+  }
+}

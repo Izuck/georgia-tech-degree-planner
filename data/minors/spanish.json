@@ -1,0 +1,57 @@
+{
+  "id": "spanish",
+  "kind": "minor",
+  "name": "Spanish",
+  "degree": "Minor in Spanish",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Modern Languages",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-spanish/"
+  ],
+  "notes": [
+    "At most 6 credit hours may come from the following lower-level / English-taught courses: SPAN 1001, SPAN 1002, SPAN 2001, SPAN 2002 or other SPAN 34XX, 3813, 4813 courses taught in English.",
+    "At least 9 hours must be 3000-/4000-level SPAN courses taught in Spanish.",
+    "Transfer credit (other institutions, AP, IB) may count for a maximum of 9 credit hours toward this minor (more than the institute default of 3).",
+    "Advanced Standing: students with prior language study may earn up to 8 credits of lower-level language (from at most two of 1001, 1002, 2001, 2002); up to 6 credits of 1001/1002/2001/2002 can count toward the minor.",
+    "Faculty-led study abroad (including Language for Business and Technology summer programs) can supply up to 12 of the 15 hours in one semester.",
+    "Heritage and native speakers may pursue the minor (some course restrictions may apply). Declare through the minor change form (Docusign) with the minor advisor.",
+    "The catalog gives a single pool (\"Select 15 hours of Spanish electives\"), so no specific course is required; the pool is all SPAN courses and the footnote limits are in the item text."
+  ],
+  "groups": [
+    {
+      "id": "electives",
+      "name": "Spanish Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Spanish electives",
+          "credits": 15,
+          "pool": {
+            "subjects": [
+              "SPAN"
+            ]
+          },
+          "description": "15 hours of SPAN courses. Max 6 hours total from SPAN 1001, SPAN 1002, SPAN 2001, SPAN 2002 or other SPAN 34XX, 3813, 4813 courses taught in English. At least 9 hours must be 3000/4000-level SPAN courses taught in Spanish."
+        },
+        {
+          "type": "credits",
+          "label": "Upper-level SPAN courses taught in Spanish (part of the 15 hours)",
+          "credits": 9,
+          "shared": true,
+          "pool": {
+            "subjects": [
+              "SPAN"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Minimum of 9 hours of 3000/4000-level SPAN courses taught in Spanish; these also count toward the 15 hours above. Courses taught in English do not satisfy this."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

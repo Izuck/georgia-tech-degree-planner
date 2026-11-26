@@ -1,0 +1,74 @@
+{
+  "id": "science-of-mental-health-and-wellbeing",
+  "kind": "minor",
+  "name": "Science of Mental Health and Well-Being",
+  "degree": "Minor in Science of Mental Health and Well-Being",
+  "college": "College of Sciences",
+  "school": "School of Psychology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-science-of-mental-health-and-wellbeing/"
+  ],
+  "notes": [
+    "Open to undergraduates in all majors, including psychology majors.",
+    "Footnote 1: of the 9 elective hours, at least 6 must be 3000/4000-level.",
+    "No more than 6 credit hours of Advanced Standing may be included.",
+    "A maximum of 3 hours of Special Problems or Undergraduate Research and a maximum of 3 hours of Special Topics may count.",
+    "PSYC 3000, 3005 and 3009 appear both as the \"select one\" requirement and in the elective list; a course can only count once.",
+    "The page does not name the offering school; the courses are all PSYC and the minor is administered through the School of Psychology."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PSYC 3100"
+        },
+        {
+          "type": "choose",
+          "label": "Select one of the following",
+          "count": 1,
+          "options": [
+            "PSYC 3000",
+            "PSYC 3005",
+            "PSYC 3009"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Electives",
+          "credits": 9,
+          "options": [
+            "PSYC 2005",
+            "PSYC 2103",
+            "PSYC 2210",
+            "PSYC 2230",
+            "PSYC 2240",
+            "PSYC 3000",
+            "PSYC 3005",
+            "PSYC 3009",
+            "PSYC 3012",
+            "PSYC 3040",
+            "PSYC 4010",
+            "PSYC 4020",
+            "PSYC 4025",
+            "PSYC 4260",
+            "PSYC 4270"
+          ],
+          "description": "Select 9 hours from the list; at least 6 hours must be 3000/4000-level"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PSYC 4010": {
+      "title": "Human Abilities",
+      "credits": 3,
+      "note": "Not in recent schedule data; credits from the catalog course listing (3)."
+    }
+  }
+}

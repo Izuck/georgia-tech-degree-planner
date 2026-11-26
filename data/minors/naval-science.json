@@ -1,0 +1,47 @@
+{
+  "id": "naval-science",
+  "kind": "minor",
+  "name": "Naval Science",
+  "degree": "Minor in Naval Science",
+  "college": "ROTC (Naval Science)",
+  "school": "Naval ROTC (Naval Science)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-naval-science/"
+  ],
+  "notes": [
+    "Offered through Naval ROTC (Naval Science, NS courses). The catalog page does not state who is eligible or whether ROTC enrollment is required; confirm eligibility and enrollment with the Naval Science department. The overview says the minor also serves students who do not pursue military service.",
+    "At least 9 of the 15 hours must be upper-division (3000+): NS 3323, 3325, 3326, 4320, 4322 and 4333 are the 3000/4000-level courses.",
+    "Courses may be taken in any order, but students are highly encouraged to complete NS 1321 before any other course.",
+    "Students may not repeat any course for double credit."
+  ],
+  "groups": [
+    {
+      "id": "program-of-study",
+      "name": "Program of Study",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Select 15 hours from the Naval Science courses",
+          "credits": 15,
+          "options": [
+            "NS 1321",
+            "NS 1323",
+            "NS 2321",
+            "NS 2323",
+            "NS 3323",
+            "NS 3325",
+            "NS 3326",
+            "NS 4320",
+            "NS 4322",
+            "NS 4333"
+          ],
+          "description": "Any five of the ten listed NS courses (3 hours each) for 15 hours; at least 9 hours must be 3000-level or above."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

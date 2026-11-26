@@ -1,0 +1,140 @@
+{
+  "id": "scientific-engineering-computing",
+  "kind": "minor",
+  "name": "Scientific and Engineering Computing",
+  "degree": "Minor in Scientific and Engineering Computing",
+  "college": "College of Computing / College of Engineering (joint)",
+  "school": "School of Computational Science and Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-scientific-engineering-computing/"
+  ],
+  "notes": [
+    "A CS Minor application is required.",
+    "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). All courses must be letter-graded with a C (2.00) or better; CS 1331 needs an A or B. No Special Problems or Internship coursework may be used. Transfer credit (including AP/IB): at most 3 hours.",
+    "Prerequisites (do not count toward the 15 hours): math through Calculus III and Differential Equations (no specific course numbers given in the catalog) and CS 1331 with a grade of A or B.",
+    "Computer engineering students should take BOTH CX 4220 and CX 4777 / MATH 4777 rather than CX 4010 (footnote 2).",
+    "Numerical Methods: if the student's major already requires Numerical Methods, they may take an additional elective instead. ECE and computer engineering students are restricted to AE 3090, CX 4640 / MATH 4640, or MSE 3025 for this requirement. (Catalog footnote 4 is referenced on CX 4010 but no text for it is published.)",
+    "Elective list quirks: CX 4777 and MATH 4777 appear both in the Parallel Computing choice and in the elective list; PHYS 3266 appears with no title. A course can count only once. The CX 4803 elective is the Special Topics course \"Computational Sustainability\"; ECE 4823 is \"Computational Methods in Electrical Engineering\"."
+  ],
+  "groups": [
+    {
+      "id": "prerequisites",
+      "name": "Prerequisites (not counted toward minor hours)",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1331",
+          "minGrade": "B",
+          "note": "Grade of A or B required. Also required but not named in the catalog: math through Calculus III and Differential Equations.",
+          "shared": true
+        }
+      ]
+    },
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "CX 4010",
+          "note": "Computer engineering students take both CX 4220 and CX 4777 / MATH 4777 instead."
+        },
+        {
+          "type": "choose",
+          "label": "Numerical Methods",
+          "count": 1,
+          "options": [
+            "AE 3090",
+            "CHBE 2120",
+            "CX 4640",
+            "MATH 4640",
+            "ME 2016",
+            "MSE 3025"
+          ],
+          "note": "ECE and computer engineering students are limited to AE 3090, CX 4640/MATH 4640 or MSE 3025. If the major requires Numerical Methods, an additional elective may be taken instead."
+        },
+        {
+          "type": "choose",
+          "label": "Intro to Parallel Computing",
+          "count": 1,
+          "options": [
+            "CX 4220",
+            "CX 4777",
+            "MATH 4777"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Electives (select two)",
+          "count": 2,
+          "options": [
+            "AE 4040",
+            "AE 4132",
+            "BMED 4783",
+            "CS 4710",
+            "CX 4140",
+            "CX 4230",
+            "CX 4240",
+            "CX 4641",
+            "CX 4777",
+            "CX 4803",
+            "ECE 4580",
+            "ECE 4783",
+            "ECE 4823",
+            "MATH 4261",
+            "MATH 4305",
+            "MATH 4581",
+            "MATH 4641",
+            "MATH 4777",
+            "ME 4342",
+            "NRE 4234",
+            "PHYS 3266"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "AE 3090": {
+      "title": "Numerical Methods for Aerospace Engineering",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "CHBE 2120": {
+      "title": "Numerical Methods in Chemical Engineering",
+      "credits": 3
+    },
+    "CX 4777": {
+      "title": "Introduction to Parallel and Vector Scientific Computing",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "MATH 4777": {
+      "title": "Vector and Parallel Scientific Computation",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "CS 4710": {
+      "title": "Introduction to Computing Concepts for Bioinformatics",
+      "credits": 3,
+      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+    },
+    "CX 4641": {
+      "title": "Numerical Analysis II",
+      "credits": 3
+    },
+    "ECE 4823": {
+      "title": "Special Topics",
+      "credits": 3
+    }
+  }
+}

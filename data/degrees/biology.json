@@ -1,0 +1,1136 @@
+{
+  "id": "biology",
+  "name": "Biology",
+  "degree": "B.S. in Biology",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/biology-bs/",
+    "https://catalog.gatech.edu/programs/biology-general-bs/",
+    "https://catalog.gatech.edu/programs/biology-business-bs/",
+    "https://biosciences.gatech.edu/bs-biology-degree-requirements",
+    "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+    "https://biosciences.gatech.edu/undergrad/bachelor-science-biology-research",
+    "https://biosciences.gatech.edu/undergrad/business-option",
+    "https://biosciences.gatech.edu/sites/default/files/images/biology_ughandbook_2025-2026_20250822.pdf"
+  ],
+  "notes": [
+    "Minimum 122 credit hours; at least 39 hours of upper division (3000-level or higher) coursework. The Biology degree itself contains about 34 upper-division hours (2025-2026 handbook).",
+    "All courses must be taken for a letter grade except Free Electives (pass/fail allowed for free electives only). A grade of D or higher is accepted in the Biology degree.",
+    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours (state Communication and Quantitative Outcomes rule). At least 39 hours must be upper division (3000-level or higher).",
+    "Georgia Legislative Requirements (US/Georgia history and constitution) must be met before 90 credit hours: HIST 2111 or HIST 2112 covers US and Georgia History; INTA 1200, POL 1101 or PUBP 3000 covers US and Georgia Constitution (or Canvas module exams, which carry no credit). Students must complete one of HIST 2111/2112, INTA 1200, POL 1101, PUBP 3000 to satisfy Political Science & US History.",
+    "PHYS 2211 and PHYS 2212 (life-sciences sections LS or C recommended) are Biology degree requirements and prerequisites for other required courses; the 8-hour Core IMPACTS lab science requirement is met by them. If not taken as Core IMPACTS they still must be taken for a letter grade and may count toward free electives.",
+    "Social Sciences: 9 hours + 3 hours Political Science & US History for students starting Summer 2024 or later (students in earlier catalog years: 12 hours of Social Sciences including one of the five POL/HIST courses).",
+    "Biology lab requirement: two of three lab categories (Ecology lab BIOS 2301/2311, Genetics lab BIOS 2601/2611, Cell & Molecular Biology lab BIOS 3451), each taken concurrently with its lecture course when possible. Taking all three lets the 3000-level course count toward Biology electives. Quantitative requirement: if more than one of BIOS 3400/4150/4401 is taken, the extra counts as a Biology elective.",
+    "BIOS 1107/1107L may be substituted for BIOS 1207/1207L and BIOS 1108/1108L for BIOS 1208/1208L. Four credits of Biology elective may substitute for BIOS 1208/1208L with an AP Biology score of 5 (advisor approval; max 1 credit of BIOS 4697/4699).",
+    "Research Option (designator, optional, apply through UROP): 9 credit hours of supervised research (first 6 from any combination of BIOS 2698, 2699, 4698, 4699, then BIOS 4690 for 3) plus LMC 4701 (1 hr, taken the semester before the senior research experience) and LMC 4702 (1 hr, same term as the senior research experience); LMC 4701/4702 may count as up to 2 hours of Biology breadth electives. BIOS 4690 requires at least one previous semester of BIOS 2698/2699/4698/4699 (faculty may waive). Not modelled as a selectable option here.",
+    "Other designators listed in the catalog (not modelled): International Plan, Research Option. Biology 5-year BS/MS programs exist (see biosciences.gatech.edu).",
+    "Offering information comes from the School of Biological Sciences \"Typical Two Year Course Rotation\" (unofficial, last updated 8/8/2025). Historical counts are separate.",
+    "Free Elective hours differ by option: 11 for General, 5 for Business Option (the Business Option adds 15 hours, of which ECON 2106 also counts as 3 Social Science hours, reduces Biology breadth electives from 9 to 3)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315",
+            "CS 1371"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "note": "Life Sciences section (LS or C) recommended. Satisfies the 8-hour Core IMPACTS lab science requirement and is required by the major."
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "note": "Life Sciences section (LS or C) recommended. Satisfies the 8-hour Core IMPACTS lab science requirement and is required by the major."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        },
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Biological Principles + lab",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 1207",
+              "BIOS 1207L"
+            ],
+            [
+              "BIOS 1107",
+              "BIOS 1107L"
+            ]
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CHEM 1211K"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 1212K"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 2311",
+          "note": "Principles sections (P and higher) per department handbook."
+        },
+        {
+          "type": "choose",
+          "label": "Organic Chemistry II",
+          "count": 1,
+          "options": [
+            "CHEM 2312",
+            "CHEM 2313"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Organismal Biology + lab",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 1208",
+              "BIOS 1208L"
+            ],
+            [
+              "BIOS 1108",
+              "BIOS 1108L"
+            ]
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Ecology",
+          "count": 1,
+          "options": [
+            "BIOS 2300",
+            "BIOS 2310"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "BIOS 3450"
+        },
+        {
+          "type": "choose",
+          "label": "Genetics",
+          "count": 1,
+          "options": [
+            "BIOS 2600",
+            "BIOS 2610"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Biology labs (two of three lab categories)",
+          "count": 2,
+          "options": [
+            "BIOS 2301",
+            "BIOS 2311",
+            "BIOS 2601",
+            "BIOS 2611",
+            "BIOS 3451"
+          ],
+          "note": "Choose two DIFFERENT lab categories: Ecology lab (BIOS 2301 or 2311), Genetics lab (BIOS 2601 or 2611), Cell & Molecular lab (BIOS 3451). Each should be taken concurrently with its lecture."
+        },
+        {
+          "type": "course",
+          "course": "BIOS 3600"
+        },
+        {
+          "type": "course",
+          "course": "BIOS 4460"
+        },
+        {
+          "type": "choose",
+          "label": "Senior Research Experience",
+          "count": 1,
+          "options": [
+            "BIOS 4590",
+            "BIOS 4690"
+          ],
+          "note": "BIOS 4690 requires at least one prior semester of BIOS 2698/2699/4698/4699. Taken in the fourth year."
+        },
+        {
+          "type": "course",
+          "course": "CHEM 2380"
+        },
+        {
+          "type": "choose",
+          "label": "Quantitative Biology",
+          "count": 1,
+          "options": [
+            "BIOS 3400",
+            "BIOS 4150",
+            "BIOS 4401"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Option",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General",
+        "notes": [
+          "Standard Biology degree: 21 hours of Biology electives and 11 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/biology-general-bs/"
+        ],
+        "groups": [
+          {
+            "id": "bio-electives",
+            "name": "Biology Electives (21 hours)",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Biology depth electives",
+                "credits": 12,
+                "pool": {
+                  "subjects": [
+                    "BIOS"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "BIOS 4694",
+                    "BIOS 4695",
+                    "BIOS 4696",
+                    "BIOS 4697",
+                    "BIOS 4698",
+                    "BIOS 4699"
+                  ]
+                },
+                "description": "12 'depth' credit hours: 3000-level or higher courses with a BIOS prefix, excluding BIOS 4694-4699. BIOS courses cross-listed with other departments count as depth."
+              },
+              {
+                "type": "credits",
+                "label": "Biology breadth electives",
+                "credits": 9,
+                "pool": {
+                  "subjects": [
+                    "BIOS",
+                    "BMED",
+                    "CHEM",
+                    "EAS",
+                    "NEUR",
+                    "MATH",
+                    "PHYS",
+                    "PSYC"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "BMED 4699",
+                    "BMED 4900",
+                    "BMED 4903",
+                    "CHEM 4601",
+                    "CHEM 4695",
+                    "CHEM 4699",
+                    "EAS 4651",
+                    "EAS 4699",
+                    "EAS 4900",
+                    "MATH 4080",
+                    "MATH 4090",
+                    "MATH 4699",
+                    "MATH 4999",
+                    "NEUR 4697",
+                    "NEUR 4699",
+                    "PHYS 4601",
+                    "PHYS 4602",
+                    "PHYS 4699",
+                    "PSYC 4600",
+                    "PSYC 4601",
+                    "PSYC 4695",
+                    "PSYC 4697",
+                    "PSYC 4699",
+                    "PSYC 4900",
+                    "PSYC 4903"
+                  ]
+                },
+                "description": "9 'breadth' credit hours from: other BIOS 3000-level or higher courses; BIOS experiential learning courses (BIOS 4695, 4697, 4699, and 3000/4000-level VIP courses taught by a Biological Sciences instructor - max 6 credits of each type, extra credits go to free electives); and approved 3000-level or higher BMED, CHEM, EAS, NEUR, MATH, PHYS, PSYC courses (except the excluded list in the catalog footnote; all non-BIOS experiential learning courses - seminars, special problems, research, internship, teaching, reading - are excluded)."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 11,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). CETL 2000 may be applied. Additional BIOS experiential-learning hours beyond the breadth cap count here."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business Option",
+        "notes": [
+          "15 hours of approved accounting, economics, management coursework; reduces Biology breadth electives to 3 hours and free electives to 5 hours. ECON 2106 also satisfies 3 hours of Core IMPACTS Social Science. Minimum grade D.",
+          "Per the Biology Business Option page, 6 hours of MGT courses fulfil Biology breadth electives and 3 hours of management courses count as free electives; the catalog page lists the structure below."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/biology-business-bs/",
+          "https://biosciences.gatech.edu/undergrad/business-option"
+        ],
+        "groups": [
+          {
+            "id": "bio-electives",
+            "name": "Biology Electives (15 hours)",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Biology depth electives",
+                "credits": 12,
+                "pool": {
+                  "subjects": [
+                    "BIOS"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "BIOS 4694",
+                    "BIOS 4695",
+                    "BIOS 4696",
+                    "BIOS 4697",
+                    "BIOS 4698",
+                    "BIOS 4699"
+                  ]
+                },
+                "description": "12 'depth' credit hours: 3000-level or higher courses with a BIOS prefix, excluding BIOS 4694-4699. BIOS courses cross-listed with other departments count as depth."
+              },
+              {
+                "type": "credits",
+                "label": "Biology breadth electives",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "BIOS",
+                    "BMED",
+                    "CHEM",
+                    "EAS",
+                    "NEUR",
+                    "MATH",
+                    "PHYS",
+                    "PSYC"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "BMED 4699",
+                    "BMED 4900",
+                    "BMED 4903",
+                    "CHEM 4601",
+                    "CHEM 4695",
+                    "CHEM 4699",
+                    "EAS 4651",
+                    "EAS 4699",
+                    "EAS 4900",
+                    "MATH 4080",
+                    "MATH 4090",
+                    "MATH 4699",
+                    "MATH 4999",
+                    "NEUR 4697",
+                    "NEUR 4699",
+                    "PHYS 4601",
+                    "PHYS 4602",
+                    "PHYS 4699",
+                    "PSYC 4600",
+                    "PSYC 4601",
+                    "PSYC 4695",
+                    "PSYC 4697",
+                    "PSYC 4699",
+                    "PSYC 4900",
+                    "PSYC 4903"
+                  ]
+                },
+                "description": "3 'breadth' credit hours from: other BIOS 3000-level or higher courses; BIOS experiential learning courses (BIOS 4695, 4697, 4699, and 3000/4000-level VIP courses taught by a Biological Sciences instructor - max 6 credits of each type, extra credits go to free electives); and approved 3000-level or higher BMED, CHEM, EAS, NEUR, MATH, PHYS, PSYC courses (except the excluded list in the catalog footnote; all non-BIOS experiential learning courses - seminars, special problems, research, internship, teaching, reading - are excluded)."
+              }
+            ]
+          },
+          {
+            "id": "business-option",
+            "name": "Business Option",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECON 2106",
+                "shared": true,
+                "note": "Also counts for 3 hours of Core IMPACTS Social Science."
+              },
+              {
+                "type": "choose",
+                "label": "Accounting",
+                "count": 1,
+                "options": [
+                  "ACCT 2101",
+                  "MGT 3000"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Management",
+                "count": 1,
+                "options": [
+                  "MGT 3101",
+                  "MGT 3150",
+                  "PSYC 2220"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Business Option electives",
+                "count": 2,
+                "options": [
+                  "MGT 3062",
+                  "MGT 3078",
+                  "MGT 3300",
+                  "MGT 3660",
+                  "MGT 4015",
+                  "MGT 4026",
+                  "MGT 4029",
+                  "MGT 4030",
+                  "MGT 4190",
+                  "MGT 4191",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4307",
+                  "MGT 4335",
+                  "MGT 4610",
+                  "MGT 4670"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 5,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "BIOS 1107": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1107L": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1108": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1108L": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1207": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1207L": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1208": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1208L": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 1220": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2300": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2301": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "coreqs": [
+        "BIOS 2300"
+      ]
+    },
+    "BIOS 2310": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2311": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "coreqs": [
+        "BIOS 2310"
+      ]
+    },
+    "BIOS 2500": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2600": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2601": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "coreqs": [
+        "BIOS 2600"
+      ]
+    },
+    "BIOS 2610": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 2611": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "coreqs": [
+        "BIOS 2610"
+      ]
+    },
+    "BIOS 3380": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3381": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3400": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3450": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3451": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "coreqs": [
+        "BIOS 3450"
+      ],
+      "note": "Biosciences degree page: 'must be taken concurrently with the corresponding lecture course'. That page also says 3451 is 'typically only offered in the Spring semester; students who take 3450 in the Fall are eligible to take 3451 the following spring' - but the two-year rotation shows it in Fall terms (and registration counts show Fall only). Verify with the department."
+    },
+    "BIOS 3600": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "note": "Prerequisite is any one of BIOS 2300, 2310, 2600, 2610 (handbook)."
+    },
+    "BIOS 3753": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3754": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3755": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 3756": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4012": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4015": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4100": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4150": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4200": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4221": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4225": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4238": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4340": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4401": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Summer, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4410": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4417": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4418": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4428": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4432": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4440": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4460": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "concurrentOk": [
+        "BIOS 4590",
+        "BIOS 4690"
+      ],
+      "note": "Handbook: BIOS 4590 or 4690 is a prerequisite with concurrency (must be taken before or in the same term as BIOS 4460). Taken in the senior year."
+    },
+    "BIOS 4464": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4471": {
+      "offered": [
+        "Fall",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Even-year Summer, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4500": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4505": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4510": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4515": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4520": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4530": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4540": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4545": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4550": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4560": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4565": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4570": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4590": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "note": "Senior research experience; taken in the fourth year fall or spring."
+    },
+    "BIOS 4607": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4620": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4651": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4690": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan",
+      "note": "Requires at least one previous semester of BIOS 2699/4699 (2698/4698 per Research Option page); permit required. Senior research experience taken in fourth year fall or spring."
+    },
+    "BIOS 4694": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4695": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4696": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4697": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4698": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4699": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4740": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "BIOS 4746": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
+    },
+    "LMC 4701": {
+      "note": "Research Option only; permit-only via UROP office; 1 credit; take the semester before completing the senior research experience."
+    },
+    "LMC 4702": {
+      "note": "Research Option only; permit-only via UROP office; 1 credit; take in the same semester as the senior research experience."
+    },
+    "CHEM 2313": {
+      "title": "Organic and Bioorganic Chemistry",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4190": {
+      "title": "Strategic Quality Management and Competitiveness",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4307": {
+      "title": "Strategic Marketing",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    },
+    "MGT 4610": {
+      "title": "Law, Management, and Economics",
+      "credits": 3,
+      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+    }
+  }
+}

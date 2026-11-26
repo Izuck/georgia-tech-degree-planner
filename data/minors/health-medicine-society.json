@@ -1,0 +1,54 @@
+{
+  "id": "health-medicine-society",
+  "kind": "minor",
+  "name": "Health, Medicine, and Society",
+  "degree": "Minor in Health, Medicine, and Society",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of History and Sociology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-health-medicine-society/"
+  ],
+  "notes": [
+    "Multi-disciplinary minor of at least 15 hours, at least 9 of which are upper-division (3000 or above).",
+    "A multidisciplinary minor may contain courses in the major field of study: at most 6 hours of such courses may count, provided they are not also used for any requirement of the major degree program. The major advisor verifies this, that no Core Area A-E courses (including humanities and social sciences) are used, and that no course is used for more than one minor or certificate. Free-elective courses of the major may also count toward the minor.",
+    "PUBP 4843 Special Topics is listed twice in the catalog, as two specific topics: (Health Care Law, Policy, and Ethics) and (Health Inequalities). It appears once in the list below; only those topics count. Whether both topics may count as two of the five courses is not stated.",
+    "Co-sponsored with LMC (per the LMC minors description).",
+    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
+    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+  ],
+  "groups": [
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select five of the following",
+          "count": 5,
+          "options": [
+            "ECON 4510",
+            "HTS 2080",
+            "HTS 3086",
+            "HTS 3087",
+            "HTS 3088",
+            "HTS 4086",
+            "LMC 3219",
+            "LMC 3318",
+            "PUBP 3244",
+            "PUBP 4843"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PUBP 4843": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Only the topics \"Health Care Law, Policy, and Ethics\" and \"Health Inequalities\" count toward this minor."
+    }
+  }
+}

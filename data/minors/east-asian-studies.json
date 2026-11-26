@@ -1,0 +1,163 @@
+{
+  "id": "east-asian-studies",
+  "kind": "minor",
+  "name": "East Asian Studies",
+  "degree": "Minor in East Asian Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Modern Languages / School of Literature, Media, and Communication (jointly administered)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-east-asian-studies/"
+  ],
+  "notes": [
+    "The minor is jointly administered by Modern Languages and Literature, Media, and Communication. 15 credit hours, at least 9 of them upper division (3000 or above), from the approved list.",
+    "Courses must come from at least two schools in the Ivan Allen College. At least one course must be a Chinese, Japanese or Korean (CHIN/JAPN/KOR) course offered by the School of Modern Languages from the approved list (or approved by a co-coordinator).",
+    "With a co-coordinator's approval a student may count ONE course taken outside the Ivan Allen College of Liberal Arts (it may be taken at another university).",
+    "Only Asia-focused versions of INTA 3101, INTA 3131 and INTA 4050 (sections taught in the INTA Southeast Asia Study Abroad Program) count. Only the East Asian Auteurs and Chinese Martial Arts Cinema versions of LMC 3256 and LMC 3257 count.",
+    "Courses in the student's major field may count (max 6 credit hours), provided they are not also used for a requirement in the major degree program.",
+    "A maximum of 6 credit hours of Special Topics, or 3 credit hours of Special Topics plus 3 of either Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone is not allowed.",
+    "Transfer credit (including AP/IB): maximum 3 credit hours (same as Institute default).",
+    "The approved list contains rows with no title in the catalog (HTS 4061, INTA 4743, JAPN 4743); they are included as published."
+  ],
+  "groups": [
+    {
+      "id": "required-courses",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "CHIN / JAPN / KOR course",
+          "credits": 3,
+          "options": [
+            "CHIN 3004",
+            "CHIN 3021",
+            "CHIN 3022",
+            "CHIN 3691",
+            "CHIN 3692",
+            "CHIN 3696",
+            "CHIN 4003",
+            "CHIN 4004",
+            "CHIN 4021",
+            "CHIN 4022",
+            "CHIN 4031",
+            "CHIN 4500",
+            "JAPN 3691",
+            "JAPN 3692",
+            "JAPN 3693",
+            "JAPN 4113",
+            "JAPN 4123",
+            "JAPN 4163",
+            "JAPN 4165",
+            "JAPN 4173",
+            "JAPN 4183",
+            "JAPN 4500",
+            "JAPN 4743",
+            "JAPN 4750",
+            "KOR 3693",
+            "KOR 4001",
+            "KOR 4002"
+          ],
+          "description": "At least one Chinese, Japanese or Korean course from the approved list (School of Modern Languages)."
+        },
+        {
+          "type": "credits",
+          "label": "Approved list courses",
+          "credits": 12,
+          "options": [
+            "HTS 2061",
+            "HTS 2062",
+            "HTS 3061",
+            "HTS 3062",
+            "HTS 4061",
+            "INTA 2100",
+            "INTA 2230",
+            "INTA 3101",
+            "INTA 3130",
+            "INTA 3131",
+            "INTA 3230",
+            "INTA 3231",
+            "INTA 3330",
+            "INTA 3331",
+            "INTA 4050",
+            "INTA 4101",
+            "INTA 4330",
+            "INTA 4332",
+            "INTA 4333",
+            "INTA 4743",
+            "INTA 4500",
+            "LMC 3256",
+            "LMC 3257",
+            "CHIN 3004",
+            "CHIN 3021",
+            "CHIN 3022",
+            "CHIN 3691",
+            "CHIN 3692",
+            "CHIN 3696",
+            "CHIN 4003",
+            "CHIN 4004",
+            "CHIN 4021",
+            "CHIN 4022",
+            "CHIN 4031",
+            "CHIN 4500",
+            "JAPN 3691",
+            "JAPN 3692",
+            "JAPN 3693",
+            "JAPN 4113",
+            "JAPN 4123",
+            "JAPN 4163",
+            "JAPN 4165",
+            "JAPN 4173",
+            "JAPN 4183",
+            "JAPN 4500",
+            "JAPN 4743",
+            "JAPN 4750",
+            "KOR 3693",
+            "KOR 4001",
+            "KOR 4002"
+          ],
+          "description": "12 credit hours from the approved list (history, international affairs, cinema and language/culture courses); at least 9 of the 15 total hours must be 3000-level or above, from at least two Ivan Allen schools.",
+          "note": "INTA 3101, INTA 3131, INTA 4050: Asia-focused (Southeast Asia Study Abroad Program) sections only. LMC 3256 / LMC 3257: only the East Asian Auteurs / Chinese Martial Arts Cinema versions."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CHIN 4022": {
+      "title": "Kungfu Fiction/Pop Cul",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 3062": {
+      "title": "Modern Japan",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 4061": {
+      "title": "(title not given in catalog)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "INTA 3331": {
+      "title": "Political Economy of Japan",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "INTA 4330": {
+      "title": "Chinese Economic Reform (co-taught)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "INTA 4743": {
+      "title": "(title not given in catalog)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "JAPN 4743": {
+      "title": "(title not given in catalog)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    }
+  }
+}

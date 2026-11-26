@@ -1,0 +1,623 @@
+{
+  "id": "european-studies",
+  "kind": "minor",
+  "name": "European Studies",
+  "degree": "Minor in European Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-european-studies/"
+  ],
+  "notes": [
+    "Interdisciplinary Ivan Allen College minor (history, political science, languages, media, sociology); the catalog page does not name a single offering school.",
+    "Nine of the fifteen hours must be at the 3000 level or higher.",
+    "Courses must come from at least three schools, and at least one course must be in History & Sociology (HSOC/HTS) or Literature, Media, and Communication (LMC).",
+    "At least one course must be a French, German, Spanish or Russian course offered by the School of Modern Languages from the provided list (or approved by the coordinator) - the Advanced Language course requirement covers this.",
+    "Contingent on a co-coordinator's approval, one course outside the Ivan Allen College may count; if approved by the coordinator it may be taken at another university.",
+    "All Special Topics, Special Problems and Undergraduate Research classes must be approved by the coordinator. Maximum 6 hours of Special Topics, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone is not allowed. The catalog gives no topic restriction for Special Topics rows, so they are listed as published.",
+    "Ambiguity: the page lists the elective rows (HTS, INTA, LMC) separately from the \"Advanced Language Course Options (must select at least one)\". The literal reading is encoded: 3 hours required course + 9 hours from the HTS/INTA/LMC elective list + 3 hours from the advanced language list. Whether additional language courses may fill elective hours is not stated.",
+    "Some listed courses (e.g. HTS 3043, HTS 3045, HTS 3063, HTS 3823, HTS 4833 and many language Special Topics/Special Problems numbers) are not in the course index and could not be found in the subject catalog listing; they are listed as published and flagged in courseInfo."
+  ],
+  "groups": [
+    {
+      "id": "required-course",
+      "name": "Required Course",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Required European politics course",
+          "count": 1,
+          "options": [
+            "INTA 2220",
+            "INTA 2221",
+            "INTA 4230"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Elective Courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Electives (History & Sociology, International Affairs, LMC)",
+          "credits": 9,
+          "options": [
+            "HTS 1031",
+            "HTS 2036",
+            "HTS 2037",
+            "HTS 3028",
+            "HTS 3029",
+            "HTS 3030",
+            "HTS 3031",
+            "HTS 3032",
+            "HTS 3033",
+            "HTS 3035",
+            "HTS 3036",
+            "HTS 3038",
+            "HTS 3039",
+            "HTS 3041",
+            "HTS 3043",
+            "HTS 3045",
+            "HTS 3046",
+            "HTS 3048",
+            "HTS 3063",
+            "HTS 3803",
+            "HTS 3813",
+            "HTS 3823",
+            "HTS 4031",
+            "HTS 4699",
+            "HTS 4813",
+            "HTS 4823",
+            "HTS 4833",
+            "HTS 4925",
+            "HTS 4926",
+            "HTS 4927",
+            "HTS 4928",
+            "HTS 4929",
+            "INTA 3044",
+            "INTA 3101",
+            "INTA 3120",
+            "INTA 3121",
+            "INTA 3223",
+            "INTA 3321",
+            "INTA 4121",
+            "INTA 4803",
+            "LMC 3102",
+            "LMC 3104",
+            "LMC 3106",
+            "LMC 3112",
+            "LMC 3228",
+            "LMC 3302",
+            "LMC 3316",
+            "LMC 3502",
+            "LMC 3504",
+            "LMC 3506",
+            "LMC 3512",
+            "LMC 3514"
+          ],
+          "description": "9 credit hours from the elective list (HTS, INTA and LMC courses). Together with the other requirements, courses must come from at least three schools including HTS or LMC.",
+          "note": "HTS 4699 (Undergraduate Research), HTS 4925-4929 (Special Problems), HTS 3803/3813/3823/4813/4823/4833 and INTA 4803 (Special Topics) need coordinator approval and count toward the special-topics/research limits."
+        }
+      ]
+    },
+    {
+      "id": "advanced-language",
+      "name": "Advanced Language Course",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Advanced Language course",
+          "credits": 3,
+          "options": [
+            "FREN 3000",
+            "FREN 3001",
+            "FREN 3002",
+            "FREN 3004",
+            "FREN 3011",
+            "FREN 3012",
+            "FREN 3014",
+            "FREN 3015",
+            "FREN 3017",
+            "FREN 3030",
+            "FREN 3040",
+            "FREN 3061",
+            "FREN 3062",
+            "FREN 3110",
+            "FREN 3121",
+            "FREN 3551",
+            "FREN 3691",
+            "FREN 3692",
+            "FREN 3693",
+            "FREN 3694",
+            "FREN 3697",
+            "FREN 3821",
+            "FREN 3823",
+            "FREN 3833",
+            "FREN 4001",
+            "FREN 4011",
+            "FREN 4013",
+            "FREN 4061",
+            "FREN 4101",
+            "FREN 4102",
+            "FREN 4200",
+            "FREN 4241",
+            "FREN 4242",
+            "FREN 4250",
+            "FREN 4300",
+            "FREN 4813",
+            "FREN 4823",
+            "FREN 4833",
+            "FREN 4901",
+            "FREN 4902",
+            "GRMN 3010",
+            "GRMN 3011",
+            "GRMN 3024",
+            "GRMN 3026",
+            "GRMN 3030",
+            "GRMN 3055",
+            "GRMN 3071",
+            "GRMN 3110",
+            "GRMN 3695",
+            "GRMN 3696",
+            "GRMN 3697",
+            "GRMN 3813",
+            "GRMN 3823",
+            "GRMN 3833",
+            "GRMN 3901",
+            "GRMN 4010",
+            "GRMN 4012",
+            "GRMN 4023",
+            "GRMN 4024",
+            "GRMN 4025",
+            "GRMN 4026",
+            "GRMN 4027",
+            "GRMN 4061",
+            "GRMN 4065",
+            "GRMN 4120",
+            "GRMN 4126",
+            "GRMN 4691",
+            "GRMN 4693",
+            "GRMN 4813",
+            "GRMN 4823",
+            "GRMN 4833",
+            "GRMN 4901",
+            "GRMN 4902",
+            "RUSS 3001",
+            "RUSS 3002",
+            "RUSS 3005",
+            "RUSS 3222",
+            "RUSS 3242",
+            "RUSS 3350",
+            "RUSS 3691",
+            "RUSS 3692",
+            "RUSS 3695",
+            "RUSS 3698",
+            "RUSS 3803",
+            "RUSS 3811",
+            "RUSS 3812",
+            "RUSS 3813",
+            "RUSS 3823",
+            "RUSS 3833",
+            "RUSS 4320",
+            "RUSS 4335",
+            "RUSS 4340",
+            "RUSS 4360",
+            "RUSS 4692",
+            "RUSS 4693",
+            "RUSS 4813",
+            "RUSS 4823",
+            "RUSS 4833",
+            "RUSS 4901",
+            "RUSS 4902",
+            "SPAN 3040",
+            "SPAN 3050",
+            "SPAN 3061",
+            "SPAN 3064",
+            "SPAN 3101",
+            "SPAN 3111",
+            "SPAN 3151",
+            "SPAN 3241",
+            "SPAN 3242",
+            "SPAN 3691",
+            "SPAN 3693",
+            "SPAN 3694",
+            "SPAN 3697",
+            "SPAN 3698",
+            "SPAN 3813",
+            "SPAN 3823",
+            "SPAN 3833",
+            "SPAN 4061",
+            "SPAN 4062",
+            "SPAN 4065",
+            "SPAN 4101",
+            "SPAN 4158",
+            "SPAN 4170",
+            "SPAN 4693",
+            "SPAN 4813",
+            "SPAN 4823",
+            "SPAN 4833",
+            "SPAN 4902"
+          ],
+          "description": "At least one advanced French, German, Russian or Spanish course from the list (School of Modern Languages).",
+          "note": "Special Topics (xx13/xx23/xx33), Special Problems (xx01/xx02) rows need coordinator approval and count toward the special-topics/research limits."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "FREN 3002": {
+      "title": "French Literature from 1900 to Present",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3011": {
+      "title": "France Today I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3012": {
+      "title": "France Today II",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3030": {
+      "title": "French Phonetics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3691": {
+      "title": "Business Communication and Correspondence in France",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 3692": {
+      "title": "French for Business and Technology I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3821": {
+      "title": "Special Topics",
+      "credits": 1,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 3833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4001": {
+      "title": "French Stylistics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4061": {
+      "title": "French Science and Technology I",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4102": {
+      "title": "Literature of the Francophone World II",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4300": {
+      "title": "France and Globalization",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "FREN 4823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4901": {
+      "title": "Special Problems in French",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "FREN 4902": {
+      "title": "Special Problems in French",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 3695": {
+      "title": "German Business and Technology: Structure, Communication and Correspondence",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 3813": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 3833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 3901": {
+      "title": "Special Problems",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4012": {
+      "title": "Typical German Towards a German Identity",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4025": {
+      "title": "German Culture & Film",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 4026": {
+      "title": "German Post-Wall Cinema",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 4027": {
+      "title": "Political Songwriting in Germany, 1945 to Present",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 4065": {
+      "title": "The European Union: History, Institutions and Current Issues and Challenges",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4120": {
+      "title": "Literary Representations of German History",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4126": {
+      "title": "Advanced Stylistics: Grammar and Discourse",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "GRMN 4823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4901": {
+      "title": "Special Problems in German",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "GRMN 4902": {
+      "title": "Special Problems in German",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 3031": {
+      "title": "European Labor History",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 3035": {
+      "title": "Britain from 1815-1914",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 3043": {
+      "title": "Modern Germany",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 3045": {
+      "title": "Nazi Germany and the Holocaust",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 3063": {
+      "title": "Outposts of Empire: Comparative History of British",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 4031": {
+      "title": "Seminar in European History",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 4833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 4926": {
+      "title": "Special Problems in History, Technology, and Society",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 4927": {
+      "title": "Special Problems in History, Technology, and Society",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HTS 4928": {
+      "title": "Special Problems in History, Technology, and Society",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "HTS 4929": {
+      "title": "Special Problems in History, Technology, and Society",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "LMC 3506": {
+      "title": "Enlightenment and Culture",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 3005": {
+      "title": "Russian for Heritage Speakers",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 3242": {
+      "title": "Urban Mythologies in Russian Literature",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3350": {
+      "title": "Russian and American Mass Cultures",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 3698": {
+      "title": "Russia Yesterday and Today",
+      "credits": 1,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3803": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3811": {
+      "title": "Special Topics",
+      "credits": 1,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3812": {
+      "title": "Special Topics",
+      "credits": 2,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3813": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "RUSS 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 3833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4335": {
+      "title": "Technology, Society, and Culture in the Soviet Union and Russia",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4340": {
+      "title": "Invention of Business Discourse in Russia (1990-)",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "RUSS 4902": {
+      "title": "Special Problems in Russian",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 3241": {
+      "title": "The Individual and the Family in Hispanic Literature",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 3242": {
+      "title": "Society in Hispanic Literature",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 3691": {
+      "title": "Business Communication and Correspondence in the Hispanic",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 3823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 3833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 4061": {
+      "title": "Spanish for Science and Technology I: Fundamentals",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 4062": {
+      "title": "Spanish for Science and Technology II: Applications",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 4065": {
+      "title": "Spanish Linguistics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 4101": {
+      "title": "Advanced Communication Workshop",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 4158": {
+      "title": "Social, Cultural, and Linguistic Diversity in Spain",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "SPAN 4823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 4833": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    },
+    "SPAN 4902": {
+      "title": "Special Problems in Spanish",
+      "credits": 3,
+      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+    }
+  }
+}

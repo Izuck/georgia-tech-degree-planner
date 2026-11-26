@@ -1,0 +1,149 @@
+{
+  "id": "entrepreneurship",
+  "kind": "minor",
+  "name": "Entrepreneurship",
+  "degree": "Minor in Entrepreneurship",
+  "college": "Scheller College of Business",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-entrepreneurship/"
+  ],
+  "notes": [
+    "Offered by the Scheller College of Business; open to all undergraduate students regardless of major.",
+    "MGT 4803 topic rules: the \"Startup Lab or Business Lab\" requirement is met by COE 2701, CS 2701, or MGT 4803 only as Special Topics in Management (Startup Lab) or (Business Lab); the second required course is MGT 4803 Special Topics in Management (Ideas to Prototype). The catalog does not name a topic for MGT 4803 in the Scheller list or in the additional electives, so any MGT 4803 topic there is as-published (ask the program to confirm which topics are accepted).",
+    "The \"additional electives\" list repeats the Scheller list (all except MGT 3501) and adds courses from other units. A course used for the one required Scheller course cannot also count as an additional elective.",
+    "Cross-listings: CS 3744 is the CS number for MGT 3744.",
+    "Total is 15 hours: 3 (Startup/Business Lab) + 3 (Ideas to Prototype) + 3 (Scheller course) + 6 (two additional electives)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Startup Lab or Business Lab",
+          "count": 1,
+          "options": [
+            "COE 2701",
+            "CS 2701",
+            "MGT 4803"
+          ],
+          "note": "MGT 4803 counts only as Special Topics in Management (Startup Lab) or (Business Lab)."
+        },
+        {
+          "type": "course",
+          "course": "MGT 4803",
+          "note": "Must be the Special Topics in Management (Ideas to Prototype) section."
+        },
+        {
+          "type": "choose",
+          "label": "Select one Scheller course",
+          "count": 1,
+          "options": [
+            "MGT 3103",
+            "MGT 3150",
+            "MGT 3325",
+            "MGT 3310",
+            "MGT 3501",
+            "MGT 3510",
+            "MGT 3614",
+            "MGT 3663",
+            "MGT 3743",
+            "MGT 3744",
+            "MGT 4056",
+            "MGT 4072",
+            "MGT 4189",
+            "MGT 4191",
+            "MGT 4194",
+            "MGT 4312",
+            "MGT 4370",
+            "MGT 4667",
+            "MGT 4670",
+            "MGT 4803"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Select two courses from additional electives",
+          "count": 2,
+          "options": [
+            "ID 3201",
+            "ID 3320",
+            "ID 3510",
+            "ID 3803",
+            "ID 4202",
+            "BC 4660",
+            "CS 3744",
+            "CS 4057",
+            "CS 4010",
+            "ECON 4321",
+            "FREN 3692",
+            "FREN 3693",
+            "JAPN 3692",
+            "KOR 3813",
+            "PUBP 4414",
+            "PUBP 4756",
+            "SPAN 3061",
+            "CEE 4000",
+            "CEE 4005",
+            "COE 1201",
+            "ISYE 4009",
+            "ISYE 4740",
+            "MGT 3103",
+            "MGT 3150",
+            "MGT 3325",
+            "MGT 3310",
+            "MGT 3510",
+            "MGT 3614",
+            "MGT 3663",
+            "MGT 3743",
+            "MGT 3744",
+            "MGT 4056",
+            "MGT 4072",
+            "MGT 4189",
+            "MGT 4191",
+            "MGT 4194",
+            "MGT 4312",
+            "MGT 4370",
+            "MGT 4667",
+            "MGT 4670",
+            "MGT 4803"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3
+    },
+    "MGT 3614": {
+      "title": "Law for Entrepreneurs",
+      "credits": 3
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3
+    },
+    "CS 4057": {
+      "title": "Business Process Analysis and Design",
+      "credits": 3
+    },
+    "ECON 4321": {
+      "title": "Economics of Technology, Innovation, and Entrepreneurship",
+      "credits": 3
+    },
+    "FREN 3692": {
+      "title": "French for Business and Technology I",
+      "credits": 3
+    },
+    "PUBP 4756": {
+      "title": "Technology Forecasting and Assessment",
+      "credits": 3
+    }
+  }
+}

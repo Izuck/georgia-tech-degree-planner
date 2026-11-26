@@ -1,0 +1,93 @@
+{
+  "id": "computing-media",
+  "kind": "minor",
+  "name": "Computing and Media",
+  "degree": "Minor in Computing and Media",
+  "college": "College of Computing",
+  "school": "School of Computer Science",
+  "catalogYear": "2026-2027",
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-computing-media/",
+    "https://catalog.gatech.edu/programs/media-people-computer-science-bs/"
+  ],
+  "totalCredits": 19,
+  "notes": [
+    "A CS Minor application is required.",
+    "Minimum 19 credit hours of computer science coursework, of which at least 9 must be numbered 3000 or above. Only CS courses are included in the minor.",
+    "Catalog: a grade of A or B is required for CS 1301 / CS 1315 / CS 1371 and CS 1331; all other minor courses must be completed with a grade of C or higher.",
+    "No Special Problems or Internship coursework may be used toward the CS minor.",
+    "A maximum of 3 credit hours of transfer credit (including AP/IB) may count toward the minor.",
+    "Offered by the College of Computing for students majoring outside computer science; this page lists no other excluded majors.",
+    "ECE students with credit for ECE 2035 and either ECE 2020 or ECE 2030 may substitute one CS 3000/4000-level Information Internetworks Thread course for CS 2110 and complete the minor with 18 hours instead of 19.",
+    "The Media Technologies list is not on the minor page; transcribed from the B.S. CS Media thread (https://catalog.gatech.edu/programs/media-people-computer-science-bs/). CS 3451 is on that list but is already a separate requirement, so it is left out of the two-course pick-list (a course cannot count twice)."
+  ],
+  "groups": [
+    {
+      "id": "prerequisites",
+      "name": "Prerequisite (not counted toward minor hours)",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1331",
+          "minGrade": "B",
+          "shared": true,
+          "note": "Grade of A or B required. Does NOT count toward the minor hours."
+        }
+      ]
+    },
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1332",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Computer Organization / Media Architectures",
+          "count": 1,
+          "options": [
+            "CS 2110",
+            "CS 2261"
+          ],
+          "note": "Both are 4 credit hours"
+        },
+        {
+          "type": "course",
+          "course": "CS 2340",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "CS 3451",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Media Technologies (two CS courses)",
+          "credits": 6,
+          "options": [
+            "CS 4455",
+            "CS 4460",
+            "CS 4464",
+            "CS 4475",
+            "CS 4488",
+            "CS 4496",
+            "CS 4590"
+          ],
+          "description": "Two CS courses from Media Technologies (CS 3451 is already required)"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CS 4464": {
+      "title": "Computational Journalism",
+      "credits": 3,
+      "note": "Not in recent schedule data; credits from the catalog course listing"
+    }
+  }
+}

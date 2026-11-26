@@ -1,0 +1,119 @@
+{
+  "id": "learning",
+  "kind": "minor",
+  "name": "Learning",
+  "degree": "Minor in Learning",
+  "college": "College of Lifetime Learning / College of Sciences (joint)",
+  "school": "College of Lifetime Learning and School of Psychology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-learning/"
+  ],
+  "notes": [
+    "Offered jointly by the College of Lifetime Learning and the School of Psychology; students of any Georgia Tech major are eligible.",
+    "Structure: 6 required hours plus 9 elective hours, with at least 3 hours from each of the three elective groups (so 3 hours from each group for the 15-hour total; the catalog gives no free elective slot). A 4-hour course such as PSYC 4011 raises the total.",
+    "PSYC 3012 (3 hours) or PSYC 4011 (4 hours) satisfies the cognitive psychology requirement; choosing PSYC 4011 makes the minor 16 hours.",
+    "CLL 4803 Special Topics counts only for the named topics: Learning Experience Design (required); Learning Analytics Theory and Practice, Learning Systems Analysis and Optimization, Technology and AI Augmented Learning Environments, Teaching Methods in Digital Learning Environments (Group 3 electives).",
+    "PSYC/NEUR 4730 and PSYC/NEUR 4697 are cross-listed; only one listing counts. The catalog gives no separate limit on PSYC/NEUR 4697 (Undergraduate Teaching Experience)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Cognitive psychology",
+          "count": 1,
+          "options": [
+            "PSYC 3012",
+            "PSYC 4011"
+          ],
+          "note": "PSYC 4011 is 4 credit hours."
+        },
+        {
+          "type": "course",
+          "course": "CLL 4803",
+          "note": "Special Topics: Learning Experience Design"
+        }
+      ]
+    },
+    {
+      "id": "group-1",
+      "name": "Group 1 Electives: Cognitive and Developmental Factors (choose at least 3 hours)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group 1",
+          "credits": 3,
+          "options": [
+            "PSYC 2103",
+            "PSYC 4025",
+            "PSYC 4260",
+            "PSYC 4010"
+          ],
+          "description": "At least 3 hours from Group 1."
+        }
+      ]
+    },
+    {
+      "id": "group-2",
+      "name": "Group 2 Electives: Biological/Neurological Factors (choose at least 3 hours)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group 2",
+          "credits": 3,
+          "options": [
+            "PSYC 3040",
+            "PSYC 4020",
+            "PSYC 4730",
+            "NEUR 4730",
+            "PSYC 4090",
+            "NEUR 4300"
+          ],
+          "description": "At least 3 hours from Group 2."
+        }
+      ]
+    },
+    {
+      "id": "group-3",
+      "name": "Group 3 Electives: Applications/Skills (choose at least 3 hours)",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Group 3",
+          "credits": 3,
+          "options": [
+            "PSYC 2130",
+            "PSYC 4270",
+            "CLL 4803",
+            "PSYC 4697",
+            "NEUR 4697"
+          ],
+          "description": "At least 3 hours from Group 3. CLL 4803 counts for the named Special Topics only (Learning Analytics Theory and Practice; Learning Systems Analysis and Optimization; Technology and AI Augmented Learning Environments; Teaching Methods in Digital Learning Environments)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PSYC 4010": {
+      "title": "Human Abilities",
+      "credits": 3
+    },
+    "PSYC 4730": {
+      "title": "Neuroplasticity in Atypical Development",
+      "credits": 3
+    },
+    "NEUR 4730": {
+      "title": "Neuroplasticity in Atypical Development",
+      "credits": 3
+    },
+    "PSYC 2130": {
+      "title": "Introduction to Educational Psychology",
+      "credits": 3
+    }
+  }
+}

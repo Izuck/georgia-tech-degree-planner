@@ -1,0 +1,620 @@
+{
+  "id": "history-technology-society",
+  "name": "History, Technology, and Society",
+  "degree": "B.S. in History, Technology, and Society",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/history-technology-society-bs/",
+    "https://catalog.gatech.edu/search/?P=HTS%20NNNN (per-course credit lookups for courses missing from the course index)"
+  ],
+  "notes": [
+    "All courses in the HTS core must be taken for a letter grade and the student must earn a C or better. One grade of D (three credits) is allowed in HTS electives.",
+    "Catalog footnote 2 (minimum grade of C) is attached to HTS 2101, HIST 2111/2112, SOC 1101, the Field of Study HTS Electives line, the Field of Study \"select two\" list, the Major Requirements \"select two\" list and the seminars. HTS 3102 and the Major Requirements HTS Elective carry no footnote 2 but fall under the general HTS-core statement; HTS 3102 is shown with a C minimum. The catalog does not say which HTS elective may hold the one allowed D (the Field of Study HTS Electives line carries footnote 2, minimum C).",
+    "The catalog states no pass/fail rule for this degree; the letter-grade rule above applies to the HTS core. Check with an advisor for other categories.",
+    "US history / government: HIST 2111 or 2112 appears both under Core IMPACTS (Political Science and U.S. History, where INTA 1200, POL 1101 or PUBP 3000 are also allowed) and under Field of Study. Footnote 1: the Field of Study HIST 2111/2112 must be a different class from the one used for the Legislative Requirement, so two different US-history/government courses are needed in total.",
+    "Core IMPACTS math: MATH 1712 or MATH 1552 for Mathematics and Quantitative Skills; MATH 1711 or MATH 1551 + MATH 1553 for the Technology, Mathematics and Sciences math requirement (footnote 6: see an advisor for additional math sequence options).",
+    "Arts, Humanities and Ethics (6 hours, any HUM): a modern language sequence is strongly suggested for HTS majors; classes should be taught in a language other than English (footnote 7).",
+    "HTS Specialization Electives (9 hours): select three classes from one of the specialization groups. The catalog page has no option sub-pages; the specialization groups are encoded as a required \"Specialization\" selection. Several courses appear in more than one group (e.g. HTS 3046, 3020, 3021, 3086, 2100); a course counts toward only the chosen group. The Communities, Environment, and Sustainability list prints HTS 2017 twice (listed once here). The same course may also appear in the Field of Study or Major Requirements lists; the catalog does not say whether one course may count for both - assume not.",
+    "Non-Major Cluster (12 hours) and Free Electives (18 hours) may be satisfied with a minor, certificate, or other coursework; consult the advisor (footnote 4). Footnote 5 (three HTS classes with a coherent theme not covered by the pre-approved specializations) is attached to the Non-Major Cluster line in the catalog table; it matches the Custom Specialization described in footnote 3, so the catalog is ambiguous about which line it belongs to.",
+    "Credit check: Wellness 2 + Core IMPACTS 43 (incl. 9 Social Sciences) + Field of Study 18 + Major Requirements 20 + Specialization 9 + Non-Major Cluster 12 + Free Electives 18 = 122.",
+    "Optional programs described on the catalog page (not modelled as requirements): International Plan (English Language or Foreign Language option; 26 weeks abroad, at least 12 credit hours in one foreign language with proficiency, an IP elective cluster and an HTS capstone; same total hours as the traditional degree, and the Non-Major Cluster and Free Electives can usually be used for it); Research Option (adds 6 hours of supervised undergraduate research plus LMC 4701 and LMC 4702, 1 hour each, on top of the HTS research seminars and research methods course); BSMS Option (apply after 45 GT hours including HTS 2101; maintain 3.5 GPA in Ivan Allen classes; two HTS 6000-level classes may be shared in place of the upper-division HTS Free Elective and one Specialization requirement)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)",
+          "note": "A modern language sequence is strongly suggested for HTS majors; classes should be taught in a language other than English."
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (two 4-hour lab sciences, 8 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Technology, Mathematics, and Sciences: Mathematics",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ],
+          "note": "See an advisor for additional math sequence options."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "HTS 2101",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "U.S. History (different class from the Legislative Requirement course)",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112"
+          ],
+          "note": "Minimum grade of C. Must be a different class from that used to satisfy the Legislative Requirement."
+        },
+        {
+          "type": "course",
+          "course": "SOC 1101",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "HTS Electives",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "HTS"
+            ],
+            "minLevel": 1000,
+            "maxLevel": 3999
+          },
+          "description": "One HTS elective; may be a 1000-, 2000- or 3000-level course.",
+          "note": "Minimum grade of C (footnote 2)."
+        },
+        {
+          "type": "credits",
+          "label": "Field of Study: select two of the following",
+          "credits": 6,
+          "options": [
+            "HTS 1031",
+            "HTS 2036",
+            "HTS 2037",
+            "HTS 2040",
+            "HTS 2041",
+            "HTS 2053",
+            "HTS 2061",
+            "HTS 2062",
+            "HTS 3028",
+            "HTS 3029",
+            "HTS 3030",
+            "HTS 3031",
+            "HTS 3032",
+            "HTS 3033",
+            "HTS 3035",
+            "HTS 3036",
+            "HTS 3038",
+            "HTS 3039",
+            "HTS 3041",
+            "HTS 3046",
+            "HTS 3048",
+            "HTS 3051",
+            "HTS 3055",
+            "HTS 3061",
+            "HTS 3062",
+            "HTS 3064",
+            "HTS 3065"
+          ],
+          "description": "Select two courses (6 hours) from the list.",
+          "note": "Minimum grade of C."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "HTS 3102",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Major Requirements: select two of the following",
+          "credits": 6,
+          "options": [
+            "HTS 1081",
+            "HTS 2080",
+            "HTS 2081",
+            "HTS 2082",
+            "HTS 2084",
+            "HTS 2100",
+            "HTS 3007",
+            "HTS 3020",
+            "HTS 3021",
+            "HTS 3046",
+            "HTS 3080",
+            "HTS 3081",
+            "HTS 3084",
+            "HTS 3086",
+            "HTS 3087",
+            "HTS 3088",
+            "HTS 3089"
+          ],
+          "description": "Select two courses (6 hours) from the list.",
+          "note": "Minimum grade of C."
+        },
+        {
+          "type": "credits",
+          "label": "HTS Elective",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "HTS"
+            ]
+          },
+          "description": "Any HTS elective (3 hours). The catalog table states no level restriction (the BSMS text calls it an \"upper division\" HTS Free Elective)."
+        },
+        {
+          "type": "credits",
+          "label": "HTS Seminars",
+          "credits": 8,
+          "options": [
+            "HTS 4001",
+            "HTS 4011",
+            "HTS 4031",
+            "HTS 4081",
+            "HTS 4086",
+            "HTS 4091"
+          ],
+          "description": "Select 8 credit hours (two 4-credit seminars) from the list.",
+          "note": "Minimum grade of C."
+        }
+      ]
+    },
+    {
+      "id": "non-major-cluster",
+      "name": "Non-Major Cluster",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Non-Major Cluster",
+          "credits": 12,
+          "pool": {
+            "any": true
+          },
+          "description": "12 hours; may be satisfied with a minor, certificate, or other coursework. Consult the advisor."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 18,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (18 hours); may be satisfied with a minor, certificate, or other coursework."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Specialization",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "us-society-culture",
+        "name": "U.S. Society and Culture",
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "U.S. Society and Culture",
+                "credits": 9,
+                "options": [
+                  "HTS 2001",
+                  "HTS 2002",
+                  "HTS 2006",
+                  "HTS 2007",
+                  "HTS 2013",
+                  "HTS 2015",
+                  "HTS 2017",
+                  "HTS 2052",
+                  "HTS 2085",
+                  "HTS 2086",
+                  "HTS 3002",
+                  "HTS 3005",
+                  "HTS 3006",
+                  "HTS 3009",
+                  "HTS 3011",
+                  "HTS 3012",
+                  "HTS 3015",
+                  "HTS 3016",
+                  "HTS 3018",
+                  "HTS 3019",
+                  "HTS 3022",
+                  "HTS 3023",
+                  "HTS 3024",
+                  "HTS 3025",
+                  "HTS 3026",
+                  "HTS 3027",
+                  "HTS 3068",
+                  "HTS 3070",
+                  "HTS 3073",
+                  "HTS 3100"
+                ],
+                "description": "Select three classes (9 credit hours) from the U.S. Society and Culture specialization list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "global-studies",
+        "name": "Global Studies",
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Global Studies",
+                "credits": 9,
+                "options": [
+                  "HTS 1031",
+                  "HTS 2036",
+                  "HTS 2037",
+                  "HTS 2040",
+                  "HTS 2041",
+                  "HTS 2051",
+                  "HTS 2061",
+                  "HTS 2062",
+                  "HTS 2053",
+                  "HTS 2100",
+                  "HTS 3028",
+                  "HTS 3029",
+                  "HTS 3030",
+                  "HTS 3031",
+                  "HTS 3032",
+                  "HTS 3033",
+                  "HTS 3035",
+                  "HTS 3036",
+                  "HTS 3038",
+                  "HTS 3039",
+                  "HTS 3041",
+                  "HTS 3046",
+                  "HTS 3048",
+                  "HTS 3051",
+                  "HTS 3055",
+                  "HTS 3061",
+                  "HTS 3062",
+                  "HTS 3064",
+                  "HTS 3065",
+                  "HTS 3067"
+                ],
+                "description": "Select three classes (9 credit hours) from the Global Studies specialization list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "science-technology-medicine",
+        "name": "Science, Technology, and Medicine",
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Science, Technology, and Medicine",
+                "credits": 9,
+                "options": [
+                  "HTS 1081",
+                  "HTS 2080",
+                  "HTS 2081",
+                  "HTS 2082",
+                  "HTS 2084",
+                  "HTS 2100",
+                  "HTS 3020",
+                  "HTS 3021",
+                  "HTS 3046",
+                  "HTS 3080",
+                  "HTS 3081",
+                  "HTS 3082",
+                  "HTS 3084",
+                  "HTS 3086",
+                  "HTS 3087",
+                  "HTS 3088",
+                  "HTS 3089"
+                ],
+                "description": "Select three classes (9 credit hours) from the Science, Technology, and Medicine specialization list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "communities-environment-sustainability",
+        "name": "Communities, Environment, and Sustainability",
+        "notes": [
+          "At least one course related to the environment and/or communities is strongly encouraged for this specialization (footnote 9). HTS 2017 is printed twice in the catalog list."
+        ],
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Communities, Environment, and Sustainability",
+                "credits": 9,
+                "options": [
+                  "HTS 2016",
+                  "HTS 2017",
+                  "HTS 2018",
+                  "HTS 2053",
+                  "HTS 2086",
+                  "HTS 3005",
+                  "HTS 3007",
+                  "HTS 3011",
+                  "HTS 3012",
+                  "HTS 3016",
+                  "HTS 3019",
+                  "HTS 3020",
+                  "HTS 3021",
+                  "HTS 3026",
+                  "HTS 3064",
+                  "HTS 3071",
+                  "HTS 3072",
+                  "HTS 3081",
+                  "HTS 3086"
+                ],
+                "description": "Select three classes (9 credit hours) from the Communities, Environment, and Sustainability specialization list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "power-inequality-social-justice",
+        "name": "Power, Inequality, and Social Justice",
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Power, Inequality, and Social Justice",
+                "credits": 9,
+                "options": [
+                  "HTS 2016",
+                  "HTS 2018",
+                  "HTS 2086",
+                  "HTS 3006",
+                  "HTS 3007",
+                  "HTS 3008",
+                  "HTS 3011",
+                  "HTS 3012",
+                  "HTS 3016",
+                  "HTS 3017",
+                  "HTS 3019",
+                  "HTS 3020",
+                  "HTS 3021",
+                  "HTS 3022",
+                  "HTS 3023",
+                  "HTS 3024",
+                  "HTS 3025",
+                  "HTS 3026",
+                  "HTS 3027",
+                  "HTS 3031",
+                  "HTS 3051",
+                  "HTS 3064",
+                  "HTS 3067",
+                  "HTS 3068",
+                  "HTS 3071",
+                  "HTS 3072",
+                  "HTS 3086",
+                  "HTS 3088"
+                ],
+                "description": "Select three classes (9 credit hours) from the Power, Inequality, and Social Justice specialization list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "custom",
+        "name": "Custom Specialization",
+        "notes": [
+          "Catalog footnote 3 says 12 credits are required in either the same prefix or part of a coherent theme, while footnote 5 and the section heading say three HTS classes (9 hours) with a coherent theme not reflected in the other pre-approved areas. Encoded as 9 hours of HTS courses per the section total; confirm with an advisor."
+        ],
+        "groups": [
+          {
+            "id": "specialization",
+            "name": "HTS Specialization Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Custom Specialization",
+                "credits": 9,
+                "pool": {
+                  "subjects": [
+                    "HTS"
+                  ]
+                },
+                "description": "Three HTS classes with a coherent theme not reflected in the other pre-approved specializations, chosen in consultation with an advisor.",
+                "note": "Footnote 3 states 12 credits in the same prefix or a coherent theme; see option notes."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "HTS 3031": {
+      "title": "European Labor History",
+      "credits": 3
+    },
+    "HTS 3035": {
+      "title": "Britain from 1815-1914",
+      "credits": 3
+    },
+    "HTS 3062": {
+      "title": "Modern Japan",
+      "credits": 3
+    },
+    "HTS 3080": {
+      "title": "History of Rocketry",
+      "credits": 3
+    },
+    "HTS 4031": {
+      "title": "Seminar in European History",
+      "credits": 4
+    },
+    "HTS 3006": {
+      "title": "United States Labor History",
+      "credits": 3
+    },
+    "HTS 3009": {
+      "title": "The American Civil War",
+      "credits": 3
+    },
+    "HTS 3015": {
+      "title": "History of the Vietnam War",
+      "credits": 3
+    },
+    "HTS 3019": {
+      "title": "The Family, Sexuality, and Social Change in America",
+      "credits": 3
+    },
+    "HTS 3023": {
+      "title": "Slaves without Masters: Free People of Color before 1865",
+      "credits": 3
+    },
+    "HTS 2051": {
+      "title": "Colonial Latin America and the World",
+      "credits": 3
+    },
+    "HTS 3067": {
+      "title": "Revolutionary Movements in the Modern World",
+      "credits": 3
+    }
+  }
+}

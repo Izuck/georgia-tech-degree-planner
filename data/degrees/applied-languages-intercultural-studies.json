@@ -1,0 +1,840 @@
+{
+  "id": "applied-languages-intercultural-studies",
+  "name": "Applied Languages and Intercultural Studies",
+  "degree": "B.S. in Applied Languages and Intercultural Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-chinese-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-french-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-german-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-japanese-bs/",
+    "https://catalog.gatech.edu/programs/applied-languages-intercultural-studies-korean-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-russian-bs/",
+    "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-spanish-bs/"
+  ],
+  "notes": [
+    "Seven language concentrations are offered (Chinese, French, German, Japanese, Korean, Russian, Spanish); every student picks exactly one. The seven catalog pages are identical apart from the language.",
+    "At least 39 credit hours of upper division (3000-level or higher) coursework overall are required (catalog footnote 3).",
+    "Study abroad: at least 6 credits of the 18 credits of 3000/4000-level language courses must be completed abroad in the language of study (petition possible for extreme hardship or program cancellation).",
+    "Free electives: 38 hours. Students are strongly encouraged to use them for additional language, linguistics and relevant area studies courses (footnote 6).",
+    "INCONSISTENCY: the main catalog page text says students take 30 credit hours of advanced language study at the 3000/4000 level (counting CHIN/FREN/GRMN/KOR/JAPN/RUSS/SPAN 2002, or CHIN 2501, FREN 2005, KOR 2692, RUSS 2692, for 3 of the 30), complete an 18-hour 'approved cluster' (certificates, minors, additional degrees or study abroad), and complete 12 hours abroad. The concentration pages' course tables instead show 21 hours of major requirements (4500 seminar + 18 depth, with 6 abroad) plus 38 free electives, and no cluster. This file follows the course tables (they total 122); the cluster / 30-hour / 12-hour-abroad wording is recorded here only. Check with the School of Modern Languages advisor.",
+    "Language placement: the catalog tables begin at the 2001 level (Intermediate); credit for the 1002 course is used in Arts, Humanities, and Ethics. Placement into 2001 or higher is not described on the catalog pages.",
+    "Credit check: 2 wellness + 3 computing + 4 math + 3 history/government + 6 HUM + 6 ENGL + 8 lab science + 4 math (MATH 1711, or MATH 1551+1553) + 9 SS + 18 field of study + 21 ALIS major + 38 free = 122.",
+    "The Core IMPACTS Lab Science (8 hrs) and 'Any HUM'/'Any SS' lines have no course list on the catalog page; the lab-science subject pool is an approximation."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315",
+            "CS 1371"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)",
+          "note": "Credit for the language's 1002 course is used here."
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (4 hours each, 8 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Technology, Mathematics, and Sciences: Math",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ],
+          "note": "MATH 1711 (4 hrs) or MATH 1551 and MATH 1553 together."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 38,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (38 hours). Strongly encouraged: additional language, linguistics and relevant area studies courses."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Language concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "chinese",
+        "name": "Chinese",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-chinese-bs/"
+        ],
+        "notes": [
+          "Chinese concentration: CHIN 4500 (\"Advanced Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) CHIN 4699 may replace CHIN 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for CHIN 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count CHIN 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHIN 2001"
+              },
+              {
+                "type": "course",
+                "course": "CHIN 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for CHIN 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count CHIN 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHIN 4500",
+                "note": "Capstone. CHIN 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level CHIN classes in Chinese",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "CHIN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level CHIN classes taught in Chinese. CHIN 34XX classes and CHIN special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in Chinese. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "french",
+        "name": "French",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-french-bs/"
+        ],
+        "notes": [
+          "French concentration: FREN 4500 (\"Advanced Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) FREN 4699 may replace FREN 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for FREN 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count FREN 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "FREN 2001"
+              },
+              {
+                "type": "course",
+                "course": "FREN 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for FREN 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count FREN 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "FREN 4500",
+                "note": "Capstone. FREN 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level FREN classes in French",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "FREN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level FREN classes taught in French. FREN 34XX classes and FREN special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in French. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "german",
+        "name": "German",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-german-bs/"
+        ],
+        "notes": [
+          "German concentration: GRMN 4500 (\"Advanced Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) GRMN 4699 may replace GRMN 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for GRMN 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count GRMN 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "GRMN 2001"
+              },
+              {
+                "type": "course",
+                "course": "GRMN 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for GRMN 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count GRMN 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "GRMN 4500",
+                "note": "Capstone. GRMN 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level GRMN classes in German",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "GRMN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level GRMN classes taught in German. GRMN 34XX classes and GRMN special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in German. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "japanese",
+        "name": "Japanese",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-japanese-bs/"
+        ],
+        "notes": [
+          "Japanese concentration: JAPN 4500 (\"Advanced Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) JAPN 4699 may replace JAPN 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for JAPN 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count JAPN 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "JAPN 2001"
+              },
+              {
+                "type": "course",
+                "course": "JAPN 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for JAPN 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count JAPN 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "JAPN 4500",
+                "note": "Capstone. JAPN 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level JAPN classes in Japanese",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "JAPN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level JAPN classes taught in Japanese. JAPN 34XX classes and JAPN special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in Japanese. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "korean",
+        "name": "Korean",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-languages-intercultural-studies-korean-bs/"
+        ],
+        "notes": [
+          "Korean concentration: KOR 4500 (\"Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) KOR 4699 may replace KOR 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for KOR 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count KOR 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "KOR 2001"
+              },
+              {
+                "type": "course",
+                "course": "KOR 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for KOR 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count KOR 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "KOR 4500",
+                "note": "Capstone. KOR 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level KOR classes in Korean",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "KOR"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level KOR classes taught in Korean. KOR 34XX classes and KOR special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in Korean. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "russian",
+        "name": "Russian",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-russian-bs/"
+        ],
+        "notes": [
+          "Russian concentration: RUSS 4500 (\"Russian Intercultural Capstone Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) RUSS 4699 may replace RUSS 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for RUSS 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count RUSS 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "RUSS 2001"
+              },
+              {
+                "type": "course",
+                "course": "RUSS 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for RUSS 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count RUSS 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "RUSS 4500",
+                "note": "Capstone. RUSS 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level RUSS classes in Russian",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "RUSS"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level RUSS classes taught in Russian. RUSS 34XX classes and RUSS special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in Russian. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spanish",
+        "name": "Spanish",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-language-intercultural-studies-spanish-bs/"
+        ],
+        "notes": [
+          "Spanish concentration: SPAN 4500 (\"Advanced Intercultural Seminar\") is the only required language course and is the capstone; students should take it in their last spring semester after the study abroad. With a valid scheduling conflict (co-op, internship or study abroad in the spring of senior year, or a conflicting required course) SPAN 4699 may replace SPAN 4500 with approval of the Director/Assistant Director of Undergraduate Studies.",
+          "Credit for SPAN 1002 is used in Arts, Humanities, and Ethics; a student with additional humanities credit may instead count SPAN 1002 in Field of Study."
+        ],
+        "groups": [
+          {
+            "id": "field-of-study",
+            "name": "Field of Study",
+            "items": [
+              {
+                "type": "course",
+                "course": "SPAN 2001"
+              },
+              {
+                "type": "course",
+                "course": "SPAN 2002"
+              },
+              {
+                "type": "credits",
+                "label": "School of Modern Languages courses",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARBC",
+                    "CHIN",
+                    "FREN",
+                    "GRMN",
+                    "JAPN",
+                    "KOR",
+                    "LING",
+                    "ML",
+                    "RUSS",
+                    "SPAN"
+                  ]
+                },
+                "description": "6 hours of courses from the School of Modern Languages: ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, and SPAN.",
+                "note": "Credit for SPAN 1002 is used in Arts, Humanities, and Ethics; if a student has additional humanities credit they may count SPAN 1002 here instead."
+              },
+              {
+                "type": "credits",
+                "label": "Courses outside the School of Modern Languages",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "ARCH",
+                    "ECON",
+                    "HTS",
+                    "INTA",
+                    "LMC",
+                    "MUSI",
+                    "PHIL",
+                    "POL",
+                    "PSYC",
+                    "PUBP",
+                    "SLS",
+                    "SOC"
+                  ]
+                },
+                "description": "6 hours of courses outside the School of Modern Languages, including but not limited to the prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. See advisor for additional options.",
+                "note": "Catalog says 'including but not limited to' these prefixes; the pool lists only the named prefixes."
+              }
+            ]
+          },
+          {
+            "id": "alis-major",
+            "name": "ALIS Major Requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "SPAN 4500",
+                "note": "Capstone. SPAN 4699 may be substituted with approval if there is a valid scheduling conflict."
+              },
+              {
+                "type": "credits",
+                "label": "Depth Requirements: 3000/4000-level SPAN classes in Spanish",
+                "credits": 18,
+                "pool": {
+                  "subjects": [
+                    "SPAN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "18 hours of 3000-/4000-level SPAN classes taught in Spanish. SPAN 34XX classes and SPAN special topics courses taught in English may not be used here (they may be used in Field of Study or free electives).",
+                "note": "Study Abroad Experience: at least 6 of these 18 credits must be completed abroad in Spanish. May be petitioned to be reduced or waived only for extreme hardship or program cancellation; then a comparable cross-cultural experience approved by the Program Director / DUS / Assistant DUS is substituted."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {}
+}

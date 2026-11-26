@@ -1,0 +1,143 @@
+{
+  "id": "computational-data-analysis",
+  "kind": "minor",
+  "name": "Computational Data Analysis",
+  "degree": "Minor in Computational Data Analysis",
+  "college": "College of Computing",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-computational-data-analysis/"
+  ],
+  "notes": [
+    "A CS Minor application is required.",
+    "CS 1331 is a prerequisite for the minor: it does NOT count toward the 15 hours and a grade of A or B is required.",
+    "All minor courses must be completed with a grade of C or higher.",
+    "No Special Problems or Internship coursework may be used. A maximum of 6 hours of Special Topics may count.",
+    "The minor must be at least 15 hours, at least 9 of which are upper-division (3000+). Maximum 3 hours of transfer credit (including AP/IB).",
+    "The page lists no per-major rules and does not name an offering school; it is administered through the College of Computing (CS Minor application).",
+    "CS 4400, CS 4460 and CX 4010 appear both in the Computational Methods list and the Electives list; a course can count only once, so the elective must be a different course from the one used for Computational Methods.",
+    "The elective list prints \"BIOL 4150 Genomics and Applied Bioinformatics\"; BIOL is not a GT subject and the course is BIOS 4150, which is what is encoded here. The list prints \"PSYC 4031 Psychology Capstone\"; the schedule data calls PSYC 4031 Applied Experimental Psychology. CS 4803 is listed with the topic \"Computational Sustainability\" and ECE 4823 with \"Game Theory and Multi-agent Systems\".",
+    "MATH 3225 (Honors Probability and Statistics) could not be found in the catalog course listing or schedule data; it is kept as published (credits assumed 3, unverified)."
+  ],
+  "groups": [
+    {
+      "id": "prerequisites",
+      "name": "Prerequisites (not counted toward minor hours)",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1331",
+          "minGrade": "B",
+          "shared": true,
+          "note": "A grade of A or B is required; does not count toward the 15 hours"
+        }
+      ]
+    },
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "CX 4240"
+        },
+        {
+          "type": "course",
+          "course": "CX 4242"
+        }
+      ]
+    },
+    {
+      "id": "prob-stats",
+      "name": "Probability and Statistics",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one",
+          "count": 1,
+          "options": [
+            "MATH 3215",
+            "MATH 3225",
+            "ECE 3077",
+            "ISYE 2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp-methods",
+      "name": "Computational Methods",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one",
+          "count": 1,
+          "options": [
+            "CX 4010",
+            "CS 4400",
+            "CS 4460"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one",
+          "count": 1,
+          "options": [
+            "BIOS 4150",
+            "CEE 3010",
+            "CS 3630",
+            "CS 4400",
+            "CS 4460",
+            "CS 4495",
+            "CX 4010",
+            "CS 4803",
+            "EAS 4430",
+            "EAS 4480",
+            "ECE 4270",
+            "ECE 4560",
+            "ECE 4580",
+            "ECE 4823",
+            "ISYE 4311",
+            "ISYE 3232",
+            "MGT 4067",
+            "MGT 4068",
+            "PSYC 4031"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "MATH 3225": {
+      "title": "Honors Probability and Statistics",
+      "credits": 3,
+      "note": "Unverified: not found in the catalog course listing or schedule data; credits assumed 3."
+    },
+    "CS 4495": {
+      "title": "Computer Vision",
+      "credits": 3,
+      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+    },
+    "EAS 4430": {
+      "title": "Remote Sensing and Data Analysis",
+      "credits": 3,
+      "note": "Not in recent schedule data; credits from the catalog course listing."
+    },
+    "ECE 4823": {
+      "title": "Special Topics",
+      "credits": 3,
+      "note": "Approved topic: Game Theory and Multi-agent Systems. Credits from the catalog course listing."
+    },
+    "CS 4803": {
+      "note": "Approved topic: Computational Sustainability."
+    }
+  }
+}

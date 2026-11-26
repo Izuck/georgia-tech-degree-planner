@@ -1,0 +1,452 @@
+{
+  "id": "environmental-science",
+  "name": "Environmental Science",
+  "degree": "B.S. in Environmental Science",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "concentrations": null,
+  "sources": [
+    "https://catalog.gatech.edu/programs/environmental-science-bs/",
+    "https://eas.gatech.edu/undergraduate-courses"
+  ],
+  "notes": [
+    "Pass/Fail allowed only for Free electives.",
+    "Catalog does not itemize the 8-hour Lab Science requirement; consult an advisor.",
+    "Students must complete at least 39 hours of 3000/4000-level coursework.",
+    "Special-topics electives are listed by topic in the catalog (BIOS 4803: Conservation Biology, Biology of Terrestrial Vertebrates, Ornithology; EAS 4803: Glacier and Ice Sheet Dynamics, Basics of Geoengineering, Sea-level Rise and Coastal Engineering; EAS 4813: Extreme Atlanta); they appear once each as the generic course ID.",
+    "Catalog prints the 1-hour ecology lab as BIOS 2301 (listed twice); treated as required BIOS 2301.",
+    "Validator minimum of 121 vs catalog total 122: the chemistry choice includes CHEM 1315 (3 hrs) alongside CHEM 1212K (4 hrs); the catalog table lists 4 credits for that line, so choosing CHEM 1315 requires one more hour elsewhere to reach 122."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-institutional",
+      "name": "Core IMPACTS - Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315",
+            "CS 1371"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-math",
+      "name": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "core-pol",
+      "name": "Core IMPACTS - Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "INTA 1200",
+            "POL 1101",
+            "HIST 2111",
+            "HIST 2112",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-hum",
+      "name": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM course (6 hours)"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "core-tms",
+      "name": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS"
+            ]
+          },
+          "description": "Catalog lists \"Lab Science 8\" under Technology, Mathematics, and Sciences without naming the courses (8 hours of lab science)"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        }
+      ]
+    },
+    {
+      "id": "core-ss",
+      "name": "Core IMPACTS - Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Chemistry",
+          "count": 1,
+          "options": [
+            "CHEM 1212K",
+            "CHEM 1315"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "EAS 1600"
+        },
+        {
+          "type": "course",
+          "course": "EAS 2600"
+        },
+        {
+          "type": "choose",
+          "label": "Intro biology",
+          "count": 1,
+          "options": [
+            "BIOS 1207",
+            "BIOS 1107"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Ecology",
+          "count": 1,
+          "options": [
+            "BIOS 2300",
+            "BIOS 2310"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Biology lab",
+          "count": 1,
+          "options": [
+            "BIOS 1107L",
+            "BIOS 1207L"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "BIOS 2301"
+        },
+        {
+          "type": "choose",
+          "label": "Data analysis",
+          "count": 1,
+          "options": [
+            "EAS 4480",
+            "BIOS 4401"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "GIS / remote sensing",
+          "count": 1,
+          "options": [
+            "PUBP 4530",
+            "CP 4510",
+            "EAS 4380"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "PUBP 3315"
+        },
+        {
+          "type": "course",
+          "course": "EAS 4410"
+        },
+        {
+          "type": "course",
+          "course": "EAS 4420"
+        },
+        {
+          "type": "choose",
+          "label": "Microbiology or geochemistry",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 3380",
+              "BIOS 3381"
+            ],
+            [
+              "EAS 4220",
+              "EAS 4221"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "envs-electives",
+      "name": "Environmental Science Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Environmental Science Electives",
+          "credits": 9,
+          "options": [
+            "BIOS 3380",
+            "BIOS 3600",
+            "BIOS 4221",
+            "BIOS 4340",
+            "BIOS 4401",
+            "BIOS 4417",
+            "BIOS 4418",
+            "BIOS 4428",
+            "BIOS 4515",
+            "BIOS 4607",
+            "BIOS 4620",
+            "BIOS 4651",
+            "BIOS 4690",
+            "BIOS 4699",
+            "BIOS 4803",
+            "BIOS 4813",
+            "CEE 4300",
+            "CEE 4330",
+            "CEE 4350",
+            "CEE 4360",
+            "CHEM 3700",
+            "CP 4052",
+            "CP 4105",
+            "CP 4190",
+            "CP 4210",
+            "EAS 3110",
+            "EAS 3603",
+            "EAS 3803",
+            "EAS 4205",
+            "EAS 4220",
+            "EAS 4221",
+            "EAS 4224",
+            "EAS 4300",
+            "EAS 4305",
+            "EAS 4350",
+            "EAS 4375",
+            "EAS 4380",
+            "EAS 4430",
+            "EAS 4525",
+            "EAS 4602",
+            "EAS 4699",
+            "EAS 4740",
+            "EAS 4803",
+            "EAS 4813",
+            "ECON 3300",
+            "ECON 4440",
+            "HTS 3005",
+            "HTS 3081",
+            "INTA 3040",
+            "INTA 4040",
+            "PHIL 4176",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 3600",
+            "PUBP 4440",
+            "PUBP 4530",
+            "PUBP 4620"
+          ],
+          "description": "9 hours from the catalog Environmental Science Electives list"
+        }
+      ]
+    },
+    {
+      "id": "ud",
+      "name": "Upper Division Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Upper Division Electives",
+          "credits": 7,
+          "pool": {
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "3000/4000-level courses in any field chosen by the student"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 21,
+          "pool": {
+            "any": true
+          },
+          "description": "21 hours; Pass/Fail allowed"
+        }
+      ]
+    }
+  ],
+  "courseInfo": {
+    "EAS 1600": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall, spring, & summer) (majors section spring only)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Majors section is spring only; separate non-majors section offered fall and spring."
+    },
+    "EAS 2600": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall & spring) (majors section fall only)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Majors section is fall only."
+    },
+    "EAS 3110": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 3603": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4220": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4221": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4300": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4410": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4420": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4480": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4430": {
+      "title": "Remote Sensing and Data Analysis",
+      "credits": 3
+    },
+    "CP 4052": {
+      "title": "Sustainable Cities Studio",
+      "credits": 3
+    },
+    "CP 4210": {
+      "title": "Environmental Planning and Impact Assessment",
+      "credits": 3
+    }
+  }
+}

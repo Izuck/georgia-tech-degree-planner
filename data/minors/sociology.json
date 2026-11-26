@@ -1,0 +1,55 @@
+{
+  "id": "sociology",
+  "kind": "minor",
+  "name": "Sociology",
+  "degree": "Minor in Sociology",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of History and Sociology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-sociology/"
+  ],
+  "notes": [
+    "Students majoring in HTS may not minor in Sociology.",
+    "The catalog says only \"Select 15 hours of Sociology coursework\" (no course list). Sociology courses are SOC (e.g. SOC 1101) and the sociology courses under the HTS subject; the pool is an approximation and the school determines which count.",
+    "At least 9 of the 15 hours must be upper-division (3000 or above). Up to 3 hours taken outside of sociology may count toward the minor, with the approval of the school.",
+    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
+    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+  ],
+  "groups": [
+    {
+      "id": "program-of-study",
+      "name": "Program of Study",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Sociology coursework, upper division",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "SOC",
+              "HTS"
+            ],
+            "minLevel": 3000
+          },
+          "description": "Sociology courses numbered 3000 or above (at least 9 of the 15 hours must be upper-division)."
+        },
+        {
+          "type": "credits",
+          "label": "Sociology coursework, any level",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "SOC",
+              "HTS"
+            ]
+          },
+          "description": "Remaining 6 hours of sociology coursework at any level. Up to 3 hours taken outside of sociology may count, with school approval."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

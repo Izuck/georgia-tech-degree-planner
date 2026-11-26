@@ -1,0 +1,63 @@
+{
+  "id": "astrophysics",
+  "kind": "minor",
+  "name": "Astrophysics",
+  "degree": "Minor in Astrophysics",
+  "college": "College of Sciences",
+  "school": "School of Physics",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-astrophysics/"
+  ],
+  "notes": [
+    "Students pursuing the Bachelor of Science in Astrophysics may not declare the Minor in Astrophysics."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Modern physics",
+          "count": 1,
+          "options": [
+            "PHYS 2213",
+            "PHYS 2304"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2210"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3022"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3201"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Astrophysics Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Astrophysics elective",
+          "count": 1,
+          "options": [
+            "PHYS 4147",
+            "PHYS 4247",
+            "PHYS 4347"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

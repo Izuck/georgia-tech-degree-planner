@@ -1,0 +1,819 @@
+{
+  "id": "mechanical-engineering",
+  "name": "Mechanical Engineering",
+  "degree": "B.S. in Mechanical Engineering",
+  "college": "College of Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 129,
+  "sources": [
+    "https://catalog.gatech.edu/programs/mechanical-engineering-bs/",
+    "https://catalog.gatech.edu/programs/mechanical-engineering-general-bs/"
+  ],
+  "notes": [
+    "The catalog lists the general (no-concentration) curriculum and nine optional 15-hour concentrations on separate pages; choosing a concentration replaces the Design Elective, the ME Elective and nine hours of Free Electives. All paths total 129 hours.",
+    "No pass-fail courses allowed except for the Ethics overlay requirement.",
+    "Student must earn a 2.0 GPA within Major Requirements and MSE 2001, ECE 3710, ECE 3741 and ISYE 3025; if a course is repeated only the latest grade counts in the Major Requirements GPA.",
+    "Students must complete one Ethics course during their program (overlay: may also count toward Core IMPACTS Arts, Humanities and Ethics or Social Sciences). Minimum grade of C required in major courses (catalog footnote).",
+    "CHEM 1211K can substitute for CHEM 1310 (CHEM 1211K and 1212K recommended for pre-health students).",
+    "Optional designations described in the catalog: International Plan, Cooperative Plan, Research Option (9 units of research via ME 4698/4699 plus LMC 4701 and LMC 4702 and a thesis), BS/MS and BSMS options.",
+    "At least 3 credit hours in either the Concentration Electives or Free Electives must be a 3000-level or higher ME course. ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753 and ME 4903 are not allowed for this.",
+    "Structure note: \"General\" and each concentration option supply the Design Elective (ME 3180/ME 4315), the ME 3000-level elective and the 9 hours of 2000-level electives; the six Free Electives hours are in the base requirements for every path."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1371"
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "pol-hist",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahe",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM (Humanities) course"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "notes": "PHYS 2211/2212 may be replaced by PHYS 2231/2232 (5 credit hours each); the excess hour then counts toward Free Electives. MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Linear algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS (Social Sciences) course. ECON 2100/2101/2105/2106 (engineering economics requirement) also counts for 3 of these hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "CHEM 1310"
+        },
+        {
+          "type": "course",
+          "course": "ME 1670"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MSE 2001"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Economics requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true,
+          "note": "Engineering students must complete one of these; the course also satisfies 3 hours of Core IMPACTS Social Sciences. (Catalog lists no separate credit hours.)"
+        },
+        {
+          "type": "course",
+          "course": "COE 2001",
+          "minGrade": "C",
+          "note": "A 2.0 GPA is required to schedule COE 2001 (AE/COE rule)."
+        },
+        {
+          "type": "course",
+          "course": "ME 2016"
+        },
+        {
+          "type": "course",
+          "course": "ME 2110"
+        },
+        {
+          "type": "course",
+          "course": "ME 2202"
+        },
+        {
+          "type": "course",
+          "course": "ME 3017"
+        },
+        {
+          "type": "course",
+          "course": "ME 3057"
+        },
+        {
+          "type": "course",
+          "course": "ME 3058"
+        },
+        {
+          "type": "course",
+          "course": "ME 3322"
+        },
+        {
+          "type": "course",
+          "course": "ME 3340"
+        },
+        {
+          "type": "course",
+          "course": "ME 3345"
+        },
+        {
+          "type": "course",
+          "course": "COE 3001"
+        },
+        {
+          "type": "course",
+          "course": "ME 3210"
+        },
+        {
+          "type": "choose",
+          "label": "Capstone design",
+          "count": 1,
+          "options": [
+            "ME 4182",
+            "ME 4723"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-eng",
+      "name": "Other Engineering Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECE 3710"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3741"
+        },
+        {
+          "type": "course",
+          "course": "ISYE 3025"
+        },
+        {
+          "type": "choose",
+          "label": "Probability and statistics",
+          "count": 1,
+          "options": [
+            "MATH 3670",
+            "ECE 3077",
+            "ISYE 3770"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 6,
+          "pool": {
+            "any": true,
+            "exclude": [
+              "CEE 2040",
+              "MGT 2250"
+            ]
+          },
+          "description": "Any courses except CEE 2040, PHYS 2802, PHYS 2XXX (AP credit), MGT 2250.",
+          "note": "At least 3 credit hours in either the Concentration Electives or Free Electives must be a 3000-level or higher ME course. ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753 and ME 4903 are not allowed for this. Students can use a maximum of 6 credit hours of VIP courses (ECE 2811, 381X, 481X) or a maximum of 6 credit hours of undergraduate research/special problems (2699, 4699, 4903 from any department), not to exceed 9 hours from both groups, toward the BSME degree."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General (no concentration)",
+        "notes": [
+          "Catalog page: Mechanical Engineering - General."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-general-bs/"
+        ],
+        "groups": [
+          {
+            "id": "general-electives",
+            "name": "ME Electives and 2000-level Electives",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Design elective",
+                "count": 1,
+                "options": [
+                  "ME 3180",
+                  "ME 4315"
+                ],
+                "note": "Students must take one of ME 3180 or ME 4315 as part of the ME curriculum."
+              },
+              {
+                "type": "credits",
+                "label": "ME 3000-level elective",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ME"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ME 3141",
+                    "ME 3743",
+                    "ME 3744",
+                    "ME 4699",
+                    "ME 4741",
+                    "ME 4742",
+                    "ME 4753",
+                    "ME 4903"
+                  ]
+                },
+                "description": "ME elective must be a 3000-level (or higher) ME course; must not duplicate any other material used for the BSME degree. ME 3141, 3700, 3720, 3743, 3744, 4699, 4741, 4742, 4753, 4903 not allowed."
+              },
+              {
+                "type": "credits",
+                "label": "2000-level or higher electives",
+                "credits": 9,
+                "pool": {
+                  "any": true,
+                  "exclude": [
+                    "CEE 2040",
+                    "MGT 2250"
+                  ]
+                },
+                "description": "Must be at 2000-level or above; four of these 9 hours may be satisfied with one of BIOS 1107/1107L, BIOS 1108/1108L or CHEM 1212K. Excludes CEE 2040, PHYS 2802, PHYS 2XXX (AP credit), MGT 2250.",
+                "note": "Students can use a maximum of 6 credit hours of VIP courses (ECE 2811, 381X, 481X) or a maximum of 6 credit hours of undergraduate research/special problems (2699, 4699, 4903 from any department), not to exceed 9 hours from both groups, toward the BSME degree."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acoustics-vibrations",
+        "name": "Acoustics and Vibration Engineering",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/acoustics-vibrations-engineering-mechanical-engineering-bs/"
+        ],
+        "groups": [
+          {
+            "id": "acoustics-vibrations-conc",
+            "name": "Acoustics and Vibration Engineering Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Design elective",
+                "count": 1,
+                "options": [
+                  "ME 3180",
+                  "ME 4315"
+                ],
+                "note": "Students must take one of ME 3180 or ME 4315 as part of the ME curriculum."
+              },
+              {
+                "type": "choose",
+                "label": "Acoustics or vibrations",
+                "count": 1,
+                "options": [
+                  "ME 4760",
+                  "ME 4189"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Select three of the following",
+                "credits": 9,
+                "options": [
+                  "ME 4189",
+                  "ME 4340",
+                  "ME 4452",
+                  "ME 4760",
+                  "ME 4803",
+                  "ECE 4260",
+                  "ECE 4270",
+                  "ECE 4271",
+                  "ME 4699"
+                ],
+                "description": "ME 4189, ME 4340, ME 4452, ME/AE 4760, ME 4803 Special Topics (Mechanical Waves Sensing and Processing), ECE 4260, ECE 4270, ECE 4271, ME 4699 Undergraduate Research, or VIP courses.",
+                "note": "Research and VIP courses must be related to the concentration and approved by an Acoustics & Vibrations concentration faculty member. Only 3 credit hours total of VIP and research can count toward the concentration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "automation-robotics",
+        "name": "Automation and Robotic Systems",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-automation-robotic-systems-bs/"
+        ],
+        "groups": [
+          {
+            "id": "automation-robotics-conc",
+            "name": "Automation and Robotic Systems Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 3180"
+              },
+              {
+                "type": "course",
+                "course": "ME 4452"
+              },
+              {
+                "type": "credits",
+                "label": "Select three of the following",
+                "credits": 9,
+                "options": [
+                  "CS 3600",
+                  "CS 4641",
+                  "ME 4012",
+                  "ME 4189",
+                  "ME 4405",
+                  "ME 4451"
+                ],
+                "description": "Catalog heading reads \"Select one of the following\" but lists 9 credit hours (concentration totals 15), i.e. three courses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "automotive",
+        "name": "Automotive",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-automotive-bs/"
+        ],
+        "groups": [
+          {
+            "id": "automotive-conc",
+            "name": "Automotive Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 4014"
+              },
+              {
+                "type": "choose",
+                "label": "Design elective",
+                "count": 1,
+                "options": [
+                  "ME 3180",
+                  "ME 4315"
+                ],
+                "note": "Students must take one of ME 3180 or ME 4315 as part of the ME curriculum."
+              },
+              {
+                "type": "credits",
+                "label": "Select three of the following",
+                "credits": 9,
+                "options": [
+                  "ME 4011",
+                  "ME 4013",
+                  "ME 4215",
+                  "ME 4189",
+                  "ME 4325",
+                  "ME 4405",
+                  "ME 4452",
+                  "ME 4759",
+                  "ME 4760",
+                  "ME 4699",
+                  "ME 4903",
+                  "AE 3030"
+                ],
+                "description": "ME 4011, 4013, 4215, 4189, 4325, 4405, 4452, ME/CHBE 4759, ME/AE 4760, ME 4699, ME 4903, AE 3030, or a Vertically Integrated Project course."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "name": "Design",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-design-bs/"
+        ],
+        "groups": [
+          {
+            "id": "design-conc",
+            "name": "Design Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Design elective",
+                "count": 1,
+                "options": [
+                  "ME 3180",
+                  "ME 4315"
+                ],
+                "note": "Students must take one of ME 3180 or ME 4315 as part of the ME curriculum."
+              },
+              {
+                "type": "credits",
+                "label": "Design electives",
+                "credits": 12,
+                "options": [
+                  "ME 4042",
+                  "ME 4171",
+                  "ME 4193",
+                  "ME 3180",
+                  "ME 4315",
+                  "ME 4699",
+                  "ME 4740",
+                  "ME 4725",
+                  "ME 4790"
+                ],
+                "description": "ME 4042, ME 4171, ME 4193, the other of ME 3180/ME 4315 (both may be in the concentration; one is required, the other can be a design elective), ME 4699, Vertically Integrated Project courses, ME/BIOS/BMED/MSE/ISYE 4740, ME/NRE 4725, ME/MSE 4790.",
+                "note": "Up to 6 credit hours of ME 4699 and VIP combined can count toward the Design Concentration; only 3 hours maximum of ME 4699 can be applied."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manufacturing",
+        "name": "Manufacturing",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-manufacturing-bs/"
+        ],
+        "groups": [
+          {
+            "id": "manufacturing-conc",
+            "name": "Manufacturing Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 3180"
+              },
+              {
+                "type": "course",
+                "course": "ME 4215"
+              },
+              {
+                "type": "credits",
+                "label": "Select three of the following",
+                "credits": 9,
+                "options": [
+                  "ME 4214",
+                  "ME 4405",
+                  "ME 4452",
+                  "ME 4699",
+                  "ME 4766",
+                  "ME 4793"
+                ],
+                "description": "ME 4214, ME 4405, ME 4452, ME 4699 Undergraduate Research, ME 4766, ME 4793."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mechanics-of-materials",
+        "name": "Mechanics of Materials",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-mechanics-materials-bs/"
+        ],
+        "groups": [
+          {
+            "id": "mechanics-of-materials-conc",
+            "name": "Mechanics of Materials Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 3180"
+              },
+              {
+                "type": "course",
+                "course": "ME 4214"
+              },
+              {
+                "type": "credits",
+                "label": "Select three of the following",
+                "credits": 9,
+                "options": [
+                  "CEE 3020",
+                  "CEE 3055",
+                  "CEE 4550",
+                  "ME 4042",
+                  "ME 4699",
+                  "ME 4790",
+                  "ME 4791",
+                  "ME 4758",
+                  "ME 4777",
+                  "ME 4795",
+                  "MSE 4010",
+                  "MSE 4325",
+                  "BMED 4751"
+                ],
+                "description": "CEE 3020, CEE 3055, CEE 4550, ME 4042, ME 4699 (Mechanics of Materials research), ME 4790, ME 4791, ME 4758, ME 4777, ME 4795, MSE 4010, MSE 4325, BMED/MSE 4751."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "micro-nano",
+        "name": "Micro- and Nanoengineering",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-micro-nano-engineering-bs/"
+        ],
+        "groups": [
+          {
+            "id": "micro-nano-conc",
+            "name": "Micro- and Nanoengineering Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 4315"
+              },
+              {
+                "type": "credits",
+                "label": "Select four of the following",
+                "credits": 12,
+                "options": [
+                  "CHBE 4020",
+                  "CHBE 4050",
+                  "CHEM 3412",
+                  "ME 4699",
+                  "ME 4766",
+                  "MSE 4325",
+                  "MSE 4330",
+                  "MSE 4335",
+                  "PHYS 4262"
+                ],
+                "description": "CHBE 4020, CHBE 4050, CHEM 3412, ME 4699 (in MEMS or Nano), ME 4766, MSE 4325, MSE 4330, MSE 4335, PHYS 4262."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nuclear-radiological",
+        "name": "Nuclear and Radiological Engineering",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-nre-bs/"
+        ],
+        "groups": [
+          {
+            "id": "nuclear-radiological-conc",
+            "name": "Nuclear and Radiological Engineering Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "NRE 2120"
+              },
+              {
+                "type": "credits",
+                "label": "NRE 3000/4000-level electives",
+                "credits": 9,
+                "pool": {
+                  "subjects": [
+                    "NRE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "NRE 4699",
+                    "NRE 4903"
+                  ]
+                },
+                "description": "Any 3000-/4000-level NRE electives, excluding NRE 4699 or NRE 4903.",
+                "note": "Catalog footnote: ME 4803/NRE 4803 must have the title \"Nuclear Reactor Materials\"."
+              },
+              {
+                "type": "choose",
+                "label": "Design elective",
+                "count": 1,
+                "options": [
+                  "ME 3180",
+                  "ME 4315"
+                ],
+                "note": "Students must take one of ME 3180 or ME 4315 as part of the ME curriculum."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "thermal-fluid-energy",
+        "name": "Thermal, Fluid, and Energy Systems",
+        "notes": [],
+        "sources": [
+          "https://catalog.gatech.edu/programs/mechanical-engineering-thermal-fluid-energy-systems-bs/"
+        ],
+        "groups": [
+          {
+            "id": "thermal-fluid-energy-conc",
+            "name": "Thermal, Fluid, and Energy Systems Concentration (15 credit hours)",
+            "notes": "Concentration hours satisfy the Design Elective, the ME Elective and nine hours of Free Electives.",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 4315"
+              },
+              {
+                "type": "credits",
+                "label": "Select four of the following",
+                "credits": 12,
+                "options": [
+                  "ME 4011",
+                  "ME 4013",
+                  "ME 4321",
+                  "ME 4325",
+                  "ME 4332",
+                  "ME 4340",
+                  "ME 4342",
+                  "ME 4701",
+                  "ME 4759"
+                ],
+                "description": "ME 4011, 4013, 4321, 4325, 4332, 4340, 4342, 4701, ME/CHBE 4759."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "ME 4803": {
+      "note": "Special Topics; counts toward the Acoustics concentration only with title \"Mechanical Waves Sensing and Processing\" and toward the NRE concentration only with title \"Nuclear Reactor Materials\"."
+    },
+    "ME 4699": {
+      "note": "Not allowed as the ME 3000-level elective; research must be concentration-related for concentration credit (Acoustics: approved by concentration faculty; max 3 hours total of VIP+research)."
+    },
+    "CHBE 4020": {
+      "title": "Chemical Engineering in Nanoscale Systems",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    },
+    "ME 4193": {
+      "title": "Design and Materials Selection for Tribological Applications",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    },
+    "ME 4325": {
+      "title": "Introduction to Fuel Cell Systems",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    },
+    "ME 4340": {
+      "title": "Applied Fluid Mechanics",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    },
+    "ME 4777": {
+      "title": "Introduction to Polymer Science and Engineering",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    },
+    "MSE 4325": {
+      "title": "Thin Film Materials Science",
+      "credits": 3,
+      "note": "Listed in catalog but not in the registration-based course index; credits assumed 3 from concentration hour totals (not stated per course)."
+    }
+  }
+}

@@ -1,0 +1,1194 @@
+{
+  "id": "chemistry",
+  "name": "Chemistry",
+  "degree": "B.S. in Chemistry",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/chemistry-bs/",
+    "https://catalog.gatech.edu/programs/chemistry-general-bs/",
+    "https://catalog.gatech.edu/programs/chemistry-biochemistry-option-bs/",
+    "https://catalog.gatech.edu/programs/chemistry-business-option-bs/",
+    "https://catalog.gatech.edu/programs/chemistry-polymers-materials-option-bs/",
+    "https://catalog.gatech.edu/programs/chemistry-prehealth-option-bs/",
+    "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+  ],
+  "notes": [
+    "Five catalog pages: General, Biochemistry Option, Business Option, Polymers and Materials Option, Pre-Health Option (all 122 hours). Top-level groups are common to all five; each option adds its own groups (the Pre-Health Option has BIOS 1108/1108L instead of MATH 2551 and fewer required lab courses).",
+    "Pass-fail only allowed for Free Electives. A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis count toward the degree. VIP courses may be used only as free electives (or in place of CHEM 4699 with pre-approval of the Associate Chair for Academic Programs, where noted).",
+    "Offering terms come from the School of Chemistry and Biochemistry course-offering list (PDF dated 7/15/21, \"unofficial and subject to change\"); the catalog itself states no offering terms."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-inst",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Introductory computing",
+          "count": 1,
+          "options": [
+            "CS 1301"
+          ],
+          "note": "CS 1371 may be used with approval of the Associate Chair for Academic Programs."
+        }
+      ]
+    },
+    {
+      "id": "impacts-math",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "impacts-polisci",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-hum",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM (humanities) courses, 6 hours"
+        }
+      ]
+    },
+    {
+      "id": "impacts-writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "impacts-tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "options": [
+            "CHEM 1211K",
+            "PHYS 2211"
+          ],
+          "description": "Lab Science, 8 hours. Catalog footnote: students are highly encouraged to complete CHEM 1211K and PHYS 2211 (4 hrs each) for Core IMPACTS Area T; they are prerequisites for other courses in the program."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "choose",
+          "label": "Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "note": "MATH 1554 or MATH 1564 may be used in place of MATH 1553."
+        }
+      ]
+    },
+    {
+      "id": "impacts-ss",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any Social Sciences (SS) courses, 9 hours",
+          "note": "In the Business Option, ECON 2106 satisfies 3 of these hours. In the Pre-Health Option, SOC or PSYC courses are suggested."
+        }
+      ]
+    },
+    {
+      "id": "field-common",
+      "name": "Field of Study (all options)",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2212"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 1212K"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 2380"
+        },
+        {
+          "type": "course",
+          "course": "BIOS 1107"
+        },
+        {
+          "type": "course",
+          "course": "BIOS 1107L"
+        }
+      ]
+    },
+    {
+      "id": "major-common",
+      "name": "Major Requirements (all options)",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Quantitative Chemical Analysis",
+          "count": 1,
+          "options": [
+            [
+              "CHEM 2216",
+              "CHEM 2216L"
+            ],
+            "CHEM 2214"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CHEM 2311"
+        },
+        {
+          "type": "choose",
+          "label": "Organic Chemistry II",
+          "count": 1,
+          "options": [
+            "CHEM 2312",
+            "CHEM 2313"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CHEM 3111"
+        },
+        {
+          "type": "choose",
+          "label": "Analytical Chemistry",
+          "count": 1,
+          "options": [
+            [
+              "CHEM 3216",
+              "CHEM 3216L"
+            ],
+            "CHEM 3211"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CHEM 3411"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 3412"
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Option",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General",
+        "sources": [
+          "https://catalog.gatech.edu/programs/chemistry-general-bs/"
+        ],
+        "groups": [
+          {
+            "id": "field-extra",
+            "name": "Field of Study (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2551"
+              }
+            ]
+          },
+          {
+            "id": "major-extra",
+            "name": "Major Requirements (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHEM 2601"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3380"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3481"
+              }
+            ]
+          },
+          {
+            "id": "additional",
+            "name": "Additional Major Requirements",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Research Experience",
+                "credits": 2,
+                "options": [
+                  "CHEM 4695",
+                  "CHEM 4699"
+                ],
+                "description": "Research Experience: CHEM 4695 (Undergraduate Internship for Academic Credit) or CHEM 4699 (Undergraduate Research). The hour count is not printed in the catalog text; 2 hours is the value that makes the 122-hour total work.",
+                "note": "Max 3 credit hours of CHEM 4699 here (catalog footnote); a maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree. VIP courses may be used in place of CHEM 4699 with pre-approval of the Associate Chair for Academic Programs."
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry",
+                "count": 1,
+                "options": [
+                  "CHEM 3511",
+                  "CHEM 4511",
+                  "CHEM 4512",
+                  "CHEM 3521",
+                  "CHEM 3522"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Upper level Chemistry Electives",
+                "credits": 6,
+                "pool": {
+                  "subjects": [
+                    "CHEM"
+                  ],
+                  "minLevel": 3000,
+                  "exclude": [
+                    "CHEM 4695",
+                    "CHEM 4699"
+                  ]
+                },
+                "description": "CHEM 3700 and all CHEM 4XXX and 6XXX courses allowed except CHEM 4695 and CHEM 4699"
+              },
+              {
+                "type": "credits",
+                "label": "3000-level Technical Electives",
+                "credits": 6,
+                "options": [
+                  "MATH 2552",
+                  "SLS 3110",
+                  "SLS 3120"
+                ],
+                "pool": {
+                  "minLevel": 3000,
+                  "subjects": [
+                    "CS",
+                    "ECE",
+                    "AE",
+                    "BMED",
+                    "CEE",
+                    "CHBE",
+                    "ISYE",
+                    "ME",
+                    "MSE",
+                    "NRE",
+                    "BIOS",
+                    "CHEM",
+                    "EAS",
+                    "MATH",
+                    "PHYS",
+                    "PSYC",
+                    "CSE",
+                    "ISYE",
+                    "ID"
+                  ]
+                },
+                "description": "Courses must be 3000-level or higher and from the Colleges of Computing, Engineering, or Sciences, or MATH 2552, SLS 3110, or SLS 3120. Limit 3 credit hours of CHEM 4699."
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 12,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "biochemistry",
+        "name": "Biochemistry Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/chemistry-biochemistry-option-bs/"
+        ],
+        "groups": [
+          {
+            "id": "field-extra",
+            "name": "Field of Study (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2551"
+              }
+            ]
+          },
+          {
+            "id": "major-extra",
+            "name": "Major Requirements (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHEM 2601"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3380"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3481"
+              }
+            ]
+          },
+          {
+            "id": "bchm",
+            "name": "Biochemistry Option",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Biochemistry I",
+                "count": 1,
+                "options": [
+                  "CHEM 4511",
+                  "CHEM 3521"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry II",
+                "count": 1,
+                "options": [
+                  "CHEM 4512",
+                  "CHEM 3522"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "CHEM 4581"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 4601"
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry Lab Elective",
+                "count": 1,
+                "options": [
+                  [
+                    "BIOS 3450",
+                    "BIOS 3451"
+                  ],
+                  [
+                    "BIOS 3380",
+                    "BIOS 3381"
+                  ],
+                  "CHEM 4582"
+                ],
+                "note": "BIOS 3450 & BIOS 3451, OR BIOS 3380 & BIOS 3381, OR CHEM 4582 (3 hrs). If four credit hours are totaled, the extra counts toward Free Electives."
+              },
+              {
+                "type": "choose",
+                "label": "Select one of the following (3 hrs)",
+                "count": 1,
+                "options": [
+                  "CHEM 4521",
+                  "CHEM 4582",
+                  "CHEM 4765",
+                  "BIOS 3380",
+                  "BIOS 3450",
+                  "BIOS 4340",
+                  "BIOS 4418",
+                  "BIOS 4401",
+                  "BIOS 4464",
+                  "BIOS 4570"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 12,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/chemistry-business-option-bs/"
+        ],
+        "groups": [
+          {
+            "id": "field-extra",
+            "name": "Field of Study (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2551"
+              }
+            ]
+          },
+          {
+            "id": "major-extra",
+            "name": "Major Requirements (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHEM 2601"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3380"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3481"
+              }
+            ]
+          },
+          {
+            "id": "additional",
+            "name": "Additional Major Required",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Research Experience",
+                "credits": 2,
+                "options": [
+                  "CHEM 4695",
+                  "CHEM 4699"
+                ],
+                "description": "Research Experience: CHEM 4695 (Undergraduate Internship for Academic Credit) or CHEM 4699 (Undergraduate Research). The hour count is not printed in the catalog text; 2 hours is the value that makes the 122-hour total work.",
+                "note": "Max 3 credit hours of CHEM 4699 here (catalog footnote); a maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree. VIP courses may be used in place of CHEM 4699 with pre-approval of the Associate Chair for Academic Programs."
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry",
+                "count": 1,
+                "options": [
+                  "CHEM 3511",
+                  "CHEM 4511",
+                  "CHEM 4512",
+                  "CHEM 3521",
+                  "CHEM 3522"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Upper level Chemistry Electives",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "CHEM"
+                  ],
+                  "minLevel": 3000,
+                  "exclude": [
+                    "CHEM 4695",
+                    "CHEM 4699"
+                  ]
+                },
+                "description": "CHEM 3700 and all CHEM 4XXX and 6XXX courses allowed except CHEM 4695 and CHEM 4699"
+              }
+            ]
+          },
+          {
+            "id": "business",
+            "name": "Business Option",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECON 2106",
+                "shared": true,
+                "note": "Required for the Business Option. Also satisfies 3 hours of the Core IMPACTS Social Sciences requirement, so it is not extra hours (the 122-hour total only works with it counted once)."
+              },
+              {
+                "type": "choose",
+                "label": "Accounting",
+                "count": 1,
+                "options": [
+                  "ACCT 2101",
+                  "MGT 3000"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Management / organizational behavior",
+                "count": 1,
+                "options": [
+                  "MGT 3101",
+                  "MGT 3150",
+                  "PSYC 2220"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Business electives (choose two)",
+                "count": 2,
+                "options": [
+                  "MGT 3062",
+                  "MGT 3078",
+                  "MGT 3300",
+                  "MGT 3660",
+                  "MGT 4015",
+                  "MGT 4026",
+                  "MGT 4029",
+                  "MGT 4030",
+                  "MGT 4190",
+                  "MGT 4191",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4307",
+                  "MGT 4335",
+                  "MGT 4610",
+                  "MGT 4670"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 9,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives.",
+                "note": "VIP courses may be used only as free electives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "polymers-materials",
+        "name": "Polymers and Materials Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/chemistry-polymers-materials-option-bs/"
+        ],
+        "notes": [
+          "Polymers and Materials courses total 12-13 hours; free electives are 11-12 hours accordingly (122 total)."
+        ],
+        "groups": [
+          {
+            "id": "field-extra",
+            "name": "Field of Study (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 2551"
+              }
+            ]
+          },
+          {
+            "id": "major-extra",
+            "name": "Major Requirements (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHEM 2601"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3380"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 3481"
+              }
+            ]
+          },
+          {
+            "id": "additional",
+            "name": "Additional Major Requirements",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Research Experience",
+                "credits": 2,
+                "options": [
+                  "CHEM 4695",
+                  "CHEM 4699"
+                ],
+                "description": "Research Experience: CHEM 4695 (Undergraduate Internship for Academic Credit) or CHEM 4699 (Undergraduate Research). The hour count is not printed in the catalog text; 2 hours is the value that makes the 122-hour total work.",
+                "note": "Max 3 credit hours of CHEM 4699 here (catalog footnote); a maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree. VIP courses may be used in place of CHEM 4699 with pre-approval of the Associate Chair for Academic Programs."
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry",
+                "count": 1,
+                "options": [
+                  "CHEM 3511",
+                  "CHEM 4511",
+                  "CHEM 4512",
+                  "CHEM 3521",
+                  "CHEM 3522"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poly",
+            "name": "Polymers and Materials Courses (12-13 hrs)",
+            "items": [
+              {
+                "type": "course",
+                "course": "MSE 2001"
+              },
+              {
+                "type": "course",
+                "course": "CHEM 4775",
+                "note": "Cross-listed CHEM/MSE 4775 Polymer Science and Engineering I: Formation and Properties"
+              },
+              {
+                "type": "credits",
+                "label": "Polymers interest OR Materials interest",
+                "credits": 6,
+                "options": [
+                  "MSE 4025",
+                  "MSE 4335",
+                  "MSE 4751",
+                  "MSE 4793",
+                  "CHEM 6750",
+                  "CHEM 6751",
+                  "CHEM 6752",
+                  "CHEM 6757",
+                  "MSE 2021",
+                  "MSE 3015",
+                  "MSE 4010",
+                  "MSE 4325",
+                  "MSE 4330",
+                  "CHEM 4759"
+                ],
+                "description": "Select Polymers Interest (6 credits from MSE 4025, MSE 4335, MSE 4751, MSE 4793, CHEM/MSE 6750, 6751, 6752, 6757) OR Inorganic Materials Interest (MSE 2021 Materials Characterization plus one of MSE 3015, MSE 4010, MSE 4325, MSE 4330, CHEM/MSE/CHBE/ME 4759). Section total is 12-13 hrs."
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 12,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives.",
+                "note": "11-12 hours depending on the credit total of the Polymers and Materials courses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prehealth",
+        "name": "Pre-Health Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/chemistry-prehealth-option-bs/"
+        ],
+        "notes": [
+          "Has BIOS 1108/1108L in Field of Study instead of MATH 2551. Suggested pre-health preparation courses: SOC or PSYC (Social Sciences); BIOS, HTS, LMC, PSYC (electives).",
+          "The catalog lists \"or CHEM 2312\" after CHEM 2312 in Major Requirements (apparent typo for CHEM 2313)."
+        ],
+        "groups": [
+          {
+            "id": "field-extra",
+            "name": "Field of Study (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "BIOS 1108"
+              },
+              {
+                "type": "course",
+                "course": "BIOS 1108L"
+              }
+            ]
+          },
+          {
+            "id": "major-extra",
+            "name": "Major Requirements (additional)",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHEM 2601"
+              },
+              {
+                "type": "choose",
+                "label": "Biochemistry",
+                "count": 1,
+                "options": [
+                  "CHEM 3511",
+                  "CHEM 4511",
+                  "CHEM 3521"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "prehealth",
+            "name": "Pre-Health Option",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Lab Electives (two of three lab courses)",
+                "credits": 6,
+                "options": [
+                  "CHEM 3380",
+                  "CHEM 3481",
+                  "CHEM 4699",
+                  "CHEM 4694",
+                  "CHEM 4695",
+                  "CHEM 4698"
+                ],
+                "description": "Select two of three lab courses: CHEM 3380 (3 cr), CHEM 3481 (2 cr), or one research/internship course (CHEM 4695 3 cr, CHEM 4699 3 cr, CHEM 4694 or CHEM 4698 no credit). Only one research/internship course may be used. If CHEM 3481 is used, add one free elective. If research/internship is for pay (CHEM 4694/4698), additional free electives substitute for the hours."
+              },
+              {
+                "type": "credits",
+                "label": "Technical electives",
+                "credits": 3,
+                "options": [
+                  "MATH 2551",
+                  "MATH 2552",
+                  "SLS 3110",
+                  "SLS 3120"
+                ],
+                "pool": {
+                  "minLevel": 3000,
+                  "subjects": [
+                    "CS",
+                    "ECE",
+                    "AE",
+                    "BMED",
+                    "CEE",
+                    "CHBE",
+                    "ISYE",
+                    "ME",
+                    "MSE",
+                    "NRE",
+                    "BIOS",
+                    "CHEM",
+                    "EAS",
+                    "MATH",
+                    "PHYS",
+                    "PSYC",
+                    "CSE",
+                    "ISYE",
+                    "ID"
+                  ]
+                },
+                "description": "Coursework in Science, Engineering, and Computing at the 3000 level or higher; MATH 2551, MATH 2552, SLS 3110 or SLS 3120 may also be used. If a 4-credit course is used, one less free elective credit is required."
+              },
+              {
+                "type": "credits",
+                "label": "Pre-Health Electives",
+                "credits": 12,
+                "options": [
+                  "BIOS 2600",
+                  "BIOS 2601",
+                  "BIOS 2610",
+                  "BIOS 2611",
+                  "BIOS 3380",
+                  "BIOS 3381",
+                  "BIOS 3450",
+                  "BIOS 3451",
+                  "BIOS 3753",
+                  "BIOS 3754",
+                  "BIOS 3755",
+                  "BIOS 3756",
+                  "BIOS 4012",
+                  "BIOS 4015",
+                  "BIOS 4150",
+                  "BIOS 4200",
+                  "BIOS 4238",
+                  "BIOS 4340",
+                  "BIOS 4400",
+                  "BIOS 4401",
+                  "BIOS 4440",
+                  "BIOS 4464",
+                  "BIOS 4471",
+                  "BIOS 4500",
+                  "BIOS 4510",
+                  "BIOS 4520",
+                  "BIOS 4530",
+                  "BIOS 4560",
+                  "BIOS 4545",
+                  "BIOS 4570",
+                  "BIOS 4607",
+                  "BIOS 4651",
+                  "BMED 3100",
+                  "BMED 3600",
+                  "CHEM 4521",
+                  "CHEM 4765"
+                ],
+                "description": "Select 12 credit hours from the listed BIOS, BMED and CHEM courses"
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "CHEM 1211K": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 1212K": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 2214": {
+      "title": "Quantitative Chemical Analysis",
+      "credits": 4,
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "CHEM 2311": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 2312": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 2313": {
+      "title": "Organic and Bioorganic Chemistry",
+      "credits": 3,
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "CHEM 2380": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 2601": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3111": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring Variable. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3216": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3216L": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3380": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3411": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3412": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3481": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 3511": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer Variable. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4511": {
+      "title": "Biochemistry I",
+      "credits": 3,
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "CHEM 4512": {
+      "title": "Biochemistry II",
+      "credits": 3,
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "CHEM 4521": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4581": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4582": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4601": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall Variable, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4765": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
+    },
+    "CHEM 4695": {
+      "note": "Undergraduate research/internship courses are offered by-student in coordination with a faculty mentor (Chemistry course list), not on a fixed term schedule."
+    },
+    "CHEM 4699": {
+      "note": "Undergraduate research is offered by-student in coordination with a faculty mentor (Chemistry course list), not on a fixed term schedule. Max 12 hours of letter-graded CHEM 4699 count toward the degree."
+    },
+    "CHEM 4775": {
+      "note": "Chemistry office schedule lists Polymer Science & Engr. I as \"Fall, Spring, Variable\"?? - the PDF text layout is ambiguous for this row, so no offering term is recorded."
+    },
+    "CHEM 3211": {
+      "title": "Analytical Chemistry",
+      "credits": 5,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "CHEM 6751": {
+      "title": "Physical Chemistry of Polymer Solutions",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4307": {
+      "title": "Strategic Marketing",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "SLS 3110": {
+      "title": "Technology and Sustainable Community Development",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4190": {
+      "title": "Strategic Quality Management and Competitiveness",
+      "credits": 3,
+      "note": "Listed in the program requirements but not found on the catalog course listing pages; title is from the program page and the credit value (3) is an assumption, NOT verified."
+    },
+    "MGT 4610": {
+      "title": "Law, Management, and Economics",
+      "credits": 3,
+      "note": "Listed in the program requirements but not found on the catalog course listing pages; title is from the program page and the credit value (3) is an assumption, NOT verified."
+    },
+    "MSE 4325": {
+      "title": "Thin Film Materials Science",
+      "credits": 3,
+      "note": "Listed in the program requirements but not found on the catalog course listing pages; title is from the program page and the credit value (3) is an assumption, NOT verified."
+    }
+  }
+}

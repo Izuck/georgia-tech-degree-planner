@@ -1,0 +1,871 @@
+{
+  "id": "business-administration",
+  "name": "Business Administration",
+  "degree": "B.S. in Business Administration",
+  "college": "Scheller College of Business",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/business-administration-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-accounting-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-finance-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-general-management-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-information-technology-management-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-leadership-organizational-change-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-marketing-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-operations-supply-chain-management-bs/",
+    "https://catalog.gatech.edu/programs/business-administration-strategy-and-innovation-bs/"
+  ],
+  "notes": [
+    "Students must complete one of eight concentrations; the concentration is typically chosen (or strongly considered) by the end of the sophomore year. Every concentration page totals 122 credit hours.",
+    "Pass/fail is allowed for Free Electives only. Free Electives (10 hours in every concentration): maximum 3 credit hours of internship, 9 hours of undergraduate research, and 3 hours of Special Problems/Independent Study.",
+    "Minimum grade of C is required in the concentration courses (catalog footnotes on each concentration page). The catalog states no minimum grade for the common Field of Study and Major Requirements.",
+    "The common Core IMPACTS, Field of Study and Major Requirements are identical on all eight concentration pages (only the order of a few rows differs).",
+    "Mathematics: MATH 1552 or MATH 1712 for Mathematics and Quantitative Skills; MATH 1551 + MATH 1553 (together) or MATH 1711 for the Technology, Mathematics and Sciences math row. The catalog lists 4 hours for each of these rows.",
+    "Lab Science: two lab science rows of 4 hours each (8 hours) are listed without specific courses; the encoding uses the same approved-lab-science subject pool as other degrees (PHYS, CHEM, BIOS, EAS, PSYC, NEUR) - confirm the approved list with an advisor.",
+    "Catalog \"Designators and Options\" tab: the International Plan is open to all College of Business undergraduates (foreign language instruction, selected international courses, overseas residential experience and a capstone; seek advising through the Scheller Undergraduate Programs Office).",
+    "BSMS Option: eligible students may double count up to 6 credit hours toward undergraduate and graduate requirements. BSBA students need GPA 3.5+, MGT 4050 and CS 1301 or CS 1315, and 75 completed credit hours to apply, and must graduate with GPA 3.5+. A separate BSMS pathway (up to 6 hours of letter-graded 4000-level courses, 12-hour MS core still required) exists with Ivan Allen College master's programs (Applied Languages and Intercultural Studies, Digital Media, Economics, History and Sociology of Technology and Science, International Affairs, Public Policy); it requires an application and admission."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315",
+            "CS 1371"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1552",
+            "MATH 1712"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (4 hours each, 8 hours)"
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics (Technology, Mathematics, and Sciences)",
+          "count": 1,
+          "options": [
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ],
+            "MATH 1711"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ACCT 2101"
+        },
+        {
+          "type": "course",
+          "course": "ACCT 2102"
+        },
+        {
+          "type": "course",
+          "course": "MGT 2106"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2105"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2106"
+        },
+        {
+          "type": "course",
+          "course": "MGT 2210"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "LMC 3403"
+        },
+        {
+          "type": "course",
+          "course": "MGT 2250"
+        },
+        {
+          "type": "course",
+          "course": "MGT 2255"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3062"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3101"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3102"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3300"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3501"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3599"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3660"
+        },
+        {
+          "type": "course",
+          "course": "MGT 3659"
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "accounting",
+        "name": "Accounting",
+        "notes": [
+          "12 hours of Group A + 6 hours of Group B accounting electives; 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-accounting-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Accounting Concentration",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Group A electives (select four)",
+                "count": 4,
+                "options": [
+                  "MGT 4010",
+                  "MGT 4026",
+                  "MGT 4027",
+                  "MGT 4041",
+                  "MGT 4029",
+                  "MGT 4046"
+                ],
+                "note": "Minimum grade of C required. Unused Group A courses may be applied toward Group B electives."
+              },
+              {
+                "type": "choose",
+                "label": "Group B electives (select two)",
+                "count": 2,
+                "options": [
+                  "MGT 4015",
+                  "MGT 4030",
+                  "MGT 4043",
+                  "MGT 4045",
+                  "MGT 4047",
+                  "MGT 4803"
+                ],
+                "note": "Minimum grade of C required. MGT 4803 only for the topic \"Accounting & Reporting for Sustainable Business\". Advisor may approve one MGT 4910 Special Problems (3 hours) taught by a College of Business Accounting faculty member."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "finance",
+        "name": "Finance",
+        "notes": [
+          "9 hours of required finance courses + 9 hours (three) of finance electives; 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-finance-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Finance Concentration",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 3076",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "MGT 3079",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4070",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Finance electives (select three)",
+                "count": 3,
+                "options": [
+                  "MGT 3075",
+                  "MGT 3082",
+                  "MGT 3084",
+                  "MGT 4026",
+                  "MGT 4066",
+                  "MGT 4067",
+                  "MGT 4068",
+                  "MGT 4072",
+                  "MGT 4073",
+                  "MGT 4074"
+                ],
+                "note": "Minimum grade of C required. Advisor may approve one MGT 4910 Special Problems (3 hours) taught by a College of Business Finance faculty member."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "general-management",
+        "name": "General Management",
+        "notes": [
+          "Six concentration electives (18 hours); the catalog requires five classes from five different clusters plus one more from any cluster, but the catalog page does not define the clusters - see an advisor. 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-general-management-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "General Management Concentration",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Concentration electives (select six)",
+                "credits": 18,
+                "options": [
+                  "MGT 3075",
+                  "MGT 3076",
+                  "MGT 3079",
+                  "MGT 3082",
+                  "MGT 3084",
+                  "MGT 3103",
+                  "MGT 3310",
+                  "MGT 3510",
+                  "MGT 3605",
+                  "MGT 3606",
+                  "MGT 3607",
+                  "MGT 3608",
+                  "MGT 3609",
+                  "MGT 3661",
+                  "MGT 3662",
+                  "MGT 3663",
+                  "MGT 3743",
+                  "MGT 3744",
+                  "MGT 4010",
+                  "MGT 4015",
+                  "MGT 4026",
+                  "MGT 4027",
+                  "MGT 4030",
+                  "MGT 4041",
+                  "MGT 4043",
+                  "MGT 4045",
+                  "MGT 4047",
+                  "MGT 4052",
+                  "MGT 4053",
+                  "MGT 4056",
+                  "MGT 4057",
+                  "MGT 4058",
+                  "MGT 4066",
+                  "MGT 4067",
+                  "MGT 4068",
+                  "MGT 4070",
+                  "MGT 4072",
+                  "MGT 4102",
+                  "MGT 4116",
+                  "MGT 4191",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4308",
+                  "MGT 4309",
+                  "MGT 4311",
+                  "MGT 4331",
+                  "MGT 4332",
+                  "MGT 4335",
+                  "MGT 4352",
+                  "MGT 4353",
+                  "MGT 4360",
+                  "MGT 4366",
+                  "MGT 4401",
+                  "MGT 4670",
+                  "MGT 4803",
+                  "MGT 4910"
+                ],
+                "description": "Select six of the listed courses (18 hours). Minimum grade of C required.",
+                "note": "MGT 4803 must carry one of these titles: Business Analytics; Business Forecasting; Business and Government Regulation; Business Programming; Corporate Governance; Employment, Benefits, and Compensation Law; Innovation and Entrepreneurial Behavior; International HR; Law for Entrepreneurs; Leadership: Managing Professionals; Management of Healthcare Operations; Legal Issues in Sports Management; Managerial Economics; Motivation and Rewards; Project Management; Sales Management. Students may not use both MGT 4191 and MGT 4192. Catalog: complete five classes from five different clusters, plus one additional class from any cluster (the catalog page does not list the clusters). Maximum 3 hours of internship, 9 hours of undergraduate research, 3 hours of Special Problems/Independent Study (MGT 4910) across these."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "information-technology-management",
+        "name": "IT Management",
+        "notes": [
+          "9 hours of Group A + 9 hours of Group B; the catalog footnote says students must complete 3 credit hours of advisor-approved VIP courses (VIP 2601/3601/3602/4601/4602), which count in Group B (max 3 VIP hours). 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-information-technology-management-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "IT Management Concentration",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Group A electives (select three)",
+                "count": 3,
+                "options": [
+                  "MGT 3745",
+                  "MGT 4052",
+                  "MGT 4058",
+                  "MGT 4450"
+                ],
+                "note": "Minimum grade of C required. Unused Group A courses may be applied toward Group B electives."
+              },
+              {
+                "type": "credits",
+                "label": "Group B electives (select three)",
+                "credits": 9,
+                "options": [
+                  "MGT 3103",
+                  "MGT 3310",
+                  "MGT 3663",
+                  "MGT 3743",
+                  "MGT 3744",
+                  "MGT 4041",
+                  "MGT 4050",
+                  "MGT 4056",
+                  "MGT 4057",
+                  "MGT 4102",
+                  "MGT 4119",
+                  "MGT 4193",
+                  "MGT 4311",
+                  "MGT 4341",
+                  "MGT 4360",
+                  "MGT 4366",
+                  "MGT 4452",
+                  "MGT 4655",
+                  "MGT 4670",
+                  "MGT 4725",
+                  "MGT 4726",
+                  "MGT 4803",
+                  "CS 3251",
+                  "CS 4235",
+                  "VIP 2601",
+                  "VIP 3601",
+                  "VIP 3602",
+                  "VIP 4601",
+                  "VIP 4602"
+                ],
+                "description": "Select three of the listed courses (9 hours). Minimum grade of C required.",
+                "note": "MGT 4803 must have the title AI in Business, Business Analytics Practicum, or Leading in the Digital Age. Catalog footnote: students must complete 3 credit hours of VIP courses pre-approved by an academic advisor; only 3 credit hours of VIP courses may be used toward Group B."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "leadership-organizational-change",
+        "name": "Leadership and Organizational Change",
+        "notes": [
+          "12 hours (four of seven listed courses) + 6 hours (two of six listed courses); 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-leadership-organizational-change-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Leadership and Organizational Change Concentration",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Core electives (select four)",
+                "count": 4,
+                "options": [
+                  "MGT 3103",
+                  "MGT 3118",
+                  "MGT 3607",
+                  "MGT 4102",
+                  "MGT 4117",
+                  "MGT 4119",
+                  "MGT 4182"
+                ],
+                "note": "Minimum grade of C required."
+              },
+              {
+                "type": "choose",
+                "label": "Additional electives (select two)",
+                "count": 2,
+                "options": [
+                  "MGT 3744",
+                  "MGT 4116",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4670"
+                ],
+                "note": "Minimum grade of C required."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing",
+        "name": "Marketing",
+        "notes": [
+          "9 hours Group A + 9 hours concentration electives (Group B only, or 6 Group B + 3 Group C); 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-marketing-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Marketing Concentration",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Group A (select three)",
+                "count": 3,
+                "options": [
+                  "MGT 3310",
+                  "MGT 4311",
+                  "MGT 4312",
+                  "MGT 4345"
+                ],
+                "note": "Minimum grade of C required. Unused Group A courses may be applied toward Group B electives."
+              },
+              {
+                "type": "credits",
+                "label": "Concentration electives (Group B / Group C)",
+                "credits": 9,
+                "options": [
+                  "MGT 3312",
+                  "MGT 3313",
+                  "MGT 3325",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4308",
+                  "MGT 4309",
+                  "MGT 4314",
+                  "MGT 4331",
+                  "MGT 4332",
+                  "MGT 4335",
+                  "MGT 4803",
+                  "MGT 3744",
+                  "MGT 4050",
+                  "MGT 4367"
+                ],
+                "description": "Either 9 hours from Group B, or 6 hours from Group B plus 3 hours from Group C. Minimum grade of C required.",
+                "note": "Group B: MGT 3312, MGT 3313, MGT 3325, MGT 4303, MGT 4304, MGT 4308, MGT 4309, MGT 4314, MGT 4331, MGT 4332, MGT 4335, MGT 4803. Group C (max 3 hours): MGT 3744, MGT 4050, MGT 4367. MGT 4803 must have the title Sustainable Marketing."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "operations-supply-chain-management",
+        "name": "Operations and Supply Chain Management",
+        "notes": [
+          "12 hours (four of seven listed courses) + 6 hours (two of seven listed courses); 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-operations-supply-chain-management-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Operations and Supply Chain Management Concentration",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Core operations electives (select four)",
+                "count": 4,
+                "options": [
+                  "MGT 3510",
+                  "MGT 3744",
+                  "MGT 4352",
+                  "MGT 4353",
+                  "MGT 4360",
+                  "MGT 4366",
+                  "MGT 4401"
+                ],
+                "note": "Minimum grade of C required."
+              },
+              {
+                "type": "choose",
+                "label": "Additional electives (select two)",
+                "count": 2,
+                "options": [
+                  "MGT 3743",
+                  "MGT 4056",
+                  "MGT 4057",
+                  "MGT 4193",
+                  "MGT 4309",
+                  "MGT 4670",
+                  "MGT 4803"
+                ],
+                "note": "Minimum grade of C required. MGT 4803 must have the title Management of Healthcare Operations. Advisor may approve one MGT 4910 Special Problems (3 hours) taught by a College of Business Operations faculty member."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "strategy-and-innovation",
+        "name": "Strategy and Innovation",
+        "notes": [
+          "9 hours required (Group A) + 9 hours concentration electives (Group B only, or 6 Group B + 3 Group C); 10 hours of free electives."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/business-administration-strategy-and-innovation-bs/"
+        ],
+        "groups": [
+          {
+            "id": "concentration",
+            "name": "Strategy and Innovation Concentration",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 3664",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4196",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4220",
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Concentration electives (Group B / Group C)",
+                "credits": 9,
+                "options": [
+                  "MGT 3661",
+                  "MGT 3662",
+                  "MGT 3663",
+                  "MGT 4667",
+                  "MGT 4803",
+                  "MGT 3510",
+                  "MGT 3743",
+                  "MGT 3744",
+                  "MGT 4050",
+                  "MGT 4072",
+                  "MGT 4341",
+                  "MGT 4369",
+                  "MGT 4670"
+                ],
+                "description": "Either 9 hours from Group B, or 6 hours from Group B plus 3 hours from Group C. Minimum grade of C required.",
+                "note": "Group B: MGT 3661, MGT 3662, MGT 3663, MGT 4667, MGT 4803. Group C (max 3 hours): MGT 3510, MGT 3743, MGT 3744, MGT 4050, MGT 4072, MGT 4341, MGT 4369, MGT 4670. MGT 4803 for Group B may be Technology Innovation Lab or another advisor-approved MGT 4803 offered by the Strategy & Innovation faculty."
+              }
+            ]
+          },
+          {
+            "id": "free-electives",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 10,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses (pass/fail allowed). Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "MGT 3312": {
+      "title": "Pricing Strategy and Analytics",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 3605": {
+      "title": "Principles of Commercial Law",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 3606": {
+      "title": "International Business Law",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 3608": {
+      "title": "Technology Law and Ethics",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 3609": {
+      "title": "Legal Aspects of Real Estate",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4053": {
+      "title": "Business Data Communications",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4116": {
+      "title": "The Role of Gender, Race and Ethnicity in Organizational Behavior",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4117": {
+      "title": "Global Workforce Management",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4308": {
+      "title": "Advertising & Promotion: Integrated Marketing Communications",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4352": {
+      "title": "Operations Resource Planning and Execution",
+      "credits": 3,
+      "note": "Not in course_index.txt; 3 credit hours per the catalog course search page."
+    },
+    "MGT 4910": {
+      "note": "Special Problems: course_index.txt lists 1 credit (variable); the BSBA catalog footnotes refer to using one 3-credit-hour MGT 4910 as a concentration elective with advisor approval (Accounting, Finance, Operations; also listed in General Management)."
+    }
+  }
+}

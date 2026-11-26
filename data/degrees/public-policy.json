@@ -1,0 +1,451 @@
+{
+  "id": "public-policy",
+  "name": "Public Policy",
+  "degree": "B.S. in Public Policy",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/public-policy-bs/",
+    "https://catalog.gatech.edu/search/?P=PUBP%203230"
+  ],
+  "notes": [
+    "Pass/fail is allowed for Free Electives only.",
+    "Minimum grade of C is required in PUBP 2010, PUBP 2030, the Major Requirements (PUBP 3020, 3030, 3120, 3130, 4010, 4020, internship) and the BSPP Depth Electives (catalog footnote 2). Minor/certificate coursework must also be completed with a grade of C or higher.",
+    "POL 1101 is a Public Policy requirement. If it is not taken to satisfy the Core IMPACTS Political Science and U.S. History choice, it is still required for the program (catalog footnote 6). The catalog's 122-hour total does not add the extra 3 hours in that case, so the catalog total is ambiguous for students who satisfy Core IMPACTS with HIST 2111/2112, INTA 1200 or PUBP 3000.",
+    "Catalog introduction says students 'choose two clusters', but the requirements table only asks for 15 hours from the Depth Elective list, and footnote 5 states Depth Electives are not required to come from the same group. Encoded literally: 15 hours from the union of the five lists. Lists as published: Environmental and Energy Policy: PHIL 4176, PUBP 3315, PUBP 3320, PUBP 3350, PUBP 3600, PUBP 4440, PUBP 4620 | Science and Technology Policy: PHIL 3127, PHIL 3180, PUBP 3230, PUBP 3244, PUBP 3502, PUBP 4111, PUBP 4214, PUBP 4410, PUBP 4414, PUBP 4440, PUBP 4501, PUBP 4640, PUBP 4650, PUBP 4725, PUBP 4756 | Social and Urban Health Policy: PUBP 3201, PUBP 3210, PUBP 3214, PUBP 4200, PUBP 4211, PUBP 3230, PUBP 4212, PUBP 4214, PUBP 4630 | Philosophy: PHIL 2010, PHIL 3050, PHIL 3102, PHIL 3103, PHIL 3105, PHIL 3109, PHIL 3113, PHIL 3115, PHIL 3127, PHIL 3135, PHIL 3140, PHIL 3790, PHIL 4110, PHIL 4176, PUBP 4630 | Politics and Leadership Policy: POL 2101, PHIL 3050, PUBP 1142, PUBP 2142, PUBP 3000, PUBP 3016, PUBP 3141, PUBP 3214, PUBP 3510, PUBP 3520, PUBP 4140, PUBP 4226, PUBP 4440",
+    "Depth Elective lists are titled 'Social and Urban Health Policy' and 'Politics and Leadership Policy' in the tables (the introduction calls them social and urban policy, and politics and policy).",
+    "By approval of the Public Policy academic advisor, Special Topics courses (PHIL/PUBP 48XX) may count toward Depth Electives (footnote 5).",
+    "Minor (15 hours) or certificate (12 hours) is required; a PUBP minor or certificate is not allowed. If a student completes a 12-hour certificate, the remaining 3 hours may be used as free electives (footnote 4). Consult the academic advisor on course selection.",
+    "MATH 1111 is not allowed as a free elective (footnote 3).",
+    "The catalog lists the 'Science, Computing, or Engineering Elective' (6 hours) in footnote 1: any AE, CEE, ECE or ISYE course plus the specific courses listed. Two listed IDs (ME 1770, ME 6754) do not exist in the current catalog course listing and are kept as published.",
+    "BS/MS Option: students completing both a bachelor's and master's in public policy at Georgia Tech may use up to six hours of graduate-level major coursework for both degrees."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1315",
+          "note": "Institutional Priority"
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (4 hours each, 8 hours total)."
+        },
+        {
+          "type": "choose",
+          "label": "Technology, Mathematics, and Sciences math",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2106"
+        },
+        {
+          "type": "course",
+          "course": "PHIL 2025"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 2010",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 2030",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Science, Computing, or Engineering Elective",
+          "credits": 6,
+          "options": [
+            "BC 3630",
+            "BIOS 2300",
+            "BIOS 2600",
+            "CHEM 2211",
+            "CHEM 2311",
+            "CHEM 2312",
+            "CHEM 2380",
+            "CHEM 3380",
+            "CS 6764",
+            "CP 4510",
+            "CS 1171",
+            "CS 1331",
+            "CS 1332",
+            "ME 1770",
+            "ME 6754",
+            "EAS 2420",
+            "EAS 2600",
+            "EAS 2655",
+            "EAS 2750",
+            "EAS 4420",
+            "EAS 4430",
+            "EAS 4450",
+            "EAS 4602",
+            "ID 3103",
+            "ID 4103",
+            "LMC 6312",
+            "ME 2016",
+            "MGT 4058",
+            "MUSI 4630",
+            "PHYS 2213",
+            "PHYS 3123",
+            "PHYS 3141",
+            "PHYS 4142",
+            "PSYC 2020",
+            "PSYC 2270",
+            "PSYC 3020",
+            "PSYC 3031",
+            "PSYC 3040",
+            "PSYC 3790",
+            "PSYC 4010",
+            "PSYC 4031",
+            "PSYC 4050",
+            "PSYC 4090",
+            "PSYC 4100",
+            "PSYC 4270"
+          ],
+          "pool": {
+            "subjects": [
+              "AE",
+              "CEE",
+              "ECE",
+              "ISYE"
+            ]
+          },
+          "description": "6 hours from: any AE, CEE, ECE or ISYE course, or the specific courses listed in the catalog footnote."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "POL 1101",
+          "shared": true,
+          "note": "Required for the program; if taken to satisfy the Core IMPACTS Political Science and U.S. History choice it counts there (catalog footnote 6)."
+        },
+        {
+          "type": "course",
+          "course": "PUBP 3020",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 3030",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 3120",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 3130",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 4010",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 4020",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Public Policy Internship",
+          "count": 1,
+          "options": [
+            "PUBP 2651",
+            "PUBP 4651"
+          ],
+          "note": "Minimum grade of C."
+        }
+      ]
+    },
+    {
+      "id": "depth-electives",
+      "name": "BSPP Depth Electives",
+      "notes": "15 hours from the Depth Elective list (catalog footnotes 2 and 5). Lists as published: Environmental and Energy Policy: PHIL 4176, PUBP 3315, PUBP 3320, PUBP 3350, PUBP 3600, PUBP 4440, PUBP 4620 | Science and Technology Policy: PHIL 3127, PHIL 3180, PUBP 3230, PUBP 3244, PUBP 3502, PUBP 4111, PUBP 4214, PUBP 4410, PUBP 4414, PUBP 4440, PUBP 4501, PUBP 4640, PUBP 4650, PUBP 4725, PUBP 4756 | Social and Urban Health Policy: PUBP 3201, PUBP 3210, PUBP 3214, PUBP 4200, PUBP 4211, PUBP 3230, PUBP 4212, PUBP 4214, PUBP 4630 | Philosophy: PHIL 2010, PHIL 3050, PHIL 3102, PHIL 3103, PHIL 3105, PHIL 3109, PHIL 3113, PHIL 3115, PHIL 3127, PHIL 3135, PHIL 3140, PHIL 3790, PHIL 4110, PHIL 4176, PUBP 4630 | Politics and Leadership Policy: POL 2101, PHIL 3050, PUBP 1142, PUBP 2142, PUBP 3000, PUBP 3016, PUBP 3141, PUBP 3214, PUBP 3510, PUBP 3520, PUBP 4140, PUBP 4226, PUBP 4440",
+      "items": [
+        {
+          "type": "credits",
+          "label": "BSPP Depth Electives",
+          "credits": 15,
+          "options": [
+            "PHIL 4176",
+            "PUBP 3315",
+            "PUBP 3320",
+            "PUBP 3350",
+            "PUBP 3600",
+            "PUBP 4440",
+            "PUBP 4620",
+            "PHIL 3127",
+            "PHIL 3180",
+            "PUBP 3230",
+            "PUBP 3244",
+            "PUBP 3502",
+            "PUBP 4111",
+            "PUBP 4214",
+            "PUBP 4410",
+            "PUBP 4414",
+            "PUBP 4501",
+            "PUBP 4640",
+            "PUBP 4650",
+            "PUBP 4725",
+            "PUBP 4756",
+            "PUBP 3201",
+            "PUBP 3210",
+            "PUBP 3214",
+            "PUBP 4200",
+            "PUBP 4211",
+            "PUBP 4212",
+            "PUBP 4630",
+            "PHIL 2010",
+            "PHIL 3050",
+            "PHIL 3102",
+            "PHIL 3103",
+            "PHIL 3105",
+            "PHIL 3109",
+            "PHIL 3113",
+            "PHIL 3115",
+            "PHIL 3135",
+            "PHIL 3140",
+            "PHIL 3790",
+            "PHIL 4110",
+            "POL 2101",
+            "PUBP 1142",
+            "PUBP 2142",
+            "PUBP 3000",
+            "PUBP 3016",
+            "PUBP 3141",
+            "PUBP 3510",
+            "PUBP 3520",
+            "PUBP 4140",
+            "PUBP 4226"
+          ],
+          "pool": {
+            "subjects": [
+              "PHIL",
+              "PUBP"
+            ],
+            "minLevel": 4800,
+            "maxLevel": 4899
+          },
+          "description": "15 hours from the union of the Environmental and Energy Policy, Science and Technology Policy, Social and Urban Health Policy, Philosophy, and Politics and Leadership Policy lists. Not required to come from the same list. PHIL/PUBP 48XX Special Topics count only by approval of the Public Policy academic advisor. Minimum grade of C.",
+          "note": "Cluster lists are in the notes of this group."
+        }
+      ]
+    },
+    {
+      "id": "minor-certificate",
+      "name": "Minor or Certificate",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Minor (15 hours) or Certificate (12 hours)",
+          "credits": 15,
+          "pool": {
+            "any": true
+          },
+          "description": "Students must select a minor (15 hours) or certificate (12 hours). A PUBP minor or certificate is not allowed. Coursework must be completed with a grade of C or higher. If a 12-hour certificate is completed, the remaining 3 hours may be used as free electives."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 8,
+          "pool": {
+            "any": true,
+            "exclude": [
+              "MATH 1111"
+            ]
+          },
+          "description": "Any courses (pass/fail allowed); MATH 1111 not allowed."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PUBP 3230": {
+      "title": "STEM Education Policy",
+      "credits": 3
+    },
+    "PUBP 4501": {
+      "title": "Info Policy & Management",
+      "credits": 3
+    },
+    "PUBP 4756": {
+      "title": "Technology Forecasting and Assessment",
+      "credits": 3
+    },
+    "PHIL 3140": {
+      "title": "Philosophy of Food",
+      "credits": 3
+    },
+    "PUBP 2142": {
+      "title": "Teams and Collaboration in Context",
+      "credits": 3
+    },
+    "PUBP 3520": {
+      "title": "Globalization and Public Policy",
+      "credits": 3
+    },
+    "CHEM 2211": {
+      "title": "Introduction to Quantitative Analysis",
+      "credits": 3
+    },
+    "CS 6764": {
+      "title": "Geometric Modeling",
+      "credits": 3
+    },
+    "CS 1171": {
+      "title": "Introductory Computing in MATLAB",
+      "credits": 1
+    },
+    "EAS 2420": {
+      "title": "Environmental Measures of Urban and Regional Change",
+      "credits": 3
+    },
+    "EAS 4430": {
+      "title": "Remote Sensing and Data Analysis",
+      "credits": 3
+    },
+    "LMC 6312": {
+      "title": "Design, Technology & Representation",
+      "credits": 3
+    },
+    "PSYC 3020": {
+      "title": "Biopsychology",
+      "credits": 3
+    },
+    "PSYC 3031": {
+      "title": "Experimental Analysis of Behavior",
+      "credits": 4
+    },
+    "PSYC 4010": {
+      "title": "Human Abilities",
+      "credits": 3
+    },
+    "ME 1770": {
+      "title": "(not found in current catalog course listing)",
+      "credits": 3,
+      "note": "Listed in the Public Policy catalog footnote 1 but no ME 1770 exists in the catalog or course index (ME 1670 is Introduction to Engineering Graphics and Design, 3 credits). Credits of 3 are only a placeholder; could not be verified."
+    },
+    "ME 6754": {
+      "title": "(not found in current catalog course listing)",
+      "credits": 3,
+      "note": "Listed in the Public Policy catalog footnote 1 but no ME 6754 was found in the catalog or course index; title and credits could not be verified (3 is a placeholder)."
+    }
+  }
+}

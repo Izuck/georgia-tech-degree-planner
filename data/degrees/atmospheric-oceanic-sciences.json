@@ -1,0 +1,397 @@
+{
+  "id": "atmospheric-oceanic-sciences",
+  "name": "Atmospheric and Oceanic Sciences",
+  "degree": "B.S. in Atmospheric and Oceanic Sciences",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "concentrations": null,
+  "sources": [
+    "https://catalog.gatech.edu/programs/atmospheric-oceanic-sciences-bs/",
+    "https://eas.gatech.edu/undergraduate-courses"
+  ],
+  "notes": [
+    "Pass/Fail allowed only for Free electives.",
+    "Catalog does not itemize the 8-hour Lab Science requirement in the requirements table; consult an advisor for the approved lab sequences.",
+    "Students must complete at least 39 hours of 3000/4000-level coursework.",
+    "Nine (9) of the Free Elective hours must be 3000/4000-level.",
+    "The catalog also lists a \"Research Option\" inside the 7-hour choice list; its requirements are on the department Research Option page (eas.gatech.edu/undergrad/bs-research-option) and were not captured here.",
+    "The catalog AOS Technical Electives list includes CHEM 1211K/1212K and CS 1301/1371 as printed.",
+    "Dept site lists a career seminar as EAS 4101 (spring); catalog lists EAS 4801 Special Topics (Career Development Seminar)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-institutional",
+      "name": "Core IMPACTS - Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1371"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-math",
+      "name": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "core-pol",
+      "name": "Core IMPACTS - Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "INTA 1200",
+            "POL 1101",
+            "HIST 2111",
+            "HIST 2112",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-hum",
+      "name": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM course (6 hours)"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "core-tms",
+      "name": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS"
+            ]
+          },
+          "description": "Catalog lists \"Lab Science 8\" under Technology, Mathematics, and Sciences without naming the courses (8 hours of lab science)"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        }
+      ]
+    },
+    {
+      "id": "core-ss",
+      "name": "Core IMPACTS - Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2212"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552"
+        },
+        {
+          "type": "course",
+          "course": "EAS 1600"
+        },
+        {
+          "type": "course",
+          "course": "EAS 2551"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "EAS 2655"
+        },
+        {
+          "type": "course",
+          "course": "EAS 2750"
+        },
+        {
+          "type": "course",
+          "course": "EAS 3603"
+        },
+        {
+          "type": "course",
+          "course": "EAS 4655",
+          "note": "Taken with EAS 4656 Atmospheric Dynamics Practicum (4 hours together)"
+        },
+        {
+          "type": "course",
+          "course": "EAS 4656"
+        },
+        {
+          "type": "choose",
+          "label": "Atmospheric chemistry / dynamics / oceanography",
+          "count": 1,
+          "options": [
+            "EAS 4740",
+            "EAS 4670",
+            "EAS 4305"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "EAS 4801",
+          "note": "Special Topics (Career Development Seminar)"
+        },
+        {
+          "type": "credits",
+          "label": "Field/modeling/research",
+          "credits": 7,
+          "options": [
+            "EAS 4420",
+            "EAS 4814",
+            "EAS 4610"
+          ],
+          "description": "Select 7 credit hours from: EAS 4420, EAS 4814, EAS 4610, or the Research Option (catalog lists \"Research Option\" as a choice)"
+        }
+      ]
+    },
+    {
+      "id": "aos-electives",
+      "name": "AOS Technical Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "AOS Technical Electives",
+          "credits": 15,
+          "options": [
+            "CHEM 1212K",
+            "CHEM 1211K",
+            "CS 1301",
+            "CS 1371",
+            "EAS 3110",
+            "EAS 4300",
+            "EAS 4305",
+            "EAS 4410",
+            "EAS 4450",
+            "EAS 4525",
+            "EAS 4470",
+            "EAS 4740",
+            "EAS 4420",
+            "EAS 4480",
+            "EAS 4610",
+            "EAS 4651",
+            "EAS 4670",
+            "EAS 4695",
+            "EAS 4698",
+            "EAS 4699",
+            "EAS 4803",
+            "EAS 4813",
+            "EAS 4814"
+          ],
+          "description": "15 hours from the catalog AOS Technical Electives list"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 21,
+          "pool": {
+            "any": true
+          },
+          "description": "21 hours; nine must be 3000/4000-level; Pass/Fail allowed"
+        }
+      ]
+    }
+  ],
+  "courseInfo": {
+    "EAS 1600": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall, spring, & summer) (majors section spring only)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Majors section is spring only; separate non-majors section offered fall and spring."
+    },
+    "EAS 2551": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 2655": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 2750": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 3603": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4655": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4656": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4420": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4814": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS course list shows \"Geophysical Field Methods\" as EAS 4490: \"(even springs with next offering Spring 2028)\"; catalog lists it as EAS 4814 Special Topics-Lab (Geophysical Field Methods)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
+      "note": "Department page lists this under number EAS 4490, even-numbered springs only (next: Spring 2028). Matching it to catalog EAS 4814 is by title."
+    },
+    "EAS 4610": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 3110": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4300": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4410": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4450": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    },
+    "EAS 4480": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "russian",
+  "kind": "minor",
+  "name": "Russian",
+  "degree": "Minor in Russian",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Modern Languages",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-russian/"
+  ],
+  "notes": [
+    "At most 6 credit hours may come from the following lower-level / English-taught courses: RUSS 1001, RUSS 1002, RUSS 1250, RUSS 1692, RUSS 2001, RUSS 2002, RUSS 2691, RUSS 3222, RUSS 3242, RUSS 3350 or other RUSS 34XX, 3813, 4813 courses taught in English.",
+    "At least 9 hours must be 3000-/4000-level RUSS courses taught in Russian.",
+    "The Russian Program Director may substitute up to 3 credit hours of Russian-focused INTA or LMC courses to fulfill minor requirements, if necessary.",
+    "Transfer credit (other institutions, AP, IB) may count for a maximum of 9 credit hours toward this minor (more than the institute default of 3).",
+    "Advanced Standing: students with prior language study may earn up to 8 credits of lower-level language (from at most two of 1001, 1002, 2001, 2002); up to 6 credits of 1001/1002/2001/2002 can count toward the minor.",
+    "Faculty-led study abroad (including Language for Business and Technology summer programs) can supply up to 12 of the 15 hours in one semester.",
+    "Heritage and native speakers may pursue the minor (some course restrictions may apply). Declare through the minor change form (Docusign) with the minor advisor.",
+    "The catalog gives a single pool (\"Select 15 hours of Russian coursework\"), so no specific course is required; the pool is all RUSS courses and the footnote limits are in the item text.",
+    "Elementary RUSS 1001/1002 are 4 credit hours each, so hour totals can exceed 15 depending on selections; the minor requires 15 hours."
+  ],
+  "groups": [
+    {
+      "id": "electives",
+      "name": "Russian Coursework",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Russian coursework",
+          "credits": 15,
+          "pool": {
+            "subjects": [
+              "RUSS"
+            ]
+          },
+          "description": "15 hours of RUSS courses. Max 6 hours total from RUSS 1001, RUSS 1002, RUSS 1250, RUSS 1692, RUSS 2001, RUSS 2002, RUSS 2691, RUSS 3222, RUSS 3242, RUSS 3350 or other RUSS 34XX, 3813, 4813 courses taught in English. At least 9 hours must be 3000/4000-level RUSS courses taught in Russian."
+        },
+        {
+          "type": "credits",
+          "label": "Upper-level RUSS courses taught in Russian (part of the 15 hours)",
+          "credits": 9,
+          "shared": true,
+          "pool": {
+            "subjects": [
+              "RUSS"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Minimum of 9 hours of 3000/4000-level RUSS courses taught in Russian; these also count toward the 15 hours above. Courses taught in English do not satisfy this."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "RUSS 1250": {
+      "title": "Vampires and Memory of Stalinism in Post-Soviet Russia",
+      "credits": 3
+    },
+    "RUSS 3350": {
+      "title": "Russian and American Mass Cultures",
+      "credits": 3
+    },
+    "RUSS 3242": {
+      "title": "(title not found in catalog course listing)",
+      "credits": 3,
+      "note": "Unverified: RUSS 3242 is named in the minor's footnote but is not in the course index or the RUSS catalog listing; 3 credits assumed."
+    }
+  }
+}

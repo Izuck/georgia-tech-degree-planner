@@ -1,0 +1,61 @@
+{
+  "id": "architecture",
+  "kind": "minor",
+  "name": "Architecture",
+  "degree": "Minor in Architecture",
+  "college": "College of Design",
+  "school": "School of Architecture",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-architecture/"
+  ],
+  "notes": [
+    "Open to students in all disciplines.",
+    "Special-topics courses count only for the topics named on the catalog page: ARCH 4803 only \"Traditions of Architectural Practice\"; ARCH 4823 only \"Race, Space, and Architecture\"; ARCH 4833 only the topics Design and Climate Change, Evidenced-Based Design, Mind and the Built Environment, Advanced Production, Robotics, Inquiry in Craft, Computation, and Cognition, Collage Making, Art and Nature in Drawing, and Constructing the Visual. Other topics under these numbers do not count unless the School approves.",
+    "The page states no special-topics hour cap beyond the institute-wide rules.",
+    "At least 9 hours must be numbered 3000 or above (institute rule); ARCH 1020, 1060, 2111, 2112 and 2211 are lower-division, so the electives must include enough 3000+ courses.",
+    "Maximum 3 hours of transfer credit (including AP/IB)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "ARCH 2112"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Electives",
+          "credits": 12,
+          "options": [
+            "ARCH 1020",
+            "ARCH 1060",
+            "ARCH 2111",
+            "ARCH 2211",
+            "ARCH 3007",
+            "ARCH 3008",
+            "ARCH 3009",
+            "ARCH 3010",
+            "ARCH 4015",
+            "ARCH 4151",
+            "ARCH 4803",
+            "ARCH 4823",
+            "ARCH 4833"
+          ],
+          "description": "12 hours from the list. ARCH 4803, 4823 and 4833 count only for the named special topics (see notes); ARCH 4833 appears with nine topics and may be repeated with different named topics."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

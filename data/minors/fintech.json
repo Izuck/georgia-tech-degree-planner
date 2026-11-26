@@ -1,0 +1,162 @@
+{
+  "id": "fintech",
+  "kind": "minor",
+  "name": "Fintech",
+  "degree": "Minor in Fintech",
+  "college": "Scheller College of Business",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-fintech/"
+  ],
+  "notes": [
+    "The catalog gives two programs of study, \"Business Majors\" and \"Non-Business Majors\"; pick the one matching your major (the page does not define \"Business Majors\" - presumably Business Administration). Both total 15 hours.",
+    "All courses must be completed with a grade of C or better.",
+    "MGT 4803 counts only as Special Topics in Management (Machine Learning for Business) (business-major list); CS 4803 counts only as Special Topics (Blockchain and Cryptocurrency) (non-business list).",
+    "The business-major list has MGT 4725 and the non-business list has CS 4725; both are titled Information Security Strategies and Policy/Policies (cross-listed)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "MGT 4074"
+        },
+        {
+          "type": "choose",
+          "label": "Select one of the following courses",
+          "count": 1,
+          "options": [
+            "MGT 3075",
+            "MGT 3079",
+            "MGT 3084",
+            "MGT 4067",
+            "MGT 4068",
+            "MGT 4070",
+            "MGT 4072",
+            "MGT 4073"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Program of Study",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "business-majors",
+        "name": "Business Majors",
+        "notes": [
+          "Select three of the following courses (9 hours)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-fintech/"
+        ],
+        "groups": [
+          {
+            "id": "business-electives",
+            "name": "Technology courses (select three)",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Select three of the following courses",
+                "count": 3,
+                "options": [
+                  "CS 3600",
+                  "CS 3790",
+                  "CS 4265",
+                  "CS 4464",
+                  "CS 4550",
+                  "CS 4615",
+                  "CS 4641",
+                  "CS 4646",
+                  "CX 4230",
+                  "CX 4640",
+                  "MGT 4725",
+                  "MGT 4803",
+                  "MGT 3745"
+                ],
+                "note": "MGT 4803 counts only as Special Topics in Management (Machine Learning for Business)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non-business-majors",
+        "name": "Non-Business Majors",
+        "notes": [
+          "Adds MGT 3078 and selects two (not three) technology courses; same 15-hour total."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-fintech/"
+        ],
+        "groups": [
+          {
+            "id": "nonbusiness-required",
+            "name": "Additional required course",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 3078"
+              }
+            ]
+          },
+          {
+            "id": "nonbusiness-electives",
+            "name": "Technology courses (select two)",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Select two of the following courses",
+                "count": 2,
+                "options": [
+                  "CS 3600",
+                  "CS 3790",
+                  "CS 4464",
+                  "CS 4550",
+                  "CS 4616",
+                  "CS 4641",
+                  "CS 4646",
+                  "CS 4725",
+                  "CS 4803",
+                  "CX 4230",
+                  "CX 4640"
+                ],
+                "note": "CS 4803 counts only as Special Topics (Blockchain and Cryptocurrency)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "CS 4464": {
+      "title": "Computational Journalism",
+      "credits": 3
+    },
+    "CS 4550": {
+      "title": "Scientific Data Processing and Visualization",
+      "credits": 3,
+      "note": "Unverified: not in the current undergraduate CS course listing; title from the minor page, credits assumed 3."
+    },
+    "CS 4615": {
+      "title": "Knowledge-Based Modeling and Design",
+      "credits": 3
+    },
+    "CS 4646": {
+      "title": "Machine Learning for Trading",
+      "credits": 3
+    },
+    "CS 4616": {
+      "title": "Pattern Recognition",
+      "credits": 3,
+      "note": "Unverified: not in the current undergraduate CS course listing; title from the minor page, credits assumed 3."
+    }
+  }
+}

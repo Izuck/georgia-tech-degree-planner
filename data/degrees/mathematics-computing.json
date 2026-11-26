@@ -1,0 +1,584 @@
+{
+  "id": "mathematics-computing",
+  "name": "Mathematics and Computing",
+  "degree": "B.S. in Mathematics and Computing",
+  "college": "College of Sciences / College of Computing (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
+  ],
+  "notes": [
+    "The catalog states no offering-term restrictions for this degree.",
+    "Lab Science (8 hours) is listed on the program page with no course list; follow the Core Area D lab science rules.",
+    "Cross-listed courses are recorded under the ID present in the registration index: MATH/CS 2740 as CS 2740, MATH/CX 3740 as MATH 3740, MATH/CX 4740 as MATH 4740, CX/MATH 4641 as MATH 4641, MATH/CX 4640 as CX 4640 (MATH 4640 also exists)."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1301"
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "polisci-hist",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "US history / government",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any HUM",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) core course"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "description": "8 hours of Lab Science (core Area D); the program page gives no course list.",
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOL",
+              "EAS",
+              "BIOS"
+            ],
+            "minLevel": 1000,
+            "maxLevel": 2999
+          }
+        },
+        {
+          "type": "choose",
+          "label": "Differential calculus",
+          "count": 1,
+          "options": [
+            "MATH 1551",
+            "MATH 1550"
+          ],
+          "note": "MATH 1551 is 2 credits; MATH 1550 is 3 credits (total assumes 2 as listed)."
+        },
+        {
+          "type": "choose",
+          "label": "Linear algebra",
+          "count": 1,
+          "options": [
+            "MATH 1554",
+            "MATH 1564"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any SS",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Sciences (SS) core courses"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1331"
+        },
+        {
+          "type": "course",
+          "course": "CS 2110"
+        },
+        {
+          "type": "choose",
+          "label": "Multivariable calculus",
+          "count": 1,
+          "options": [
+            "MATH 2551",
+            "MATH 2561"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Differential equations",
+          "count": 1,
+          "options": [
+            "MATH 2552",
+            "MATH 2562"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CS 2740",
+          "note": "Catalog: MATH/CS 2740 Foundations of Mathematics and Computing"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 3001"
+        },
+        {
+          "type": "course",
+          "course": "CS 1332"
+        },
+        {
+          "type": "course",
+          "course": "MATH 3406"
+        },
+        {
+          "type": "course",
+          "course": "MATH 4317"
+        },
+        {
+          "type": "course",
+          "course": "MATH 3740",
+          "note": "Catalog: MATH/CX 3740"
+        }
+      ]
+    },
+    {
+      "id": "eng-sci",
+      "name": "Engineering or Science Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Engineering or Science Electives",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "AE",
+              "BIOS",
+              "BMED",
+              "CHBE",
+              "CHEM",
+              "CEE",
+              "COE",
+              "COS",
+              "EAS",
+              "ECON",
+              "ECE",
+              "ISYE",
+              "MSE",
+              "ME",
+              "NEUR",
+              "NRE",
+              "PHYS",
+              "PSYC"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999,
+            "exclude": [
+              "ISYE 3770",
+              "CEE 3770",
+              "ECE 3077"
+            ]
+          },
+          "description": "Any 3000/4000-level course with prefix AE, BIOS, BMED, CHBE, CHEM, CEE, COE, COS, EAS, ECON, ECE, ISYE, MSE, ME, NEUR, NRE, PHYS, PSYC except ISYE 3770, CEE 3770, ECE 3077. MATH, CS and CX courses do not count."
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 9,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses"
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "tcs-discrete",
+        "name": "Theoretical Computer Science and Discrete Math",
+        "sources": [
+          "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
+        ],
+        "notes": [
+          "27 credit hours"
+        ],
+        "groups": [
+          {
+            "id": "tcs",
+            "name": "Theoretical Computer Science and Discrete Math Concentration",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 3012"
+              },
+              {
+                "type": "choose",
+                "label": "Discrete math",
+                "count": 1,
+                "options": [
+                  "CS 2050",
+                  "CS 2051"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "CS 4510"
+              },
+              {
+                "type": "course",
+                "course": "CS 4540"
+              },
+              {
+                "type": "credits",
+                "label": "List A (two courses)",
+                "credits": 6,
+                "options": [
+                  "MATH 4012",
+                  "MATH 4022",
+                  "MATH 4032",
+                  "MATH 4107",
+                  "MATH 4108",
+                  "MATH 4150",
+                  "MATH 4210",
+                  "MATH 4221",
+                  "MATH 4222",
+                  "MATH 4280",
+                  "MATH 4318",
+                  "MATH 4580",
+                  "MATH 4803"
+                ],
+                "description": "List A (two courses)",
+                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning."
+              },
+              {
+                "type": "credits",
+                "label": "List B (two courses)",
+                "credits": 6,
+                "options": [
+                  "CS 3235",
+                  "CS 3600",
+                  "CS 3790",
+                  "CS 4641",
+                  "CS 4644",
+                  "CX 4220",
+                  "CX 4240",
+                  "CX 4640",
+                  "MATH 4641",
+                  "ECE 3084",
+                  "ECE 3251",
+                  "ISYE 4133"
+                ],
+                "description": "List B (two courses)",
+                "note": "Catalog lists CX/MATH 4640 and CX/MATH 4641."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "modeling-simulation",
+        "name": "Modeling, Simulation, Data and Applied Math",
+        "sources": [
+          "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
+        ],
+        "notes": [
+          "27 credit hours"
+        ],
+        "groups": [
+          {
+            "id": "msd",
+            "name": "Modeling, Simulation, Data and Applied Math Concentration",
+            "items": [
+              {
+                "type": "course",
+                "course": "MATH 4347"
+              },
+              {
+                "type": "course",
+                "course": "CX 4220"
+              },
+              {
+                "type": "course",
+                "course": "CX 4230"
+              },
+              {
+                "type": "course",
+                "course": "CX 4640",
+                "note": "Catalog: MATH/CX 4640"
+              },
+              {
+                "type": "choose",
+                "label": "ML List",
+                "count": 1,
+                "options": [
+                  "CS 4641",
+                  "CX 4240",
+                  "MATH 4210"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "List A (two courses)",
+                "credits": 6,
+                "options": [
+                  "MATH 3012",
+                  "MATH 4022",
+                  "MATH 4221",
+                  "MATH 4222",
+                  "MATH 4280",
+                  "MATH 4318",
+                  "MATH 4320",
+                  "MATH 4441",
+                  "MATH 4541",
+                  "MATH 4580",
+                  "MATH 4755",
+                  "MATH 4782",
+                  "MATH 4803"
+                ],
+                "description": "List A (two courses)",
+                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus."
+              },
+              {
+                "type": "credits",
+                "label": "List B (two courses)",
+                "credits": 6,
+                "options": [
+                  "CS 4644",
+                  "CX 4140",
+                  "CX 4232",
+                  "CX 4242",
+                  "MATH 4641",
+                  "MATH 4740",
+                  "CX 4803",
+                  "ISYE 4133",
+                  "EAS 4610",
+                  "EAS 4630"
+                ],
+                "description": "List B (two courses)",
+                "note": "CX/MATH 4803 Special Topics (Inverse Problems) listed as CX 4803."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "math-intelligence-data-science",
+        "name": "Mathematical Intelligence and Data Science",
+        "sources": [
+          "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
+        ],
+        "notes": [
+          "27 credit hours"
+        ],
+        "groups": [
+          {
+            "id": "mids",
+            "name": "Mathematical Intelligence and Data Science Concentration",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 3600"
+              },
+              {
+                "type": "course",
+                "course": "MATH 4740",
+                "note": "Catalog: MATH/CX 4740"
+              },
+              {
+                "type": "choose",
+                "label": "Perception / cognition",
+                "count": 1,
+                "options": [
+                  "CS 3630",
+                  "CS 3790",
+                  "PSYC 3040"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "ML List",
+                "count": 1,
+                "options": [
+                  "CS 4641",
+                  "CX 4240",
+                  "MATH 4210"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Algorithms / modeling",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511",
+                  "CX 4140"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "List A (two courses)",
+                "credits": 6,
+                "options": [
+                  "MATH 3012",
+                  "MATH 4022",
+                  "MATH 4107",
+                  "MATH 4221",
+                  "MATH 4222",
+                  "MATH 4280",
+                  "MATH 4318",
+                  "MATH 4320",
+                  "MATH 4347",
+                  "MATH 4441",
+                  "MATH 4541",
+                  "MATH 4580",
+                  "MATH 4803"
+                ],
+                "description": "List A (two courses)",
+                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus; Introduction to Geometric Methods in Machine Learning; Introduction to Measure Transport and Generative Models."
+              },
+              {
+                "type": "credits",
+                "label": "List B (two courses)",
+                "credits": 6,
+                "options": [
+                  "CS 4476",
+                  "CS 4540",
+                  "CS 4635",
+                  "CS 4644",
+                  "CS 4646",
+                  "CS 4649",
+                  "CS 4650",
+                  "CS 4731",
+                  "CX 4640",
+                  "MATH 4641",
+                  "CX 4803",
+                  "ECE 4270",
+                  "ECE 4271",
+                  "ISYE 4133"
+                ],
+                "description": "List B (two courses)",
+                "note": "CX/MATH 4640, CX 4641 and CX/MATH 4803 (Inverse Problems) mapped to CX 4640, MATH 4641 and CX 4803."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "CS 4646": {
+      "title": "Machine Learning for Trading",
+      "credits": 3,
+      "note": "Listed in catalog MIDS List B; not in the scheduled-course index (no recent offerings). Credits assumed 3 per catalog list."
+    },
+    "MATH 2562": {
+      "title": "Honors Differential Equations",
+      "credits": 4,
+      "note": "Listed by the catalog as the honors alternative to MATH 2552; not in the scheduled-course index."
+    },
+    "MATH 4222": {
+      "title": "Stochastic Processes II",
+      "credits": 3,
+      "note": "Listed in catalog concentration lists; not in the scheduled-course index (no recent offerings)."
+    },
+    "CX 4640": {
+      "note": "Catalog lists MATH/CX 4640 Numerical Analysis I (MATH 4640 is the cross-listed ID)."
+    }
+  }
+}

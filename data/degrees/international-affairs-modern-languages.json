@@ -1,0 +1,722 @@
+{
+  "id": "international-affairs-modern-languages",
+  "name": "International Affairs and Modern Languages",
+  "degree": "B.S. in International Affairs and Modern Languages",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+  ],
+  "notes": [
+    "The catalog has ONE page for this degree (no per-language sub-pages exist at catalog.gatech.edu for catalog year 2026-2027; guessed URLs 404 and the page links to none). The page says IAML has 'separate concentrations in Arabic, Chinese, French, German, Japanese, Korean, Russian, and Spanish' but its single requirements table gives the same rows for all: Capstone 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500' and 'Modern Languages 21 hours'. The eight concentrations here are built from catalog footnote 1; the course pools are therefore derived from subject codes, not from per-language course lists.",
+    "Minimum grade of C is required in INTA 2010, INTA 2040, INTA 3110, INTA 3203, INTA 3301, INTA 4500, the INTA 3000/4000-level electives, the Modern Language courses and the capstone (catalog footnote 2).",
+    "Non-credit International Experience (required for graduation): either (1) a minimum 6-week overseas experience (if not in a country whose primary language is the student's language of study, prior approval with justification is needed) or (2) a 15-week internship or similar experience of at least 10 hours per week at an international organization such as a consulate or CNN International, approved in advance.",
+    "Students must complete 39 hours of upper division (3000/4000-level) courses. Fifteen hours of the free electives, language, or technology requirements must be upper division.",
+    "For all language courses, the language of instruction must be the same as the language of learning; English-taught culture courses will not apply to language requirements.",
+    "Modern Language: 21 credit hours of the same language concentration. ARBC/CHIN/JAPN/KOR/RUSS electives may be 2002, 3000- or 4000-level; FREN/GRMN/SPAN electives must be 3000- or 4000-level (footnote 1). CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN courses below 2002 may count toward free electives (footnote 3). Language placement/transfer credit rules are not stated on the catalog page.",
+    "Economics Requirement (footnote 6): one of ECON 2100, 2101, 2105 or 2106; these hours also satisfy 3 hours of Core IMPACTS Social Sciences. History Requirement (footnote 7): one non-US History course; these hours also satisfy 3 hours of Core IMPACTS Social Sciences. Both are encoded as 'shared' with the 9-hour Social Sciences group, so they do not add credit hours beyond the 122 total. The catalog gives no list of eligible non-US History courses; the pool here (HIST excluding HIST 2111/2112) is an approximation.",
+    "Technology requirement (footnotes 4, 5): one technical elective from the catalog list; approved instances of CS 2803 may be applied by advisor. The list repeats CS 1301 and CS 1315, which are also the Institutional Priority choices; the catalog does not say whether one course may count for both.",
+    "The catalog gives Core IMPACTS Lab Science as '4 + 4' hours with no course list; the lab science subject pool here is an approximation (see Core IMPACTS Technology, Mathematics & Sciences approved list).",
+    "Georgia Legislative Requirements (US/Georgia history and constitution) are satisfied by the Political Science and U.S. History course choice.",
+    "Optional programs on the catalog page (not modeled): Research Option (9 hours of undergraduate research incl. LMC 4701 and LMC 4702, and thesis); International Plan for Chinese, French, German, Japanese, Korean, Russian and Spanish (two terms abroad totalling at least 26 weeks, ACTFL oral interview at Intermediate High - Intermediate Low for Chinese, Japanese, Russian - and 15 hours: INTA 1110, INTA 3301, INTA 3203 or an approved INTA elective/upper-division Modern Language course, INTA 4500 and the language 4500 seminar, taken at or after the international experience); BS IAML/MS International Affairs (GPA 3.5+ in IAC courses, apply after 30 and before 75 credit hours).",
+    "Catalog arithmetic check: 2+3+4+3+6+6+8+4+9 (Core IMPACTS and Social Sciences) + 18 (Field of Study) + 28 (Major) + 3 (Capstone) + 21 (Modern Language) + 7 (Free Electives) = 122."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1315",
+            "CS 1301"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses of 4 hours each (8 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Finite Mathematics / Calculus-Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)",
+          "note": "Includes 3 hours from the Economics Requirement and 3 hours from the non-US History Requirement (see Economics and History Requirements)."
+        }
+      ]
+    },
+    {
+      "id": "econ-history",
+      "name": "Economics and History Requirements",
+      "notes": "Listed under 'Modern Language' in the catalog table; each also counts for 3 hours of Core IMPACTS Social Sciences.",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Economics Requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true,
+          "note": "Footnote 6: also satisfies 3 hours of Core IMPACTS Social Sciences."
+        },
+        {
+          "type": "credits",
+          "label": "History Requirement (non-US History)",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "HIST"
+            ],
+            "exclude": [
+              "HIST 2111",
+              "HIST 2112"
+            ]
+          },
+          "shared": true,
+          "description": "One non-US History course.",
+          "note": "Footnote 7: also satisfies 3 hours of Core IMPACTS Social Sciences. The catalog gives no course list; pool is an approximation."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "INTA 2010",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2040",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Any INTA",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "exclude": [
+              "INTA 1110",
+              "INTA 2001",
+              "INTA 2010",
+              "INTA 2040",
+              "INTA 3110",
+              "INTA 3203",
+              "INTA 3301",
+              "INTA 4500"
+            ]
+          },
+          "description": "Any INTA courses (9 hours) not otherwise required."
+        },
+        {
+          "type": "choose",
+          "label": "Technology requirement (technical elective)",
+          "count": 1,
+          "options": [
+            "BMED 2400",
+            "CP 4510",
+            "CS 1301",
+            "CS 1315",
+            "CS 1316",
+            "CS 1331",
+            "CS 2316",
+            "EAS 3110",
+            "EAS 4480",
+            "ECE 2020",
+            "ID 3103",
+            "LMC 3402",
+            "LMC 3410",
+            "ME 2016",
+            "MGT 2210",
+            "MGT 4051",
+            "MGT 4052"
+          ],
+          "note": "Select one (3 hours). Approved instances of CS 2803 may be applied by advisor."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "INTA 1110"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2001"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3203",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3301",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 4500",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "INTA 3000/4000-level Electives",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999,
+            "exclude": [
+              "INTA 1110",
+              "INTA 2001",
+              "INTA 2010",
+              "INTA 2040",
+              "INTA 3110",
+              "INTA 3203",
+              "INTA 3301",
+              "INTA 4500"
+            ]
+          },
+          "description": "12 hours of INTA 3000- or 4000-level electives not otherwise required. Minimum grade of C."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 7,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses. CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN courses below 2002 may count here."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "arabic",
+        "name": "Arabic",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "ARBC 2002 and above count toward the 21 language hours (ARBC courses below 2002 may count only as free electives).",
+          "Arabic: the catalog's capstone row (Advanced Intercultural Seminar) names CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500 but not ARBC. The 3-hour capstone is encoded as a placeholder ARBC 3000/4000-level pool; verify with an advisor."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Capstone: Advanced Intercultural Seminar (Arabic)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ARBC"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999
+                },
+                "description": "The catalog capstone row lists CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500 and does not name Arabic; no ARBC 4500 exists in the course index. Confirm with the School of Modern Languages which course serves as the Arabic capstone.",
+                "note": "Minimum grade of C (footnote 2). Placeholder pool - see option notes."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Arabic",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "ARBC"
+                  ],
+                  "minLevel": 2002,
+                  "maxLevel": 4999
+                },
+                "description": "21 hours of ARBC electives from 2002, 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chinese",
+        "name": "Chinese",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "CHIN 2002 and above count toward the 21 language hours (CHIN courses below 2002 may count only as free electives).",
+          "The CHIN 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHIN 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Chinese",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "CHIN"
+                  ],
+                  "minLevel": 2002,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "CHIN 4500"
+                  ]
+                },
+                "description": "21 hours of CHIN electives from 2002, 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "french",
+        "name": "French",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "Only FREN 3000/4000-level courses count toward the 21 language hours; FREN courses below 3000 (including 2001/2002) may count only as free electives.",
+          "The FREN 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "FREN 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: French",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "FREN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "FREN 4500"
+                  ]
+                },
+                "description": "21 hours of FREN electives from 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "german",
+        "name": "German",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "Only GRMN 3000/4000-level courses count toward the 21 language hours; GRMN courses below 3000 (including 2001/2002) may count only as free electives.",
+          "The GRMN 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "GRMN 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: German",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "GRMN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "GRMN 4500"
+                  ]
+                },
+                "description": "21 hours of GRMN electives from 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "japanese",
+        "name": "Japanese",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "JAPN 2002 and above count toward the 21 language hours (JAPN courses below 2002 may count only as free electives).",
+          "The JAPN 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "JAPN 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Japanese",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "JAPN"
+                  ],
+                  "minLevel": 2002,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "JAPN 4500"
+                  ]
+                },
+                "description": "21 hours of JAPN electives from 2002, 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "korean",
+        "name": "Korean",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "KOR 2002 and above count toward the 21 language hours (KOR courses below 2002 may count only as free electives).",
+          "The KOR 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "KOR 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Korean",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "KOR"
+                  ],
+                  "minLevel": 2002,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "KOR 4500"
+                  ]
+                },
+                "description": "21 hours of KOR electives from 2002, 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "russian",
+        "name": "Russian",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "RUSS 2002 and above count toward the 21 language hours (RUSS courses below 2002 may count only as free electives).",
+          "The RUSS 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "RUSS 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Russian",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "RUSS"
+                  ],
+                  "minLevel": 2002,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "RUSS 4500"
+                  ]
+                },
+                "description": "21 hours of RUSS electives from 2002, 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spanish",
+        "name": "Spanish",
+        "sources": [
+          "https://catalog.gatech.edu/programs/international-affairs-modern-language-bs/"
+        ],
+        "notes": [
+          "Only SPAN 3000/4000-level courses count toward the 21 language hours; SPAN courses below 3000 (including 2001/2002) may count only as free electives.",
+          "The SPAN 4500 capstone is a separate 3-hour catalog row and is excluded from the 21-hour language pool here (the catalog does not say whether it may also count toward the 21 hours)."
+        ],
+        "groups": [
+          {
+            "id": "capstone",
+            "name": "Capstone Requirement",
+            "items": [
+              {
+                "type": "course",
+                "course": "SPAN 4500",
+                "minGrade": "C",
+                "note": "Capstone: Advanced Intercultural Seminar (catalog footnote 2: minimum grade C). Catalog row reads 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN 4500'."
+              }
+            ]
+          },
+          {
+            "id": "modern-language",
+            "name": "Modern Language",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Modern Language: Spanish",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "SPAN"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "SPAN 4500"
+                  ]
+                },
+                "description": "21 hours of SPAN electives from 3000- or 4000-level courses (same language concentration). Minimum grade of C.",
+                "note": "Catalog footnote 1: 21 credit hours of the same selected language concentration; footnote 2: minimum grade C."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "CS 1316": {
+      "title": "Representing Structure and Behavior",
+      "credits": 3,
+      "note": "Listed in the catalog technology-elective list but not found in data/course_index.txt or the catalog course listing (catalog.gatech.edu/coursesaz/cs/); credits not found anywhere; 3 is taken from the catalog row Select one of the following: 3 (unverified)."
+    },
+    "LMC 3410": {
+      "title": "The Rhetoric of Nonlinear Documents",
+      "credits": 3,
+      "note": "Listed in the catalog technology-elective list but not found in data/course_index.txt or the catalog course listing; credits not found anywhere; 3 is taken from the catalog row \"Select one of the following: 3\" (unverified)."
+    },
+    "MGT 4051": {
+      "title": "Decision Support and Expert Systems",
+      "credits": 3,
+      "note": "Listed in the catalog technology-elective list but not found in data/course_index.txt or the catalog course listing; credits not found anywhere; 3 is taken from the catalog row \"Select one of the following: 3\" (unverified)."
+    }
+  }
+}

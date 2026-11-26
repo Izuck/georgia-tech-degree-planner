@@ -1,0 +1,4 @@
+# Build with the linker that ships inside the Rust GNU toolchain, so the result does not
+# depend on whichever MinGW happens to be first on PATH.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-self-contained=yes"]

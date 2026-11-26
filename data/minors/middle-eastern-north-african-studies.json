@@ -1,0 +1,144 @@
+{
+  "id": "middle-eastern-north-african-studies",
+  "kind": "minor",
+  "name": "Middle Eastern and North African Studies",
+  "degree": "Minor in Middle Eastern and North African Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Modern Languages / School of History and Sociology / Sam Nunn School of International Affairs",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-middle-eastern-north-african-studies/"
+  ],
+  "notes": [
+    "Offered by the Schools of History and Sociology, International Affairs and Modern Languages (MENAS minor). Declare via the minor change form with the Student Advisor in Modern Languages. Questions about course selection/approval go to the MENAS minor coordinator.",
+    "The catalog page gives rules rather than a course table. 15 credits, of which at least 9 must be at the 3000/4000 level.",
+    "Language competency (catalog note 1): all students must show competency equivalent to ARBC 2001 or above, HEBW 2001 or above, PERS 2001 or above, or FREN 2002 or above - either by passing the course or by passing a Modern Languages internal proficiency exam or a recent official proficiency test (e.g. ACTFL OPI). Competency may be shown without taking the lower-level courses.",
+    "Up to 6 credits of lower-level language coursework may count: ARBC 1002, 2001, 2002; FREN 2001, 2002; HEBW 1002, 2001; PERS 1002, 2001, 2002. If two lower-level courses are counted, they must be in the same language group.",
+    "Students (e.g. native/heritage speakers) who demonstrate proficiency equivalent to the 2002 level or above in one of the four MENAS languages (Arabic, French, Hebrew, Persian) may instead choose two lower-level English-language courses with a MENAS focus (up to 6 credits), e.g. ARBC 2301, HTS 2040, HTS 2041, INTA 2260, ML 2500 (\"etc.\" - the full list is not given).",
+    "Upper-level courses that count: any 3000/4000 course in Arabic, Hebrew or Persian; any 3000/4000 French course with significant MENAS content (Francophone Africa, North Africa, the Maghreb, French African diasporas; e.g. FREN 4101, 4103, 4105); any 3000/4000 HSOC (HTS) course with significant Middle East / North Africa content (e.g. HTS 3051 and relevant offerings of HTS 4091); any 3000/4000 INTA course with significant Middle East / North Africa content (e.g. INTA 3240, INTA 3260). Because the catalog gives open rules with \"e.g.\" examples, these are encoded as pools approximated by subject/level plus the example courses; FREN/HTS/INTA courses only count with significant MENAS content (confirm with the coordinator).",
+    "A maximum of 6 hours of Special Topics is allowed.",
+    "Transfer credit: up to 9 credit hours (including AP/IB credit) may be used - more than the Institute default of 3."
+  ],
+  "groups": [
+    {
+      "id": "language-competency",
+      "name": "Prerequisites (not counted toward minor hours)",
+      "notes": "Show language competency by completing one of these (or a higher-level course in the same language) or by passing a Modern Languages proficiency exam / OPI. These courses may also count toward the minor (see below).",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Language competency (Arabic, Hebrew, Persian or French)",
+          "count": 1,
+          "options": [
+            "ARBC 2001",
+            "HEBW 2001",
+            "PERS 2001",
+            "FREN 2002"
+          ],
+          "shared": true,
+          "note": "Or any higher course in the same language, or a proficiency exam. Students with no prior study will first need the elementary course(s) (e.g. ARBC 1001), which are not on the list of lower-level courses that count toward the minor."
+        }
+      ]
+    },
+    {
+      "id": "requirements",
+      "name": "Program of Study",
+      "items": [
+        {
+          "type": "credits",
+          "label": "3000/4000-level MENAS coursework",
+          "credits": 9,
+          "options": [
+            "FREN 4101",
+            "FREN 4103",
+            "FREN 4105",
+            "HTS 3051",
+            "HTS 4091",
+            "INTA 3240",
+            "INTA 3260"
+          ],
+          "pool": {
+            "subjects": [
+              "ARBC",
+              "HEBW",
+              "PERS"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "At least 9 credits at the 3000/4000 level: any Arabic, Hebrew or Persian course; plus French, HTS or INTA 3000/4000 courses with significant treatment of Middle East / North Africa topics (examples: FREN 4101, 4103, 4105; HTS 3051, HTS 4091 offerings; INTA 3240, 3260).",
+          "note": "FREN, HTS and INTA courses only count when taught with significant MENAS content (approximated; the options list shows the catalog examples). HTS 4091 counts only for relevant offerings."
+        },
+        {
+          "type": "credits",
+          "label": "Remaining 6 hours (lower-level language, English MENAS courses, or more 3000/4000 courses)",
+          "credits": 6,
+          "options": [
+            "ARBC 1002",
+            "ARBC 2001",
+            "ARBC 2002",
+            "FREN 2001",
+            "FREN 2002",
+            "HEBW 1002",
+            "HEBW 2001",
+            "PERS 1002",
+            "PERS 2001",
+            "PERS 2002",
+            "ARBC 2301",
+            "HTS 2040",
+            "HTS 2041",
+            "INTA 2260",
+            "ML 2500",
+            "FREN 4101",
+            "FREN 4103",
+            "FREN 4105",
+            "HTS 3051",
+            "HTS 4091",
+            "INTA 3240",
+            "INTA 3260"
+          ],
+          "pool": {
+            "subjects": [
+              "ARBC",
+              "HEBW",
+              "PERS"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Up to 6 credits of lower-level language courses (listed; two must be in the same language group), OR - for students who can show proficiency equivalent to ARBC/FREN/HEBW/PERS 2002 or above - two lower-level English-language courses with a MENAS focus; or additional 3000/4000 MENAS courses.",
+          "note": "ML 2500 counts only with a MENAS focus. Max 6 hours of Special Topics."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "ARBC 2301": {
+      "title": "Arabic Arts, Science and Technology Through History",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HEBW 1002": {
+      "title": "Elementary Hebrew II",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "HEBW 2001": {
+      "title": "Intrmediate Hebrew I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "PERS 2001": {
+      "title": "Intermediate Persian I",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    },
+    "PERS 2002": {
+      "title": "Intermediate Persian II",
+      "credits": 3,
+      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+    }
+  }
+}

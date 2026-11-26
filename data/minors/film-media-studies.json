@@ -1,0 +1,91 @@
+{
+  "id": "film-media-studies",
+  "kind": "minor",
+  "name": "Film and Media Studies",
+  "degree": "Minor in Film and Media Studies",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-film-media-studies/"
+  ],
+  "notes": [
+    "Open to all students except Computational Media (CM) and Literature, Media, and Communication (LMC) majors; those majors should consult advisors about the appropriate degree thread.",
+    "At least 12 of the 15 hours must be upper-division (3000 or above).",
+    "Maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone may not be used.",
+    "Maximum 3 hours of transfer credit (including AP/IB).",
+    "The minor is concentrated on the rhetoric, history, theory and cultural context of film and media; LMC 3406, 3407 and 4407 are the video production options.",
+    "The page describes courses from LMC, History and Sociology and Modern Languages, but the table lists only LMC-prefix courses; encoded as published. The catalog prints LMC 3062 as \"Film Acting Workship\" (index title: Film Acting Workshop)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one of the following sequences",
+          "count": 1,
+          "options": [
+            [
+              "LMC 2500",
+              "LMC 3254"
+            ],
+            [
+              "LMC 2400",
+              "LMC 3254"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select three of the following",
+          "count": 3,
+          "options": [
+            "LMC 3062",
+            "LMC 3206",
+            "LMC 3215",
+            "LMC 3236",
+            "LMC 3252",
+            "LMC 3253",
+            "LMC 3255",
+            "LMC 3256",
+            "LMC 3257",
+            "LMC 3258",
+            "LMC 3259",
+            "LMC 3263",
+            "LMC 3314",
+            "LMC 3352",
+            "LMC 3404",
+            "LMC 3405",
+            "LMC 3406",
+            "LMC 3407",
+            "LMC 3411",
+            "LMC 3454",
+            "LMC 4407"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "LMC 3255": {
+      "title": "Cinema and Digital Culture",
+      "credits": 3,
+      "note": "Credits per catalog course listing (course not in course index)."
+    },
+    "LMC 3411": {
+      "title": "The Rhetoric of Visual Communication",
+      "credits": 3,
+      "note": "Credits per catalog course listing (course not in course index)."
+    }
+  }
+}

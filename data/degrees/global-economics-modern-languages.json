@@ -1,0 +1,570 @@
+{
+  "id": "global-economics-modern-languages",
+  "name": "Global Economics and Modern Languages",
+  "degree": "B.S. in Global Economics and Modern Languages",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+  ],
+  "notes": [
+    "The catalog publishes a single page for this degree (no separate sub-page per language was found; the catalog's own links list none). It has one generic table with 'CHIN/FREN/GRMN/JAPN/KOR/RUSS/SPAN' and 'Modern Languages' rows; the seven language concentrations (Chinese, French, German, Japanese, Korean, Russian, Spanish) are encoded as options built from those rows. The catalog gives no list of specific language courses beyond the 4500 capstone, so the 21 language hours are encoded as a prefix/level pool.",
+    "Minimum grade of C is required in ECON 2105, ECON 2106, the Statistics Elective, the 6 hours of Modern Languages in Field of Study, ECON 3110, ECON 3120, ECON 3161, all ECON Electives, the 4500 capstone and the 21 hours of language electives (catalog footnote 3). If MGT 2250 is used for the Statistics Elective, the minimum grade is B.",
+    "Field of Study 'Modern Languages' (6 hours): catalog footnote 2 says courses with prefixes ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, PERS or SPAN count; typically students use 6 credits from 1001, 1002 and/or 2001 of their concentration language. Courses outside the School of Modern Languages may also count, 'including but not limited to' prefixes ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC. The planner pool lists these prefixes but the true set is open-ended.",
+    "ECON Electives (15 hours): 9 of the 15 hours must come from the catalog's list of Development Economics / International Economics courses (ECON 4311, 4351, 4352, 4357, 4411, 4415, 4421). The catalog does not say what the other 6 hours must be (level or list), so they are encoded as any ECON course; confirm with an advisor.",
+    "ECON 4421 appears in catalog footnote 6 but is not in data/course_index.txt (not scheduled in the last 11 terms) and does not appear in the catalog's ECON course listing; its title and credits could not be verified.",
+    "Catalog footnote 8 refers to the capstone as functioning for 'the B.S. ALIS degree' (apparently copied text); it is read as applying to this degree's 4500 requirement.",
+    "Total is 122 credit hours (catalog Total Credit Hours); the listed rows sum to 122 (4 hours for the Finite Mathematics / MATH 1551 + 1553 choice; 11 hours of Free Electives).",
+    "International Plan (optional designator): same requirements as GEML, plus two terms abroad and an oral ACTFL interview (Intermediate High; Intermediate Low for Chinese, Japanese or Russian), and at least one course each in (1) international relations (see INTA), (2) the global economy, (3) a country/area of the world (upper-division Modern Language courses count), and (4) a culminating course after the international experience. These can be met within regular ECON/Modern Languages offerings or by courses taken abroad. Not modelled as requirement items."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1315",
+            "CS 1301"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (4 hours each, 8 hours)."
+        },
+        {
+          "type": "choose",
+          "label": "Finite Mathematics / Calculus & Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ],
+          "note": "MATH 1711 (4 hours) or MATH 1551 and MATH 1553 (2 + 2 hours)."
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 2105",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 2106",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Statistics Elective",
+          "count": 1,
+          "options": [
+            "ECON 2250",
+            "MATH 3215",
+            "ISYE 3770",
+            "MGT 2250"
+          ],
+          "note": "Minimum grade of C; MGT 2250 requires a minimum grade of B."
+        },
+        {
+          "type": "credits",
+          "label": "Engineering/Science/Math Elective",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "AE",
+              "APPH",
+              "BIOL",
+              "BMED",
+              "CEE",
+              "CHBE",
+              "CHEM",
+              "EAS",
+              "ECE",
+              "ISYE",
+              "MATH",
+              "ME",
+              "MSE",
+              "NRE",
+              "PHYS"
+            ],
+            "minLevel": 1000,
+            "maxLevel": 2999
+          },
+          "description": "Any 1000- or 2000-level course with prefix AE, APPH, BIOL, BMED, CEE, CHBE, CHEM, EAS, ECE, ISYE, MATH, ME, MSE, NRE or PHYS."
+        },
+        {
+          "type": "credits",
+          "label": "Modern Languages (Field of Study)",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "ARBC",
+              "CHIN",
+              "FREN",
+              "GRMN",
+              "JAPN",
+              "KOR",
+              "LING",
+              "ML",
+              "RUSS",
+              "PERS",
+              "SPAN",
+              "ARCH",
+              "ECON",
+              "HTS",
+              "INTA",
+              "LMC",
+              "MUSI",
+              "PHIL",
+              "POL",
+              "PSYC",
+              "PUBP",
+              "SLS",
+              "SOC"
+            ]
+          },
+          "description": "6 hours of Modern Languages coursework (prefixes ARBC, CHIN, FREN, GRMN, JAPN, KOR, LING, ML, RUSS, PERS, SPAN; typically 1001, 1002 and/or 2001 of the concentration language). Courses outside the School of Modern Languages (including but not limited to ARCH, ECON, HTS, INTA, LMC, MUSI, PHIL, POL, PSYC, PUBP, SLS, SOC) may also count. Minimum grade C."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECON 3110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3120",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECON 3161",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "econ-electives",
+      "name": "ECON Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Development/International Economics electives",
+          "credits": 9,
+          "options": [
+            "ECON 4311",
+            "ECON 4351",
+            "ECON 4352",
+            "ECON 4357",
+            "ECON 4411",
+            "ECON 4415",
+            "ECON 4421"
+          ],
+          "description": "Nine of the 15 ECON Elective hours must be chosen from this list of Development Economics or International Economics courses. Minimum grade C."
+        },
+        {
+          "type": "credits",
+          "label": "Additional ECON electives",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "ECON"
+            ]
+          },
+          "description": "Remaining 6 of the 15 ECON Elective hours; the catalog does not state which ECON courses qualify. Minimum grade C."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 11,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Language",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "chinese",
+        "name": "Chinese",
+        "notes": [
+          "Chinese concentration: CHIN 4500 plus 21 credit hours of CHIN electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one CHIN 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (Chinese)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "CHIN 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, CHIN 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "Chinese electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "CHIN"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of CHIN courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one CHIN 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "french",
+        "name": "French",
+        "notes": [
+          "French concentration: FREN 4500 plus 21 credit hours of FREN electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one FREN 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (French)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "FREN 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, FREN 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "French electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "FREN"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of FREN courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one FREN 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "german",
+        "name": "German",
+        "notes": [
+          "German concentration: GRMN 4500 plus 21 credit hours of GRMN electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one GRMN 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (German)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "GRMN 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, GRMN 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "German electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "GRMN"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of GRMN courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one GRMN 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "japanese",
+        "name": "Japanese",
+        "notes": [
+          "Japanese concentration: JAPN 4500 plus 21 credit hours of JAPN electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one JAPN 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (Japanese)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "JAPN 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, JAPN 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "Japanese electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "JAPN"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of JAPN courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one JAPN 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "korean",
+        "name": "Korean",
+        "notes": [
+          "Korean concentration: KOR 4500 plus 21 credit hours of KOR electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one KOR 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (Korean)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "KOR 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, KOR 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "Korean electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "KOR"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of KOR courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one KOR 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "russian",
+        "name": "Russian",
+        "notes": [
+          "Russian concentration: RUSS 4500 plus 21 credit hours of RUSS electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one RUSS 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (Russian)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "RUSS 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, RUSS 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "Russian electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "RUSS"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of RUSS courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one RUSS 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spanish",
+        "name": "Spanish",
+        "notes": [
+          "Spanish concentration: SPAN 4500 plus 21 credit hours of SPAN electives at 2002 (or its equivalent), 3000-level and above, minimum grade C. Only one SPAN 34XX course (culture courses taught in English) may count toward 3 of those 21 hours."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/global-economics-modern-languages-bs/"
+        ],
+        "groups": [
+          {
+            "id": "modern-languages-concentration",
+            "name": "Modern Languages (Spanish)",
+            "notes": "Catalog footnote 7: students are strongly encouraged to study, intern, or work abroad in the language of study or to seek out internship or research opportunities with international organizations.",
+            "items": [
+              {
+                "type": "course",
+                "course": "SPAN 4500",
+                "minGrade": "C",
+                "note": "Capstone seminar and the only required language course. Plan to take it in the last spring semester before graduation. With approval of the Director/Assistant Director of Undergraduate Studies, SPAN 4699 (Undergraduate Research) may be substituted for a valid scheduling conflict (co-op, internship or study abroad in the spring of the senior year, or another required major course in the same time slot)."
+              },
+              {
+                "type": "credits",
+                "label": "Spanish electives (2002 or equivalent, 3000-level and above)",
+                "credits": 21,
+                "pool": {
+                  "subjects": [
+                    "SPAN"
+                  ],
+                  "minLevel": 2002
+                },
+                "description": "21 credit hours of SPAN courses at 2002 (or its equivalent), 3000-level and above. Minimum grade C. At most one SPAN 34XX course (culture course taught in English) may count, for 3 of the 21 hours."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "ECON 4421": {
+      "title": "Unknown (listed in catalog footnote 6 but not found in course index or catalog ECON course list)",
+      "credits": 3,
+      "note": "Credits and title could not be verified; 3 hours assumed only because every other course in the same list is 3 hours. Confirm with the School of Economics."
+    },
+    "RUSS 4699": {
+      "title": "Undergraduate Research",
+      "credits": 3,
+      "note": "Catalog lists RUSS 4699 as variable credit (1-12 hours); 3 shown to match the other languages' 4699 courses. May substitute for RUSS 4500 with approval."
+    }
+  }
+}

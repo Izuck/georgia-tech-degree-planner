@@ -1,0 +1,60 @@
+{
+  "id": "law-science-technology",
+  "kind": "minor",
+  "name": "Law, Science, and Technology",
+  "degree": "Minor in Law, Science, and Technology",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Public Policy",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-law-science-technology/"
+  ],
+  "notes": [
+    "Open to students of every college and major (per the program description).",
+    "No more than 9 credit hours of Special Topics courses may be included (a higher limit than the usual 6).",
+    "Elective PUBP courses must be numbered 3000 or above; 12 hours of electives plus the 3-hour required course make 15.",
+    "Students who began the LST minor before Fall 2003 may apply under earlier guidelines (see the Director of the Pre-Law Program).",
+    "The page does not state a transfer-credit limit, so the institute-wide rule applies."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Select one of the following",
+          "count": 1,
+          "options": [
+            "PUBP 3000",
+            "PUBP 3016",
+            "PUBP 3610",
+            "PUBP 4609"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "PUBP electives",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "PUBP"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "Elective PUBP courses numbered 3000 or above to reach the 15-hour requirement (12 hours beyond the required course); at most 9 hours of Special Topics."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

@@ -1,0 +1,54 @@
+{
+  "id": "history",
+  "kind": "minor",
+  "name": "History",
+  "degree": "Minor in History",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of History and Sociology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-history/"
+  ],
+  "notes": [
+    "Students majoring in HTS may not minor in History.",
+    "The catalog says only \"Select 15 credit hours of History courses\" (no course list). History courses are offered under the HTS subject (which also holds the sociology courses), so the pool is approximated as HTS courses; the school determines which count as History.",
+    "At least 9 of the 15 hours must be numbered 3000 or higher. Up to 3 hours taken outside of history may count toward the minor, with the approval of the school.",
+    "All courses must be letter-graded with a C or better (institute-wide).",
+    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
+    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+  ],
+  "groups": [
+    {
+      "id": "program-of-study",
+      "name": "Program of Study",
+      "items": [
+        {
+          "type": "credits",
+          "label": "History courses, upper division",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "HTS"
+            ],
+            "minLevel": 3000
+          },
+          "description": "History courses numbered 3000 or above (at least 9 of the 15 hours must be 3000-level or higher)."
+        },
+        {
+          "type": "credits",
+          "label": "History courses, any level",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "HTS"
+            ]
+          },
+          "description": "Remaining 6 hours of History courses at any level. Up to 3 hours taken outside of history may count, with school approval."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

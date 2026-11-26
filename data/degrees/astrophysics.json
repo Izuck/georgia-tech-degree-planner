@@ -1,0 +1,284 @@
+{
+  "id": "astrophysics",
+  "name": "Astrophysics",
+  "degree": "B.S. in Astrophysics",
+  "college": "College of Sciences (School of Physics)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/astrophysics-bs/",
+    "https://physics.gatech.edu/courses-spring-2027"
+  ],
+  "notes": [
+    "Students must have an overall GPA of 2.0 in all 3000- and 4000-level PHYS classes.",
+    "Pass-fail is only allowed for Free Electives.",
+    "The catalog states no offering-term restrictions for this degree. The School of Physics schedule pages (courses-fall-2026, courses-spring-2027) list single terms only and state no rotation."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority (computing)",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1371"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "polisci-hist",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "US history / government",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any HUM",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) core course"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "note": "Catalog footnote 1: if PHYS 2231 (Honors Physics I, 5 hrs) is taken, the extra hour goes toward Physics Electives."
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "note": "Catalog footnote 2: if PHYS 2232 (Honors Physics II, 5 hrs) is taken, the extra hour goes toward Physics Electives."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "choose",
+          "label": "Linear algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "note": "Catalog lists 2 credit hours for this slot (MATH 1553 is the 2-credit option)."
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any SS",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Sciences (SS) core courses"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 2551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552"
+        },
+        {
+          "type": "choose",
+          "label": "General chemistry",
+          "count": 1,
+          "options": [
+            "CHEM 1310",
+            "CHEM 1211K"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2304"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2303"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2210"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3201"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3122"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3123"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3141"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3143"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4142"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4143"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3022"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3210"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4147"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4247"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4347"
+        }
+      ]
+    },
+    {
+      "id": "physics-electives",
+      "name": "Physics Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Physics Electives",
+          "credits": 9,
+          "options": [
+            "PHYS 3120",
+            "PHYS 3151",
+            "PHYS 3202",
+            "PHYS 3232",
+            "PHYS 4261",
+            "PHYS 4263",
+            "PHYS 4604",
+            "PHYS 4605",
+            "PHYS 4699",
+            "PHYS 4760"
+          ],
+          "description": "9 hours from the listed PHYS courses (PHYS 4699 Undergraduate Research counts for at most 3 hours), or other courses approved by the advisor. Extra hours from PHYS 2231/2232 count here.",
+          "note": "Catalog footnote 3 also allows \"other courses if approved by advisor\" - not representable as a pool; check with the School of Physics advisor."
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 12,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses; pass/fail allowed only here"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

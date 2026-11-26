@@ -1,0 +1,307 @@
+{
+ "id": "biomedical-engineering",
+ "name": "Biomedical Engineering",
+ "degree": "B.S. in Biomedical Engineering",
+ "college": "College of Engineering",
+ "catalogYear": "2026-2027",
+ "totalCredits": 128,
+ "sources": [
+  "https://catalog.gatech.edu/programs/biomedical-engineering-bs/"
+ ],
+ "notes": [
+  "Students must average a 2.0 for all BMED coursework required by name and number.",
+  "Students must earn a 2.0 average in MATH 1551, MATH 1552, MATH 1553, MATH 2551, and MATH 2552.",
+  "A minimum of 39 credit hours of upper-division coursework (3000-level or higher) is required to graduate.",
+  "The degree has no concentrations. Optional designators (Cooperative Plan, International Plan, Research Option: 9 hr undergraduate research BMED 2698/2699/4698/4699 plus LMC 4701 and LMC 4702) can be combined with the electives; the catalog says Research Option hours can often be satisfied through electives without additional credit hours.",
+  "Coulter BME is a joint program of Georgia Tech and Emory."
+ ],
+ "groups": [
+  {
+   "id": "wellness",
+   "name": "Wellness",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Wellness",
+     "count": 1,
+     "options": [
+      "APPH 1040",
+      "APPH 1050",
+      "APPH 1060"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "institutional-priority",
+   "name": "Core IMPACTS: Institutional Priority",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Computing",
+     "count": 1,
+     "options": [
+      "CS 1371",
+      "CS 1301"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "math-quant",
+   "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+   "items": [
+    {
+     "type": "course",
+     "course": "MATH 1552"
+    }
+   ]
+  },
+  {
+   "id": "polisci",
+   "name": "Core IMPACTS: Political Science and U.S. History",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Political Science and U.S. History",
+     "count": 1,
+     "options": [
+      "HIST 2111",
+      "HIST 2112",
+      "INTA 1200",
+      "POL 1101",
+      "PUBP 3000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arts-hum",
+   "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Humanities (Any HUM)",
+     "credits": 6,
+     "pool": {
+      "flag": "humanities"
+     },
+     "description": "Any course carrying the HUM (Arts, Humanities, and Ethics) attribute"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "name": "Core IMPACTS: Communicating in Writing",
+   "items": [
+    {
+     "type": "course",
+     "course": "ENGL 1101"
+    },
+    {
+     "type": "course",
+     "course": "ENGL 1102"
+    }
+   ]
+  },
+  {
+   "id": "tms",
+   "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+   "notes": "PHYS 2231/2232 may replace PHYS 2211/2212; if taken, the extra hour goes to Free Electives. PHYS 2XXX (AP credit) is not allowed.",
+   "items": [
+    {
+     "type": "course",
+     "course": "PHYS 2211"
+    },
+    {
+     "type": "course",
+     "course": "PHYS 2212"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1551"
+    },
+    {
+     "type": "choose",
+     "label": "Linear algebra",
+     "count": 1,
+     "options": [
+      "MATH 1553",
+      "MATH 1554",
+      "MATH 1564"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "name": "Core IMPACTS: Social Sciences",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Social Sciences (Any SS)",
+     "credits": 9,
+     "pool": {
+      "flag": "social-science"
+     },
+     "description": "Any course carrying the SS (Social Sciences) attribute"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "name": "Field of Study",
+   "items": [
+    {
+     "type": "course",
+     "course": "BMED 1000"
+    },
+    {
+     "type": "course",
+     "course": "BMED 2110"
+    },
+    {
+     "type": "course",
+     "course": "COE 2001"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2551"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2552"
+    },
+    {
+     "type": "course",
+     "course": "CHEM 1211K"
+    }
+   ]
+  },
+  {
+   "id": "major",
+   "name": "Major Requirements",
+   "items": [
+    {
+     "type": "course",
+     "course": "BMED 2250"
+    },
+    {
+     "type": "course",
+     "course": "BMED 2310"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3100"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3110"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3310"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3410"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3520"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3600"
+    },
+    {
+     "type": "course",
+     "course": "BMED 3610"
+    },
+    {
+     "type": "course",
+     "course": "BMED 4000"
+    },
+    {
+     "type": "choose",
+     "label": "Capstone design",
+     "count": 1,
+     "options": [
+      "BMED 4602",
+      "BMED 4723"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other-eng-sci",
+   "name": "Other Engineering and Science Requirements",
+   "items": [
+    {
+     "type": "course",
+     "course": "CHEM 1315"
+    },
+    {
+     "type": "choose",
+     "label": "Statistics",
+     "count": 1,
+     "options": [
+      "BMED 2400",
+      "ISYE 3770",
+      "CEE 3770"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "MSE 2001"
+    },
+    {
+     "type": "course",
+     "course": "ECE 3710"
+    },
+    {
+     "type": "course",
+     "course": "ECE 3741"
+    }
+   ]
+  },
+  {
+   "id": "depth",
+   "name": "BMED Depth Electives",
+   "items": [
+    {
+     "type": "credits",
+     "label": "BMED Depth Electives",
+     "credits": 9,
+     "pool": {
+      "minLevel": 3000
+     },
+     "description": "Any course numbered 3000 or above with significant engineering content, or a maximum of 6 credit hours of undergraduate research. Research cannot count in both Depth and Breadth Elective categories."
+    }
+   ]
+  },
+  {
+   "id": "breadth",
+   "name": "BMED Breadth Electives",
+   "items": [
+    {
+     "type": "credits",
+     "label": "BMED Breadth Electives",
+     "credits": 15,
+     "pool": {
+      "any": true
+     },
+     "description": "Breadth electives can be satisfied with a minor, certificate, the Research Option or other coursework; consult the academic advisor on course selection."
+    }
+   ]
+  }
+ ],
+ "concentrations": null,
+ "courseInfo": {
+  "BMED 2698": {
+   "title": "Undergraduate Research Assistantship",
+   "credits": 1,
+   "note": "Research Option course (1-12 credit hours variable). Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+  }
+ }
+}

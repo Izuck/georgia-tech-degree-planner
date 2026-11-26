@@ -1,0 +1,104 @@
+{
+  "id": "quantum-sciences-technology",
+  "kind": "minor",
+  "name": "Quantum Sciences and Technology",
+  "degree": "Minor in Quantum Sciences and Technology",
+  "college": "College of Sciences",
+  "school": "School of Physics",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-quantum-sciences-technology/"
+  ],
+  "notes": [
+    "Offered by the School of Physics and open to all Georgia Tech students regardless of major.",
+    "PHYS 3143 prerequisites: (PHYS 2213 or PHYS 2304) and MATH 2551 and MATH 2552 (from the catalog footnote; not counted toward the minor).",
+    "Cross-listed courses are written PHYS/ECE 4751 and PHYS/MATH 4782 on the page; both prefixes are listed here and count as the same course. CS 3510/3511 are alternatives (regular or honors).",
+    "Additional electives: any Quantum Physics elective not already taken, PHYS 4699 Undergraduate Research (up to 3 credit hours), the listed chemistry, computer science, ECE and math courses, or other courses approved by the Minor Advisor (the Minor Advisor approval cannot be modeled as a pool).",
+    "CS 4550 is listed on the page with no title; it is not in the recent-schedule index and could not be verified."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 3143"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4143"
+        }
+      ]
+    },
+    {
+      "id": "quantum-elective",
+      "name": "Quantum Physics Elective",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Quantum Physics elective",
+          "count": 1,
+          "options": [
+            "PHYS 4261",
+            "PHYS 4262",
+            "PHYS 4263",
+            "PHYS 4751",
+            "ECE 4751",
+            "PHYS 4782",
+            "MATH 4782",
+            "PHYS 4260"
+          ],
+          "note": "PHYS 4751 = ECE 4751; PHYS 4782 = MATH 4782."
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "name": "Additional Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Additional electives",
+          "credits": 6,
+          "options": [
+            "PHYS 4261",
+            "PHYS 4262",
+            "PHYS 4263",
+            "PHYS 4751",
+            "ECE 4751",
+            "PHYS 4782",
+            "MATH 4782",
+            "PHYS 4260",
+            "PHYS 4699",
+            "CHEM 3412",
+            "CHEM 4452",
+            "CHEM 4485",
+            "CS 3510",
+            "CS 3511",
+            "CS 4220",
+            "CS 4510",
+            "CS 4550",
+            "ECE 3450",
+            "ECE 3550",
+            "MATH 3406",
+            "MATH 4107",
+            "MATH 4108",
+            "MATH 4317",
+            "MATH 4318"
+          ],
+          "description": "Six hours: any Quantum Physics elective above not already taken, PHYS 4699 (up to 3 credit hours), or the listed CHEM/CS/ECE/MATH courses; other courses may be approved by the Minor Advisor."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CS 4550": {
+      "title": "(title not stated on minor page)",
+      "credits": 3,
+      "note": "unverified: named on the minor page but absent from the recent-schedule index and catalog course listing; 3 credits assumed."
+    }
+  }
+}

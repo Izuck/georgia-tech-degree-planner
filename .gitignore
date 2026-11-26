@@ -1,0 +1,20 @@
+# build output
+node_modules/
+src-tauri/target/
+src-tauri/gen/
+ui-dist/
+app/
+installer/
+
+# personal data and local tooling: never commit saved plans or degree audits
+saves/
+.preview-saves/
+*.gtplan.json
+audit*.pdf
+.claude/
+tools/.cache/
+
+# OS and editor noise
+Thumbs.db
+.DS_Store
+*.log

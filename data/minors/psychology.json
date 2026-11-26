@@ -1,0 +1,44 @@
+{
+  "id": "psychology",
+  "kind": "minor",
+  "name": "Psychology",
+  "degree": "Minor in Psychology",
+  "college": "College of Sciences",
+  "school": "School of Psychology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-psychology/"
+  ],
+  "notes": [
+    "Available to all non-psychology majors.",
+    "Select 15 credit hours of electives, at least 9 of which are upper-division (3000+). The catalog table cites a footnote (fn 3) that is not displayed on the page, and does not name the subject of the electives; encoded as PSYC courses (the page is titled \"Psychology minor courses\"). Confirm with the School of Psychology advisor.",
+    "No more than 6 credit hours of Advanced Standing may be included.",
+    "A maximum of 3 credit hours of Special Problems or Undergraduate Research courses may count.",
+    "A maximum of 3 credit hours of Special Topics courses may count.",
+    "A course may not be used to satisfy the requirements of more than one minor or certificate.",
+    "Transfer credit (including AP/IB) limit is 3 hours, as in the Institute rules."
+  ],
+  "groups": [
+    {
+      "id": "psychology-minor-courses",
+      "name": "Psychology minor courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Psychology electives",
+          "credits": 15,
+          "options": [],
+          "pool": {
+            "subjects": [
+              "PSYC"
+            ]
+          },
+          "description": "Select 15 credit hours of electives (PSYC courses), at least 9 of which are upper-division (3000-level or above)"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

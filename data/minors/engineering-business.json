@@ -1,0 +1,127 @@
+{
+  "id": "engineering-business",
+  "kind": "minor",
+  "name": "Engineering and Business",
+  "degree": "Minor in Engineering and Business",
+  "college": "Scheller College of Business / College of Engineering (joint)",
+  "school": "Denning Technology & Management Program",
+  "catalogYear": "2026-2027",
+  "totalCredits": 22,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-engineering-business/"
+  ],
+  "notes": [
+    "Competitive-admission minor run through the Denning Technology & Management (T&M) Program (the catalog text calls it the \"technology & business minor\"). Application required; T&M accepts applications in October. Admission info and curriculum are on the Scheller Denning T&M pages linked from the catalog page.",
+    "Requires 22 credit hours completed AFTER acceptance to the T&M Program (more than the usual 15 to 18 hour minor size; the catalog total is 22 on both tracks).",
+    "Minimum cumulative GPA for applicants is 3.0 based on at least 12 hours earned at Georgia Tech; to stay in the program students must keep a 3.0 GPA in the courses required by the Denning T&M curriculum. All courses must be letter-graded with a C (2.00) or better.",
+    "Two tracks are published: one for Business Administration students (engineering/technology courses printed with COE and ME subject codes) and one for College of Engineering students (business courses, MGT). The catalog introduction says Design, Sciences and Ivan Allen College students also take part, but no separate track is printed for them; ask the T&M Program which track applies.",
+    "Transfer credit (including AP/IB): at most 3 hours."
+  ],
+  "groups": [],
+  "concentrations": {
+    "label": "Track",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "business-administration",
+        "name": "Business Administration students",
+        "notes": [
+          "Students admitted to the Denning T&M Program must also satisfy the requirements for their bachelor's degree.",
+          "The catalog lists ME 3743/ME 3744/ME 4741/ME 4742 here (the same courses appear as MGT 3743/3744/4741/4742 on the Engineering track)."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-engineering-business/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "COE 3002"
+              },
+              {
+                "type": "course",
+                "course": "ME 2110"
+              },
+              {
+                "type": "course",
+                "course": "ME 3141"
+              },
+              {
+                "type": "course",
+                "course": "ME 3743"
+              },
+              {
+                "type": "course",
+                "course": "ME 3744"
+              },
+              {
+                "type": "course",
+                "course": "ME 4741"
+              },
+              {
+                "type": "course",
+                "course": "ME 4742"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "name": "College of Engineering students",
+        "notes": [
+          "Students admitted to the Denning T&M Program must also satisfy the requirements for their bachelor's degree."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/minor-engineering-business/"
+        ],
+        "groups": [
+          {
+            "id": "required",
+            "name": "Required Courses",
+            "items": [
+              {
+                "type": "course",
+                "course": "MGT 3000"
+              },
+              {
+                "type": "choose",
+                "label": "Finance",
+                "count": 1,
+                "options": [
+                  "MGT 3078",
+                  "MGT 3062"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "MGT 3300"
+              },
+              {
+                "type": "course",
+                "course": "MGT 3743"
+              },
+              {
+                "type": "course",
+                "course": "MGT 3744"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4741"
+              },
+              {
+                "type": "course",
+                "course": "MGT 4742"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {}
+}

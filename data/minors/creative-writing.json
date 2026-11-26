@@ -1,0 +1,65 @@
+{
+  "id": "creative-writing",
+  "kind": "minor",
+  "name": "Creative Writing",
+  "degree": "Minor in Creative Writing",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-creative-writing/"
+  ],
+  "notes": [
+    "Not open to Literature, Media and Communication or Computational Media majors.",
+    "LMC 3234 Creative Writing is taken twice (6 hours); the catalog footnote says it \"should be taken twice depending on topic\".",
+    "Structure: 6 hours LMC 3234, 6 hours from three listed LMC courses (pick two), and 3 hours of LMC literature elective (15 total)."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "credits",
+          "label": "LMC 3234 Creative Writing (taken twice)",
+          "credits": 6,
+          "options": [
+            "LMC 3234"
+          ],
+          "description": "LMC 3234 Creative Writing, 3 hours, taken twice depending on topic (6 hours total)."
+        },
+        {
+          "type": "choose",
+          "label": "Select two of the following",
+          "count": 2,
+          "options": [
+            "LMC 3204",
+            "LMC 3236",
+            "LMC 4204"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "literature-elective",
+      "name": "LMC Literature Elective",
+      "items": [
+        {
+          "type": "choose",
+          "label": "LMC Literature Elective",
+          "count": 1,
+          "options": [
+            "LMC 2060",
+            "LMC 3202",
+            "LMC 3214",
+            "LMC 3226",
+            "LMC 3252"
+          ]
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

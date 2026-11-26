@@ -1,0 +1,123 @@
+{
+  "id": "archaeology",
+  "kind": "minor",
+  "name": "Archaeology",
+  "degree": "Minor in Archaeology",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of History and Sociology",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-archaeology/"
+  ],
+  "notes": [
+    "The catalog page does not name the offering school; School of History and Sociology / Ivan Allen College is inferred from the HTS course prefix.",
+    "HTS 3090 Doing Archaeology is 4 credit hours, so choosing it makes the minor 16 hours rather than 15.",
+    "Approaches and Responsibilities: if HTS 3090 is taken, the student has satisfied How We Do Archaeology and must take one course from the Why We Do Archaeology list; if HTS 3091 is taken, the student has satisfied Why We Do Archaeology and must take one course from the How We Do Archaeology list. The planner cannot condition on the earlier choice, so the item allows both lists; apply the rule manually.",
+    "Further Archaeological Knowledge: 6 hours from Why We Do Archaeology, How We Do Archaeology, or Practicing Archaeology. HTS 4695 (Internship) and HTS 4699 (Undergraduate Research) are variable credit (1-12) and count only when supervised by an archaeology faculty member. The catalog gives no cap on these hours; the institute guideline of at most 6 hours of special-topics/research applies.",
+    "ARCH 4833 is Special Topics: Architectural Technology (Architectronics) only."
+  ],
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Archaeological Foundations",
+      "items": [
+        {
+          "type": "course",
+          "course": "HTS 1090"
+        },
+        {
+          "type": "choose",
+          "label": "Sharing the Past or Doing Archaeology",
+          "count": 1,
+          "options": [
+            "HTS 3091",
+            "HTS 3090"
+          ],
+          "note": "HTS 3090 is 4 credit hours. HTS 3090 satisfies How We Do Archaeology; HTS 3091 satisfies Why We Do Archaeology."
+        }
+      ]
+    },
+    {
+      "id": "approaches",
+      "name": "Approaches and Responsibilities",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Approaches and Responsibilities",
+          "credits": 3,
+          "options": [
+            "HTS 3091",
+            "HTS 2084",
+            "HTS 2100",
+            "HTS 3012",
+            "HTS 3082",
+            "INTA 2050",
+            "HTS 3090",
+            "HTS 2101",
+            "HTS 3100",
+            "ARCH 2111",
+            "ARCH 4107",
+            "ARCH 4143",
+            "ARCH 4833",
+            "BIOS 3600",
+            "BIOS 3753",
+            "BIOS 4550",
+            "CP 4510",
+            "CS 4440",
+            "CS 4460",
+            "CS 4625",
+            "CS 4650",
+            "CS 4476"
+          ],
+          "description": "One course from the list NOT satisfied by the foundations choice: a course from Why We Do Archaeology if HTS 3090 was taken, or from How We Do Archaeology if HTS 3091 was taken."
+        }
+      ]
+    },
+    {
+      "id": "further",
+      "name": "Further Archaeological Knowledge",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Further Archaeological Knowledge",
+          "credits": 6,
+          "options": [
+            "HTS 3091",
+            "HTS 2084",
+            "HTS 2100",
+            "HTS 3012",
+            "HTS 3082",
+            "INTA 2050",
+            "HTS 3090",
+            "HTS 2101",
+            "HTS 3100",
+            "ARCH 2111",
+            "ARCH 4107",
+            "ARCH 4143",
+            "ARCH 4833",
+            "BIOS 3600",
+            "BIOS 3753",
+            "BIOS 4550",
+            "CP 4510",
+            "CS 4440",
+            "CS 4460",
+            "CS 4625",
+            "CS 4650",
+            "CS 4476",
+            "HTS 4695",
+            "HTS 4699"
+          ],
+          "description": "6 hours from Why We Do Archaeology, How We Do Archaeology, or Practicing Archaeology (HTS 4695, HTS 4699 only if supervised by an archaeology faculty member)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CS 4625": {
+      "title": "Intelligent and Interactive Systems",
+      "credits": 3
+    }
+  }
+}

@@ -1,0 +1,940 @@
+{
+ "id": "civil-engineering",
+ "name": "Civil Engineering",
+ "degree": "B.S. in Civil Engineering",
+ "college": "College of Engineering",
+ "catalogYear": "2026-2027",
+ "totalCredits": 128,
+ "sources": [
+  "https://catalog.gatech.edu/programs/civil-engineering-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-standard-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-construction-infrastructure-systems-engineering-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-geosystems-engineering-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-structural-engineering-mechanics-materials-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-transportation-systems-engineering-bs/",
+  "https://catalog.gatech.edu/programs/civil-engineering-water-resources-engineering-bs/"
+ ],
+ "notes": [
+  "No pass-fail allowed, except for CS 1171. CEE 4801 not allowed toward degree.",
+  "Students must earn a 2.0 average in all CEE courses (quality points in CEE courses must be at least twice the CEE credit hours; latest grade counts on repeats; a CEE course may not be repeated for this purpose if the original grade was C or higher).",
+  "A C or better is required in MATH 1551, MATH 1552, MATH 1553, MATH 2552, PHYS 2211, CHEM 1310 and COE 2001 (catalog Prerequisites and Other Requirements).",
+  "Students pick one of six options (Standard or one of five concentrations); each totals 128 credit hours. The degree overview page lists the same six.",
+  "Research Option (optional designator): at least 9 units of undergraduate research (CEE 2698/4698 paid or CEE 2699/4699 credit) over 2+ terms, thesis, plus LMC 4701 and LMC 4702 (1 hr each). Co-op, International Plan and BS/MS options also exist (see catalog).",
+  "Validator credit-total warnings for the Transportation (126) and Water Resources (122) options are an artifact: the catalog lists CEE 4699 (variable credit, indexed at 1 cr) among those concentration-elective choices, so the checker counts 1 cr instead of 3. The catalog total is 128 for every option."
+ ],
+ "groups": [
+  {
+   "id": "wellness",
+   "name": "Wellness Requirement",
+   "items": [
+    {
+     "type": "choose",
+     "label": "Wellness",
+     "count": 1,
+     "options": [
+      "APPH 1040",
+      "APPH 1050",
+      "APPH 1060"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "core-impacts",
+   "name": "Core IMPACTS",
+   "items": [
+    {
+     "type": "course",
+     "course": "CS 1371"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1552",
+     "minGrade": "C"
+    },
+    {
+     "type": "choose",
+     "label": "Political Science and U.S. History",
+     "count": 1,
+     "options": [
+      "HIST 2111",
+      "HIST 2112",
+      "INTA 1200",
+      "POL 1101",
+      "PUBP 3000"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "ENGL 1101"
+    },
+    {
+     "type": "course",
+     "course": "ENGL 1102"
+    },
+    {
+     "type": "credits",
+     "label": "Arts, Humanities, and Ethics",
+     "credits": 6,
+     "description": "Any 6 credit hours of Core IMPACTS approved humanities (HUM) courses",
+     "pool": {
+      "flag": "humanities"
+     }
+    },
+    {
+     "type": "credits",
+     "label": "Social Sciences",
+     "credits": 9,
+     "description": "Any 9 credit hours of Core IMPACTS approved social science (SS) courses. ECON 2100/2101/2105/2106 (the engineering economics requirement) may count here.",
+     "pool": {
+      "flag": "social-science"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tms",
+   "name": "Technology, Mathematics, and Sciences",
+   "items": [
+    {
+     "type": "course",
+     "course": "PHYS 2211",
+     "minGrade": "C",
+     "note": "If PHYS 2231 is taken, the extra credit hour goes to Free Electives."
+    },
+    {
+     "type": "course",
+     "course": "PHYS 2212"
+    },
+    {
+     "type": "course",
+     "course": "MATH 1551",
+     "minGrade": "C"
+    },
+    {
+     "type": "choose",
+     "label": "Linear Algebra",
+     "count": 1,
+     "options": [
+      "MATH 1553",
+      "MATH 1554",
+      "MATH 1564"
+     ],
+     "minGrade": "C",
+     "note": "MATH 1553 (2 cr) is listed; MATH 1554 / 1564 are the listed alternatives. Catalog states a C or better in MATH 1553."
+    }
+   ]
+  },
+  {
+   "id": "field-of-study",
+   "name": "Field of Study",
+   "items": [
+    {
+     "type": "course",
+     "course": "COE 2001",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2551"
+    },
+    {
+     "type": "course",
+     "course": "MATH 2552",
+     "minGrade": "C"
+    },
+    {
+     "type": "course",
+     "course": "CHEM 1310",
+     "minGrade": "C"
+    },
+    {
+     "type": "choose",
+     "label": "Biology / Earth science",
+     "count": 1,
+     "options": [
+      [
+       "BIOS 1107",
+       "BIOS 1107L"
+      ],
+      [
+       "BIOS 1108",
+       "BIOS 1108L"
+      ],
+      "EAS 2600"
+     ],
+     "note": "4 credit hours"
+    }
+   ]
+  },
+  {
+   "id": "major",
+   "name": "Major Requirements",
+   "items": [
+    {
+     "type": "credits",
+     "label": "Ethics requirement",
+     "credits": 3,
+     "description": "Complete one course on the GT Ethics attribute list during the program (may overlap other requirements).",
+     "pool": {
+      "flag": "ethics"
+     },
+     "shared": true
+    },
+    {
+     "type": "choose",
+     "label": "Economics requirement",
+     "count": 1,
+     "options": [
+      "ECON 2100",
+      "ECON 2101",
+      "ECON 2105",
+      "ECON 2106"
+     ],
+     "shared": true,
+     "note": "Economics requirement carries no separate hours; ECON 2100/2101/2105/2106 also count toward Core IMPACTS Social Science."
+    },
+    {
+     "type": "course",
+     "course": "CEE 1070"
+    },
+    {
+     "type": "course",
+     "course": "CEE 1090"
+    },
+    {
+     "type": "course",
+     "course": "CEE 2040"
+    },
+    {
+     "type": "course",
+     "course": "CEE 2090"
+    },
+    {
+     "type": "course",
+     "course": "CEE 2300"
+    },
+    {
+     "type": "course",
+     "course": "CEE 3020"
+    },
+    {
+     "type": "course",
+     "course": "CEE 3040"
+    },
+    {
+     "type": "course",
+     "course": "CEE 3090"
+    },
+    {
+     "type": "choose",
+     "label": "Statistics",
+     "count": 1,
+     "options": [
+      "CEE 3770",
+      "ISYE 3770",
+      "MATH 3670"
+     ]
+    },
+    {
+     "type": "course",
+     "course": "CEE 4090"
+    },
+    {
+     "type": "course",
+     "course": "COE 3001"
+    }
+   ]
+  }
+ ],
+ "concentrations": {
+  "label": "Option",
+  "pick": 1,
+  "required": true,
+  "options": [
+   {
+    "id": "standard",
+    "name": "Standard Option",
+    "groups": [
+     {
+      "id": "standard-electives",
+      "name": "CE Breadth and Technical Electives",
+      "items": [
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 3,
+        "options": [
+         "CEE 3051",
+         "CEE 4100",
+         "CEE 4200",
+         "CEE 4300",
+         "CEE 3400",
+         "CEE 4600"
+        ],
+        "note": "Select three (9 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "Hydraulic Engineering or Geotechnical Engineering",
+        "count": 1,
+        "options": [
+         "CEE 4200",
+         "CEE 3400"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 18,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-standard-bs/"
+    ]
+   },
+   {
+    "id": "construction",
+    "name": "Construction and Infrastructure Systems Engineering",
+    "groups": [
+     {
+      "id": "construction-reqs",
+      "name": "Construction and Infrastructure Systems Engineering Concentration",
+      "items": [
+       {
+        "type": "course",
+        "course": "CEE 4100"
+       },
+       {
+        "type": "choose",
+        "label": "Concentration electives",
+        "count": 3,
+        "options": [
+         "CEE 4050",
+         "CEE 4110",
+         "CEE 4120",
+         "CEE 4130",
+         "CEE 4140",
+         "CEE 4150",
+         "CEE 4160",
+         "CEE 4161",
+         "CEE 4170",
+         "CEE 4180",
+         "CEE 4005",
+         "CEE 4803",
+         "CEE 6125",
+         "CEE 6651",
+         "CEE 6652",
+         "CEE 6185",
+         "CEE 8813"
+        ],
+        "note": "Select three (9 cr). CEE 4803 topic: Infrastructure Finance; CEE 8813 topics: Data Analytics for CEE Systems, Sustainable Buildings, Quantitative Methods for Construction Research."
+       },
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 2,
+        "options": [
+         "CEE 3051",
+         "CEE 4200",
+         "CEE 4300",
+         "CEE 3400",
+         "CEE 4600"
+        ],
+        "note": "Select two (6 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "Hydraulic Engineering or Geotechnical Engineering",
+        "count": 1,
+        "options": [
+         "CEE 4200",
+         "CEE 3400"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 9,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-construction-infrastructure-systems-engineering-bs/"
+    ]
+   },
+   {
+    "id": "geosystems",
+    "name": "Geosystems Engineering",
+    "groups": [
+     {
+      "id": "geosystems-reqs",
+      "name": "Geosystems Engineering Concentration",
+      "items": [
+       {
+        "type": "course",
+        "course": "CEE 3400"
+       },
+       {
+        "type": "choose",
+        "label": "Concentration electives",
+        "count": 2,
+        "options": [
+         "CEE 4406",
+         "CEE 4420",
+         "CEE 4430",
+         "CEE 4450",
+         "CEE 4460",
+         "CEE 4803"
+        ],
+        "note": "Select two (6 cr). CEE 4803 topics: Infrastructure Failure Analysis; Coastal Geotech & Sea-Level Rise."
+       },
+       {
+        "type": "choose",
+        "label": "Structures / earth systems / water / environmental",
+        "count": 1,
+        "options": [
+         "CEE 3051",
+         "EAS 4610",
+         "CEE 4200",
+         "CEE 4300"
+        ],
+        "note": "Select one (3 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 3,
+        "options": [
+         "CEE 3051",
+         "CEE 4100",
+         "CEE 4200",
+         "CEE 4300",
+         "CEE 4600"
+        ],
+        "note": "Select three (9 cr)."
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 9,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-geosystems-engineering-bs/"
+    ]
+   },
+   {
+    "id": "structural",
+    "name": "Structural Engineering, Mechanics, and Materials",
+    "groups": [
+     {
+      "id": "structural-reqs",
+      "name": "Structural Engineering, Mechanics, and Materials Concentration",
+      "items": [
+       {
+        "type": "course",
+        "course": "CEE 3051"
+       },
+       {
+        "type": "course",
+        "course": "CEE 3055"
+       },
+       {
+        "type": "choose",
+        "label": "Structural design course",
+        "count": 1,
+        "options": [
+         "CEE 4510",
+         "CEE 4520",
+         "CEE 4530"
+        ],
+        "note": "Select one (3 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "Structures concentration elective",
+        "count": 1,
+        "options": [
+         "CEE 4406",
+         "CEE 4510",
+         "CEE 4520",
+         "CEE 4530",
+         "CEE 4540",
+         "CEE 4550",
+         "CEE 4551",
+         "CEE 4552",
+         "CEE 4560",
+         "CEE 4791",
+         "CEE 4793"
+        ],
+        "note": "Select one (3 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 2,
+        "options": [
+         "CEE 4100",
+         "CEE 4200",
+         "CEE 4300",
+         "CEE 3400",
+         "CEE 4600"
+        ],
+        "note": "Select two (6 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "Hydraulic Engineering or Geotechnical Engineering",
+        "count": 1,
+        "options": [
+         "CEE 4200",
+         "CEE 3400"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 9,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-structural-engineering-mechanics-materials-bs/"
+    ]
+   },
+   {
+    "id": "transportation",
+    "name": "Transportation Systems Engineering",
+    "groups": [
+     {
+      "id": "transportation-reqs",
+      "name": "Transportation Systems Engineering Concentration",
+      "items": [
+       {
+        "type": "course",
+        "course": "CEE 4600"
+       },
+       {
+        "type": "choose",
+        "label": "Concentration electives",
+        "count": 3,
+        "options": [
+         "CEE 4161",
+         "CEE 4610",
+         "CEE 4620",
+         "CEE 4650",
+         "CEE 4803",
+         "CEE 4699",
+         "CEE 6603",
+         "CEE 6651",
+         "CEE 6636",
+         "CEE 8813"
+        ],
+        "note": "Select three (9 cr). CEE 4803 topics: Ped Infra Design & Asses; Transportation Simulation and Impact Assess. CEE 8813 topic: Transport Systems Analysis. Max 3 credits of research (CEE 4699) toward the concentration; topic must be in the area and approved."
+       },
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 2,
+        "options": [
+         "CEE 3051",
+         "CEE 4100",
+         "CEE 4200",
+         "CEE 4300",
+         "CEE 3400"
+        ],
+        "note": "Select two (6 cr)."
+       },
+       {
+        "type": "choose",
+        "label": "Hydraulic Engineering or Geotechnical Engineering",
+        "count": 1,
+        "options": [
+         "CEE 4200",
+         "CEE 3400"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 9,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-transportation-systems-engineering-bs/"
+    ]
+   },
+   {
+    "id": "water",
+    "name": "Water Resources Engineering",
+    "groups": [
+     {
+      "id": "water-reqs",
+      "name": "Water Resources Engineering Concentration",
+      "items": [
+       {
+        "type": "course",
+        "course": "CEE 4200"
+       },
+       {
+        "type": "choose",
+        "label": "Water Resources elective",
+        "count": 1,
+        "options": [
+         "CEE 4210",
+         "CEE 4211",
+         "CEE 6271",
+         "CEE 8813",
+         "CEE 4699"
+        ],
+        "note": "Select one (3 cr). CEE 8813 topic: Eco-hydrology. CEE 4699 research limited to 3 credits toward major requirements, topic approved."
+       },
+       {
+        "type": "choose",
+        "label": "Coastal Engineering elective",
+        "count": 1,
+        "options": [
+         "CEE 4225",
+         "CEE 6225",
+         "CEE 6210",
+         "CEE 6215",
+         "CEE 8813",
+         "CEE 4699"
+        ],
+        "note": "Select one (3 cr). CEE 4225 or CEE 6225 (catalog lists \"or\"). CEE 8813 topic: Coastal Hazards."
+       },
+       {
+        "type": "choose",
+        "label": "Environmental Fluid Mechanics elective",
+        "count": 1,
+        "options": [
+         "CEE 4310",
+         "CEE 4803",
+         "CEE 6251",
+         "CEE 6261",
+         "CEE 6281",
+         "CEE 4699"
+        ],
+        "note": "Select one (3 cr). CEE 4803 topic: Storm Water Design."
+       },
+       {
+        "type": "choose",
+        "label": "CE Breadth Electives",
+        "count": 3,
+        "options": [
+         "CEE 3051",
+         "CEE 4100",
+         "CEE 4300",
+         "CEE 3400",
+         "CEE 4600"
+        ],
+        "note": "Select three (9 cr)."
+       },
+       {
+        "type": "credits",
+        "label": "CE Technical Electives",
+        "credits": 9,
+        "description": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, CEE 8812. Max 3 cr combined of CEE 4699 and CEE 4900. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+        "pool": {
+         "subjects": [
+          "CEE"
+         ],
+         "minLevel": 3000,
+         "maxLevel": 9999,
+         "exclude": [
+          "CEE 4801",
+          "CEE 8811",
+          "CEE 8812"
+         ]
+        },
+        "options": [
+         "CHBE 2130",
+         "ME 3322",
+         "MSE 3001",
+         "COA 4010",
+         "CP 4010",
+         "CP 4020",
+         "CP 4310",
+         "CP 4510"
+        ]
+       },
+       {
+        "type": "credits",
+        "label": "Approved Electives",
+        "credits": 6,
+        "description": "Free elective hours. Maximum 3 cr of CEE 2699. MATH 1113, PHYS 2802 and PHYS 2XXX (AP credit) are not allowed.",
+        "pool": {
+         "any": true,
+         "exclude": [
+          "MATH 1113",
+          "PHYS 2802"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "https://catalog.gatech.edu/programs/civil-engineering-water-resources-engineering-bs/"
+    ]
+   }
+  ]
+ },
+ "courseInfo": {
+  "CEE 4699": {
+   "note": "Max 3 credit hours of CEE 4699/CEE 4900 count as CE technical electives; in Transportation and Water Resources concentrations max 3 credits of research counts toward the concentration electives (topic approved)."
+  },
+  "CEE 2699": {
+   "note": "Maximum 3 credit hours allowed as Approved Electives."
+  },
+  "CEE 4050": {
+   "title": "Infrastructure System Management",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4161": {
+   "title": "AI For Smart Cities",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4420": {
+   "title": "Subsurface Characterization",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4430": {
+   "title": "Environmental Geotechnics",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4450": {
+   "title": "Introduction to Petroleum Geomechanics",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4540": {
+   "title": "Infrastructure Rehabilitation",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4551": {
+   "title": "Historic Structures",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 4650": {
+   "title": "Site Development Planning and Design in Transportation",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CHBE 2130": {
+   "title": "Chemical Engineering Thermodynamics I",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "COA 4010": {
+   "title": "COA 4010 (title not verified)",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "PHYS 2802": {
+   "title": "PHYS 2802 (title not verified)",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  },
+  "CEE 8811": {
+   "title": "CEE 8811 (title not verified)",
+   "credits": 3,
+   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+  }
+ }
+}

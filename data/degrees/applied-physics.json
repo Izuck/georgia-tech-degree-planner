@@ -1,0 +1,577 @@
+{
+  "id": "applied-physics",
+  "name": "Applied Physics",
+  "degree": "B.S. in Applied Physics",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/applied-physics-bs/",
+    "https://catalog.gatech.edu/programs/applied-physics-general-bs/",
+    "https://catalog.gatech.edu/programs/applied-physics-business-option-bs/",
+    "https://catalog.gatech.edu/programs/applied-physics-physics-living-systems-bs/"
+  ],
+  "notes": [
+    "Pass-fail only allowed for Free Electives. Students must have an overall GPA of 2.0 in all 3000- and 4000-level PHYS classes.",
+    "Three catalog pages: General, Business Option, Physics of Living Systems (all 122 hours). General and Business Option each offer Applied Electives either as a free choice of PHYS/Technical electives, or as an NRE Track or an ECE Track; this is modeled as one 15-hour pool with the track rules in its description (approximation).",
+    "The Research Option designator (see Physics page) is optional and not modeled.",
+    "The catalog lists no semester-offering statements for physics courses; physics.gatech.edu publishes only per-term schedules, no rotation."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-inst",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Introductory computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1371"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-math",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "impacts-polisci",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "impacts-hum",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM (humanities) courses, 6 hours"
+        }
+      ]
+    },
+    {
+      "id": "impacts-tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "note": "If PHYS 2231 (Honors Physics I, 5 hrs) is taken instead, the extra hour goes toward Physics or Technical Electives."
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "note": "If PHYS 2232 (Honors Physics II, 5 hrs) is taken instead, the extra hour goes toward Physics or Technical Electives."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "choose",
+          "label": "Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-ss",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any Social Sciences (SS) courses, 9 hours",
+          "note": "In the Business Option, ECON 2106 satisfies 3 of these hours."
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 2551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552"
+        },
+        {
+          "type": "choose",
+          "label": "General chemistry",
+          "count": 1,
+          "options": [
+            "CHEM 1310",
+            "CHEM 1211K"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2303"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2304"
+        }
+      ]
+    },
+    {
+      "id": "upper-physics",
+      "name": "Upper-Level Physics",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 3120"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3122"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3123"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3141"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3143"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3201"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3208"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 3209",
+          "note": "PHYS 3209 is accepted as a prerequisite for APHY majors"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4321"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4604"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 4605"
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Option",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "general",
+        "name": "General",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-physics-general-bs/"
+        ],
+        "notes": [
+          "Applied Electives (15) may follow the NRE or ECE track; Free Electives 15 hrs."
+        ],
+        "groups": [
+          {
+            "id": "applied-electives",
+            "name": "Applied Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Applied Electives",
+                "credits": 15,
+                "options": [
+                  "CHEM 3411",
+                  "CHEM 3412",
+                  "CHEM 3511",
+                  "EAS 2750",
+                  "EAS 4300",
+                  "EAS 4430",
+                  "MATH 2106",
+                  "MATH 3215",
+                  "MATH 3235",
+                  "MATH 4320",
+                  "MATH 4347",
+                  "MATH 4581",
+                  "NRE 3301",
+                  "NRE 4610",
+                  "NRE 2120",
+                  "NRE 3301",
+                  "NRE 3208",
+                  "NRE 3316",
+                  "NRE 3112",
+                  "ECE 3040",
+                  "ECE 3400",
+                  "ECE 3450",
+                  "ECE 4350",
+                  "ECE 4470",
+                  "ECE 4500",
+                  "ECE 4751",
+                  "ECE 4460",
+                  "ECE 4754",
+                  "ECE 4755",
+                  "ECE 4415",
+                  "ECE 4430",
+                  "ECE 4502",
+                  "ECE 4370",
+                  "ECE 4391",
+                  "ECE 4452",
+                  "ECE 4723"
+                ],
+                "pool": {
+                  "subjects": [
+                    "PHYS"
+                  ]
+                },
+                "description": "Applied Electives, 15 hours, in ONE of three ways: (1) Any PHYS or Technical Elective, 15 hours; (2) NRE Track: NRE 2120, NRE 3301, NRE 3208 or NRE 3316, NRE 3112 (12 hrs) + 3 hrs PHYS/Technical Elective (NRE 3301 not allowed as the technical elective); (3) ECE Track: ECE 3040, ECE 3400 or ECE 3450, two ECE electives from ECE 4350, 4470, 4500, 4751, 4460, 4754, 4755, 4415, 4430, 4502, 4370, 4391, 4452, 4723 (6 hrs), + 2 hrs PHYS/Technical Elective.",
+                "note": "Max six credit hours below 3000-level; max nine credit hours of PHYS 2699 or PHYS 4699. If PHYS 2231/2232 (Honors) is taken, the extra hour goes toward Physics or Technical Electives in the appropriate track. Technical elective list: any PHYS course, CHEM 3411, 3412, 3511, EAS 2750, 4300, 4430, MATH 2106, 3215, 3235, 4320, 4347, 4581, NRE 3301, NRE 4610."
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 15,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business Option",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-physics-business-option-bs/"
+        ],
+        "notes": [
+          "ECON 2106 counts toward the 9-hour Social Sciences core requirement; free electives drop to 3 hours."
+        ],
+        "groups": [
+          {
+            "id": "applied-electives",
+            "name": "Applied Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Applied Electives",
+                "credits": 15,
+                "options": [
+                  "CHEM 3411",
+                  "CHEM 3412",
+                  "CHEM 3511",
+                  "EAS 2750",
+                  "EAS 4300",
+                  "EAS 4430",
+                  "MATH 2106",
+                  "MATH 3215",
+                  "MATH 3235",
+                  "MATH 4320",
+                  "MATH 4347",
+                  "MATH 4581",
+                  "NRE 3301",
+                  "NRE 4610",
+                  "NRE 2120",
+                  "NRE 3301",
+                  "NRE 3208",
+                  "NRE 3316",
+                  "NRE 3112",
+                  "ECE 3040",
+                  "ECE 3400",
+                  "ECE 3450",
+                  "ECE 4350",
+                  "ECE 4470",
+                  "ECE 4500",
+                  "ECE 4751",
+                  "ECE 4460",
+                  "ECE 4754",
+                  "ECE 4755",
+                  "ECE 4415",
+                  "ECE 4430",
+                  "ECE 4502",
+                  "ECE 4370",
+                  "ECE 4391",
+                  "ECE 4452",
+                  "ECE 4723"
+                ],
+                "pool": {
+                  "subjects": [
+                    "PHYS"
+                  ]
+                },
+                "description": "Applied Electives, 15 hours, in ONE of three ways: (1) Any PHYS or Technical Elective, 15 hours; (2) NRE Track: NRE 2120, NRE 3301, NRE 3208 or NRE 3316, NRE 3112 (12 hrs) + 3 hrs PHYS/Technical Elective (NRE 3301 not allowed as the technical elective); (3) ECE Track: ECE 3040, ECE 3400 or ECE 3450, two ECE electives from ECE 4350, 4470, 4500, 4751, 4460, 4754, 4755, 4415, 4430, 4502, 4370, 4391, 4452, 4723 (6 hrs), + 2 hrs PHYS/Technical Elective.",
+                "note": "Max six credit hours below 3000-level; max nine credit hours of PHYS 2699 or PHYS 4699. If PHYS 2231/2232 (Honors) is taken, the extra hour goes toward Physics or Technical Electives in the appropriate track. Technical elective list: any PHYS course, CHEM 3411, 3412, 3511, EAS 2750, 4300, 4430, MATH 2106, 3215, 3235, 4320, 4347, 4581, NRE 3301, NRE 4610."
+              }
+            ]
+          },
+          {
+            "id": "business",
+            "name": "Business Option",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECON 2106",
+                "shared": true,
+                "note": "Required for the Business Option. Also satisfies 3 hours of the Core IMPACTS Social Sciences requirement, so it is not extra hours (the 122-hour total only works with it counted once)."
+              },
+              {
+                "type": "choose",
+                "label": "Accounting",
+                "count": 1,
+                "options": [
+                  "ACCT 2101",
+                  "MGT 3000"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Management / organizational behavior",
+                "count": 1,
+                "options": [
+                  "MGT 3101",
+                  "MGT 3150",
+                  "PSYC 2220"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Business electives (choose two)",
+                "count": 2,
+                "options": [
+                  "MGT 3062",
+                  "MGT 3078",
+                  "MGT 3300",
+                  "MGT 3660",
+                  "MGT 4015",
+                  "MGT 4026",
+                  "MGT 4029",
+                  "MGT 4030",
+                  "MGT 4191",
+                  "MGT 4192",
+                  "MGT 4193",
+                  "MGT 4194",
+                  "MGT 4303",
+                  "MGT 4304",
+                  "MGT 4307",
+                  "MGT 4335",
+                  "MGT 4670"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 3,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pols",
+        "name": "Physics of Living Systems",
+        "sources": [
+          "https://catalog.gatech.edu/programs/applied-physics-physics-living-systems-bs/"
+        ],
+        "notes": [
+          "Max 4 hours of PHYS 4699; PHYS 4801-4803 with permission, max 3 credit hours (in the technical elective)."
+        ],
+        "groups": [
+          {
+            "id": "pols",
+            "name": "Physics of Living Systems Concentration",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Physics of Living Systems courses",
+                "credits": 12,
+                "options": [
+                  "PHYS 3207",
+                  "PHYS 4251",
+                  "PHYS 4250",
+                  "PHYS 4301",
+                  "PHYS 4699",
+                  "PHYS 4745",
+                  "PHYS 4801",
+                  "PHYS 4802",
+                  "PHYS 4803"
+                ],
+                "description": "Select 12 hours from the listed courses"
+              }
+            ]
+          },
+          {
+            "id": "electives",
+            "name": "Physics or Technical Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Physics or Technical Electives",
+                "credits": 3,
+                "options": [
+                  "CHEM 3411",
+                  "CHEM 3412",
+                  "CHEM 3511",
+                  "EAS 2750",
+                  "EAS 4300",
+                  "EAS 4430",
+                  "MATH 2106",
+                  "MATH 3215",
+                  "MATH 3235",
+                  "MATH 4320",
+                  "MATH 4347",
+                  "MATH 4581",
+                  "NRE 3301",
+                  "NRE 4610"
+                ],
+                "pool": {
+                  "subjects": [
+                    "PHYS"
+                  ]
+                },
+                "description": "Any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4581, NRE 3301, NRE 4610",
+                "note": "Max 4 hours of PHYS 4699; PHYS 4801, 4802, 4803 with permission, max 3 credit hours."
+              }
+            ]
+          },
+          {
+            "id": "free",
+            "name": "Free Electives",
+            "items": [
+              {
+                "type": "credits",
+                "label": "Free Electives",
+                "credits": 15,
+                "pool": {
+                  "any": true
+                },
+                "description": "Any courses; pass/fail only allowed for Free Electives"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "MGT 3150": {
+      "title": "Principles of Management",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4030": {
+      "title": "International Accounting",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4191": {
+      "title": "The Entrepreneurship Forum",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "MGT 4307": {
+      "title": "Strategic Marketing",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    },
+    "EAS 4430": {
+      "title": "Remote Sensing and Data Analysis",
+      "credits": 3,
+      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+    }
+  }
+}

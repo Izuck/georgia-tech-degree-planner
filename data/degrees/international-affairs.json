@@ -1,0 +1,324 @@
+{
+  "id": "international-affairs",
+  "name": "International Affairs",
+  "degree": "B.S. in International Affairs",
+  "college": "Ivan Allen College of Liberal Arts",
+  "catalogYear": "2026-2027",
+  "totalCredits": 122,
+  "sources": [
+    "https://catalog.gatech.edu/programs/international-affairs-bs/"
+  ],
+  "notes": [
+    "Minimum grade of C is required in INTA 1110, 2010, 2040, 3110, 3203, 3301, 4500 and in all INTA electives (catalog footnote 2). INTA 2001 carries no minimum-grade footnote.",
+    "Students must complete 39 hours of upper division (3000/4000-level) coursework. Fifteen hours of the non-major cluster, free electives, language, HTS, or technical elective requirements must be upper division (3000/4000-level) (catalog footnote 5; see https://catalog.gatech.edu/rules/13/).",
+    "Foreign language: the catalog lists \"Modern Languages\" as 12 hours and states \"Students must complete twelve credit hours of the same language.\" It also states: \"For all language courses, the language of instruction must be the same as the language of learning. English-taught culture courses will not apply to language requirements but can be used as humanities credit.\" The catalog does not enumerate language subjects; the pool below uses the modern-language subject codes found in the course index (ARBC, CHIN, FREN, GRMN, JAPN, KOR, RUSS, SPAN), which is an approximation.",
+    "Technical elective: one course (3 hours) from the 14 courses the catalog lists (footnote 4). The list includes CS 1301 and CS 1315, which are also the Institutional Priority (Computing) courses; the catalog does not say whether one course can count for both, so they are encoded as separate requirements.",
+    "History Requirement (3 hours): the catalog row has only the footnote \"Choose one non-U.S. History course\" and no course list; it is encoded as an open pool of HIST courses excluding HIST 2111 and HIST 2112, which is an approximation.",
+    "Footnote 3 of the catalog (\"15 credits required in either the same prefix or part of a coherent theme\") is not attached to any row of the requirements table; it is not encoded as a separate requirement.",
+    "Lab Science (two 4-hour courses): the catalog does not enumerate a list; it is modeled as an open pool of lab-science subjects (PHYS, CHEM, BIOS, EAS, PSYC, NEUR), which is an approximation.",
+    "MATH 1551 + MATH 1553 (2 + 2 hours) is the alternative to MATH 1711 (4 hours) for the Technology, Mathematics, and Sciences math requirement. MATH 1712 or MATH 1552 satisfies Mathematics and Quantitative Skills.",
+    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours (state Communication and Quantitative Outcomes rule), and the Georgia legislative requirements (US/Georgia history and constitution) before 90 hours; the Political Science and U.S. History item covers them.",
+    "Optional extras described on the catalog page, not required for the degree: International Plan (26 weeks abroad over two terms; uses INTA 1110, INTA 3301, INTA 3203 or an approved INTA elective/upper-division language course, and INTA 4500 or ML 4500 as the culminating course); UROP Research Option (9 hours research, LMC 4701, LMC 4702, thesis); BS/MS in International Affairs (apply after 45 GT hours; GPA of 3.5 or higher in Ivan Allen College courses).",
+    "Free Electives: 13 hours (catalog total 122). The catalog page has no option/track sub-pages."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1315",
+            "CS 1301"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Mathematics and Quantitative Skills",
+          "count": 1,
+          "options": [
+            "MATH 1712",
+            "MATH 1552"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Two lab science courses of 4 hours each (8 hours total), any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses."
+        },
+        {
+          "type": "choose",
+          "label": "Technology, Mathematics, and Sciences: Mathematics",
+          "count": 1,
+          "options": [
+            "MATH 1711",
+            [
+              "MATH 1551",
+              "MATH 1553"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "INTA 2010",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2040",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "INTA electives (1000-4000 level)",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "minLevel": 1000,
+            "maxLevel": 4999,
+            "exclude": [
+              "INTA 1110",
+              "INTA 2010",
+              "INTA 2040",
+              "INTA 3110",
+              "INTA 3203",
+              "INTA 3301",
+              "INTA 4500",
+              "INTA 2001"
+            ]
+          },
+          "description": "Nine hours of INTA electives at the 1000-, 2000-, 3000-, or 4000-level. Minimum grade of C."
+        },
+        {
+          "type": "choose",
+          "label": "Technical elective",
+          "count": 1,
+          "options": [
+            "BMED 2400",
+            "CP 4510",
+            "CS 1301",
+            "CS 1315",
+            "CS 1331",
+            "CS 2316",
+            "EAS 3110",
+            "EAS 4480",
+            "ECE 2020",
+            "ID 3103",
+            "LMC 3402",
+            "ME 2016",
+            "MGT 2210",
+            "MGT 4052"
+          ],
+          "note": "Catalog footnote 4: technical elective."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "INTA 1110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 2001"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3110",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3203",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 3301",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "INTA 4500",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "additional-inta",
+      "name": "Additional INTA Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "INTA electives (3000/4000-level)",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "INTA"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999,
+            "exclude": [
+              "INTA 1110",
+              "INTA 2010",
+              "INTA 2040",
+              "INTA 3110",
+              "INTA 3203",
+              "INTA 3301",
+              "INTA 4500",
+              "INTA 2001"
+            ]
+          },
+          "description": "Twelve hours of INTA electives at the 3000/4000-level. Minimum grade of C."
+        },
+        {
+          "type": "credits",
+          "label": "Modern Languages",
+          "credits": 12,
+          "pool": {
+            "subjects": [
+              "ARBC",
+              "CHIN",
+              "FREN",
+              "GRMN",
+              "JAPN",
+              "KOR",
+              "RUSS",
+              "SPAN"
+            ]
+          },
+          "description": "Twelve credit hours of the SAME modern language. The language of instruction must be the same as the language of learning; English-taught culture courses do not apply to the language requirement (but can be used as humanities credit)."
+        },
+        {
+          "type": "choose",
+          "label": "Economics Requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "History Requirement",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "HIST"
+            ],
+            "exclude": [
+              "HIST 2111",
+              "HIST 2112"
+            ]
+          },
+          "description": "One non-U.S. History course (3 hours)."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 13,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (pass/fail allowed)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

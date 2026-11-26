@@ -1,0 +1,49 @@
+{
+  "id": "materials-science-engineering",
+  "kind": "minor",
+  "name": "Materials Science and Engineering",
+  "degree": "Minor in Materials Science and Engineering",
+  "college": "College of Engineering",
+  "school": "School of Materials Science and Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-materials-science-engineering/"
+  ],
+  "notes": [
+    "For non-MSE majors. Participants need the appropriate prerequisites and the approval of their home school academic advisor; contact the associate chair for Undergraduate Programs in MSE.",
+    "15 hours of MSE courses, of which at least 9 hours must be 3000-level or higher. The catalog lists no required courses, only \"Select 15 credit hours of MSE coursework\". All courses must be letter-graded with a C (2.00) or better.",
+    "Special Topics: a maximum of 3 credit hours. No Special Problems, Undergraduate Research or Internship coursework may be used (the pool excludes MSE 2698/2699/4698/4699/8901/8903).",
+    "Transfer credit (including AP/IB): at most 3 hours.",
+    "The pool does not cap course level; MSE courses numbered 6000 and above are in the pool only because the catalog does not exclude them."
+  ],
+  "groups": [
+    {
+      "id": "mse-courses",
+      "name": "MSE Coursework",
+      "items": [
+        {
+          "type": "credits",
+          "label": "MSE coursework",
+          "credits": 15,
+          "pool": {
+            "subjects": [
+              "MSE"
+            ],
+            "exclude": [
+              "MSE 2698",
+              "MSE 2699",
+              "MSE 4698",
+              "MSE 4699",
+              "MSE 8901",
+              "MSE 8903"
+            ]
+          },
+          "description": "Any 15 credit hours of MSE courses; at least 9 hours at the 3000 level or higher; max 3 hours of Special Topics; no Special Problems, Undergraduate Research or Internship courses."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

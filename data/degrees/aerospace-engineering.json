@@ -1,0 +1,412 @@
+{
+  "id": "aerospace-engineering",
+  "name": "Aerospace Engineering",
+  "degree": "B.S. in Aerospace Engineering",
+  "college": "College of Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 131,
+  "sources": [
+    "https://catalog.gatech.edu/programs/aerospace-engineering-bs/",
+    "https://ae.gatech.edu/options-courses",
+    "https://ae.gatech.edu/undergraduate-curriculum"
+  ],
+  "notes": [
+    "Pass-fail only allowed for Free Electives.",
+    "Minimum grade of C required in each 1000- and 2000-level mathematics and physics course; a math/physics course with a D or F must be repeated the next semester the student is in residence.",
+    "A 2.0 or higher overall GPA is required to schedule COE 2001 (AE department page also says this applies to AE 2010).",
+    "At the 3000-level and above, no more than two D grades are permitted in required AE (core and AE Options) and required COE courses; additional D grades must be repeated.",
+    "ME 2202, ME 3322 and PHYS 2XXX (AP credit) are not allowed (catalog footnote on the physics/Technology requirement).",
+    "Senior design is a two-semester sequence (Design I then Design II) in one of three tracks: aircraft (AE 4311/4312), space (AE 4321/4322) or rotorcraft (AE 4331/4332). Keep the same track for both semesters."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1371"
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "pol-hist",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahe",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM (Humanities) course"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "notes": "PHYS 2211/2212 may be replaced by PHYS 2231/2232 (5 credit hours each); the excess hour then counts toward Free Electives. MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Linear algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS (Social Sciences) course. ECON 2100/2101/2105/2106 (engineering economics requirement) also counts for 3 of these hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 2551",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MSE 2001"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 1310"
+        },
+        {
+          "type": "course",
+          "course": "AE 1601"
+        },
+        {
+          "type": "course",
+          "course": "COE 2001",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Economics requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true,
+          "note": "Engineering students must complete one of these; the course also satisfies 3 hours of Core IMPACTS Social Sciences. (Catalog lists no separate credit hours.)"
+        },
+        {
+          "type": "course",
+          "course": "AE 2010",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "AE 2220",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "COE 3001"
+        },
+        {
+          "type": "course",
+          "course": "AE 2610",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "AE 2611",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "AE 3330"
+        },
+        {
+          "type": "course",
+          "course": "AE 3030"
+        },
+        {
+          "type": "course",
+          "course": "AE 3140"
+        },
+        {
+          "type": "course",
+          "course": "AE 3530"
+        },
+        {
+          "type": "course",
+          "course": "AE 3531"
+        },
+        {
+          "type": "course",
+          "course": "AE 3610"
+        },
+        {
+          "type": "choose",
+          "label": "Senior design I",
+          "count": 1,
+          "options": [
+            "AE 4311",
+            "AE 4321",
+            "AE 4331"
+          ],
+          "note": "Aircraft / Space System / Rotorcraft Design I (conceptual design)"
+        },
+        {
+          "type": "choose",
+          "label": "Senior design II",
+          "count": 1,
+          "options": [
+            "AE 4312",
+            "AE 4322",
+            "AE 4332"
+          ],
+          "note": "Must match the track chosen for Design I"
+        },
+        {
+          "type": "choose",
+          "label": "Flight dynamics",
+          "count": 1,
+          "options": [
+            "AE 4531",
+            "AE 4532"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "AE 4451"
+        },
+        {
+          "type": "course",
+          "course": "AE 4610"
+        },
+        {
+          "type": "credits",
+          "label": "AE Options",
+          "credits": 6,
+          "options": [
+            "AE 4040",
+            "AE 4071",
+            "AE 4080",
+            "AE 4132",
+            "AE 4220",
+            "AE 4361",
+            "AE 4552",
+            "AE 4580",
+            "AE 4701",
+            "AE 4760",
+            "AE 4791",
+            "AE 4793",
+            "AE 4803",
+            "AE 4453",
+            "AE 4806"
+          ],
+          "description": "Catalog: AE courses from list supplied by School (4000-level AE elective courses). Seniors with GPA 3.25+ and instructor approval may use one 6000-level AE lecture course.",
+          "note": "AE 4803 special-topics titles currently listed by the department: Configuration Aerodynamics and Flight Performance; AIM Foundations of Scientific Machine Learning; Introduction to Flight Test Engineering; Intro to Safety by Design OR Accident Causation Prevention (credit for this OR AE 4376, not both); Numerical Analysis and Algorithms; Planetary Spacecraft Development (only 1 semester may count); Robotics and Autonomy; Space Instrumentation for Life Detection."
+        }
+      ]
+    },
+    {
+      "id": "non-ae",
+      "name": "Non-AE Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "ME 1670"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3710"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3741"
+        },
+        {
+          "type": "choose",
+          "label": "Math Option",
+          "count": 1,
+          "options": [
+            "MATH 3215",
+            "MATH 3670",
+            "MATH 4305",
+            "MATH 4317",
+            "MATH 4320",
+            "MATH 4347",
+            "MATH 4541",
+            "MATH 4581",
+            "MATH 4640"
+          ],
+          "note": "Catalog Math Options list; 3 credit hours"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 9,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses. Pass-fail is allowed only here."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "AE 4311": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4321": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4331": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4312": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4322": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4332": {
+      "offeredNote": "AE department: senior design is now a 2-semester sequence (Design I and Design II); it can be started in Fall and completed in Spring, or started in Spring and completed in Fall. No plans for senior design courses in the summer semester.",
+      "offeredSource": "https://ae.gatech.edu/undergraduate-curriculum",
+      "note": "Two-semester sequence (Design I then II); may start Fall or Spring; not planned for summer."
+    },
+    "AE 4803": {
+      "note": "Special topics; only the topics listed on the AE Options page count as AE Options."
+    },
+    "AE 4701": {
+      "note": "Department lists this as AE/ME 4701 Wind Engineering."
+    },
+    "AE 4552": {
+      "title": "Humans and Autonomy",
+      "credits": 3,
+      "note": "Listed on AE Options page but not in the registration-based course index; credits assumed 3."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "architecture",
+  "name": "Architecture",
+  "degree": "B.S. in Architecture",
+  "college": "College of Design",
+  "catalogYear": "2026-2027",
+  "totalCredits": 124,
+  "sources": [
+    "https://catalog.gatech.edu/programs/architecture-bs/"
+  ],
+  "notes": [
+    "Pass/fail is allowed for Free Electives only.",
+    "Every architectural design studio (ARCH 1016, 1017, 2016, 2017, 3016, 3017, 4016, 4017) requires a grade of C or higher. International Plan students must also complete each studio with a C or above to move forward in the sequence.",
+    "Catalog footnote 2: a cluster option of 11 hours of Architecture courses with a grade of C or higher may be used in place of ARCH 4016 and ARCH 4017 (5 + 6 = 11 hours). This requires advisor approval; it is encoded here as the standard ARCH 4016 + ARCH 4017 pair.",
+    "International Plan (optional): students need a minimum 2.5 GPA at the time of application, and may not study abroad until the first four foundational studios are complete. Its requirements (foreign language proficiency, globally focused courses, international experience, capstone) are not itemized on the catalog page, so they are not encoded here.",
+    "The catalog's MATH 1553 (Introduction to Linear Algebra) is listed at 2 credit hours, which is what the catalog table totals (124) assume.",
+    "The catalog page has no concentrations, tracks or options; the program page has a 'Designators and Options' tab that contains only the International Plan description."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Institutional Priority: Computing",
+          "count": 1,
+          "options": [
+            "CS 1301",
+            "CS 1315"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved Humanities (HUM) course (6 hours)"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Lab Science (Core IMPACTS)",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours)."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        }
+      ]
+    },
+    {
+      "id": "core-impacts-ss",
+      "name": "Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved Social Science (SS) course (9 hours)"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ARCH 1016",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 1017",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 1020"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 1060"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 2111"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "ARCH 2016",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 2017",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 2020"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 2112"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 2211"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 3016",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 3017",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 3231"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 4015"
+        },
+        {
+          "type": "course",
+          "course": "ARCH 4016",
+          "minGrade": "C",
+          "note": "Catalog footnote 2: an approved 11-hour cluster of Architecture courses (grade C or higher) may replace ARCH 4016 and ARCH 4017; see advisor."
+        },
+        {
+          "type": "course",
+          "course": "ARCH 4017",
+          "minGrade": "C",
+          "note": "Catalog footnote 2: an approved 11-hour cluster of Architecture courses (grade C or higher) may replace ARCH 4016 and ARCH 4017; see advisor."
+        },
+        {
+          "type": "course",
+          "course": "ARCH 3010"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives",
+          "credits": 12,
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses (pass/fail allowed)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

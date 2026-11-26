@@ -1,0 +1,438 @@
+{
+  "id": "nuclear-radiological-engineering",
+  "name": "Nuclear and Radiological Engineering",
+  "degree": "B.S. in Nuclear and Radiological Engineering",
+  "college": "College of Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 126,
+  "sources": [
+    "https://catalog.gatech.edu/programs/nuclear-radiological-bs/",
+    "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-nuclear-engineering-bs/",
+    "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-radiological-engineering-bs/"
+  ],
+  "notes": [
+    "Students must satisfy the requirements of EITHER the Nuclear Engineering (NE) concentration OR the Radiological Science and Engineering (RSE) concentration; both may be completed by using free or engineering electives.",
+    "No pass-fail courses allowed except for the Ethics overlay requirement.",
+    "Minimum Major GPA of 2.0. Major GPA includes all required NRE and ME classes plus classes used for the concentration; if a class is repeated only the last grade counts. Minimum grade C.",
+    "Ethics Overlay may be Core IMPACTS Arts, Humanities & Ethics or Social Sciences and can be any course from the GT-approved ethics list.",
+    "Students can receive credit for only one of ECON 2100, 2101, 2105, 2106, except 6 hours for both ECON 2105 and 2106.",
+    "CHEM 1211K can substitute for CHEM 1310 (CHEM 1211K and 1212K recommended for pre-health students).",
+    "Math/Science elective, Engineering elective and Free elective rules are given in the group notes. The catalog also has a footnote 11 on the 2000-level free electives that is not visible in the page text."
+  ],
+  "groups": [
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Computing",
+          "count": 1,
+          "options": [
+            "CS 1371",
+            "CS 1301"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "pol-hist",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahe",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM (Humanities) course"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "notes": "PHYS 2211/2212 may be replaced by PHYS 2231/2232 (5 credit hours each); the excess hour then counts toward Free Electives. MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Linear algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS (Social Sciences) course. ECON 2100/2101/2105/2106 (engineering economics requirement) also counts for 3 of these hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "CHEM 1310"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MSE 2001"
+        },
+        {
+          "type": "course",
+          "course": "NRE 2120"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Economics requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true,
+          "note": "Engineering students must complete one of these; the course also satisfies 3 hours of Core IMPACTS Social Sciences. (Catalog lists no separate credit hours.)"
+        },
+        {
+          "type": "course",
+          "course": "NRE 3026"
+        },
+        {
+          "type": "course",
+          "course": "NRE 3112"
+        },
+        {
+          "type": "course",
+          "course": "NRE 3208"
+        },
+        {
+          "type": "course",
+          "course": "NRE 3301"
+        },
+        {
+          "type": "course",
+          "course": "NRE 3316"
+        },
+        {
+          "type": "course",
+          "course": "NRE 4350"
+        },
+        {
+          "type": "course",
+          "course": "NRE 4351"
+        }
+      ]
+    },
+    {
+      "id": "non-nre",
+      "name": "Non-NRE Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "COE 2001"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3710"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3741"
+        },
+        {
+          "type": "course",
+          "course": "ISYE 3025"
+        },
+        {
+          "type": "course",
+          "course": "ME 3322"
+        },
+        {
+          "type": "course",
+          "course": "ME 3340"
+        },
+        {
+          "type": "choose",
+          "label": "Probability and statistics",
+          "count": 1,
+          "options": [
+            "MATH 3670",
+            "ECE 3077",
+            "ISYE 3770"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Math/Science elective",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "MATH",
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "CS",
+              "EAS",
+              "PSYC",
+              "ISYE"
+            ],
+            "minLevel": 2000
+          },
+          "description": "Any Math or Science course at the 2000 level or higher (catalog does not list subjects), with the exception of selected 1000-level courses BIOS 1107/1107L, BIOS 1108/1108L and CHEM 1212K. Cannot duplicate other BSNRE requirements."
+        },
+        {
+          "type": "credits",
+          "label": "Engineering elective",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "AE",
+              "BMED",
+              "CEE",
+              "CHBE",
+              "COE",
+              "CS",
+              "ECE",
+              "ISYE",
+              "ME",
+              "MSE",
+              "NRE",
+              "ENGR"
+            ],
+            "minLevel": 2000,
+            "exclude": [
+              "ME 3141",
+              "ME 3743",
+              "ME 3744",
+              "ME 4741",
+              "ME 4742",
+              "ME 4753",
+              "ME 4699",
+              "ME 4903",
+              "NRE 4699",
+              "NRE 4903"
+            ]
+          },
+          "description": "Any College of Engineering class at the 2000 level or higher excluding ME 3141, 3700, 3720, 3743, 3744, 4741, 4742, 4753 and project-type courses (VIP, 2699, 2903, 4699, 4903). Cannot duplicate other BSNRE requirements."
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Free Electives (1000-level or higher)",
+          "credits": 3,
+          "pool": {
+            "any": true
+          },
+          "description": "Cannot duplicate any other material used to satisfy BSNRE degree requirements."
+        },
+        {
+          "type": "credits",
+          "label": "Free Electives (2000-level or higher)",
+          "credits": 9,
+          "pool": {
+            "any": true,
+            "minLevel": 2000
+          },
+          "description": "At least 9 hours of free electives must be at the 2000 level or above, except that 4 hours may be satisfied with one of BIOS 1107/1107L, BIOS 1108/1108L or CHEM 1212K."
+        }
+      ]
+    }
+  ],
+  "concentrations": {
+    "label": "Concentration",
+    "pick": 1,
+    "required": true,
+    "options": [
+      {
+        "id": "nuclear-engineering",
+        "name": "Nuclear Engineering",
+        "sources": [
+          "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-nuclear-engineering-bs/"
+        ],
+        "notes": [
+          "NE concentration requires ME 3345, NRE 4210, NRE 4214."
+        ],
+        "groups": [
+          {
+            "id": "ne-conc",
+            "name": "Nuclear Energy Concentration requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "ME 3345"
+              },
+              {
+                "type": "course",
+                "course": "NRE 4210"
+              },
+              {
+                "type": "course",
+                "course": "NRE 4214"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "radiological-science",
+        "name": "Radiological Science and Engineering",
+        "sources": [
+          "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-radiological-engineering-bs/"
+        ],
+        "notes": [
+          "RSE concentration requires NRE 4328 and two courses from NRE 4407, NRE 4750, NRE 4803 (Nuclear Safeguards)."
+        ],
+        "groups": [
+          {
+            "id": "rse-conc",
+            "name": "Radiological Science and Engineering Concentration requirements",
+            "items": [
+              {
+                "type": "course",
+                "course": "NRE 4328"
+              },
+              {
+                "type": "choose",
+                "label": "Select two courses",
+                "count": 2,
+                "options": [
+                  "NRE 4407",
+                  "NRE 4750",
+                  "NRE 4803"
+                ],
+                "note": "NRE 4803 must be the Special Topics section \"Nuclear Safeguards\"."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "courseInfo": {
+    "NRE 4803": {
+      "title": "Special Topics (Nuclear Safeguards)",
+      "credits": 3,
+      "note": "Catalog lists \"NRE 4803 Special Topics (Nuclear Safeguards)\" as an RSE option; not in the registration-based course index. Credit assumed 3 from the catalog's \"Select two courses: 6\"."
+    }
+  }
+}

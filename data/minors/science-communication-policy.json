@@ -1,0 +1,75 @@
+{
+  "id": "science-communication-policy",
+  "kind": "minor",
+  "name": "Science Communication and Policy",
+  "degree": "Minor in Science Communication and Policy",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication / Jimmy and Rosalynn Carter School of Public Policy (joint)",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-science-communication-policy/"
+  ],
+  "notes": [
+    "Open to all undergraduate students in any major.",
+    "Optional 3- to 6-credit-hour study abroad experience in AI and journalism offered by CNN in partnership with LMC (LMC 3813 Special Topics, CNN Academy Dublin, is in the elective list).",
+    "The catalog page states no rules beyond the institute-wide ones. The page labels the electives \"9\" (9 hours = three courses). LMC 3813 counts only as the CNN Academy Dublin topic."
+  ],
+  "groups": [
+    {
+      "id": "required",
+      "name": "Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "LMC 3310"
+        },
+        {
+          "type": "course",
+          "course": "PUBP 4410"
+        }
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Electives",
+          "credits": 9,
+          "options": [
+            "LMC 3415",
+            "LMC 3412",
+            "LMC 3318",
+            "LMC 3404",
+            "LMC 3408",
+            "LMC 4406",
+            "LMC 3813",
+            "PUBP 3230",
+            "PUBP 3244",
+            "PUBP 3510",
+            "PUBP 4414",
+            "PUBP 4514"
+          ],
+          "description": "Nine hours (three courses) from the listed electives."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "PUBP 3230": {
+      "title": "STEM Education Policy",
+      "credits": 3
+    },
+    "PUBP 4514": {
+      "title": "Mass Communication Policy",
+      "credits": 3
+    },
+    "LMC 3408": {
+      "title": "The Rhetoric of Technical Narratives",
+      "credits": 3
+    }
+  }
+}

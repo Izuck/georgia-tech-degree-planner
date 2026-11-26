@@ -1,0 +1,53 @@
+{
+  "id": "biology",
+  "kind": "minor",
+  "name": "Biology",
+  "degree": "Minor in Biology",
+  "college": "College of Sciences",
+  "school": "School of Biological Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-biology/"
+  ],
+  "notes": [
+    "Available to all non-biology majors.",
+    "Biology electives are any BIOS-prefix coursework. At least 9 of the 15 hours must be at the 3000 level or higher.",
+    "Special-topics limit: at most 6 hours of Special Topics, or 3 hours of Special Topics plus 3 hours of one of Special Problems, Undergraduate Research, Biology TA Experience, or Biology Internship. 6 hours of Special Problems, Undergraduate Research, Biology TA Experience or Biology Internship may not be used.",
+    "Transfer credit (including AP/IB) is limited to 3 hours."
+  ],
+  "groups": [
+    {
+      "id": "electives",
+      "name": "Biology electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Biology electives (3000-level or higher)",
+          "credits": 9,
+          "pool": {
+            "subjects": [
+              "BIOS"
+            ],
+            "minLevel": 3000,
+            "maxLevel": 4999
+          },
+          "description": "At least 9 credit hours of BIOS courses numbered 3000 or above (subject to the special-topics/research limits in the notes)."
+        },
+        {
+          "type": "credits",
+          "label": "Biology electives (any level)",
+          "credits": 6,
+          "pool": {
+            "subjects": [
+              "BIOS"
+            ]
+          },
+          "description": "Remaining 6 credit hours of any BIOS-prefix courses (subject to the special-topics/research limits in the notes)."
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {}
+}

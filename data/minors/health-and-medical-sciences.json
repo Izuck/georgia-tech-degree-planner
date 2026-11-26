@@ -1,0 +1,219 @@
+{
+  "id": "health-and-medical-sciences",
+  "kind": "minor",
+  "name": "Health and Medical Sciences",
+  "degree": "Minor in Health and Medical Sciences",
+  "college": "College of Sciences",
+  "catalogYear": "2026-2027",
+  "totalCredits": 15,
+  "sources": [
+    "https://catalog.gatech.edu/programs/minor-health-and-medical-sciences/"
+  ],
+  "notes": [
+    "Primarily for students interested in pre-professional health programs or medical research. See the HMED Minor website for declaration instructions.",
+    "Breadth rule: at least 9 credits must come from courses with School designators (BIOS, CHEM, COS, NEUR, PHYS, PSYC) other than the student's home school designator, spanning at least two schools other than the home school; at most 6 credits may come from the home unit.",
+    "All courses must come from the approved list. Core IMPACTS courses may not count toward the minor.",
+    "Special Topics: at most 6 hours, or 3 hours of Special Topics plus 3 hours of Undergraduate Research (research must be pre-approved as health-related by the minor advisor). Only the specific special-topics titles listed in the catalog are approved (see each course note).",
+    "Transfer credit limit is 3 hours; at least 9 hours must be 3000-level or above.",
+    "The approved list includes variable-credit research courses (1-3 hours) and 4-5 hour lab/lecture courses; the catalog gives only the 15-hour total, so the chosen courses must total 15 hours.",
+    "The catalog does not name an offering school for this minor; the course designators (BIOS, CHEM, COS, NEUR, PHYS, PSYC) are all College of Sciences units.",
+    "The page lists many Special Topics (e.g. BIOS 4803, NEUR 4803, PSYC 3803/4803) with different titles under one course number; these are encoded once per course number."
+  ],
+  "groups": [
+    {
+      "id": "approved",
+      "name": "Courses approved for Health and Medical Sciences minor",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Approved health-related courses",
+          "credits": 15,
+          "options": [
+            "BIOS 1107",
+            "BIOS 1107L",
+            "BIOS 1108",
+            "BIOS 1108L",
+            "BIOS 1207",
+            "BIOS 1207L",
+            "BIOS 1208",
+            "BIOS 1208L",
+            "BIOS 2500",
+            "BIOS 2600",
+            "BIOS 2601",
+            "BIOS 2610",
+            "BIOS 2611",
+            "BIOS 2699",
+            "BIOS 3380",
+            "BIOS 3381",
+            "BIOS 3400",
+            "BIOS 3450",
+            "BIOS 3451",
+            "BIOS 3753",
+            "BIOS 3754",
+            "BIOS 3755",
+            "BIOS 3756",
+            "BIOS 4012",
+            "BIOS 4015",
+            "BIOS 4100",
+            "BIOS 4150",
+            "BIOS 4200",
+            "BIOS 4238",
+            "BIOS 4340",
+            "BIOS 4401",
+            "BIOS 4440",
+            "BIOS 4464",
+            "BIOS 4471",
+            "BIOS 4480",
+            "BIOS 4500",
+            "BIOS 4505",
+            "BIOS 4510",
+            "BIOS 4520",
+            "BIOS 4540",
+            "BIOS 4545",
+            "BIOS 4560",
+            "BIOS 4570",
+            "BIOS 4607",
+            "BIOS 4651",
+            "BIOS 4699",
+            "BIOS 4746",
+            "BIOS 4801",
+            "BIOS 4803",
+            "CHEM 1211K",
+            "CHEM 1212K",
+            "CHEM 1310",
+            "CHEM 1315",
+            "CHEM 2311",
+            "CHEM 2312",
+            "CHEM 2380",
+            "CHEM 2699",
+            "CHEM 3511",
+            "CHEM 3521",
+            "CHEM 3522",
+            "CHEM 4311",
+            "CHEM 4521",
+            "CHEM 4581",
+            "CHEM 4582",
+            "CHEM 4760",
+            "CHEM 4765",
+            "CHEM 4699",
+            "COS 3801",
+            "NEUR 2000",
+            "NEUR 2010",
+            "NEUR 2010L",
+            "NEUR 2699",
+            "NEUR 3001",
+            "NEUR 3003",
+            "NEUR 3010",
+            "NEUR 4100",
+            "NEUR 4200",
+            "NEUR 4300",
+            "NEUR 4400",
+            "NEUR 4803",
+            "NEUR 4699",
+            "PHYS 2211",
+            "PHYS 2212",
+            "PHYS 2213",
+            "PHYS 2231",
+            "PHYS 2232",
+            "PHYS 2699",
+            "PHYS 4250",
+            "PHYS 4251",
+            "PHYS 4699",
+            "PSYC 1101",
+            "PSYC 2103",
+            "PSYC 2210",
+            "PSYC 2230",
+            "PSYC 2280",
+            "PSYC 2699",
+            "PSYC 2760",
+            "PSYC 3000",
+            "PSYC 3009",
+            "PSYC 3012",
+            "PSYC 3040",
+            "PSYC 3100",
+            "PSYC 3790",
+            "PSYC 3803",
+            "PSYC 4010",
+            "PSYC 4020",
+            "PSYC 4025",
+            "PSYC 4090",
+            "PSYC 4100",
+            "PSYC 4260",
+            "PSYC 4690",
+            "PSYC 4699",
+            "PSYC 4740",
+            "PSYC 4745",
+            "PSYC 4803"
+          ],
+          "description": "Select 15 credit hours from the approved list, with at least 9 hours from at least two schools other than the home school and at most 6 hours from the home unit"
+        }
+      ]
+    }
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "BIOS 4480": {
+      "title": "Evolutionary Developmental Biology - How to Build an Organism",
+      "credits": 2,
+      "note": "Not in recent schedule data; title and credits from the catalog page (2 hours)."
+    },
+    "CHEM 4760": {
+      "title": "Biocatalysis and Metabolic Engineering",
+      "credits": 3,
+      "note": "Not in recent schedule data; credits from the HMED catalog page (3)."
+    },
+    "PSYC 4010": {
+      "title": "Human Abilities",
+      "credits": 3,
+      "note": "Not in recent schedule data; credits from the catalog course listing (3)."
+    },
+    "BIOS 4801": {
+      "note": "Only these topics are approved: History of Neuroscience."
+    },
+    "BIOS 4803": {
+      "note": "Only these topics are approved: Chromosome Biology & Human Disease; Neuromotor Physiology; Integrative Physiology; Biological Basis of Public Health; Introduction to Epidemiology; Nutrition; Virology; Endocrinology."
+    },
+    "COS 3801": {
+      "note": "Only these topics are approved: Evolutionary Biology in Health & Disease."
+    },
+    "NEUR 4803": {
+      "note": "Only these topics are approved: Ion Channels; Intro to Neuroengineering; Neurobiology of Sleep; Mechanisms of Neurological Disease; Neuroplasticity & Neurodegeneration; Sex Differences in Health and Disease; Neuroscience of Addiction."
+    },
+    "PSYC 3803": {
+      "note": "Only these topics are approved: Programming for Brain & Behavior; Neuroscience of Mental Health: Research and Practice; Computational Neuroscience; Introduction to Computational Cognitive Neuroscience."
+    },
+    "PSYC 4803": {
+      "note": "Only these topics are approved: Mapping Experience and Space in the Mind; Advanced Cognitive Neuroscience Methods; Emotions; Neuroplasticity in Atypical Development."
+    },
+    "BIOS 2699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "BIOS 4699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "CHEM 2699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "CHEM 4699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "NEUR 2699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "NEUR 4699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "PHYS 2699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "PHYS 4699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "PSYC 2699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    },
+    "PSYC 4699": {
+      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+    }
+  }
+}
