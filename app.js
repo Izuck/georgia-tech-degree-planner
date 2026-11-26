@@ -177,10 +177,8 @@
     }
     plan = store.plans[store.current];
   }
-  // The desktop app keeps plans in its save file only: no second copy in the embedded browser's storage.
-  if (window.gtDesktop) { try { localStorage.removeItem(STORE); } catch { /* nothing stored */ } } else {
-    try { const s = JSON.parse(localStorage.getItem(STORE)); if (s && s.plans) store = s; } catch { /* first run or storage blocked */ }
-  }
+  // Plans live only in the save file; clear the copy that earlier versions also kept in the window's storage.
+  try { localStorage.removeItem(STORE); } catch { /* nothing stored */ }
   adopt(store);
   const ui = { tab: 'req', groups: {}, expanded: {}, poolQ: {}, search: '', focusSem: null, issuesOpen: false, flash: null };
   const undoStack = [];
@@ -188,10 +186,10 @@
   let lastEval = null;
   let lastAnalysis = null;
 
-  // ---- autosave: every change is written at once. When the planner runs as the desktop app
-  // (served by launcher/server.mjs) it is saved to saves/plans.json; otherwise to this browser's storage.
-  const desktop = window.gtDesktop || null; // provided by desktop-tauri.js inside the desktop app
-  let disk = !!desktop || (location.protocol === 'http:' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname));
+  // ---- autosave: every change is written to Documents\GT Degree Planner\plans.json by the desktop shell.
+  // The planner only runs inside the desktop app; desktop-tauri.js provides window.gtDesktop.
+  const desktop = window.gtDesktop || null;
+  const disk = !!desktop;
   let diskReady = false; // never write to the file before it has been read
   window.gtPlannerStore = () => (diskReady ? store : null); // lets the desktop shell save once more as the window closes
   let dirty = false;
@@ -203,11 +201,10 @@
     if (saved.status === 'saving') return { cls: 'busy', icon: 'clock', text: 'Saving…', title: 'Writing your changes' };
     if (saved.status === 'error') {
       return disk
-        ? { cls: 'bad', icon: 'alert', text: 'Not saved — retrying', title: 'The planner app is not answering. Your changes are still in this window; use Export to keep a copy.' }
-        : { cls: 'bad', icon: 'alert', text: 'Could not save', title: 'This browser is blocking storage. Use Export to keep a copy of your plan.' };
+        ? { cls: 'bad', icon: 'alert', text: 'Not saved — retrying', title: 'Your plan could not be written to disk. Changes are kept in this window; use Export to keep a copy.' }
+        : { cls: 'bad', icon: 'alert', text: 'Not saved', title: 'The planner is not running inside the GT Degree Planner app, so changes cannot be saved.' };
     }
-    if (disk) return { cls: 'ok', icon: 'check', text: `Saved${time ? ' ' + time : ''}`, title: 'Every change is saved automatically to ' + (saved.file || 'saves/plans.json') };
-    return { cls: 'ok', icon: 'check', text: `Saved in this browser${time ? ' ' + time : ''}`, title: 'Every change is saved automatically in this browser. Use the desktop app to save to a file instead.' };
+    return { cls: 'ok', icon: 'check', text: `Saved${time ? ' ' + time : ''}`, title: 'Every change is saved automatically to ' + (saved.file || 'Documents\\GT Degree Planner\\plans.json') };
   }
   const saveInner = (l) => icon(l.icon) + `<span>${esc(l.text)}</span>`;
   function setSaved(status) {
@@ -220,12 +217,7 @@
     if (!disk || !diskReady || !dirty || (inflight && !leaving)) return;
     inflight = true; dirty = false;
     try {
-      if (desktop) {
-        if (leaving) desktop.saveSync(store); else await desktop.save(store);
-      } else {
-        const r = await fetch('/api/state', { method: 'PUT', headers: { 'Content-Type': 'application/json', 'X-GT-Planner': '1' }, body: JSON.stringify({ store }), keepalive: !!leaving });
-        if (!r.ok) throw new Error('save failed ' + r.status);
-      }
+      if (leaving) desktop.saveSync(store); else await desktop.save(store);
       if (!dirty) setSaved('saved');
     } catch {
       dirty = true; setSaved('error');
@@ -236,9 +228,7 @@
     }
   }
   function save() {
-    let ok = true;
-    if (!desktop) { try { localStorage.setItem(STORE, JSON.stringify(store)); } catch { ok = false; } }
-    if (!disk) return setSaved(ok ? 'saved' : 'error');
+    if (!disk) return setSaved('error');
     dirty = true;
     if (saved.status !== 'error') setSaved('saving');
     clearTimeout(saveTimer); saveTimer = setTimeout(flush, 300);
@@ -628,7 +618,7 @@
     const l = saveLabel();
     // one primary action; everything occasional lives in the More menu
     $('#topbar').innerHTML =
-      '<h1 class="brand"><img src="launcher/icon.png" width="26" height="26" alt="">GT Degree Planner</h1>' +
+      '<h1 class="brand"><img src="assets/icon.png" width="26" height="26" alt="">GT Degree Planner</h1>' +
       `<label class="tb-field"><span>Plan</span><select id="planSel">${planOpts}</select></label>` +
       `<label class="tb-field"><span>Degree</span><select id="degSel"><option value="">Choose a degree…</option>${degOpts}</select></label>` +
       `<label class="tb-field"><span>First fall</span><input id="startYear" type="number" min="2015" max="2040" value="${plan.startYear}"></label>` +
@@ -1529,28 +1519,14 @@
   async function start() {
     if (disk) {
       try {
-        let j;
-        if (desktop) j = await desktop.load();
-        else {
-          const r = await fetch('/api/state', { cache: 'no-store' });
-          if (!r.ok) throw new Error('no planner app behind this page');
-          j = await r.json();
-        }
+        const j = await desktop.load();
         saved.file = j.file || '';
-        if (j.store && j.store.plans && Object.keys(j.store.plans).length) { adopt(j.store); saved.status = 'saved'; } else dirty = true; // first launch: create the file from what is here
+        if (j.store && j.store.plans && Object.keys(j.store.plans).length) { adopt(j.store); saved.status = 'saved'; } else dirty = true; // first launch: create the file
         diskReady = true;
-        if (desktop) window.addEventListener('beforeunload', () => { flush(true); });
-        else {
-          // tell the launcher this window is open, so it can shut itself down when the last window closes
-          const win = uid();
-          const beat = () => fetch('/api/heartbeat?id=' + win, { method: 'POST', keepalive: true }).catch(() => {});
-          beat(); setInterval(beat, 10000);
-          window.addEventListener('pagehide', () => { flush(true); navigator.sendBeacon('/api/bye?id=' + win); });
-        }
+        window.addEventListener('beforeunload', () => { flush(true); });
         document.addEventListener('visibilitychange', () => { if (document.hidden) flush(true); });
-      } catch { disk = false; } // plain web server or file: keep using browser storage
-    }
-    if (!disk && saved.status === 'idle' && localStorage.getItem(STORE)) saved.status = 'saved';
+      } catch { saved.status = 'error'; }
+    } else saved.status = 'error';
     render();
     if (disk && dirty) flush();
   }

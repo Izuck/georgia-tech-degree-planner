@@ -1,8 +1,10 @@
-# GT Degree Planner — Georgia Tech degree and course planner
+# GT Degree Planner — Georgia Tech degree and course planner for Windows
 
-An unofficial, free degree planner for Georgia Tech (GT / gatech) students. Pick your major, threads or
+An unofficial, free desktop app for Georgia Tech (GT / gatech) students. Pick your major, threads or
 concentration, and any minors; drag courses into semesters; and the planner checks prerequisites,
 corequisites and **when each course is actually offered**.
+
+**[Download the Windows installer](../../releases/latest)** (about 1.5 MB).
 
 ![GT Degree Planner showing a semester plan with a prerequisite thread](docs/screenshot.jpg)
 
@@ -31,20 +33,24 @@ corequisites and **when each course is actually offered**.
   prerequisites are met and it is offered.
 - **Autosave**, multiple plans, export and import, print, light and dark themes.
 
-## Use it
+## Install
 
-**In a browser, nothing to install.** Download this repository and open `index.html`. Plans are saved in
-that browser. If this repository has GitHub Pages turned on, the same page is served from its Pages
-address.
+1. Download `GT-Degree-Planner-Setup-<version>.exe` from the [latest release](../../releases/latest).
+2. Run it. It installs for your Windows account only, needs no administrator rights, and adds Start menu
+   and desktop shortcuts. Uninstall it from Windows Settings > Apps like any other program.
+3. The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Choose
+   **More info**, then **Run anyway**.
 
-**As a Windows app.** Download the installer from the Releases page and run it. It installs for your user
-account only (no administrator rights) and saves plans to `Documents\GT Degree Planner`, with one backup
-per day. The installer is not code-signed, so Windows SmartScreen may ask you to confirm.
+Requirements: Windows 10 or 11 (64-bit). The app uses Microsoft Edge WebView2, which Windows 11 and up-to-date
+Windows 10 already include; the installer adds it if it is missing.
+
+Plans are saved automatically to `Documents\GT Degree Planner\plans.json`, with one backup per day in the
+`backups` folder next to it. Use **More > Export plan** to share a plan with someone else.
 
 ## Privacy
 
 Everything runs on your computer. The planner makes no network requests, has no accounts and collects
-nothing. Plans live in your browser's storage or in your Documents folder.
+nothing. Your plans stay in your Documents folder.
 
 ## How accurate is it?
 
@@ -60,29 +66,30 @@ Found a mistake in a degree or minor? Each one is a single JSON file in `data/de
 Fixes by pull request are welcome; `tools/SCHEMA.md` describes the format and
 `node tools/validate.mjs <file>` checks it.
 
-## Run or build from source
+## Build from source
 
-The interface is plain HTML, CSS and JavaScript with no dependencies. The desktop app wraps it with
-[Tauri](https://tauri.app) (Rust).
+The app is a [Tauri](https://tauri.app) (Rust) desktop shell around an HTML, CSS and JavaScript interface
+with no dependencies. You need Node.js 22 or newer and a Rust toolchain.
 
 ```
-npm run serve            # serve the planner locally in a browser window
+npm install              # the Tauri command-line tool
 npm run build:data       # rebuild data/degrees.js and data/minors.js after editing the JSON files
-npm run build            # build the desktop app into app/
-npm run build:installer  # build the Windows setup wizard into installer/
+npm run build            # build the app into app/
+npm run build:installer  # build the setup wizard into installer/
 ```
 
-Building the desktop app needs Node.js 22 or newer and a Rust toolchain. `node tools/build-courses.mjs`
-refreshes the course catalog (prerequisites and offering history) from registration data when new terms
-are published.
+`node tools/build-courses.mjs` refreshes the course catalog (prerequisites and offering history) from
+registration data when new terms are published. Pushing a tag such as `v1.0.1` builds the installer on
+GitHub and attaches it to a draft release.
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `app.js`, `app.css` | The planner |
+| `index.html`, `app.js`, `app.css` | The planner interface |
 | `audit.js` | DegreeWorks audit reader (PDF or pasted text) |
+| `desktop-tauri.js`, `src-tauri/` | Desktop shell: window, saving, export (Rust) |
 | `data/degrees/`, `data/minors/` | One JSON file per major and minor |
 | `data/courses.js` | Course catalog: prerequisites, corequisites, offering history |
-| `src-tauri/` | Desktop app shell (Rust) |
+| `assets/` | App icon |
 | `tools/` | Data builders, validator and build scripts |
 
 ## Licence

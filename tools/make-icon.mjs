@@ -1,4 +1,4 @@
-// Draws the app icon (a small schedule grid) and writes launcher/icon.png and launcher/icon.ico.
+// Draws the app icon (a small schedule grid) and writes assets/icon.png and assets/icon.ico.
 //   node tools/make-icon.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -71,10 +71,10 @@ sizes.forEach((s, i) => {
   header.writeUInt32LE(images[i].length, e + 8); header.writeUInt32LE(offset, e + 12);
   offset += images[i].length;
 });
-fs.mkdirSync(path.join(ROOT, 'launcher'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'launcher', 'icon.ico'), Buffer.concat([header, ...images]));
-fs.writeFileSync(path.join(ROOT, 'launcher', 'icon.png'), images[3]);
-console.log('wrote launcher/icon.ico and launcher/icon.png');
+fs.mkdirSync(path.join(ROOT, 'assets'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'assets', 'icon.ico'), Buffer.concat([header, ...images]));
+fs.writeFileSync(path.join(ROOT, 'assets', 'icon.png'), images[3]);
+console.log('wrote assets/icon.ico and assets/icon.png');
 
 // The Rust (Tauri) build compiles the icon into the exe as a Windows resource, which wants the
 // classic uncompressed layout for the small sizes: BGRA rows bottom-up plus an (empty) mask.

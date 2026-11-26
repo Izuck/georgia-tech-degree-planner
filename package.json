@@ -2,7 +2,7 @@
   "name": "georgia-tech-degree-planner",
   "productName": "GT Degree Planner",
   "version": "1.0.0",
-  "description": "Unofficial Georgia Tech (GT) degree and course planner: every major and minor, prerequisite checks, and real course-offering history.",
+  "description": "Unofficial Georgia Tech (GT) degree and course planner for Windows: every major and minor, prerequisite checks, and real course-offering history.",
   "keywords": [
     "georgia-tech",
     "gatech",
@@ -13,6 +13,7 @@
     "prerequisites",
     "degreeworks",
     "four-year-plan",
+    "windows-app",
     "tauri"
   ],
   "license": "MIT",
@@ -20,8 +21,7 @@
   "scripts": {
     "build": "node tools/build-app.mjs",
     "build:installer": "node tools/build-installer.mjs",
-    "build:data": "node tools/build-degrees.mjs",
-    "serve": "node launcher/server.mjs"
+    "build:data": "node tools/build-degrees.mjs"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.12.6"

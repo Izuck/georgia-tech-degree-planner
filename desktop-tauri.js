@@ -1,5 +1,5 @@
 // Bridge between the planner page and the Rust (Tauri) desktop shell.
-// Does nothing in a normal browser.
+// Loaded first by index.html; app.js expects window.gtDesktop to exist.
 (function () {
   'use strict';
   const T = window.__TAURI__;

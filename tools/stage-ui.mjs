@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'ui-dist');
-const FILES = ['index.html', 'app.js', 'app.css', 'audit.js', 'desktop-tauri.js', 'data/courses.js', 'data/degrees.js', 'data/minors.js','launcher/icon.png'];
+const FILES = ['index.html', 'app.js', 'app.css', 'audit.js', 'desktop-tauri.js', 'data/courses.js', 'data/degrees.js', 'data/minors.js','assets/icon.png'];
 
 fs.rmSync(OUT, { recursive: true, force: true });
 let bytes = 0;
