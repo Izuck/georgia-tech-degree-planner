@@ -1,3 +1,5 @@
+this lowk all vibe coded but it works
+
 # GT Degree Planner — Georgia Tech degree and course planner for Windows
 
 An unofficial, free desktop app for Georgia Tech (GT / gatech) students. Pick your major, threads or
