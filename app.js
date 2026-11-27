@@ -364,9 +364,11 @@
     const perEntry = new Map();
     const all = [];
     const loads = {};
+    const examLoads = {}; // exam credit per term, shown beside the load but not part of it
     const open = {}; // terms that still contain planned courses
     for (const p of placed) {
       if (!p.e.x) loads[p.key] = (loads[p.key] || 0) + entryCredits(p.e); // an exam is not a class: no load
+      else if (p.st !== 'failed') examLoads[p.key] = (examLoads[p.key] || 0) + entryCredits(p.e);
       if (p.st !== 'planned') continue; // the record is history: nothing to check
       open[p.key] = true;
       const c = course(p.e.c);
@@ -417,7 +419,7 @@
     if (examCr > cap) all.push({ sev: 'warn', msg: `${examCr} exam credits planned; at most ${cap} count toward a degree`, where: 'Plan', sem: '' });
     const rank = { err: 0, warn: 1, info: 2 };
     all.sort((a, b) => rank[a.sev] - rank[b.sev]);
-    return { placed, first, firstPlaced, perEntry, all, loads, history };
+    return { placed, first, firstPlaced, perEntry, all, loads, examLoads, history };
   }
 
   // ------------------------------------------------------------------ requirements
@@ -934,13 +936,14 @@
       : notes.length ? `<span class="c-note">${icon('info')}</span>` : '';
     return `<div class="card ${e.ok ? 'muted' : worst} st-${st}${e.x ? ' exam' : ''}${ui.flash === e.u ? ' flash' : ''}" draggable="true" tabindex="0" data-uid="${e.u}" data-course="${esc(c.id)}" title="${esc(tip)}">` +
       `<div class="c-top"><span class="cid">${esc(c.id)}</span>${badge}${flag}` +
-      `<span class="ccr">${entryCredits(e)} cr</span></div><div class="ctitle">${esc(c.title)}</div></div>`;
+      `${e.x && !inTransfer ? `<span class="ccr exam-cr" title="Exam credit: not part of this term's load">+${entryCredits(e)} cr</span>` : `<span class="ccr">${entryCredits(e)} cr</span>`}</div><div class="ctitle">${esc(c.title)}</div></div>`;
   }
   function semHtml(s) {
     const list = semEntries(s.key);
     const load = lastAnalysis.loads[s.key] || 0;
     const cls = s.s === 2 ? (load > 16 ? 'warn' : '') : (load > 21 ? 'err' : (load > 18 ? 'warn' : ''));
     return `<section class="sem${s.s === 2 ? ' summer' : ''}" data-sem="${s.key}"><header class="sem-head"><h4>${esc(s.label)}</h4><span class="load ${cls}">${load} cr</span>` +
+      (lastAnalysis.examLoads[s.key] ? `<span class="exam-load" title="Exam credit: not part of this term's load">+${lastAnalysis.examLoads[s.key]} exam</span>` : '') +
       (s.s === 2 && !list.length ? `<button class="linkbtn" data-summer="${s.y}">Remove</button>` : '') + '</header>' +
       `<div class="sem-body">${list.length ? list.map((e) => cardHtml(e)).join('') : '<div class="empty">Drop courses here</div>'}</div>` +
       `<div class="sem-add"><input data-addto="${s.key}" placeholder="Add a course…" aria-label="Add a course to ${esc(s.label)}" autocomplete="off"></div></section>`;

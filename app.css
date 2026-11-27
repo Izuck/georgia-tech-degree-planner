@@ -508,3 +508,6 @@ a.ext::after { content: ""; display: inline-block; width: 10px; height: 10px; ma
 .ext-form select, .ext-form input { border: 1px solid var(--line-2); background: var(--surface); border-radius: 6px; padding: 6px 8px; font-size: var(--t-sm); color: var(--ink); }
 .ext-form input { width: 80px; }
 #xResult { min-height: 44px; }
+/* exam credit sits outside the term's load: shown with a "+" and a dashed outline */
+.card .ccr.exam-cr, .exam-load { color: var(--accent); border: 1px dashed currentColor; border-radius: 4px; padding: 0 5px; font-size: 11px; font-weight: 600; line-height: 16px; }
+.exam-load { margin-left: -2px; white-space: nowrap; font-variant-numeric: tabular-nums; }
