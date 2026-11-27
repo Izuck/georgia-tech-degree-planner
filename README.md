@@ -21,7 +21,8 @@ corequisites and **when each course is actually offered**.
   Core IMPACTS areas, "choose N of" lists, credit-hour pools and free electives.
 - **Prerequisite and corequisite checks** for about 4,200 courses, using Georgia Tech registration data.
 - **Offering history.** Every course shows how many of the last four falls, four springs and three
-  summers it ran. Putting a spring-only course in a fall semester raises a warning. Department schedules
+  summers it ran, including online sections and the first-year summer session. Putting a
+  spring-only course in a fall semester raises a warning. Department schedules
   (ECE, Math, Biology, Psychology, ChBE, Chemistry, EAS) are included where they are published.
 - **Hover a course** to highlight its prerequisites and draw a thread to each one.
 - **Drag and drop** any course from search, requirements or the plan into any term. Warnings show but
@@ -33,7 +34,8 @@ corequisites and **when each course is actually offered**.
   completed and registered courses are filled in. The file is read on your computer and your name and
   student ID are not stored.
 - **Advanced standing exams and AP / IB credit.** Plan a course by GT exam: CS exams are in week 1, so a pass
-  counts that term; Math (mid-semester) and Physics (finals) count from the next term. Enter AP, IB or
+  counts that term; Math (mid-semester) and Physics (finals) count from the next term. Each term shows
+  exams in blocks by when they are given. Enter AP, IB or
   A-level scores to add the credit from GT's official tables.
 - **Current standing.** Classification, GPA, credits earned, upper-division hours and hours in residence,
   all editable.

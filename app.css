@@ -518,3 +518,4 @@ a.ext::after { content: ""; display: inline-block; width: 10px; height: 10px; ma
 .exam-block-head .ic { width: 13px; height: 13px; }
 .exam-block-head .hint { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--ink-3); }
 .exam-block .card.exam { border-style: solid; }
+.sems .sem.online { background: color-mix(in srgb, var(--accent) 6%, var(--lane)); }

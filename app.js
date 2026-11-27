@@ -121,7 +121,8 @@
   function offeringSummary(id) {
     const c = CAT.courses[id];
     if (!c) return 'Not scheduled in any of the last ' + CAT.terms.length + ' terms';
-    return `Fall ${c.o[0]}/${TC[0]} · Spring ${c.o[1]}/${TC[1]} · Summer ${c.o[2]}/${TC[2]} (terms offered, ${termLabel(CAT.terms[0])}–${termLabel(CAT.terms[CAT.terms.length - 1])})`;
+    const extra = (c.fs ? ` · first-year summer session ${c.fs}/${TC[2]}` : '') + (c.ol && c.ol.some(Boolean) ? ` · online F${c.ol[0]} S${c.ol[1]} Su${c.ol[2]}` : '');
+    return `Fall ${c.o[0]}/${TC[0]} · Spring ${c.o[1]}/${TC[1]} · Summer ${c.o[2]}/${TC[2]}${extra} (terms offered, ${termLabel(CAT.terms[0])}–${termLabel(CAT.terms[CAT.terms.length - 1])})`;
   }
 
   // Short badge describing when a course runs: {text, cls} or null.
@@ -135,7 +136,7 @@
     }
     if (!c) return ID_RE.test(id) ? { text: 'Not scheduled recently', cls: 'unk' } : null;
     const [f, s, u] = c.o;
-    if (f + s + u === 0) return { text: 'Off-campus only', cls: 'unk' };
+    if (f + s + u === 0) return c.ol ? { text: 'Online only', cls: 'season' } : { text: 'Off-campus only', cls: 'unk' };
     const recentCut = CAT.terms[Math.max(0, CAT.terms.length - 5)];
     if (c.l && c.l < recentCut) return { text: 'Last offered ' + termLabel(c.l), cls: 'rare' };
     if (f > 0 && s === 0) return { text: u > 0 ? 'Fall & Summer only' : 'Fall only', cls: 'season' };
@@ -145,19 +146,38 @@
     return null;
   }
 
-  // Problem with scheduling course `id` in season index `s`: {sev, msg} or null.
-  function seasonIssue(id, s) {
+  // Problem with scheduling course `id` in season index `s` (`online`: an online summer): {sev, msg} or null.
+  function seasonIssue(id, s, online) {
     const i = INFO[id];
     const name = SEASONS[s];
     const c = CAT.courses[id];
+    if (online) {
+      if (!c) return ID_RE.test(id) ? { sev: 'info', msg: `Not in any of the last ${CAT.terms.length} term schedules — confirm it is still offered` } : null;
+      const n = c.ol ? c.ol[s] : 0;
+      if (!n) return { sev: 'warn', msg: `No online sections in any of the last ${TC[s]} ${name} terms` + (c.o[s] ? ' (in person only)' : '') };
+      if (n === 1 && TC[s] >= 3) return { sev: 'info', msg: `Online in only 1 of the last ${TC[s]} ${name} terms` };
+      return null;
+    }
+    // an online summer is its own term, so in person a summer course that only runs online is a warning
+    const onlineOnly = (n) => (s === 2
+      ? { sev: 'warn', msg: `Online only in summer (${n} of the last ${TC[2]}): add it to an online summer` }
+      : { sev: 'info', msg: `${name}: online sections only (${n} of the last ${TC[s]})` });
     if (i && i.offered && i.offered.length && !i.offered.includes(name)) {
       if (c && c.o[s] >= 2) return { sev: 'info', msg: `Department schedule lists ${i.offered.join(' / ')} only, but it ran in ${c.o[s]} of the last ${TC[s]} ${name} terms — confirm before relying on it` };
       return { sev: 'warn', msg: `Offered ${i.offered.join(' / ')} only (department schedule)` };
     }
     if (!c) return ID_RE.test(id) ? { sev: 'info', msg: `Not in any of the last ${CAT.terms.length} term schedules — confirm it is still offered` } : null;
     const [f, sp, u] = c.o;
-    if (f + sp + u === 0) return { sev: 'info', msg: 'Only offered off the Atlanta campus recently' };
+    if (f + sp + u === 0) {
+      if (!c.ol) return { sev: 'info', msg: 'Only offered off the Atlanta campus recently' };
+      if (c.ol[s]) return onlineOnly(c.ol[s]);
+      return { sev: 'warn', msg: `Not offered in any of the last ${TC[s]} ${name} terms (online only: Fall ${c.ol[0]}, Spring ${c.ol[1]}, Summer ${c.ol[2]})` };
+    }
     if (c.o[s] === 0) {
+      // summer runs outside the regular Atlanta schedule: online sections, or sections only for summer-start first-years
+      const ol = c.ol ? c.ol[s] : 0;
+      if (ol) return onlineOnly(ol);
+      if (s === 2 && c.fs) return { sev: 'warn', msg: `Summer: only in the first-year summer session (${c.fs} of the last ${TC[2]})` };
       return { sev: 'warn', msg: `Not offered in any of the last ${TC[s]} ${name} terms (Fall ${f}/${TC[0]}, Spring ${sp}/${TC[1]}, Summer ${u}/${TC[2]})` };
     }
     if (c.o[s] === 1 && TC[s] >= 3) return { sev: 'info', msg: `Offered in only 1 of the last ${TC[s]} ${name} terms` };
@@ -291,6 +311,7 @@
       out.push({ key: `${y}-0`, y, s: 0, idx: y * 3, label: `Fall ${plan.startYear + y}` });
       out.push({ key: `${y}-1`, y, s: 1, idx: y * 3 + 1, label: `Spring ${plan.startYear + y + 1}` });
       if (plan.summers[y]) out.push({ key: `${y}-2`, y, s: 2, idx: y * 3 + 2, label: `Summer ${plan.startYear + y + 1}` });
+      if ((plan.osummers || [])[y]) out.push({ key: `${y}-3`, y, s: 2, on: true, idx: y * 3 + 2, label: `Online summer ${plan.startYear + y + 1}` });
     }
     return out;
   }
@@ -308,7 +329,7 @@
   // ------------------------------------------------------------------ analysis
   function placedEntries() {
     const out = plan.transfer.map((e) => ({ e, idx: -1, key: 'T', label: 'Already earned', season: -1, st: 'earned' }));
-    for (const s of semList()) for (const e of semEntries(s.key)) out.push({ e, idx: s.idx, key: s.key, label: s.label, season: s.s, st: statusOf(e, s.idx) });
+    for (const s of semList()) for (const e of semEntries(s.key)) out.push({ e, idx: s.idx, key: s.key, label: s.label, season: s.s, online: !!s.on, st: statusOf(e, s.idx) });
     return out;
   }
 
@@ -399,15 +420,16 @@
         const fk = first.get(k);
         if (fk === undefined || fk > p.idx) list.push({ sev: 'warn', msg: `Corequisite ${k} must be taken in the same semester (or earlier)` });
       }
-      const oi = seasonIssue(c.id, p.season);
+      const oi = seasonIssue(c.id, p.season, p.online);
       if (oi) list.push(oi);
       for (const n of (c.info && c.info.notes) || []) list.push({ sev: 'info', msg: n });
       if (list.length) perEntry.set(p.e.u, list);
       if (!p.e.ok) for (const it of list) all.push({ ...it, uid: p.e.u, where: p.label, course: c.id });
     }
     for (const s of semList()) {
-      const l = loads[s.key] || 0;
+      let l = loads[s.key] || 0;
       if (!open[s.key] && s.idx <= history) continue;
+      if (s.s === 2) { if (s.on && plan.summers[s.y]) continue; l = (loads[`${s.y}-2`] || 0) + (loads[`${s.y}-3`] || 0); }
       if (s.s === 2 && l > 16) all.push({ sev: 'warn', msg: `${l} credit hours exceeds the usual summer maximum of 16`, where: s.label, sem: s.key });
       else if (s.s !== 2 && l > 21) all.push({ sev: 'err', msg: `${l} credit hours — more than 21 needs overload approval`, where: s.label, sem: s.key });
       else if (s.s !== 2 && l > 18) all.push({ sev: 'info', msg: `${l} credit hours is a heavy load`, where: s.label, sem: s.key });
@@ -591,7 +613,7 @@
       if (s.idx <= a.history) continue; // never suggest a term that is already on the record
       if (s.s === 2 && !(a.loads[s.key] > 0)) continue;
       if (load + c.credits > (s.s === 2 ? 9 : cap)) continue;
-      const si = seasonIssue(id, s.s);
+      const si = seasonIssue(id, s.s, s.on);
       if (si && si.sev === 'warn') continue;
       if (!fallback) fallback = s;
       lastOk = s;
@@ -942,9 +964,9 @@
     const list = semEntries(s.key);
     const load = lastAnalysis.loads[s.key] || 0;
     const cls = s.s === 2 ? (load > 16 ? 'warn' : '') : (load > 21 ? 'err' : (load > 18 ? 'warn' : ''));
-    return `<section class="sem${s.s === 2 ? ' summer' : ''}" data-sem="${s.key}"><header class="sem-head"><h4>${esc(s.label)}</h4><span class="load ${cls}">${load} cr</span>` +
+    return `<section class="sem${s.s === 2 ? ' summer' : ''}${s.on ? ' online' : ''}" data-sem="${s.key}"><header class="sem-head"><h4>${esc(s.label)}</h4><span class="load ${cls}">${load} cr</span>` +
       (lastAnalysis.examLoads[s.key] ? `<span class="exam-load" title="Exam credit: not part of this term's load">+${lastAnalysis.examLoads[s.key]} exam</span>` : '') +
-      (s.s === 2 && !list.length ? `<button class="linkbtn" data-summer="${s.y}">Remove</button>` : '') + '</header>' +
+      (s.s === 2 && !list.length ? `<button class="linkbtn" data-${s.on ? 'osummer' : 'summer'}="${s.y}">Remove</button>` : '') + '</header>' +
       `<div class="sem-body">${list.length ? termBody(list) : '<div class="empty">Drop courses here</div>'}</div>` +
       `<div class="sem-add"><input data-addto="${s.key}" placeholder="Add a course…" aria-label="Add a course to ${esc(s.label)}" autocomplete="off"></div></section>`;
   }
@@ -963,6 +985,7 @@
       const lastEmpty = y === plan.years - 1 && plan.years > 1 && ys.every((s) => !semEntries(s.key).length);
       html += `<section class="year"><header class="year-head"><h3>Year ${y + 1} <span>· ${plan.startYear + y}–${String(plan.startYear + y + 1).slice(2)}</span></h3><span class="hint">${yearLoad} cr</span>` +
         (plan.summers[y] ? '' : `<button data-summer="${y}">Add summer</button>`) +
+        ((plan.osummers || [])[y] ? '' : `<button data-osummer="${y}">Add online summer</button>`) +
         (lastEmpty ? '<button data-act="rmyear">Remove year</button>' : '') + '</header>' +
         `<div class="sems">${ys.map(semHtml).join('')}</div></section>`;
     }
@@ -1018,7 +1041,7 @@
     const canCount = lastEval ? lastEval.items.filter((r) => r.it.type !== 'course' || r.it.course !== id) : [];
     const tag = offeringTag(id);
     const semOpts = (sel) => `<option value="T"${sel === 'T' ? ' selected' : ''}>Already earned (AP / transfer)</option>` + sems.map((s) => {
-      const si = seasonIssue(id, s.s);
+      const si = seasonIssue(id, s.s, s.on);
       return `<option value="${s.key}"${sel === s.key ? ' selected' : ''}>${esc(s.label)}${si && si.sev === 'warn' ? ' — not usually offered' : ''}</option>`;
     }).join('');
     const reqLabel = (r) => `${r.minor ? r.title + ' — ' : ''}${r.group.name}: ${r.it.label || r.it.course || 'Free electives'}`;
@@ -1625,6 +1648,8 @@
     }
     const summer = t.closest('[data-summer]');
     if (summer) { const y = Number(summer.dataset.summer); return mutate(() => { plan.summers[y] = !plan.summers[y]; }); }
+    const osummer = t.closest('[data-osummer]');
+    if (osummer) { const y = Number(osummer.dataset.osummer); return mutate(() => { (plan.osummers ||= [])[y] = !plan.osummers[y]; }); }
     const act = t.closest('[data-act]');
     if (act) return action(act.dataset.act);
     const go = t.closest('[data-goto]');
@@ -1722,7 +1747,7 @@
     if (name === 'undo') return undo();
     if (name === 'print') return window.print();
     if (name === 'addyear') return mutate(() => { plan.years++; });
-    if (name === 'rmyear') return mutate(() => { plan.years--; plan.summers.length = Math.min(plan.summers.length, plan.years); });
+    if (name === 'rmyear') return mutate(() => { plan.years--; plan.summers.length = Math.min(plan.summers.length, plan.years); if (plan.osummers) plan.osummers.length = Math.min(plan.osummers.length, plan.years); });
     if (name === 'audit') return openAudit();
     if (name === 'apcredit') return openExternal();
     if (name === 'new' || name === 'dup') {
@@ -1843,8 +1868,8 @@
   function dropNote(id, sem) {
     const s = semList().find((x) => x.key === sem.dataset.sem);
     if (!s) return '';
-    const si = seasonIssue(id, s.s);
-    if (si && si.sev === 'warn') return `Not usually offered in ${SEASONS[s.s]} (you can still drop it)`;
+    const si = seasonIssue(id, s.s, s.on);
+    if (si && si.sev === 'warn') return `Not usually offered ${s.on ? 'online ' : ''}in ${SEASONS[s.s]} (you can still drop it)`;
     const c = course(id);
     if (c.prereq && lastAnalysis && preStatus(c.prereq, s.idx, lastAnalysis.first, c.concurrentOk) === 0) return 'Prerequisites not done by then (you can still drop it)';
     return '';

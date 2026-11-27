@@ -54,27 +54,35 @@ for (const term of TERMS) {
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
   const campuses = data.caches.campuses.map(decode);
   const atl = campuses.findIndex((c) => /Atlanta/i.test(c));
+  // summer sections for new first-years and online sections are listed under their own campuses
+  const fss = campuses.findIndex((c) => /Freshman Short Summer/i.test(c));
+  const online = new Set(campuses.map((c, k) => (/^(Video|Online)$/i.test(c) ? k : -1)).filter((k) => k >= 0));
   const attrs = data.caches.attributes.map(decode);
   const FLAG = { 'Humanities Requirement': 'H', 'Social Science Requirement': 'S', 'Ethics Requirement': 'E' };
   for (const [id, v] of Object.entries(data.courses)) {
     const [name, sections, prereqs, desc, coreqs] = v;
-    const c = (courses[id] ||= { o: [0, 0, 0], away: 0, f: new Set() });
+    const c = (courses[id] ||= { o: [0, 0, 0], fs: 0, ol: [0, 0, 0], an: [0, 0, 0], away: 0, f: new Set() });
     c.t = decode(name);
     if (desc) c.d = decode(desc);
     c.p = simplify(prereqs);
     c.k = (Array.isArray(coreqs) ? coreqs : []).map((x) => x && x.id).filter(Boolean);
-    let onAtl = false;
+    let onAtl = false, onFss = false, onLine = false;
     const tally = {};
     for (const sec of Object.values(sections)) {
       const credits = sec[2];
       const campus = sec[4];
       if (campus === atl) onAtl = true;
+      if (campus === fss) onFss = true;
+      if (online.has(campus)) onLine = true;
       for (const a of sec[5] || []) if (FLAG[attrs[a]]) c.f.add(FLAG[attrs[a]]);
       if (credits > 0) tally[credits] = (tally[credits] || 0) + (campus === atl ? 3 : 1);
     }
     const best = Object.entries(tally).sort((a, b) => b[1] - a[1])[0];
     if (best) c.c = Number(best[0]);
     if (onAtl) { c.o[season(term)]++; c.last = term; } else c.away++;
+    if (onFss) c.fs++;
+    if (onLine) c.ol[season(term)]++;
+    if (onAtl || onLine) { c.an[season(term)]++; c.last = term; }
   }
 }
 
@@ -86,6 +94,9 @@ for (const id of Object.keys(courses).sort()) {
   if (c.k.length) rec.k = c.k;
   if (c.d) rec.d = c.d;
   if (c.last) rec.l = c.last;
+  if (c.fs) rec.fs = c.fs;
+  if (c.ol.some(Boolean)) rec.ol = c.ol;
+  if (c.an.some((n, k) => n !== c.o[k])) rec.an = c.an; // terms with Atlanta or online sections
   if (c.away) rec.a = c.away;
   if (c.f.size) rec.f = [...c.f].sort().join('');
   out[id] = rec;

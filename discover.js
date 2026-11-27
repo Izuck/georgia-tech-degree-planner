@@ -144,7 +144,8 @@
   }
   const isFree = (it) => it.type === 'fill' || (it.type === 'credits' && it.pool && it.pool.any);
   const warns = (si) => !!(si && si.sev === 'warn');
-  const offeredIn = (id, k) => A.CAT.courses[id].o[k] > 0 && !warns(A.seasonIssue(id, k));
+  const ran = (c) => c.an || c.o; // terms with Atlanta or online sections
+  const offeredIn = (id, k) => ran(A.CAT.courses[id])[k] > 0 && !warns(A.seasonIssue(id, k));
   const regularity = (id) => {
     const o = A.CAT.courses[id].o;
     const TC = A.TC;
@@ -286,7 +287,7 @@
         if (lvlOf(id) >= 5 && !relevant.has(id)) continue; // graduate courses only when a requirement lists them
         if (lvlOf(id) === 0) continue; // learning-support courses below 1000
         if (!c.c) continue; // recitations and other zero-credit sections
-        if (c.o[0] + c.o[1] + c.o[2] === 0) continue; // only taught off campus
+        if (ran(c)[0] + ran(c)[1] + ran(c)[2] === 0) continue; // only taught off campus
         if (c.l && c.l < cut) continue; // not scheduled in the last two years
       }
       cands.push(id);
@@ -334,7 +335,7 @@
     const kind = best ? best.kind : (pf ? 'prereq' : (x.free ? 'free' : 'none'));
     const ready = readiness(id, x);
     const unlocks = (x.ix.unlocks[id] || []).filter((u) => x.needed.has(u) && !x.inPlan.has(u));
-    const si = x.tgt ? A.seasonIssue(id, x.tgt.s) : null;
+    const si = x.tgt ? A.seasonIssue(id, x.tgt.s, x.tgt.on) : null;
     const L = lvlOf(id) || 1;
     const levelFit = L >= 5 ? 0.15 : Math.max(0, 1 - Math.abs(L - (1 + x.year)) * 0.35);
     const subj = Math.min(1, ((x.mine.get(sub) || 0) / (x.wsum || 1)) * 2.5) * 0.7 + (x.degSubs.has(sub) ? 0.3 : 0);
@@ -630,7 +631,7 @@
       if (creds.size && !creds.has(creditKey(c.c))) return false;
       if (seas.length && !seas.some((k) => offeredIn(id, k))) return false;
       if (S.regular && !(seas.length ? seas : [0, 1]).some((k) => A.TC[k] && c.o[k] / A.TC[k] >= 0.5)) return false;
-      if (S.recent && (c.o[0] + c.o[1] + c.o[2] === 0 || (c.l && c.l < cut))) return false;
+      if (S.recent && (ran(c)[0] + ran(c)[1] + ran(c)[2] === 0 || (c.l && c.l < cut))) return false;
       if (S.attrs.length && !S.attrs.some((a) => (c.f || '').includes(a))) return false;
       if (reqSet && !reqSet.has(id)) return false;
       if (S.hidePlanned && x.inPlan.has(id)) return false;
@@ -665,12 +666,13 @@
   }
 
   function seasonsHtml(id) {
-    const o = A.CAT.courses[id].o;
+    const c = A.CAT.courses[id];
+    const o = ran(c);
     const lbl = ['F', 'Sp', 'Su'];
     return `<span class="ds-sea" title="${esc(A.offeringSummary(id))}">${lbl.map((l, k) => {
       const r = A.TC[k] ? o[k] / A.TC[k] : 0;
       return `<i class="${r >= 0.5 ? 'on' : r > 0 ? 'some' : 'off'}">${l}</i>`;
-    }).join('')}</span>`;
+    }).join('')}${c.ol ? '<i class="ol">Online</i>' : ''}</span>`;
   }
   function hitHtml(h, x, P) {
     const id = h.id;

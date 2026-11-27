@@ -1,7 +1,7 @@
 {
   "name": "georgia-tech-degree-planner",
   "productName": "GT Degree Planner",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Unofficial Georgia Tech (GT) degree and course planner for Windows: every major and minor, prerequisite checks, and real course-offering history.",
   "keywords": [
     "georgia-tech",
