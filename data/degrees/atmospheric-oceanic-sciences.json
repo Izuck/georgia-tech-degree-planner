@@ -11,13 +11,9 @@
     "https://eas.gatech.edu/undergraduate-courses"
   ],
   "notes": [
-    "Pass/Fail allowed only for Free electives.",
-    "Catalog does not itemize the 8-hour Lab Science requirement in the requirements table; consult an advisor for the approved lab sequences.",
-    "Students must complete at least 39 hours of 3000/4000-level coursework.",
-    "Nine (9) of the Free Elective hours must be 3000/4000-level.",
-    "The catalog also lists a \"Research Option\" inside the 7-hour choice list; its requirements are on the department Research Option page (eas.gatech.edu/undergrad/bs-research-option) and were not captured here.",
-    "The catalog AOS Technical Electives list includes CHEM 1211K/1212K and CS 1301/1371 as printed.",
-    "Dept site lists a career seminar as EAS 4101 (spring); catalog lists EAS 4801 Special Topics (Career Development Seminar)."
+    "Pass/fail only for free electives.",
+    "At least 39 hours must be 3000/4000-level.",
+    "Research Option (part of the 7-hour choice) is not itemized here. https://catalog.gatech.edu/programs/atmospheric-oceanic-sciences-bs/"
   ],
   "groups": [
     {
@@ -90,7 +86,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any HUM course (6 hours)"
+          "description": "Any HUM course"
         }
       ]
     },
@@ -124,7 +120,7 @@
               "EAS"
             ]
           },
-          "description": "Catalog lists \"Lab Science 8\" under Technology, Mathematics, and Sciences without naming the courses (8 hours of lab science)"
+          "description": "Approximate: catalog names no specific lab courses."
         },
         {
           "type": "course",
@@ -147,7 +143,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any SS course (9 hours)"
+          "description": "Any SS course"
         }
       ]
     },
@@ -196,7 +192,7 @@
         {
           "type": "course",
           "course": "EAS 4655",
-          "note": "Taken with EAS 4656 Atmospheric Dynamics Practicum (4 hours together)"
+          "note": "Taken with EAS 4656 (4 hours together)."
         },
         {
           "type": "course",
@@ -204,7 +200,7 @@
         },
         {
           "type": "choose",
-          "label": "Atmospheric chemistry / dynamics / oceanography",
+          "label": "Atmospheric chem / dynamics / oceanography",
           "count": 1,
           "options": [
             "EAS 4740",
@@ -215,7 +211,7 @@
         {
           "type": "course",
           "course": "EAS 4801",
-          "note": "Special Topics (Career Development Seminar)"
+          "note": "Counts only as Special Topics (Career Development Seminar)."
         },
         {
           "type": "credits",
@@ -226,7 +222,7 @@
             "EAS 4814",
             "EAS 4610"
           ],
-          "description": "Select 7 credit hours from: EAS 4420, EAS 4814, EAS 4610, or the Research Option (catalog lists \"Research Option\" as a choice)"
+          "description": "Or the Research Option (not itemized)."
         }
       ]
     },
@@ -262,8 +258,7 @@
             "EAS 4803",
             "EAS 4813",
             "EAS 4814"
-          ],
-          "description": "15 hours from the catalog AOS Technical Electives list"
+          ]
         }
       ]
     },
@@ -278,7 +273,7 @@
           "pool": {
             "any": true
           },
-          "description": "21 hours; nine must be 3000/4000-level; Pass/Fail allowed"
+          "description": "9 of the hours must be 3000/4000-level; pass/fail allowed."
         }
       ]
     }
@@ -290,107 +285,105 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall, spring, & summer) (majors section spring only)\" (semester availability updated May 2026, subject to change)",
-      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
-      "note": "Majors section is spring only; separate non-majors section offered fall and spring."
+      "offeredNote": "EAS list (May 2026): fall, spring, summer; majors section spring only.",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 2551": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 2655": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 2750": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 3603": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4655": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4656": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4420": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4814": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS course list shows \"Geophysical Field Methods\" as EAS 4490: \"(even springs with next offering Spring 2028)\"; catalog lists it as EAS 4814 Special Topics-Lab (Geophysical Field Methods)",
-      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
-      "note": "Department page lists this under number EAS 4490, even-numbered springs only (next: Spring 2028). Matching it to catalog EAS 4814 is by title."
+      "offeredNote": "Listed as EAS 4490, even springs only (next Spring 2028); matched by title.",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4610": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 3110": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4300": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4410": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4450": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4480": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     }
   }

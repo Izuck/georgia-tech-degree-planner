@@ -12,14 +12,14 @@
   ],
   "totalCredits": 16,
   "notes": [
-    "A CS Minor application is required.",
-    "Minimum 16 credit hours of computer science coursework, of which at least 9 must be numbered 3000 or above. Only CS courses are included in the minor.",
-    "Catalog: a grade of A or B is required for CS 1301 / CS 1315 / CS 1371 and CS 1331; all other minor courses must be completed with a grade of C or higher.",
-    "No Special Problems or Internship coursework may be used toward the CS minor.",
-    "A maximum of 3 credit hours of transfer credit (including AP/IB) may count toward the minor.",
-    "Offered by the College of Computing for students majoring outside computer science; this page lists no other excluded majors.",
-    "ECE students with credit for ECE 2035 and ECE 2020 may substitute one CS 3000/4000-level Intelligence Thread course for CS 2110 and complete the minor with 15 hours instead of 16.",
-    "The Embodied Intelligence and Approaches to Intelligence pick-lists are not on the minor page; they were transcribed from the B.S. CS Artificial Intelligence thread (https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/). Embodied Intelligence includes PSYC 3040 (not a CS course) even though the minor text says only CS courses are included; encoded as listed in the thread."
+    "CS Minor application required.",
+    "Min 16 hrs of CS, at least 9 at 3000+.",
+    "Min grade A or B in CS 1301/1315/1371 and CS 1331; C in all other minor courses.",
+    "No Special Problems or Internship.",
+    "Max 3 hrs transfer credit (incl. AP/IB).",
+    "For non-CS majors only.",
+    "ECE students with ECE 2035 and 2020 may substitute a CS 3000/4000 Intelligence Thread course for CS 2110 (15 hrs total).",
+    "Pick-lists come from the BS CS AI thread and include PSYC 3040 (non-CS). Details: https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/"
   ],
   "groups": [
     {
@@ -31,7 +31,7 @@
           "course": "CS 1331",
           "minGrade": "B",
           "shared": true,
-          "note": "Grade of A or B required. Does NOT count toward the minor hours."
+          "note": "Min grade A or B; not counted in the minor hours."
         }
       ]
     },
@@ -87,8 +87,7 @@
   "courseInfo": {
     "CS 4646": {
       "title": "Machine Learning for Trading",
-      "credits": 3,
-      "note": "Not in recent schedule data; credits from the catalog course listing"
+      "credits": 3
     }
   }
 }

@@ -10,12 +10,8 @@
   "https://computationalmedia.gatech.edu/curriculum/"
  ],
  "notes": [
-  "Modelling: each CM student chooses TWO threads, one Computing thread (Media, People, Intelligence) and one LMC thread (Interaction Design, Film & Media Studies, Games) or the Music Technology thread. The catalog publishes one requirements page per combination (12 pages) and the CM/LMC elective hours and free-elective hours differ per pair, so the 12 published combinations are modelled as the options of a single `concentrations` list (pick 1). The shared core (wellness, Core IMPACTS, Field of Study, ethics course, Junior Design) is in the top-level groups; each option holds its Computing-thread block, LMC/Music block, CM/LMC electives and free electives. Option names read \"<Computing thread> + <LMC/Music thread>\".",
-  "Minimum grade of C is required in thread courses (catalog footnote 1). Pass/fail only in free electives. LMC courses cannot count in two thread areas at once (no double counting).",
-  "Overview (catalog): 36 hrs of computing and 30 hrs of Music Technology or LMC courses (in addition to the humanities requirement). The Music Technology thread needs a portfolio approved by the School of Music.",
-  "Wildcard catalog entries (\"Any LMC 27XX, 37XX, 47XX, 325X\") are approximated with LMC pools by level range; the exact catalog wording is in each item description. Ensemble course IDs for the Music thread are not listed by the catalog page.",
-  "Catalog People-thread pages list only HIST 2111 for Political Science and U.S. History while all other pages list five options; the five-option list is used for every combination.",
-  "The catalog degree-page Designators and Options tab (e.g. International Plan) was not captured."
+  "Min grade C in thread courses. Pass/fail only in free electives.",
+  "LMC wildcard pools are approximated by level range. Details: https://catalog.gatech.edu/programs/computational-media-bs/"
  ],
  "groups": [
   {
@@ -73,8 +69,7 @@
       "INTA 1200",
       "POL 1101",
       "PUBP 3000"
-     ],
-     "note": "The People-thread catalog pages list only HIST 2111 here; the other pages list all five. Treated as the full list (looks like a catalog page inconsistency)."
+     ]
     }
    ]
   },
@@ -89,7 +84,7 @@
      "pool": {
       "flag": "humanities"
      },
-     "description": "Any two approved Humanities (HUM) courses (Core IMPACTS Arts, Humanities & Ethics)"
+     "description": "Any two approved Humanities (HUM) courses"
     }
    ]
   },
@@ -123,7 +118,7 @@
        "PHYS"
       ]
      },
-     "description": "8 credit hours of approved lab science (Core IMPACTS Technology, Mathematics & Sciences). The catalog page lists only \"Lab Science 8\"; see the Core IMPACTS TMS list for approved courses."
+     "description": "Approved lab science; see the Core IMPACTS TMS list"
     },
     {
      "type": "course",
@@ -143,7 +138,7 @@
   {
    "id": "social-sci",
    "name": "Core IMPACTS: Social Sciences",
-   "notes": "PSYC 1101 is not required but strongly recommended: it is a prerequisite for many upper-level requirements.",
+   "notes": "PSYC 1101 recommended: prerequisite for many upper-level courses.",
    "items": [
     {
      "type": "credits",
@@ -152,14 +147,13 @@
      "pool": {
       "flag": "social-science"
      },
-     "description": "Any approved Social Sciences (SS) courses (Core IMPACTS)"
+     "description": "Any approved Social Sciences (SS) courses"
     }
    ]
   },
   {
    "id": "field-of-study",
    "name": "Field of Study",
-   "notes": "Catalog footnote: two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours. Here MATH 1554 (4 hrs) is counted in Technology, Mathematics and Sciences and Field of Study lists 17 hrs, so the 122 total is unchanged.",
    "items": [
     {
      "type": "course",
@@ -201,7 +195,7 @@
       "CS 4726",
       "SLS 3110"
      ],
-     "note": "Catalog footnote 1: minimum grade of C required"
+     "note": "Min grade C"
     },
     {
      "type": "credits",
@@ -217,7 +211,7 @@
       "CS 4699",
       "CS 4723"
      ],
-     "description": "Pick one Junior Design option (cannot change): (1) LMC 3432 + LMC 3431 + CS 3311 + CS 3312; (2) ECE VIP courses + LMC 3403; (3) Georgia Tech Research Option; (4) CS 2701 (3) + CS 4699-I2P (3) + LMC 3403 (3), or CS 4699-I2P (6) + LMC 3403 (3); (5) CS 4723 (3) + LMC 3403 (3). Six credits count as Major Requirements; overage research/VIP/CREATE-X hours may count as free electives. The VIP option needs at least three semesters of VIP (5 hrs) + LMC 3403 = 8 hrs."
+     "description": "Pick one Junior Design option; it cannot be changed later. Details: https://catalog.gatech.edu/programs/computational-media-bs/"
     }
    ]
   }
@@ -230,9 +224,6 @@
    {
     "id": "media-games",
     "name": "Media + Games",
-    "notes": [
-     "Combined catalog page: computational-media-media-games-bs. Computing thread: Media; LMC thread: Games."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-media-games-bs/"
     ],
@@ -244,7 +235,7 @@
        {
         "type": "course",
         "course": "CS 2261",
-        "note": "Required for the Media and People computing threads (Intelligence uses CS 2110 instead)"
+        "note": "Intelligence thread uses CS 2110 instead"
        },
        {
         "type": "choose",
@@ -261,7 +252,7 @@
          "CS 4590"
         ],
         "minGrade": "C",
-        "note": "Minimum grade C"
+        "note": "Min grade C"
        }
       ]
      },
@@ -328,7 +319,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      },
@@ -352,9 +343,6 @@
    {
     "id": "media-interaction-design",
     "name": "Media + Interaction Design",
-    "notes": [
-     "Combined catalog page: computational-media-media-interaction-design-bs. Computing thread: Media; LMC thread: Interaction Design."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-media-interaction-design-bs/"
     ],
@@ -366,7 +354,7 @@
        {
         "type": "course",
         "course": "CS 2261",
-        "note": "Required for the Media and People computing threads (Intelligence uses CS 2110 instead)"
+        "note": "Intelligence thread uses CS 2110 instead"
        },
        {
         "type": "choose",
@@ -383,7 +371,7 @@
          "CS 4590"
         ],
         "minGrade": "C",
-        "note": "Minimum grade C"
+        "note": "Min grade C"
        }
       ]
      },
@@ -448,7 +436,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      },
@@ -472,9 +460,6 @@
    {
     "id": "media-film-media-studies",
     "name": "Media + Film & Media Studies",
-    "notes": [
-     "Combined catalog page: computational-media-media-film-media-studies-bs. Computing thread: Media; LMC thread: Film & Media Studies."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-media-film-media-studies-bs/"
     ],
@@ -486,7 +471,7 @@
        {
         "type": "course",
         "course": "CS 2261",
-        "note": "Required for the Media and People computing threads (Intelligence uses CS 2110 instead)"
+        "note": "Intelligence thread uses CS 2110 instead"
        },
        {
         "type": "choose",
@@ -503,7 +488,7 @@
          "CS 4590"
         ],
         "minGrade": "C",
-        "note": "Minimum grade C"
+        "note": "Min grade C"
        }
       ]
      },
@@ -533,7 +518,7 @@
          "minLevel": 2700,
          "maxLevel": 3799
         },
-        "description": "LMC 4720 or any LMC 27XX / 37XX course (catalog wording; pool approximated as LMC 2700-3799)",
+        "description": "LMC 4720 or any LMC 27XX/37XX (approximate pool)",
         "minGrade": "C"
        },
        {
@@ -556,7 +541,7 @@
          "minLevel": 3250,
          "maxLevel": 3899
         },
-        "description": "Three from: LMC 2500, 2600, 3206, 3314, 3352, 3402, 3406, any LMC 325X, or any LMC 38XX course (the Intelligence page also allows 37XX). LMC 2400 also appears in this list on some pages but is already required above (no double counting). Pool approximated as LMC 3250-3899.",
+        "description": "Three from the list or any LMC 325X/38XX (approximate pool)",
         "minGrade": "C"
        }
       ]
@@ -576,7 +561,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any LMC 2XXX, 3XXX or 4XXX course (catalog wording)"
+        "description": "Any LMC 2000-4999"
        }
       ]
      },
@@ -600,9 +585,6 @@
    {
     "id": "people-games",
     "name": "People + Games",
-    "notes": [
-     "Combined catalog page: computational-media-people-games-bs. Computing thread: People; LMC thread: Games."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-people-games-bs/"
     ],
@@ -668,8 +650,7 @@
           "ISYE 2027",
           "ISYE 3030"
          ]
-        ],
-        "note": "Catalog: PSYC 2020, MATH 3215, MATH 3670, CEE 3770, ISYE 3770, or ISYE 2027 and ISYE 3030"
+        ]
        }
       ]
      },
@@ -736,7 +717,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      },
@@ -760,9 +741,6 @@
    {
     "id": "people-interaction-design",
     "name": "People + Interaction Design",
-    "notes": [
-     "Combined catalog page: computational-media-people-interaction-design-bs. Computing thread: People; LMC thread: Interaction Design."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-people-interaction-design-bs/"
     ],
@@ -828,8 +806,7 @@
           "ISYE 2027",
           "ISYE 3030"
          ]
-        ],
-        "note": "Catalog: PSYC 2020, MATH 3215, MATH 3670, CEE 3770, ISYE 3770, or ISYE 2027 and ISYE 3030"
+        ]
        }
       ]
      },
@@ -894,7 +871,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      },
@@ -918,9 +895,6 @@
    {
     "id": "people-film-media-studies",
     "name": "People + Film & Media Studies",
-    "notes": [
-     "Combined catalog page: computational-media-people-film-media-studies-bs. Computing thread: People; LMC thread: Film & Media Studies."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-people-film-media-studies-bs/"
     ],
@@ -986,8 +960,7 @@
           "ISYE 2027",
           "ISYE 3030"
          ]
-        ],
-        "note": "Catalog: PSYC 2020, MATH 3215, MATH 3670, CEE 3770, ISYE 3770, or ISYE 2027 and ISYE 3030"
+        ]
        }
       ]
      },
@@ -1017,7 +990,7 @@
          "minLevel": 2700,
          "maxLevel": 3799
         },
-        "description": "LMC 4720 or any LMC 27XX / 37XX course (catalog wording; pool approximated as LMC 2700-3799)",
+        "description": "LMC 4720 or any LMC 27XX/37XX (approximate pool)",
         "minGrade": "C"
        },
        {
@@ -1040,7 +1013,7 @@
          "minLevel": 3250,
          "maxLevel": 3899
         },
-        "description": "Three from: LMC 2500, 2600, 3206, 3314, 3352, 3402, 3406, any LMC 325X, or any LMC 38XX course (the Intelligence page also allows 37XX). LMC 2400 also appears in this list on some pages but is already required above (no double counting). Pool approximated as LMC 3250-3899.",
+        "description": "Three from the list or any LMC 325X/38XX (approximate pool)",
         "minGrade": "C"
        }
       ]
@@ -1060,7 +1033,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any LMC 2XXX, 3XXX or 4XXX course (catalog wording)"
+        "description": "Any LMC 2000-4999"
        }
       ]
      },
@@ -1084,9 +1057,6 @@
    {
     "id": "intelligence-games",
     "name": "Intelligence + Games",
-    "notes": [
-     "Combined catalog page: computational-media-intelligence-games-bs. Computing thread: Intelligence; LMC thread: Games."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-intelligence-games-bs/"
     ],
@@ -1098,7 +1068,7 @@
        {
         "type": "course",
         "course": "CS 2110",
-        "note": "Intelligence thread takes CS 2110 in place of CS 2261"
+        "note": "Intelligence thread takes CS 2110 instead of CS 2261"
        },
        {
         "type": "course",
@@ -1106,8 +1076,7 @@
        },
        {
         "type": "course",
-        "course": "CS 3600",
-        "note": "Counted here for Intelligence combinations (the Games thread also lists CS 3600; it is only counted once)"
+        "course": "CS 3600"
        },
        {
         "type": "choose",
@@ -1196,7 +1165,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      }
@@ -1205,9 +1174,6 @@
    {
     "id": "intelligence-interaction-design",
     "name": "Intelligence + Interaction Design",
-    "notes": [
-     "Combined catalog page: computational-media-intelligence-interaction-design-bs. Computing thread: Intelligence; LMC thread: Interaction Design."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-intelligence-interaction-design-bs/"
     ],
@@ -1219,7 +1185,7 @@
        {
         "type": "course",
         "course": "CS 2110",
-        "note": "Intelligence thread takes CS 2110 in place of CS 2261"
+        "note": "Intelligence thread takes CS 2110 instead of CS 2261"
        },
        {
         "type": "course",
@@ -1227,8 +1193,7 @@
        },
        {
         "type": "course",
-        "course": "CS 3600",
-        "note": "Counted here for Intelligence combinations (the Games thread also lists CS 3600; it is only counted once)"
+        "course": "CS 3600"
        },
        {
         "type": "choose",
@@ -1319,7 +1284,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any of the listed LMC courses, or any LMC 27XX, 37XX, 47XX or 325X course (catalog wording; pool approximated as LMC 2000-4999). LMC courses cannot count in two thread areas (no double counting)."
+        "description": "Or any LMC 27XX, 37XX, 47XX, 325X (approximate pool). No double counting across threads."
        }
       ]
      }
@@ -1328,9 +1293,6 @@
    {
     "id": "intelligence-film-media-studies",
     "name": "Intelligence + Film & Media Studies",
-    "notes": [
-     "Combined catalog page: computational-media-intelligence-film-media-studies-bs. Computing thread: Intelligence; LMC thread: Film & Media Studies."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-intelligence-film-media-studies-bs/"
     ],
@@ -1342,7 +1304,7 @@
        {
         "type": "course",
         "course": "CS 2110",
-        "note": "Intelligence thread takes CS 2110 in place of CS 2261"
+        "note": "Intelligence thread takes CS 2110 instead of CS 2261"
        },
        {
         "type": "course",
@@ -1350,8 +1312,7 @@
        },
        {
         "type": "course",
-        "course": "CS 3600",
-        "note": "Counted here for Intelligence combinations (the Games thread also lists CS 3600; it is only counted once)"
+        "course": "CS 3600"
        },
        {
         "type": "choose",
@@ -1407,7 +1368,7 @@
          "minLevel": 2700,
          "maxLevel": 3799
         },
-        "description": "LMC 4720 or any LMC 27XX / 37XX course (catalog wording; pool approximated as LMC 2700-3799)",
+        "description": "LMC 4720 or any LMC 27XX/37XX (approximate pool)",
         "minGrade": "C"
        },
        {
@@ -1430,7 +1391,7 @@
          "minLevel": 3250,
          "maxLevel": 3899
         },
-        "description": "Three from: LMC 2500, 2600, 3206, 3314, 3352, 3402, 3406, any LMC 325X, or any LMC 38XX course (the Intelligence page also allows 37XX). LMC 2400 also appears in this list on some pages but is already required above (no double counting). Pool approximated as LMC 3250-3899.",
+        "description": "Three from the list or any LMC 325X/38XX (approximate pool)",
         "minGrade": "C"
        }
       ]
@@ -1450,7 +1411,7 @@
          "minLevel": 2000,
          "maxLevel": 4999
         },
-        "description": "Any LMC 2XXX, 3XXX or 4XXX course (catalog wording)"
+        "description": "Any LMC 2000-4999"
        }
       ]
      }
@@ -1459,9 +1420,6 @@
    {
     "id": "media-music-technology",
     "name": "Media + Music Technology",
-    "notes": [
-     "Combined catalog page: computational-media-music-technology-media-bs. Computing thread: Media; School of Music thread: Music Technology."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-music-technology-media-bs/"
     ],
@@ -1473,7 +1431,7 @@
        {
         "type": "course",
         "course": "CS 2261",
-        "note": "Required for the Media and People computing threads (Intelligence uses CS 2110 instead)"
+        "note": "Intelligence thread uses CS 2110 instead"
        },
        {
         "type": "choose",
@@ -1490,14 +1448,14 @@
          "CS 4590"
         ],
         "minGrade": "C",
-        "note": "Minimum grade C"
+        "note": "Min grade C"
        }
       ]
      },
      {
       "id": "l-music",
       "name": "Music Technology thread",
-      "notes": "Admission to the Music Technology thread requires a portfolio reviewed by School of Music faculty (cm site: deadlines Oct 1, Feb 15, Jun 1).",
+      "notes": "Portfolio review by School of Music faculty required",
       "items": [
        {
         "type": "course",
@@ -1533,7 +1491,7 @@
          "MUSI 4670",
          "MUSI 4677"
         ],
-        "description": "Select 12 credit hours from the listed MUSI courses; a maximum of 4 credit hours of Ensemble may be included (ensemble course IDs are not listed on the catalog page)",
+        "description": "Max 4 hrs of Ensemble (course IDs not listed)",
         "minGrade": "C"
        }
       ]
@@ -1558,9 +1516,6 @@
    {
     "id": "people-music-technology",
     "name": "People + Music Technology",
-    "notes": [
-     "Combined catalog page: computational-media-music-technology-people-bs. Computing thread: People; School of Music thread: Music Technology."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-music-technology-people-bs/"
     ],
@@ -1626,15 +1581,14 @@
           "ISYE 2027",
           "ISYE 3030"
          ]
-        ],
-        "note": "Catalog: PSYC 2020, MATH 3215, MATH 3670, CEE 3770, ISYE 3770, or ISYE 2027 and ISYE 3030"
+        ]
        }
       ]
      },
      {
       "id": "l-music",
       "name": "Music Technology thread",
-      "notes": "Admission to the Music Technology thread requires a portfolio reviewed by School of Music faculty (cm site: deadlines Oct 1, Feb 15, Jun 1).",
+      "notes": "Portfolio review by School of Music faculty required",
       "items": [
        {
         "type": "course",
@@ -1670,7 +1624,7 @@
          "MUSI 4670",
          "MUSI 4677"
         ],
-        "description": "Select 9 credit hours from the listed MUSI courses; a maximum of 4 credit hours of Ensemble may be included (ensemble course IDs are not listed on the catalog page)",
+        "description": "Max 4 hrs of Ensemble (course IDs not listed)",
         "minGrade": "C"
        }
       ]
@@ -1695,9 +1649,6 @@
    {
     "id": "intelligence-music-technology",
     "name": "Intelligence + Music Technology",
-    "notes": [
-     "Combined catalog page: computational-media-music-technology-intelligence-bs. Computing thread: Intelligence; School of Music thread: Music Technology."
-    ],
     "sources": [
      "https://catalog.gatech.edu/programs/computational-media-music-technology-intelligence-bs/"
     ],
@@ -1709,7 +1660,7 @@
        {
         "type": "course",
         "course": "CS 2110",
-        "note": "Intelligence thread takes CS 2110 in place of CS 2261"
+        "note": "Intelligence thread takes CS 2110 instead of CS 2261"
        },
        {
         "type": "course",
@@ -1717,8 +1668,7 @@
        },
        {
         "type": "course",
-        "course": "CS 3600",
-        "note": "Counted here for Intelligence combinations (the Games thread also lists CS 3600; it is only counted once)"
+        "course": "CS 3600"
        },
        {
         "type": "choose",
@@ -1751,7 +1701,7 @@
      {
       "id": "l-music",
       "name": "Music Technology thread",
-      "notes": "Admission to the Music Technology thread requires a portfolio reviewed by School of Music faculty (cm site: deadlines Oct 1, Feb 15, Jun 1).",
+      "notes": "Portfolio review by School of Music faculty required",
       "items": [
        {
         "type": "course",
@@ -1787,7 +1737,7 @@
          "MUSI 4670",
          "MUSI 4677"
         ],
-        "description": "Select 9 credit hours from the listed MUSI courses; a maximum of 4 credit hours of Ensemble may be included (ensemble course IDs are not listed on the catalog page)",
+        "description": "Max 4 hrs of Ensemble (course IDs not listed)",
         "minGrade": "C"
        }
       ]
@@ -1814,25 +1764,19 @@
  "courseInfo": {
   "CS 4464": {
    "title": "Computational Journalism",
-   "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "credits": 3
   },
   "SLS 3110": {
    "title": "Technology and Sustainable Community Development",
-   "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "credits": 3
   },
-  "CS 2110": {
-   "note": "Required instead of CS 2261 for the Intelligence computing thread."
-  },
+  "CS 2110": {},
   "CS 2261": {
-   "note": "Required for the Media and People computing threads (Intelligence uses CS 2110)."
+   "note": "Intelligence thread uses CS 2110 instead"
   },
-  "LMC 3403": {
-   "note": "Part of Junior Design options 2, 4 and 5 (catalog footnote)."
-  },
+  "LMC 3403": {},
   "CS 4699": {
-   "note": "Junior Design option 4 uses CS 4699 as the CREATE-X Idea-to-Prototype (I2P) section (3 or 6 hrs). Only the I2P section counts."
+   "note": "Only the CREATE-X I2P section counts (3 or 6 hrs)."
   }
  }
 }

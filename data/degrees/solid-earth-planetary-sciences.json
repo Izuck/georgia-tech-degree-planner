@@ -11,11 +11,10 @@
     "https://eas.gatech.edu/undergraduate-courses"
   ],
   "notes": [
-    "Pass/Fail allowed only for Free electives.",
-    "Catalog does not itemize the 8-hour Lab Science requirement; consult an advisor.",
-    "EAS 4803 SEP electives named in the catalog: Earth Evolution, Ice Sheet Dynamics, Geologic History.",
-    "Capstone Credits (7 hours): catalog lists EAS 4610 Earth System Modeling, EAS 4814 Special Topics-Lab (Geophysical Field Methods) \"or\" EAS 4420 Environmental Field Methods; exact combination is ambiguous in the catalog text (EAS 4610 is 3 hrs + EAS 4814 or 4420 at 4 hrs = 7).",
-    "Validator minimum of 121 vs catalog total 122: the structural/surface choice includes EAS 4380 (3 hrs) alongside EAS 4200/4205 (4 hrs); the catalog table lists 4 credits for that line, so choosing EAS 4380 requires one more hour elsewhere to reach 122."
+    "Pass/fail only for free electives.",
+    "Lab science (8 hrs): catalog names no courses.",
+    "Capstone: EAS 4610 plus EAS 4814 or 4420 (catalog text is ambiguous).",
+    "Choosing EAS 4380 (3 hrs) leaves you one hour short of 122. https://catalog.gatech.edu/programs/solid-earth-planetary-sciences-bs/"
   ],
   "groups": [
     {
@@ -88,7 +87,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any HUM course (6 hours)"
+          "description": "Any HUM course"
         }
       ]
     },
@@ -122,7 +121,7 @@
               "EAS"
             ]
           },
-          "description": "Catalog lists \"Lab Science 8\" under Technology, Mathematics, and Sciences without naming the courses (8 hours of lab science)"
+          "description": "Approximate: catalog names no courses."
         },
         {
           "type": "course",
@@ -145,7 +144,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any SS course (9 hours)"
+          "description": "Any SS course"
         }
       ]
     },
@@ -219,7 +218,7 @@
             "EAS 4814",
             "EAS 4420"
           ],
-          "description": "7 hours: EAS 4610 plus EAS 4814 or EAS 4420 (as printed in catalog)"
+          "description": "EAS 4610 plus EAS 4814 or 4420."
         }
       ]
     },
@@ -248,7 +247,7 @@
             "EAS 4699",
             "EAS 4803"
           ],
-          "description": "12 hours from the catalog SEP Technical Electives list"
+          "description": "From the SEP Technical Electives list."
         }
       ]
     },
@@ -264,7 +263,7 @@
             "minLevel": 3000,
             "maxLevel": 4999
           },
-          "description": "6 hours of 3000/4000-level courses (catalog gives no further restriction)"
+          "description": "3000/4000-level"
         }
       ]
     },
@@ -279,7 +278,7 @@
           "pool": {
             "any": true
           },
-          "description": "15 hours; Pass/Fail allowed"
+          "description": "Pass/fail allowed"
         }
       ]
     }
@@ -291,7 +290,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall, spring, & summer)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall, spring, & summer.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 2600": {
@@ -299,60 +298,58 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall & spring) (majors section fall only)\" (semester availability updated May 2026, subject to change)",
-      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
-      "note": "Majors section is fall only."
+      "offeredNote": "EAS list (May 2026): fall & spring; majors section fall only.",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 2655": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 3603": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 3610": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4200": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(odd springs with next offering Spring 2027)\" (semester availability updated May 2026, subject to change)",
-      "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
-      "note": "Offered only in odd-numbered springs (next: Spring 2027)."
+      "offeredNote": "EAS list (May 2026): odd springs with next offering Spring 2027.",
+      "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4420": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(spring)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): spring.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4610": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "EAS undergraduate course list: \"(fall)\" (semester availability updated May 2026, subject to change)",
+      "offeredNote": "EAS list (May 2026): fall.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses"
     },
     "EAS 4814": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "EAS course list shows \"Geophysical Field Methods\" as EAS 4490: \"(even springs with next offering Spring 2028)\"; catalog lists it as EAS 4814 Special Topics-Lab (Geophysical Field Methods)",
+      "offeredNote": "EAS list (May 2026), as EAS 4490: even springs, next Spring 2028.",
       "offeredSource": "https://eas.gatech.edu/undergraduate-courses",
-      "note": "Department page lists this under number EAS 4490, even-numbered springs only (next: Spring 2028). Matching it to catalog EAS 4814 is by title."
+      "note": "Matched by title to EAS 4490 on the EAS list."
     },
     "EAS 4360": {
       "title": "Space Physics and Space Instrumentation",

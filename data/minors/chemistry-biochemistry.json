@@ -11,10 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-chemistry-biochemistry/"
   ],
   "notes": [
-    "At least 9 of the 15 hours must be upper-division (3000 or above). No more than 3 hours of Special Topics courses may count.",
-    "Catalog footnote: all courses counting toward the minor must be completed with an overall average of at least 2.0 (the Institute rule requires a C or better in each course). At least 6 of these credit hours must be taken in residence at Georgia Tech.",
-    "Credit is allowed for only one of CHEM 3511, CHEM 4511 and CHEM 3521, and for only one of CHEM 2312 and CHEM 2313.",
-    "The six elective hours are any 3000/4000-level CHEM course except CHEM 3211 (not in the recent-schedule index or catalog listing, so not in the exclusion pool), 3216, 3216L, 3371, 3481, 4581, 4582, 4601, 4695, 4699, 4801 and 4802. The pool also excludes CHEM 3511, CHEM 4511 and CHEM 3521, because only one of them can earn credit and that one is the required choice."
+    "9+ hours at 3000-level or above. Max 3 hours of Special Topics.",
+    "Min grade C. At least 6 hours taken at Georgia Tech.",
+    "Credit for only one of CHEM 3511/4511/3521, and one of CHEM 2312/2313.",
+    "Electives exclude CHEM 3211, 3216, 3216L, 3371, 3481, 4581, 4582, 4601, 4695, 4699, 4801, 4802."
   ],
   "groups": [
     {
@@ -32,8 +32,7 @@
           "options": [
             "CHEM 2312",
             "CHEM 2313"
-          ],
-          "note": "Credit not allowed for both."
+          ]
         },
         {
           "type": "choose",
@@ -43,8 +42,7 @@
             "CHEM 3511",
             "CHEM 4511",
             "CHEM 3521"
-          ],
-          "note": "Credit allowed for only one of these."
+          ]
         }
       ]
     },
@@ -79,7 +77,7 @@
               "CHEM 3521"
             ]
           },
-          "description": "Six hours of any 3000/4000-level CHEM course except those listed in the notes."
+          "description": "Any 3000/4000-level CHEM course except those excluded in the notes."
         }
       ]
     }
@@ -88,13 +86,11 @@
   "courseInfo": {
     "CHEM 2313": {
       "title": "Organic and Bioorganic Chemistry",
-      "credits": 3,
-      "note": "Not in the recent-schedule index; catalog course listing gives 3 credit hours."
+      "credits": 3
     },
     "CHEM 4511": {
       "title": "Biochemistry I",
-      "credits": 3,
-      "note": "Not in the recent-schedule index; catalog course listing gives 3 credit hours."
+      "credits": 3
     }
   }
 }

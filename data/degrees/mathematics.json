@@ -18,15 +18,11 @@
   "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
  ],
  "notes": [
-  "Modelling: the catalog publishes one requirements page per path (General, five concentrations, Business Option). Each is an option below; every option contains the shared core (top-level groups) plus its own General Mathematics / concentration block, Engineering or Science electives and free electives. \"General\" = no concentration, so a concentration is optional in practice. Only one concentration may be listed on the transcript.",
-  "All concentration courses also count toward the Group A / Group B math requirement: 4 Group A courses plus 9 more hours from Group A or B (21 hrs with the Math elective); any Group A shortfall goes to free electives.",
-  "Minimum grade: C required in MATH 4107, MATH 4317 and MATH 4320. Pass/fail is allowed only for Free Electives. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 cannot be used as free electives.",
-  "Research Option (optional designation, may be combined with the Business Option): 9 hrs of MATH 2698/4698 (research for pay) or MATH 2699/4699 (research for credit) over 2-3 semesters (at least 6 on one project), plus LMC 4701 (1 hr) and LMC 4702 (1 hr) and an oral presentation; 11 hrs total. Six hrs of MATH 4699 may be used as math electives. Not modelled as an option because it layers on any path.",
-  "BS/MS: admitted students may double-count 6 hrs of approved 4000-level+ MATH courses (grade B or higher; not seminar/research) toward the MS.",
-  "Core IMPACTS Lab Science (8 hrs) has no course list on the catalog degree page; pool subjects BIOL/CHEM/EAS/PHYS are an approximation. PHYS 2212 is the only physics course named by the catalog (Field of Study).",
-  "Catalog footnote 7 on the Probability & Statistics page is cited on the 12-credit list but its text is not shown on the page.",
-  "Credit check (General): 2 wellness + 3 CS 1301 + 4 MATH 1552 + 3 history + 6 HUM + 6 ENGL + 8 lab + 2 + 2 + 9 SS + 3+4+4+4+3 field of study + 9 bridging + 9 upper foundation + 21 general math + 9 E/S + 11 free = 122.",
-  "Math dept requirements PDF (older, 2023-24) differs slightly in layout (PHYS 2211/2212 and a separate 4-hr lab science, 11 free electives); the catalog structure is used here."
+  "Pick General or one concentration. https://catalog.gatech.edu/programs/mathematics-bs/",
+  "Min grade C in MATH 4107, 4317 and 4320. Pass/fail only for free electives.",
+  "Group A/B math: 4 Group A courses plus 9 more hours from A or B.",
+  "Lab science pool is approximate: catalog names no courses.",
+  "Research Option and BS/MS: https://math.gatech.edu/undergraduate/bs-mathematics"
  ],
  "groups": [
   {
@@ -94,7 +90,7 @@
      "pool": {
       "flag": "humanities"
      },
-     "description": "Any two approved Humanities (HUM) courses (Core IMPACTS Arts, Humanities & Ethics)"
+     "description": "Any two approved HUM courses"
     }
    ]
   },
@@ -115,7 +111,7 @@
   {
    "id": "tms",
    "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
-   "notes": "If PHYS 2231 is taken, the extra hour counts toward Free Electives (catalog footnote 1).",
+   "notes": "If PHYS 2231 is taken, the extra hour counts as a free elective.",
    "items": [
     {
      "type": "credits",
@@ -129,7 +125,7 @@
        "PHYS"
       ]
      },
-     "description": "8 credit hours of approved lab science (Core IMPACTS Technology, Mathematics & Sciences). The catalog page lists only \"Lab Science 8\"; see the Core IMPACTS TMS list for approved courses."
+     "description": "Approximate: catalog names no courses."
     },
     {
      "type": "choose",
@@ -163,7 +159,7 @@
      "pool": {
       "flag": "social-science"
      },
-     "description": "Any approved Social Sciences (SS) courses (Core IMPACTS)"
+     "description": "Any approved SS courses"
     }
    ]
   },
@@ -177,8 +173,7 @@
     },
     {
      "type": "course",
-     "course": "PHYS 2212",
-     "note": "Catalog footnote 1: if PHYS 2231 is taken, extra hour goes toward Free Electives"
+     "course": "PHYS 2212"
     },
     {
      "type": "choose",
@@ -225,7 +220,7 @@
   {
    "id": "upper-foundation",
    "name": "Upper Level Foundation Courses",
-   "notes": "Catalog footnote 2: C-minimum required.",
+   "notes": "Min grade C.",
    "items": [
     {
      "type": "course",
@@ -260,7 +255,7 @@
      {
       "id": "general-math",
       "name": "General Mathematics (21 hrs)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "credits",
@@ -283,7 +278,7 @@
          "MATH 4541",
          "MATH 4640"
         ],
-        "description": "Select twelve credits from the Group A list"
+        "description": "From the Group A list."
        },
        {
         "type": "credits",
@@ -337,7 +332,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "Select nine credits from the Group A or Group B list, different from the courses used above. MATH 4080 and MATH 4090 (Senior Project, 2 hrs each) are listed together; MATH 4699 must be an approved topic, up to 6 hrs."
+        "description": "Different from courses above. MATH 4699: approved topics only, max 6 hrs."
        }
       ]
      },
@@ -377,7 +372,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -398,7 +393,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -414,7 +409,7 @@
      {
       "id": "applied-conc",
       "name": "Applied Mathematics Concentration (21 hrs total with elective)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives. Replaces the General Mathematics block.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "course",
@@ -443,7 +438,7 @@
          "CX 4140",
          "CX 4240"
         ],
-        "description": "Select nine credits. MATH 4699 must be an approved topic related to the concentration (3 hrs, once)."
+        "description": "MATH 4699: approved concentration topic only, once (3 hrs)."
        },
        {
         "type": "credits",
@@ -497,7 +492,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "One MATH elective from Group A, or Group B once four Group A courses are complete (see group note)"
+        "description": "One MATH elective; see group note."
        }
       ]
      },
@@ -537,7 +532,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -558,7 +553,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -574,7 +569,7 @@
      {
       "id": "discrete-conc",
       "name": "Discrete Mathematics Concentration (21 hrs total with elective)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives. Replaces the General Mathematics block.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "choose",
@@ -618,7 +613,7 @@
          "CS 4540",
          "ISYE 4133"
         ],
-        "description": "Select six hours. MATH 4699 must be an approved topic related to the concentration (3 hrs, once)."
+        "description": "MATH 4699: approved concentration topic only, once (3 hrs)."
        },
        {
         "type": "credits",
@@ -672,7 +667,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "One MATH elective from Group A, or Group B once four Group A courses are complete (see group note)"
+        "description": "One MATH elective; see group note."
        }
       ]
      },
@@ -712,7 +707,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -733,7 +728,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -749,7 +744,7 @@
      {
       "id": "ds-conc",
       "name": "Mathematical Foundations in Data Science Concentration (21 hrs total with elective)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives. Replaces the General Mathematics block.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "choose",
@@ -785,7 +780,7 @@
          "ISYE 3133",
          "MATH 4580"
         ],
-        "description": "Select nine credits (ISYE 3133 or MATH 4580 is one option)."
+        "description": "From the concentration list."
        },
        {
         "type": "credits",
@@ -839,7 +834,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "One MATH elective from Group A, or Group B once four Group A courses are complete (see group note)"
+        "description": "One MATH elective; see group note."
        }
       ]
      },
@@ -879,7 +874,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -900,7 +895,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -916,7 +911,7 @@
      {
       "id": "pure-conc",
       "name": "Pure Mathematics Concentration (21 hrs total with elective)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives. Replaces the General Mathematics block.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "course",
@@ -959,7 +954,7 @@
          "MATH 4541",
          "MATH 4699"
         ],
-        "description": "Select nine credits, different from the courses used above. MATH 4699 must be an approved topic related to the concentration (once)."
+        "description": "Different from courses above. MATH 4699: approved concentration topic, once."
        },
        {
         "type": "credits",
@@ -1013,7 +1008,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "One MATH elective from Group A, or Group B once four Group A courses are complete (see group note)"
+        "description": "One MATH elective; see group note."
        }
       ]
      },
@@ -1053,7 +1048,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -1074,7 +1069,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -1090,7 +1085,7 @@
      {
       "id": "ps-conc",
       "name": "Probability and Statistics Concentration (21 hrs total with elective)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives. Replaces the General Mathematics block.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "choose",
@@ -1122,7 +1117,7 @@
          "CX 4240",
          "CS 4641"
         ],
-        "description": "Select twelve credits. MATH 4580 or ISYE 4133 is one option; CX 4240 or CS 4641 is one option. MATH 4699 must be an approved topic related to the concentration (once)."
+        "description": "MATH 4699: approved concentration topic only, once."
        },
        {
         "type": "credits",
@@ -1176,7 +1171,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "One MATH elective from Group A, or Group B once four Group A courses are complete (see group note)"
+        "description": "One MATH elective; see group note."
        }
       ]
      },
@@ -1216,7 +1211,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -1237,7 +1232,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -1247,8 +1242,7 @@
     "id": "business",
     "name": "Business Option",
     "notes": [
-     "Catalog Business Option: replaces 6 hrs of Engineering/Science electives and 6 hrs of free electives; completed with the General Mathematics block (no concentration). ECON 2106 also satisfies 3 hrs of the Core IMPACTS Social Sciences requirement (catalog footnote 7).",
-     "Math dept Business Option sheet (older): courses taken with minimum grade D; may be combined with the Research Option."
+     "Replaces 6 hrs of Engineering/Science electives and 6 hrs of free electives."
     ],
     "sources": [
      "https://catalog.gatech.edu/programs/mathematics-business-option-bs/",
@@ -1258,7 +1252,7 @@
      {
       "id": "general-math",
       "name": "General Mathematics (21 hrs)",
-      "notes": "Four courses from the Group A list must be completed (concentration courses count). The MATH elective may come from Group B only if four Group A courses are already complete; otherwise it must come from Group A. Any Group A shortfall must be made up in free electives.",
+      "notes": "4 Group A courses required; MATH elective may be Group B only after that. Shortfall goes to free electives.",
       "items": [
        {
         "type": "credits",
@@ -1281,7 +1275,7 @@
          "MATH 4541",
          "MATH 4640"
         ],
-        "description": "Select twelve credits from the Group A list"
+        "description": "From the Group A list."
        },
        {
         "type": "credits",
@@ -1335,7 +1329,7 @@
          "ISYE 3133",
          "ISYE 4133"
         ],
-        "description": "Select nine credits from the Group A or Group B list, different from the courses used above. MATH 4080 and MATH 4090 (Senior Project, 2 hrs each) are listed together; MATH 4699 must be an approved topic, up to 6 hrs."
+        "description": "Different from courses above. MATH 4699: approved topics only, max 6 hrs."
        }
       ]
      },
@@ -1375,7 +1369,7 @@
           "CS 4001"
          ]
         },
-        "description": "3000-level or higher courses in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Two courses must be from the same school. CEE 3770, ISYE 3770, CS 4001 and CS 4002 do not count."
+        "description": "3000+ in BIOS/BIOL, CHEM, EAS, PHYS, PSYC, ECON, CS, CX or engineering; two from one school. Not CEE/ISYE 3770, CS 4001/4002."
        }
       ]
      },
@@ -1387,7 +1381,7 @@
         "type": "course",
         "course": "ECON 2106",
         "shared": true,
-        "note": "Also counts as 3 hrs of Core IMPACTS Social Sciences"
+        "note": "Also counts for Core Social Sciences."
        },
        {
         "type": "choose",
@@ -1407,7 +1401,7 @@
          "MGT 3101",
          "MGT 3150"
         ],
-        "note": "MGT 3101 and MGT 3150 require junior/senior standing; PSYC 2220 needs PSYC 1101"
+        "note": "MGT 3101, 3150: junior/senior only. PSYC 2220 needs PSYC 1101."
        },
        {
         "type": "credits",
@@ -1432,7 +1426,7 @@
          "MGT 4335",
          "MGT 4670"
         ],
-        "description": "Select 6 credit hours (two courses) from the catalog list; some have prerequisites (ACCT 2101, MGT 3000, MGT 3150 or MGT 3300 depending on the course)"
+        "description": "Some courses have prerequisites."
        }
       ]
      },
@@ -1453,7 +1447,7 @@
           "ISYE 3770"
          ]
         },
-        "description": "Any coursework; pass/fail allowed. MATH 1113, MATH 11X3, MATH 3670, CEE 3770 and ISYE 3770 may not be used."
+        "description": "Pass/fail allowed. Not MATH 1113/11X3/3670, CEE 3770, ISYE 3770."
        }
       ]
      }
@@ -1468,7 +1462,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 1552": {
@@ -1477,7 +1471,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 1553": {
@@ -1486,7 +1480,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 1554": {
@@ -1495,14 +1489,14 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 1564": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 2106": {
@@ -1510,7 +1504,7 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 2550": {
@@ -1519,7 +1513,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 2551": {
@@ -1528,7 +1522,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 2552": {
@@ -1537,14 +1531,14 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 2561": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP27; NOT listed for FA27, SP28, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3012": {
@@ -1553,7 +1547,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3215": {
@@ -1562,7 +1556,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3235": {
@@ -1570,14 +1564,14 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3236": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3406": {
@@ -1585,7 +1579,7 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3670": {
@@ -1594,28 +1588,28 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 3740": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4022": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4032": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4107": {
@@ -1623,56 +1617,56 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4108": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4150": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4210": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4221": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4261": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4262": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4280": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4305": {
@@ -1681,7 +1675,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4317": {
@@ -1689,14 +1683,14 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4318": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP28, SP27; NOT listed for FA27, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SP28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4320": {
@@ -1704,49 +1698,49 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4347": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4431": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4432": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP27; NOT listed for FA27, SP28, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4441": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4541": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4580": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP27; NOT listed for FA27, SP28, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4581": {
@@ -1755,7 +1749,7 @@
     "Spring",
     "Summer"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SU28, SP28, FA27, SU27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, SU27, FA27, SP28, SU28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4640": {
@@ -1763,50 +1757,50 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4641": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP27; NOT listed for FA27, SP28, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses",
-   "note": "Math dept concentration PDF (2023) marks this course \"Not currently offered\". Projected schedule lists: sp27."
+   "note": "Marked not currently offered by Math dept."
   },
   "MATH 4740": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4755": {
    "offered": [
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: SP27; NOT listed for FA27, SP28, FA28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4782": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4801": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4802": {
    "offered": [
     "Fall"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, FA27; NOT listed for SP27, SP28 (Fall/Spring terms in the projected window SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): FA27, FA28 only.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4803": {
@@ -1814,75 +1808,75 @@
     "Fall",
     "Spring"
    ],
-   "offeredNote": "Math projected schedule (retrieved Nov 2026) lists future terms: FA28, SP28, FA27, SP27 (every Fall and Spring term SP27-FA28).",
+   "offeredNote": "Math schedule (Nov 2026): SP27, FA27, SP28, FA28.",
    "offeredSource": "https://math.gatech.edu/projected-schedule-of-undergraduate-courses"
   },
   "MATH 4699": {
-   "note": "Catalog: only approved topics count; up to 6 hrs of MATH 4699 may serve as math electives (Group B). In concentrations it may be used once, 3 hrs, for an approved topic related to the concentration. Math dept PDF: MATH 4999 shares the 6-hr limit with MATH 4699."
+   "note": "Approved topics only. Max 6 hrs as math electives, shared with MATH 4999."
   },
   "MATH 4080": {
-   "note": "Catalog lists \"MATH 4080 & MATH 4090\" (Senior Project I and II, 2 hrs each) together as one Group B choice."
+   "note": "Taken with MATH 4090 as one Group B choice."
   },
   "MATH 4222": {
    "title": "Stochastic Processes II",
    "credits": 3,
-   "note": "Title confirmed in catalog course listing. Not in GT course_index (not scheduled in last 11 terms) and not in the Math projected schedule. Math dept concentration PDF (2023): \"Not currently offered\"."
+   "note": "Not scheduled recently; marked not currently offered."
   },
   "MATH 4255": {
    "title": "Monte Carlo Techniques",
    "credits": 3,
-   "note": "Not in GT course_index (not scheduled in last 11 terms) and not in the Math projected schedule. Credits from the Math dept requirements PDF (the catalog degree page lists the course). Math dept concentration PDF (2023) marks it \"Not currently offered\"."
+   "note": "Not scheduled recently; marked not currently offered."
   },
   "MATH 4348": {
    "title": "Partial Differential Equations II",
    "credits": 3,
-   "note": "Not in GT course_index (not scheduled in last 11 terms) and not in the Math projected schedule. Credits from the Math dept requirements PDF (the catalog degree page lists the course). Math dept concentration PDF (2023) marks it \"Not currently offered\"."
+   "note": "Not scheduled recently; marked not currently offered."
   },
   "MATH 4542": {
    "title": "Dynamics and Bifurcations II",
    "credits": 3,
-   "note": "Not in GT course_index (not scheduled in last 11 terms) and not in the Math projected schedule. Credits from the Math dept requirements PDF (the catalog degree page lists the course). Math dept concentration PDF (2023) marks it \"Not currently offered\"."
+   "note": "Not scheduled recently; marked not currently offered."
   },
   "MATH 4777": {
    "title": "Scientific Computing",
    "credits": 3,
-   "note": "Not in GT course_index (not scheduled in last 11 terms) and not in the Math projected schedule. Credits from the Math dept requirements PDF (the catalog degree page lists the course). Math dept concentration PDF (2023) marks it \"Not currently offered\"."
+   "note": "Not scheduled recently; marked not currently offered."
   },
   "MATH 4012": {
-   "note": "Math dept concentration PDF (2023) marks this course \"Not currently offered\". Projected schedule lists: sp26."
+   "note": "Marked not currently offered by Math dept."
   },
   "MATH 2562": {
    "title": "Honors Differential Equations",
    "credits": 4,
-   "note": "Not scheduled in the last 11 terms; catalog lists it as an alternative to MATH 2552. Math projected schedule shows only past terms (FA19, FA18, FA17)."
+   "note": "Alternative to MATH 2552; not scheduled recently."
   },
   "CS 4530": {
    "title": "Randomized Algorithms",
    "credits": 3,
-   "note": "Listed in the catalog table of the Group B list (and Math dept PDF); not in GT course_index (not scheduled). Title from Math dept PDF; credits assumed 3 per Math dept PDF."
+   "note": "Not scheduled recently; credits assumed 3."
   },
   "MGT 4030": {
    "title": "International Accounting",
    "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "note": "Not scheduled recently."
   },
   "MGT 4191": {
    "title": "The Entrepreneurship Forum",
    "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "note": "Not scheduled recently."
   },
   "MGT 4307": {
    "title": "Strategic Marketing",
    "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "note": "Not scheduled recently."
   },
   "MGT 3150": {
    "title": "Principles of Management",
    "credits": 3,
-   "note": "Course missing from GT course_index (not scheduled in last 11 terms); title/credits from the catalog course listing."
+   "note": "Not scheduled recently."
   },
   "MATH 1550": {
-   "note": "Catalog lists MATH 1550 as an alternative to MATH 1551 in the 2-hr differential calculus slot. Not scheduled in the last 11 terms (projected schedule lists only summers through SU24)."
+   "note": "Alternative to MATH 1551; not scheduled recently."
   }
  }
 }

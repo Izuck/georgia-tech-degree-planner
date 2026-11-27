@@ -10,10 +10,8 @@
     "https://catalog.gatech.edu/programs/minor-sustainablebusiness/"
   ],
   "notes": [
-    "The catalog page does not name an offering unit; filed under Scheller College of Business (inferred from the MGT courses).",
-    "Group A requires a minimum of 6 hours and Group B a minimum of 3 hours, but the total is 15. The page does not say where the other 6 hours come from; encoded as 6 additional hours from Group A or Group B (\"minimum\" wording). Confirm with the program.",
-    "Special-topics numbers count only for the named topic: MGT 4803 (Building Sustainable Business Models) or (Accounting & Reporting for Sustainable Business) in Group A; ARCH 4833 (Design and Climate Change), ARCH 4843 (Ecological Practices), EAS 4803 (Georgia Climate Project), CS 4803 (Computing and Sustainability), ME 4803 (Electric Vehicles and the Grid) in Group B.",
-    "INTA 4745 and CS 4745 are listed separately on the page (same title, cross-listed)."
+    "Group A min 6 hrs, Group B min 3 hrs; the other 6 may come from either (assumed).",
+    "Special-topics numbers count only for the topics named on the catalog page. Details: https://catalog.gatech.edu/programs/minor-sustainablebusiness/"
   ],
   "groups": [
     {
@@ -32,7 +30,7 @@
             "MGT 4369",
             "MGT 4803"
           ],
-          "description": "Select a minimum of 6 credit hours from Group A. MGT 4803 counts only as Special Topics in Management (Building Sustainable Business Models) or (Accounting & Reporting for Sustainable Business)."
+          "description": "At least 6 hrs from Group A"
         }
       ]
     },
@@ -95,7 +93,7 @@
             "PUBP 3320",
             "PUBP 3350"
           ],
-          "description": "Select a minimum of 3 credit hours from Group B. Special-topics numbers (ARCH 4833, ARCH 4843, EAS 4803, CS 4803, ME 4803) count only for the topic named on the catalog page."
+          "description": "At least 3 hrs from Group B"
         }
       ]
     },
@@ -164,7 +162,7 @@
             "PUBP 3320",
             "PUBP 3350"
           ],
-          "description": "Remaining 6 hours to reach 15. The catalog says Group A \"minimum 6\" and Group B \"minimum 3\" without stating the source of the other 6 hours; assumed to come from either group."
+          "description": "Other 6 hrs from either group (assumed)"
         }
       ]
     }

@@ -11,13 +11,12 @@
     "https://catalog.gatech.edu/programs/minor-aerospace-engineering/"
   ],
   "notes": [
-    "Open to students in all majors other than Aerospace Engineering (AE).",
-    "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). The three required courses give 7 upper-division hours, so at least 2 more upper-division elective hours are needed. All courses must be letter-graded with a C or higher.",
-    "AE 2010 and AE 3030 are 4-hour courses, so required courses total 11 hours and the AE electives must supply the remaining 4 hours (the catalog table shows \"Select elective AE courses to fulfill 15 credit hour requirement\").",
-    "A maximum of 3 credit hours of AE 3355 / AE 4355 may be applied to the minor.",
-    "Research: a maximum of 1 credit hour of research credit (AE 2699 / AE 4699). Special Topics: no more than 6 credit hours; if 1 hour of research is taken, only 5 hours of Special Topics are allowed. No Special Problems or Internship coursework may be used.",
-    "AE 3515 may not be used for the minor if the student uses ME 3015 or ECE 3085 for the major (AE 3515 is mentioned only in this guideline, not in the program table).",
-    "Transfer credit (including AP/IB): at most 3 semester hours may count."
+    "Not open to AE majors.",
+    "Min grade C. 9+ hours at 3000-level or above.",
+    "Max 3 hours of AE 3355/4355.",
+    "Max 1 hour research (AE 2699/4699); max 6 hours Special Topics (5 with research). No Special Problems or Internship.",
+    "AE 3515 not allowed if ME 3015 or ECE 3085 is used for your major.",
+    "Max 3 transfer hours."
   ],
   "groups": [
     {
@@ -51,7 +50,7 @@
               "AE"
             ]
           },
-          "description": "Elective AE courses to reach 15 credit hours in total (4 hours after the required courses; at least 2 of them upper-division). Limits: max 3 hours of AE 3355/4355; max 1 hour of AE 2699/4699 research; max 6 hours of Special Topics (5 if research is used); no Special Problems or Internship courses."
+          "description": "Any AE courses to reach 15 hours; limits in the notes."
         }
       ]
     }

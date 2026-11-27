@@ -11,10 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-physiology/"
   ],
   "notes": [
-    "Footnote 1: at least 6 hours of the electives must be BIOS courses; the remaining 3 elective hours may be from the non-BIOS list or from the BIOS list (maximum 3 hours from the non-BIOS list).",
-    "Footnote 2: at most 6 hours of Special Topics may count, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research. 6 hours of Special Problems or of Undergraduate Research may not be used. BIOS 4699 and BIOS 4803 must be approved by the minor advisor.",
-    "Catalog title for BIOS 3753 is \"Human Anatomy\" (course index title may differ).",
-    "The catalog table header reads \"Biological Sciences Electives 9\" and the two bullet rules define the split; encoded as 6 hours of BIOS electives plus 3 more hours from either list."
+    "At least 6 elective hrs from BIOS; max 3 hrs from the non-BIOS list.",
+    "Special Topics max 6 hrs (or 3 plus 3 Special Problems/Research). BIOS 4699 and 4803 need advisor approval. https://catalog.gatech.edu/programs/minor-physiology/"
   ],
   "groups": [
     {
@@ -57,7 +55,7 @@
             "BIOS 4699",
             "BIOS 4803"
           ],
-          "description": "Select a minimum of six credit hours from the BIOS list"
+          "description": "At least 6 hrs from the BIOS list."
         },
         {
           "type": "credits",
@@ -91,7 +89,7 @@
             "PSYC 4100",
             "NEUR 3001"
           ],
-          "description": "3 more hours from the BIOS list above or (maximum 3 credits total) from the non-BIOS list: BMED 3100, ECE 4781, LMC 3318, ME 4757, ME 4758, PSYC 2230, PSYC 4020, PSYC 4090, PSYC 4100, NEUR 3001"
+          "description": "From the BIOS list or the non-BIOS list (max 3 hrs non-BIOS)."
         }
       ]
     }
@@ -101,7 +99,7 @@
     "BIOS 3000": {
       "title": "Survey of Medicine",
       "credits": 3,
-      "note": "Unverified: course not found in the catalog course listing or schedule data; credits assumed 3."
+      "note": "Credits assumed 3; not in catalog listings."
     }
   }
 }

@@ -9,13 +9,10 @@
     "https://catalog.gatech.edu/programs/industrial-design-bs/"
   ],
   "notes": [
-    "All required industrial design courses must be completed with a grade of C or higher. A student may not enter a more advanced studio design course until this requirement is met; students with such academic deficiencies may be required to delay their studies for one year.",
-    "Studio design courses must be taken in sequence beginning fall semester.",
-    "A maximum of 9 credit hours may be taken on a pass/fail basis, and only courses taken as free electives may be taken pass/fail.",
-    "The catalog lists the Junior studios (ID 3031/3041/3051 and ID 3032/3042/3052) and Senior studios (ID 4061/4071/4081 and ID 4062/4072/4082) as one 'or' list per semester; it does not state that the Fall and Spring studios must come from the same track, so they are encoded as independent choices. Check with the School of Industrial Design which pairings are allowed.",
-    "The catalog lists no separate group for Studio sequence beyond the grade rule; ID 2023/2024 (Industrial Design Studio 1 and 2) are listed under Field of Study.",
-    "The catalog also describes an International Plan (two terms abroad in third year, language proficiency, Senior Studio: Global Awareness). It does not modify degree requirements, so it is not encoded as an option.",
-    "Catalog total is 130 credit hours."
+    "Min grade C in all required ID courses to advance to the next studio.",
+    "Take studios in sequence, starting in fall.",
+    "Max 9 pass/fail hours, free electives only.",
+    "Junior and Senior studios are independent choices each semester."
   ],
   "groups": [
     {
@@ -26,7 +23,11 @@
           "type": "choose",
           "label": "Wellness",
           "count": 1,
-          "options": ["APPH 1040", "APPH 1050", "APPH 1060"]
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
         }
       ]
     },
@@ -34,32 +35,67 @@
       "id": "core-impacts",
       "name": "Core IMPACTS",
       "items": [
-        { "type": "course", "course": "CS 1315", "note": "Institutional Priority" },
-        { "type": "course", "course": "MATH 1552", "note": "Mathematics and Quantitative Skills" },
+        {
+          "type": "course",
+          "course": "CS 1315"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        },
         {
           "type": "choose",
           "label": "Political Science and U.S. History",
           "count": 1,
-          "options": ["HIST 2111", "HIST 2112", "INTA 1200", "POL 1101", "PUBP 3000"]
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
         },
         {
           "type": "credits",
           "label": "Arts, Humanities, and Ethics",
           "credits": 6,
-          "pool": { "flag": "humanities" },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM course"
         },
-        { "type": "course", "course": "ENGL 1101" },
-        { "type": "course", "course": "ENGL 1102" },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
         {
           "type": "credits",
           "label": "Lab Science (Core IMPACTS)",
           "credits": 8,
-          "pool": { "subjects": ["PHYS", "CHEM", "BIOS", "EAS", "PSYC", "NEUR"] },
-          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours)."
+          "pool": {
+            "subjects": [
+              "PHYS",
+              "CHEM",
+              "BIOS",
+              "EAS",
+              "PSYC",
+              "NEUR"
+            ]
+          },
+          "description": "Any lab science courses"
         },
-        { "type": "course", "course": "MATH 1551" },
-        { "type": "course", "course": "MATH 1553" }
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1553"
+        }
       ]
     },
     {
@@ -70,8 +106,10 @@
           "type": "credits",
           "label": "Social Sciences",
           "credits": 9,
-          "pool": { "flag": "social-science" },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any SS course"
         }
       ]
     },
@@ -79,62 +117,161 @@
       "id": "field-of-study",
       "name": "Field of Study",
       "items": [
-        { "type": "course", "course": "ID 1011", "minGrade": "C" },
-        { "type": "course", "course": "ID 1012", "minGrade": "C" },
-        { "type": "course", "course": "ID 1101", "minGrade": "C" },
-        { "type": "course", "course": "ID 1102", "minGrade": "C" },
-        { "type": "course", "course": "ID 1401", "minGrade": "C" },
-        { "type": "course", "course": "ID 1402", "minGrade": "C" },
-        { "type": "course", "course": "ID 1418", "minGrade": "C" },
-        { "type": "course", "course": "ID 2023", "minGrade": "C" },
-        { "type": "course", "course": "ID 2024", "minGrade": "C" },
-        { "type": "course", "course": "ID 2242", "minGrade": "C" }
+        {
+          "type": "course",
+          "course": "ID 1011",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1012",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1101",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1102",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1401",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1402",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 1418",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2023",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2024",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2242",
+          "minGrade": "C"
+        }
       ]
     },
     {
       "id": "major",
       "name": "Major Requirements",
-      "notes": "All required industrial design courses require a grade of C or higher.",
       "items": [
-        { "type": "course", "course": "ID 1419", "minGrade": "C" },
-        { "type": "course", "course": "ID 2101", "minGrade": "C" },
-        { "type": "course", "course": "ID 2102", "minGrade": "C" },
-        { "type": "course", "course": "ID 2202", "minGrade": "C" },
-        { "type": "course", "course": "ID 2320", "minGrade": "C" },
-        { "type": "course", "course": "ID 2325", "minGrade": "C" },
-        { "type": "course", "course": "ID 2510", "minGrade": "C" },
+        {
+          "type": "course",
+          "course": "ID 1419",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2101",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2102",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2202",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2320",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2325",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 2510",
+          "minGrade": "C"
+        },
         {
           "type": "choose",
           "label": "Junior Studio 1 (Fall)",
           "count": 1,
-          "options": ["ID 3031", "ID 3041", "ID 3051"],
-          "note": "ID 3031 Health Design Studio 1, ID 3041 Product Development Studio 1, or ID 3051 Interactive Product Design Studio 1. Minimum grade of C."
+          "options": [
+            "ID 3031",
+            "ID 3041",
+            "ID 3051"
+          ],
+          "note": "Min grade C."
         },
         {
           "type": "choose",
           "label": "Junior Studio 2 (Spring)",
           "count": 1,
-          "options": ["ID 3032", "ID 3042", "ID 3052"],
-          "note": "ID 3032 Health Design Studio 2, ID 3042 Product Development Studio 2, or ID 3052 Interactive Product Design Studio 2. Minimum grade of C."
+          "options": [
+            "ID 3032",
+            "ID 3042",
+            "ID 3052"
+          ],
+          "note": "Min grade C."
         },
-        { "type": "course", "course": "ID 3301", "minGrade": "C" },
-        { "type": "course", "course": "ID 3302", "minGrade": "C" },
+        {
+          "type": "course",
+          "course": "ID 3301",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 3302",
+          "minGrade": "C"
+        },
         {
           "type": "choose",
           "label": "Senior Studio 1 (Fall)",
           "count": 1,
-          "options": ["ID 4061", "ID 4071", "ID 4081"],
-          "note": "ID 4061 ID Capstone Design Studio 1, ID 4071 Invention Studio 1, or ID 4081 ID/ME Collaborative Design Studio 1. Minimum grade of C."
+          "options": [
+            "ID 4061",
+            "ID 4071",
+            "ID 4081"
+          ],
+          "note": "Min grade C."
         },
         {
           "type": "choose",
           "label": "Senior Studio 2 (Spring)",
           "count": 1,
-          "options": ["ID 4062", "ID 4072", "ID 4082"],
-          "note": "ID 4062 ID Capstone Design Studio 2, ID 4072 Invention Studio 2, or ID 4082 ID/ME Collaborative Design Studio 2. Minimum grade of C."
+          "options": [
+            "ID 4062",
+            "ID 4072",
+            "ID 4082"
+          ],
+          "note": "Min grade C."
         },
-        { "type": "course", "course": "ID 3320", "minGrade": "C" },
-        { "type": "course", "course": "ID 4206", "minGrade": "C" }
+        {
+          "type": "course",
+          "course": "ID 3320",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ID 4206",
+          "minGrade": "C"
+        }
       ]
     },
     {
@@ -145,8 +282,12 @@
           "type": "credits",
           "label": "Departmental Electives",
           "credits": 12,
-          "pool": { "subjects": ["ID"] },
-          "description": "Any ID course (12 hours), not otherwise used to satisfy a requirement."
+          "pool": {
+            "subjects": [
+              "ID"
+            ]
+          },
+          "description": "Any ID course not used elsewhere."
         }
       ]
     },
@@ -158,8 +299,10 @@
           "type": "credits",
           "label": "Free Electives",
           "credits": 9,
-          "pool": { "any": true },
-          "description": "Any courses (9 hours). Pass/fail allowed for free electives only (max 9 hours pass/fail)."
+          "pool": {
+            "any": true
+          },
+          "description": "Any courses. Pass/fail allowed (max 9 hours)."
         }
       ]
     }

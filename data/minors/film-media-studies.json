@@ -11,12 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-film-media-studies/"
   ],
   "notes": [
-    "Open to all students except Computational Media (CM) and Literature, Media, and Communication (LMC) majors; those majors should consult advisors about the appropriate degree thread.",
-    "At least 12 of the 15 hours must be upper-division (3000 or above).",
-    "Maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Maximum 3 hours of transfer credit (including AP/IB).",
-    "The minor is concentrated on the rhetoric, history, theory and cultural context of film and media; LMC 3406, 3407 and 4407 are the video production options.",
-    "The page describes courses from LMC, History and Sociology and Modern Languages, but the table lists only LMC-prefix courses; encoded as published. The catalog prints LMC 3062 as \"Film Acting Workship\" (index title: Film Acting Workshop)."
+    "Not open to Computational Media or LMC majors. 12 of 15 hours must be 3000+. https://catalog.gatech.edu/programs/minor-film-media-studies/",
+    "Max 6 hrs special topics (or 3 + 3 special problems/research)."
   ],
   "groups": [
     {
@@ -80,12 +76,12 @@
     "LMC 3255": {
       "title": "Cinema and Digital Culture",
       "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "note": "Not in registration data."
     },
     "LMC 3411": {
       "title": "The Rhetoric of Visual Communication",
       "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "note": "Not in registration data."
     }
   }
 }

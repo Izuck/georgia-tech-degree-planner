@@ -12,14 +12,11 @@
   ],
   "totalCredits": 17,
   "notes": [
-    "A CS Minor application is required.",
-    "Minimum 17 credit hours of computer science coursework, of which at least 9 must be numbered 3000 or above. Only CS courses are included in the minor.",
-    "Catalog: a grade of A or B is required for CS 1301 / CS 1315 / CS 1371 and CS 1331; all other minor courses must be completed with a grade of C or higher.",
-    "No Special Problems or Internship coursework may be used toward the CS minor.",
-    "A maximum of 3 credit hours of transfer credit (including AP/IB) may count toward the minor.",
-    "Offered by the College of Computing for students majoring outside computer science; this page lists no other excluded majors.",
-    "ECE students with credit for ECE 2035 and either ECE 2020 or ECE 2030 may substitute one CS 3000/4000-level Information Internetworks Thread course for CS 2110 and complete the minor with 16 hours instead of 17.",
-    "The final 3-hour course is \"one 3000-level or higher course\" from the Systems Software Tools and Advanced Systems & Architecture categories; lists transcribed from the B.S. CS Systems and Architecture thread (https://catalog.gatech.edu/programs/systems-architecture-embedded-devices-computer-science-bs/). Encoded as one pick from the combined five courses."
+    "CS minor application required; non-CS majors only. https://catalog.gatech.edu/programs/minor-computing-systems-architecture/",
+    "17+ hrs of CS, 9+ at 3000+. No Special Problems or Internship.",
+    "Min grade A or B in CS 1301/1315/1371 and CS 1331; C elsewhere.",
+    "Transfer credit max 3 hrs.",
+    "ECE students with ECE 2035 and 2020/2030 can finish in 16 hrs."
   ],
   "groups": [
     {
@@ -31,7 +28,7 @@
           "course": "CS 1331",
           "minGrade": "B",
           "shared": true,
-          "note": "Grade of A or B required. Does NOT count toward the minor hours."
+          "note": "Min grade A or B; does not count toward minor hours."
         }
       ]
     },
@@ -61,7 +58,7 @@
         },
         {
           "type": "choose",
-          "label": "Systems Software Tools or Advanced Systems & Architecture (one course)",
+          "label": "Systems or Architecture elective",
           "count": 1,
           "options": [
             "CS 3300",
@@ -70,7 +67,7 @@
             "CS 4220",
             "CS 4290"
           ],
-          "note": "Systems Software Tools: CS 3300, CS 4240. Advanced Systems Architectures: CS 4210, CS 4220, CS 4290."
+          "note": "Systems Software Tools or Advanced Systems Architectures."
         }
       ]
     }

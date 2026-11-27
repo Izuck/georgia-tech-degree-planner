@@ -11,9 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-mathematics/"
   ],
   "notes": [
-    "Fifteen hours chosen from MATH 2106 and mathematics courses at the 3000 level or higher. MATH 2106 is not required but may be used toward the 15 hours.",
-    "Limits: at most 3 hours of Special Topics, at most 3 hours of Undergraduate Research, and no Special Problems or Internship coursework. At most 3 hours of transfer credit and at most 3 hours of credit by Advanced Standing Examination.",
-    "At most one of MATH 3215, MATH 3225 and MATH 3670 can be included in the minor. At most one of MATH 3406 and MATH 4305 can be included in the minor."
+    "Max 3 hours each of Special Topics, Research, transfer and advanced standing. No Special Problems or Internship.",
+    "Max one of MATH 3215/3225/3670 and one of MATH 3406/4305."
   ],
   "groups": [
     {
@@ -34,7 +33,7 @@
             "minLevel": 3000,
             "maxLevel": 4999
           },
-          "description": "15 hours from MATH 2106 and MATH courses numbered 3000 or above, subject to the special-topics, research, transfer and one-of limits in the notes."
+          "description": "MATH 2106 is optional; limits in the notes."
         }
       ]
     }
@@ -44,7 +43,7 @@
     "MATH 3225": {
       "title": "(title not stated on minor page)",
       "credits": 3,
-      "note": "unverified: named on the minor page but absent from the recent-schedule index and catalog course listing; 3 credits assumed."
+      "note": "Credits assumed 3; unverified."
     }
   }
 }

@@ -10,10 +10,8 @@
     "https://catalog.gatech.edu/programs/minor-astrobiology/"
   ],
   "notes": [
-    "Interdisciplinary minor spanning courses in eight schools. No prerequisites for entering; students in any major are eligible.",
-    "Electives total at least 11 credits taken from three divisions, with at least 3 credits from each division. The remaining 2 hours may come from any division.",
-    "Courses in the major's Field of Study may count toward the minor. Students may petition for eligibility of other elective courses case by case.",
-    "Special-topics electives count only for the specific topics named on the catalog page: AE 4803 / EAS 4803 count only for the two special topics named on the page (Planetary Spacecraft Development; Space Instrumentation for Life Detection); EAS 4801 only for the Planetary Science and Astrobiology Seminar topic; CHEM 4803 only for the Origins of Life topic; EAS 4802 only for Seminal Papers in Astrobiology. Lecture + lab pairs (CHEM 3216/3216L, BIOS 3380/3381, BIOS 3450/3451) are listed on the page as one entry and are listed here as separate courses."
+    "11 elective credits, at least 3 from each of three divisions.",
+    "Special topics count only for the named topics."
   ],
   "groups": [
     {
@@ -29,7 +27,6 @@
     {
       "id": "division-1",
       "name": "Electives - Division 1: Earth, Space, and Other Worlds",
-      "notes": "At least 3 credits required from this division.",
       "items": [
         {
           "type": "credits",
@@ -57,14 +54,13 @@
             "PHYS 4247",
             "PHYS 4347"
           ],
-          "description": "At least 3 credits from Division 1 (Earth, Space, and Other Worlds). AE 4803 / EAS 4803 count only for the two special topics named on the page (Planetary Spacecraft Development; Space Instrumentation for Life Detection); EAS 4801 only for the Planetary Science and Astrobiology Seminar topic; CHEM 4803 only for the Origins of Life topic; EAS 4802 only for Seminal Papers in Astrobiology. CHEM 3216 is listed on the page together with CHEM 3216L (lecture and lab), and BIOS 3380/3381 and BIOS 3450/3451 as lecture + lab pairs."
+          "description": "Earth, Space, and Other Worlds. At least 3 credits."
         }
       ]
     },
     {
       "id": "division-2",
       "name": "Electives - Division 2: Foundations of Life",
-      "notes": "At least 3 credits required from this division.",
       "items": [
         {
           "type": "credits",
@@ -89,14 +85,13 @@
             "CHEM 4803",
             "PHYS 4251"
           ],
-          "description": "At least 3 credits from Division 2 (Foundations of Life). BIOS 3380 pairs with BIOS 3381 and BIOS 3450 with BIOS 3451 (lecture + lab). CHEM 4803 counts only for the Origins of Life topic."
+          "description": "Foundations of Life. At least 3 credits."
         }
       ]
     },
     {
       "id": "division-3",
       "name": "Electives - Division 3: Astrobiology in a Wider World",
-      "notes": "At least 3 credits required from this division.",
       "items": [
         {
           "type": "credits",
@@ -119,7 +114,7 @@
             "LMC 3310",
             "LMC 3316"
           ],
-          "description": "At least 3 credits from Division 3 (Astrobiology in a Wider World). EAS 4802 counts only for Seminal Papers in Astrobiology."
+          "description": "Astrobiology in a Wider World. At least 3 credits."
         }
       ]
     },
@@ -184,8 +179,7 @@
             "LMC 3306",
             "LMC 3310",
             "LMC 3316"
-          ],
-          "description": "Remaining 2 hours (11 elective hours total) from any of the three divisions' lists."
+          ]
         }
       ]
     }
@@ -194,8 +188,7 @@
   "courseInfo": {
     "EAS 4360": {
       "title": "Space Physics and Space Instrumentation",
-      "credits": 3,
-      "note": "Not in the recent-schedule index; catalog course listing gives 3 credit hours."
+      "credits": 3
     }
   }
 }

@@ -10,10 +10,9 @@
     "https://catalog.gatech.edu/programs/minor-philosophy/"
   ],
   "notes": [
-    "Nine elective hours, at least 6 of which are upper-division (3000 or above). The lower-level electives are INTA 2030, PHIL 2010 and PHIL 2025.",
-    "Maximum of 6 hours of Special Topics (PHIL 4803), or 3 hours Special Topics plus 3 hours Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone are not allowed.",
-    "Transfer credit (including AP/IB) limited to 3 credit hours.",
-    "The catalog page shows no total-hours row; 15 hours = 6 required + 9 electives. The page does not name an offering school."
+    "Lower-level electives: INTA 2030, PHIL 2010, PHIL 2025.",
+    "Max 6 hours Special Topics (or 3 plus 3 Special Problems/Research). https://catalog.gatech.edu/programs/minor-philosophy/",
+    "Max 3 transfer hours (incl. AP/IB)."
   ],
   "groups": [
     {
@@ -54,7 +53,7 @@
             "PHIL 4176",
             "PHIL 4803"
           ],
-          "description": "Select 9 credit hours of the listed electives, at least 6 of which are upper-division (3000 or above)."
+          "description": "At least 6 of the 9 hours at 3000 or above."
         }
       ]
     }

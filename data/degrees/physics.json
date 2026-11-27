@@ -12,11 +12,8 @@
     "https://catalog.gatech.edu/programs/physics-physics-living-systems-bs/"
   ],
   "notes": [
-    "Pass-fail only allowed for Free Electives. Students must have an overall GPA of 2.0 in all 3000- and 4000-level PHYS classes.",
-    "The B.S. in Physics has three catalog pages: General, Business Option and Physics of Living Systems (all 122 hours). Core and Upper-Level Physics are identical; only the electives section differs.",
-    "The Research Option (transcript designation: PHYS 4698/4699 9 hrs with at least 3 as PHYS 4699, LMC 4701, LMC 4702, undergraduate thesis; for students with 3-4 semesters of research) is an optional designator, not a separate degree, and is not modeled as an option.",
-    "Physics of Living Systems replaces 12 of the 18 Physics or Technical Elective hours. Business Option adds 15 hours of business courses (ECON 2106 also counts as 3 hours of Social Sciences).",
-    "The catalog lists no semester-offering statements for physics courses; physics.gatech.edu publishes only per-term schedules (Fall 2026 / Spring 2027), no rotation."
+    "Pass/fail for Free Electives only. Min 2.0 GPA in all 3000/4000-level PHYS courses.",
+    "Physics of Living Systems replaces 12 of 18 elective hours; Business Option adds 15 business hours. https://catalog.gatech.edu/programs/physics-bs/"
   ],
   "groups": [
     {
@@ -103,7 +100,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any HUM (humanities) courses, 6 hours"
+          "description": "Any HUM course, 6 hours."
         }
       ]
     },
@@ -114,12 +111,12 @@
         {
           "type": "course",
           "course": "PHYS 2211",
-          "note": "If PHYS 2231 (Honors Physics I, 5 hrs) is taken instead, the extra hour goes toward Physics or Technical Electives."
+          "note": "PHYS 2231 (5 hrs): extra hour counts toward electives."
         },
         {
           "type": "course",
           "course": "PHYS 2212",
-          "note": "If PHYS 2232 (Honors Physics II, 5 hrs) is taken instead, the extra hour goes toward Physics or Technical Electives."
+          "note": "PHYS 2232 (5 hrs): extra hour counts toward electives."
         },
         {
           "type": "course",
@@ -148,8 +145,8 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any Social Sciences (SS) courses, 9 hours",
-          "note": "In the Business Option, ECON 2106 satisfies 3 of these hours."
+          "description": "Any SS course, 9 hours.",
+          "note": "Business Option: ECON 2106 counts for 3 hours."
         }
       ]
     },
@@ -242,9 +239,6 @@
         "sources": [
           "https://catalog.gatech.edu/programs/physics-general-bs/"
         ],
-        "notes": [
-          "Physics or Technical Electives 18 hrs + Free Electives 15 hrs."
-        ],
         "groups": [
           {
             "id": "electives",
@@ -275,8 +269,8 @@
                     "PHYS"
                   ]
                 },
-                "description": "Any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4581, NRE 3301, NRE 4610",
-                "note": "Minimum of one class from PHYS 3208, PHYS 3209, PHYS 4322. Maximum of six credit hours below 3000-level. Maximum of nine credit hours of PHYS 2699 or PHYS 4699."
+                "description": "Any PHYS course or a listed technical elective.",
+                "note": "Min one of PHYS 3208, 3209, 4322. Max 6 hrs below 3000; max 9 hrs PHYS 2699/4699."
               }
             ]
           },
@@ -291,7 +285,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives"
+                "description": "Pass/fail allowed."
               }
             ]
           }
@@ -302,9 +296,6 @@
         "name": "Business Option",
         "sources": [
           "https://catalog.gatech.edu/programs/physics-business-option-bs/"
-        ],
-        "notes": [
-          "ECON 2106 counts toward the 9-hour Social Sciences core requirement; free electives drop to 3 hours."
         ],
         "groups": [
           {
@@ -336,8 +327,8 @@
                     "PHYS"
                   ]
                 },
-                "description": "Any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4581, NRE 3301, NRE 4610",
-                "note": "Minimum of one class from PHYS 3208, PHYS 3209, PHYS 4322. Maximum of six credit hours below 3000-level. Maximum of nine credit hours of PHYS 2699 or PHYS 4699."
+                "description": "Any PHYS course or a listed technical elective.",
+                "note": "Min one of PHYS 3208, 3209, 4322. Max 6 hrs below 3000; max 9 hrs PHYS 2699/4699."
               }
             ]
           },
@@ -349,7 +340,7 @@
                 "type": "course",
                 "course": "ECON 2106",
                 "shared": true,
-                "note": "Required for the Business Option. Also satisfies 3 hours of the Core IMPACTS Social Sciences requirement, so it is not extra hours (the 122-hour total only works with it counted once)."
+                "note": "Also counts for 3 hours of Social Sciences."
               },
               {
                 "type": "choose",
@@ -407,7 +398,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives"
+                "description": "Pass/fail allowed."
               }
             ]
           }
@@ -418,9 +409,6 @@
         "name": "Physics of Living Systems",
         "sources": [
           "https://catalog.gatech.edu/programs/physics-physics-living-systems-bs/"
-        ],
-        "notes": [
-          "Catalog footnotes: minimum of one class from PHYS 3207, PHYS 3208, PHYS 3209, PHYS 4322, PHYS 4250; PHYS 4801/4802/4803 only with permission, maximum 6 credit hours; maximum 4 hours of PHYS 4699."
         ],
         "groups": [
           {
@@ -443,7 +431,7 @@
                   "PHYS 4802",
                   "PHYS 4803"
                 ],
-                "description": "Select 12 hours from the listed courses (PHYS 4801, 4802 or 4803 Special Topics only with permission, max 6 hrs; max 4 hrs PHYS 4699)"
+                "description": "Select 12 hours. PHYS 4801-4803 need permission, max 6 hrs; max 4 hrs PHYS 4699."
               }
             ]
           },
@@ -476,8 +464,8 @@
                     "PHYS"
                   ]
                 },
-                "description": "Any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4581, NRE 3301, NRE 4610",
-                "note": "Minimum of one class from PHYS 3207, 3208, 3209, 4322, 4250 (may be satisfied in the concentration list). Maximum 4 hours of PHYS 4699; PHYS 4801-4803 with permission, max 6 hrs."
+                "description": "Any PHYS course or a listed technical elective.",
+                "note": "Min one of PHYS 3207, 3208, 3209, 4322, 4250. Max 4 hrs PHYS 4699; PHYS 4801-4803 need permission, max 6 hrs."
               }
             ]
           },
@@ -492,7 +480,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives"
+                "description": "Pass/fail allowed."
               }
             ]
           }
@@ -504,27 +492,27 @@
     "MGT 3150": {
       "title": "Principles of Management",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not in registration data."
     },
     "MGT 4030": {
       "title": "International Accounting",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not in registration data."
     },
     "MGT 4191": {
       "title": "The Entrepreneurship Forum",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not in registration data."
     },
     "MGT 4307": {
       "title": "Strategic Marketing",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not in registration data."
     },
     "EAS 4430": {
       "title": "Remote Sensing and Data Analysis",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not in registration data."
     }
   }
 }

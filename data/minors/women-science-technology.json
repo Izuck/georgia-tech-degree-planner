@@ -11,14 +11,9 @@
     "https://catalog.gatech.edu/programs/minor-women-science-technology/"
   ],
   "notes": [
-    "At least 12 of the 15 hours must be upper-division (3000 or above) - stricter than the institute-wide 9. The elective lists include some 1000/2000-level courses (e.g. HTS 2082, HTS 2084, LMC 2100, LMC 2200, PUBP 2012, ECON 2100-2106), so at most 3 hours can be lower-division.",
-    "Required courses: two courses from two different schools (LMC: LMC 3304; History and Sociology: HTS 3020, HTS 3021; Public Policy: PUBP 4212, PUBP 4214).",
-    "Electives: three courses from at least two different Ivan Allen College schools among the lists (History and Sociology, LMC, Public Policy, International Affairs, Modern Languages, Economics), OR from the Required Courses list. With permission of the WST coordinators, one independent study course or a course from another Georgia Tech unit (e.g. special topics, seminars focused on gender and social inequality or social issues of science and technology) may substitute for one elective.",
-    "Students petition for the minor when they petition for their major degree. Coordinators named on the page: Carol Colatrella (LMC) and Mary Frank Fox (PUBP).",
-    "Economics: credit may be received for ECON 2100 or ECON 2101, or for ECON 2105/ECON 2106, but not for ECON 2100 and ECON 2101, ECON 2100 and ECON 2105/2106, or ECON 2101 and ECON 2105/2106.",
-    "INTA 4803 / INTA 8803 (and SPAN 3242, PUBP 4200) are listed generically as Special Topics on the page; the topic must be approved by the coordinators.",
-    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+    "12 of 15 hours must be 3000+. https://catalog.gatech.edu/programs/minor-women-science-technology/",
+    "Electives from 2+ Ivan Allen schools, or the Required list; one independent study may substitute with approval.",
+    "Max 6 hrs special topics (or 3 + 3 special problems/research). ECON 2100 or 2101, or 2105/2106, not both."
   ],
   "groups": [
     {
@@ -35,8 +30,7 @@
             "HTS 3021",
             "PUBP 4212",
             "PUBP 4214"
-          ],
-          "note": "The two courses must come from two different schools (LMC, History and Sociology, Public Policy)."
+          ]
         }
       ]
     },
@@ -86,7 +80,7 @@
             "ECON 2105",
             "ECON 2106"
           ],
-          "description": "Three courses (9 hours) from at least two different Ivan Allen College schools (History and Sociology, Literature Media and Communication, Public Policy, International Affairs, Modern Languages, Economics) OR from the Required Courses list. Only one independent study course from another GT unit may substitute for one elective."
+          "description": "Three courses from 2+ Ivan Allen schools, or from the Required list."
         }
       ]
     }

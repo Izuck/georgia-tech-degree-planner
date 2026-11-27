@@ -11,12 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-energy-systems/"
   ],
   "notes": [
-    "Multidisciplinary minor open to all Georgia Tech undergraduates whose MAJOR has approved the minor. The depth and breadth lists depend on the student's major, so pick the track that matches your major/program (13 tracks published). Majors with no track on the catalog page presumably cannot take the minor; check with your advisor. The offering school is inferred from the Aerospace Engineering minor page, which lists Energy Systems among its partner interdisciplinary minors.",
-    "At least 15 credit hours; ALL courses in the minor must be 3000-level or above. Courses must be letter-graded with an overall GPA of at least 2.00 for the minor courses (the institute-wide C rule is in the general rules). Prerequisite courses (math, physics, chemistry, economics) do not count toward the 15 hours.",
-    "Structure on every track: 6 hours Depth + 6 hours Breadth + 3 hours Capstone (GT 4813 Project in Energy Systems) = 15. Students ordinarily finish the prerequisites first, and must ordinarily complete all other minor requirements before registering for GT 4813.",
-    "Overlap with major: a multidisciplinary minor may contain courses in the student's major field; a maximum of 6 credit hours of such courses may be used, provided they are not also used to satisfy any requirement of the major degree program.",
-    "Special Topics: max 6 credit hours, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research. Transfer credit (including AP/IB): at most 3 hours.",
-    "Breadth courses should ideally follow the prerequisites and depth courses, but depth may be taken concurrently with breadth."
+    "15 hours, all 3000+, letter-graded, minor GPA 2.0. Pick the track for your major.",
+    "Breadth courses cannot be required by name or used for Core IMPACTS."
   ],
   "groups": [
     {
@@ -80,7 +76,7 @@
               "ECON 2106"
             ]
           ],
-          "note": "ECON 2100 or ECON 2101, or both ECON 2105 and ECON 2106 (3 to 6 hours).",
+          "note": "ECON 2100 or 2101, or both 2105 and 2106.",
           "shared": true
         }
       ]
@@ -91,8 +87,7 @@
       "items": [
         {
           "type": "course",
-          "course": "GT 4813",
-          "note": "Ordinarily taken after all other minor requirements are complete."
+          "course": "GT 4813"
         }
       ]
     }
@@ -105,9 +100,6 @@
       {
         "id": "aerospace-engineering",
         "name": "Aerospace Engineering students",
-        "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -125,8 +117,7 @@
                   "NRE 3208",
                   "NRE 3301",
                   "AE 4461"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -151,10 +142,6 @@
       {
         "id": "chemical-biomolecular-engineering",
         "name": "Chemical and Biomolecular Engineering students",
-        "notes": [
-          "This track does not repeat the Core IMPACTS / required-by-name exclusion for breadth courses (it is stated on other tracks).",
-          "CHBE 4803 is the Special Topics course \"Electrochemical Energy Storage & Conversion\"; CHBE 6130 is a graduate course."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -173,8 +160,7 @@
                   "CHBE 4760",
                   "CHBE 4803",
                   "CHBE 6130"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -200,9 +186,7 @@
         "id": "civil-environmental-engineering",
         "name": "Civil and Environmental Engineering students",
         "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "CEE 4803 is the Special Topics course \"Marine and Hydrokinetic Renewable Energy\".",
-          "Catalog printing error: the total on this track says 27 credit hours; the components (6 depth + 6 breadth + 3 capstone) are 15."
+          "Catalog total says 27 hours; correct total is 15."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
@@ -222,8 +206,7 @@
                   "CEE 4803",
                   "EAS 3110",
                   "EAS 4410"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -248,10 +231,6 @@
       {
         "id": "electrical-computer-engineering",
         "name": "Electrical and Computer Engineering students",
-        "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "Any depth course taken for ECE elective, engineering elective, or approved elective credit can count for this minor."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -273,8 +252,7 @@
                   "ECE 4335",
                   "NRE 3208",
                   "NRE 3301"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -299,10 +277,6 @@
       {
         "id": "industrial-systems-engineering",
         "name": "Industrial and Systems Engineering students",
-        "notes": [
-          "This track does not repeat the Core IMPACTS / required-by-name exclusion for breadth courses (it is stated on other tracks).",
-          "ISYE 4803 is Special Topics (Energy and Environment); ME 4823 is Special Topics (Mechatronic Systems in Hybrid-Electric Power Trains); ME 4803 is Special Topics in Mechanical Engineering (Thermal Systems Engineering). \"AE/ME 4701\" is listed under both AE 4701 and ME 4701."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -327,8 +301,7 @@
                   "ME 4172",
                   "ME 4803",
                   "NRE 4610"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -359,11 +332,6 @@
       {
         "id": "mechanical-engineering",
         "name": "Mechanical Engineering students",
-        "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "The depth list shows ME 4823 twice with different topics: Special Topics (Mechatronic Systems in Hybrid-Electric Powertrains) and Special Topics (Renewable Energy Systems); it is listed once below.",
-          "The breadth list is printed as \"6 hours\" of CHEM 3700, ECON 3300, PUBP 3350 (all 3 hours), i.e. two of the three."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -388,8 +356,7 @@
                   "NRE 3208",
                   "NRE 4214",
                   "NRE 4610"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -414,10 +381,6 @@
       {
         "id": "economics",
         "name": "Economics students (including EIA and GEML)",
-        "notes": [
-          "This track does not repeat the Core IMPACTS / required-by-name exclusion for breadth courses (it is stated on other tracks).",
-          "Both depth courses are required (6 hours)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -448,8 +411,7 @@
                   "ME 3700",
                   "PUBP 3350",
                   "CHEM 3700"
-                ],
-                "note": "Select 6 credit hours from the list (two of the 3-hour courses)."
+                ]
               }
             ]
           }
@@ -458,10 +420,6 @@
       {
         "id": "public-policy",
         "name": "Public Policy students",
-        "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "The depth footnote on this track gives economics-course examples (apparently copied from the Economics track) although the depth list is policy/ethics courses."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -479,8 +437,7 @@
                   "PUBP 3600",
                   "PHIL 4176",
                   "PUBP 4440"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -496,8 +453,7 @@
                   "ME 3700",
                   "ECON 3300",
                   "CHEM 3700"
-                ],
-                "note": "Select 6 credit hours from the list (two of the 3-hour courses)."
+                ]
               }
             ]
           }
@@ -506,9 +462,6 @@
       {
         "id": "biology",
         "name": "Biology students",
-        "notes": [
-          "This track does not repeat the Core IMPACTS / required-by-name exclusion for breadth courses (it is stated on other tracks)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -531,8 +484,7 @@
                   "CHEM 4512",
                   "EAS 4410",
                   "EAS 3110"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -548,8 +500,7 @@
                   "ME 3700",
                   "ECON 3300",
                   "PUBP 3350"
-                ],
-                "note": "Select 6 credit hours from the list (two of the 3-hour courses)."
+                ]
               }
             ]
           }
@@ -559,10 +510,8 @@
         "id": "chemistry-biochemistry",
         "name": "Chemistry and Biochemistry students",
         "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "Track-specific guidelines printed in the catalog: courses at the 1000 level may NOT be used; max 3 hours of Special Topics (in biochemistry); max 3 hours of CHEM 4699; courses must be letter-graded with an overall GPA of at least 2.0; max 3 hours of transfer credit (incl. AP/IB).",
-          "The major advisor verifies that only courses from the designated blocks of the major are used, that no Core Area A-E (including humanities and social sciences) courses are used, and that no course counts toward more than one minor or certificate. Any free elective used for the major may also count for the minor.",
-          "CHEM 4803 requires approval of the director of undergraduate studies of Chemistry and Biochemistry. CHEM 6571, 6760 and 6785 are graduate courses."
+          "No 1000-level; max 3 hours Special Topics and 3 hours CHEM 4699.",
+          "CHEM 4803 needs Chemistry DUS approval."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
@@ -586,8 +535,7 @@
                   "CHEM 6571",
                   "CHEM 6760",
                   "CHEM 6785"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -606,8 +554,7 @@
                   "ECON 3300",
                   "PUBP 3315",
                   "PUBP 3350"
-                ],
-                "note": "Select 6 credit hours from the list (two of the 3-hour courses)."
+                ]
               }
             ]
           }
@@ -616,10 +563,6 @@
       {
         "id": "earth-atmospheric-sciences",
         "name": "School of Earth and Atmospheric Sciences students",
-        "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "Both depth courses are required (6 hours)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -650,8 +593,7 @@
                   "ME 3700",
                   "ECON 3300",
                   "PUBP 3350"
-                ],
-                "note": "Select 6 credit hours from the list (two of the 3-hour courses)."
+                ]
               }
             ]
           }
@@ -660,9 +602,6 @@
       {
         "id": "physics",
         "name": "School of Physics students",
-        "notes": [
-          "Breadth courses must not be courses required by name and number or used to satisfy Core Areas A through E (this track words the Core exclusion that way)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
         ],
@@ -681,8 +620,7 @@
                   "PHYS 4251",
                   "PHYS 4262",
                   "PHYS 4263"
-                ],
-                "description": "Select 6 credit hours related to energy systems from the list. Depth courses may have additional prerequisites."
+                ]
               }
             ]
           },
@@ -708,8 +646,7 @@
         "id": "materials-science-engineering",
         "name": "Materials Science and Engineering students",
         "notes": [
-          "Breadth courses may ordinarily serve as technical or free electives, but courses required by name and number and/or used to satisfy Core IMPACTS cannot count toward the minor.",
-          "CATALOG GAP: the depth list shows only MSE 4330 (3 hours) although 6 hours are required, and the two \"Select 3 credit hours from the following\" breadth rows list no courses at all (verified in the raw HTML). The remaining depth hours and both breadth slots must be approved by the MSE school / minor advisor; they are encoded as open pools (approximation)."
+          "Catalog lists only MSE 4330 for depth and no breadth courses; open pools are approximate."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-energy-systems/"
@@ -733,7 +670,7 @@
                   ],
                   "minLevel": 3000
                 },
-                "description": "The catalog lists only MSE 4330 for the 6 depth hours; the other 3 hours are not specified. Pick an energy-related 3000+ course approved by the MSE school (pool is an approximation)."
+                "description": "Approximate: approved energy-related 3000+ course."
               }
             ]
           },
@@ -749,7 +686,7 @@
                   "any": true,
                   "minLevel": 3000
                 },
-                "description": "Catalog row \"Select 3 credit hours from the following\" has no course list. Consult the minor advisor (placeholder pool)."
+                "description": "Approximate: catalog lists no courses."
               },
               {
                 "type": "credits",
@@ -759,7 +696,7 @@
                   "any": true,
                   "minLevel": 3000
                 },
-                "description": "Catalog row \"Select 3 credit hours from the following\" has no course list. Consult the minor advisor (placeholder pool)."
+                "description": "Approximate: catalog lists no courses."
               }
             ]
           }

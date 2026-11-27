@@ -11,14 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-latin-american-latinx-studies/"
   ],
   "notes": [
-    "Offered jointly by the Schools of History and Sociology; Literature, Media, and Communication; Modern Languages; and the Sam Nunn School of International Affairs. Declare via the minor change form with the Student Advisor in Modern Languages. Open to students of Spanish and Portuguese and to native/heritage speakers.",
-    "15 credits with at least 9 credits at the 3000/4000 level. Three of the five classes must be SPAN courses; the remaining two may be Portuguese or HTS (History & Sociology), INTA, or LMC courses.",
-    "With approval of the minor advisor, one course with significant Latin American / LatinX content may count from outside the approved list, from outside the Ivan Allen College, or from another university.",
-    "No more than 3 hours of special-topics courses may count; special topics must be approved by the minor advisor and have significant LAT content (SPAN 3813, SPAN 4813 and SPAN 4061 count only if taught with LAT content).",
-    "Additional SPAN courses with a Latin American/LatinX focus, and 3000/4000-level Portuguese courses with a focus on Brazil, may count with approval of the LAT minor advisor, the ADUS or the DUS.",
-    "ML 2500 counts only when offered as Introduction to LatinX Studies.",
-    "Several rows on the second list (HTS 3069, PORT 1001, 1002, 2001, 2002, 2501) have no title in the catalog table; titles are filled in from other catalog pages where known. PORT 1001/1002/2001/2002/2501 are not in the course index and the PORT catalog listing page was not available, so their credits are unverified.",
-    "The catalog's requirement table says \"Select a minimum of 9 hours (or, all 15 hours)\" from the SPAN list and \"a maximum of six credits\" from the second list; encoded literally as 9 hours of SPAN + 6 hours that may be SPAN or from the second list."
+    "15 credits, 9+ at 3000/4000 level. 3 of 5 classes must be SPAN. https://catalog.gatech.edu/programs/minor-latin-american-latinx-studies/",
+    "One approved outside course with LAT content may count; max 3 hrs special topics."
   ],
   "groups": [
     {
@@ -59,8 +53,8 @@
             "SPAN 4500",
             "SPAN 4813"
           ],
-          "description": "At least 9 credit hours (three courses) from the SPAN list; all 15 hours may come from this list.",
-          "note": "SPAN 3813, SPAN 4813 and SPAN 4061 count only if taught with LAT (Latin American/LatinX) content. SPAN 4251 is an internship."
+          "description": "3+ SPAN courses; all 15 hours may be SPAN.",
+          "note": "SPAN 3813, 4813 and 4061 count only with LAT content."
         },
         {
           "type": "credits",
@@ -114,8 +108,8 @@
             "PORT 2002",
             "PORT 2501"
           ],
-          "description": "Six more hours: further SPAN courses from the list above, and/or at most six credits in total from the second list (HTS, INTA, LMC, ML 2500 and PORT courses). Three of the five classes must be SPAN.",
-          "note": "ML 2500 counts only when offered as Introduction to LatinX Studies. Max 3 hours of special topics."
+          "description": "More SPAN, or up to 6 credits from HTS, INTA, LMC, ML 2500 or PORT.",
+          "note": "ML 2500 counts only as Introduction to LatinX Studies."
         }
       ]
     }
@@ -125,77 +119,77 @@
     "HTS 2051": {
       "title": "Colonial Latin America and the World",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "HTS 3069": {
       "title": "(title not given in catalog)",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "INTA 3243": {
       "title": "US - Latin American Relations",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "INTA 4240": {
       "title": "Argentine Politics, History, and Culture",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "PORT 1001": {
       "title": "Elementary Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "PORT 1002": {
       "title": "Elementary Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "PORT 1501": {
       "title": "Heritage Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "PORT 2001": {
       "title": "Intermediate Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "PORT 2002": {
       "title": "Intermediate Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "PORT 2501": {
       "title": "Heritage Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; not in registration data."
     },
     "SPAN 4061": {
       "title": "Spanish for Science and Technology I: Fundamentals",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "SPAN 4165": {
       "title": "Bilingualism in the Spanish Speaking World",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "SPAN 4237": {
       "title": "Food, Power, and Sustainability in Latin America",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "SPAN 4244": {
       "title": "Visual Culture and Social Agenda in Latin America",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     },
     "SPAN 4460": {
       "title": "Hispanic Digital Cultures",
       "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Not in registration data."
     }
   }
 }

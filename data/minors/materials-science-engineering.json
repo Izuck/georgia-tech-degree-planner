@@ -11,11 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-materials-science-engineering/"
   ],
   "notes": [
-    "For non-MSE majors. Participants need the appropriate prerequisites and the approval of their home school academic advisor; contact the associate chair for Undergraduate Programs in MSE.",
-    "15 hours of MSE courses, of which at least 9 hours must be 3000-level or higher. The catalog lists no required courses, only \"Select 15 credit hours of MSE coursework\". All courses must be letter-graded with a C (2.00) or better.",
-    "Special Topics: a maximum of 3 credit hours. No Special Problems, Undergraduate Research or Internship coursework may be used (the pool excludes MSE 2698/2699/4698/4699/8901/8903).",
-    "Transfer credit (including AP/IB): at most 3 hours.",
-    "The pool does not cap course level; MSE courses numbered 6000 and above are in the pool only because the catalog does not exclude them."
+    "For non-MSE majors; needs home school advisor approval.",
+    "Min grade C in all minor courses.",
+    "Max 3 hrs Special Topics; no Special Problems, Research or Internship.",
+    "Max 3 hrs transfer credit (incl. AP/IB)."
   ],
   "groups": [
     {
@@ -39,7 +38,7 @@
               "MSE 8903"
             ]
           },
-          "description": "Any 15 credit hours of MSE courses; at least 9 hours at the 3000 level or higher; max 3 hours of Special Topics; no Special Problems, Undergraduate Research or Internship courses."
+          "description": "Any MSE courses; at least 9 hrs at 3000+"
         }
       ]
     }

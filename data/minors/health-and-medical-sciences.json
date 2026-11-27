@@ -10,14 +10,10 @@
     "https://catalog.gatech.edu/programs/minor-health-and-medical-sciences/"
   ],
   "notes": [
-    "Primarily for students interested in pre-professional health programs or medical research. See the HMED Minor website for declaration instructions.",
-    "Breadth rule: at least 9 credits must come from courses with School designators (BIOS, CHEM, COS, NEUR, PHYS, PSYC) other than the student's home school designator, spanning at least two schools other than the home school; at most 6 credits may come from the home unit.",
-    "All courses must come from the approved list. Core IMPACTS courses may not count toward the minor.",
-    "Special Topics: at most 6 hours, or 3 hours of Special Topics plus 3 hours of Undergraduate Research (research must be pre-approved as health-related by the minor advisor). Only the specific special-topics titles listed in the catalog are approved (see each course note).",
-    "Transfer credit limit is 3 hours; at least 9 hours must be 3000-level or above.",
-    "The approved list includes variable-credit research courses (1-3 hours) and 4-5 hour lab/lecture courses; the catalog gives only the 15-hour total, so the chosen courses must total 15 hours.",
-    "The catalog does not name an offering school for this minor; the course designators (BIOS, CHEM, COS, NEUR, PHYS, PSYC) are all College of Sciences units.",
-    "The page lists many Special Topics (e.g. BIOS 4803, NEUR 4803, PSYC 3803/4803) with different titles under one course number; these are encoded once per course number."
+    "9+ credits from two schools other than your home school; max 6 from home unit.",
+    "Core IMPACTS courses do not count.",
+    "Max 6 hours Special Topics, or 3 plus 3 of research (pre-approved as health-related).",
+    "Max 3 transfer hours; 9+ hours at 3000-level or above."
   ],
   "groups": [
     {
@@ -145,7 +141,7 @@
             "PSYC 4745",
             "PSYC 4803"
           ],
-          "description": "Select 15 credit hours from the approved list, with at least 9 hours from at least two schools other than the home school and at most 6 hours from the home unit"
+          "description": "15 hours from the approved list."
         }
       ]
     }
@@ -154,18 +150,15 @@
   "courseInfo": {
     "BIOS 4480": {
       "title": "Evolutionary Developmental Biology - How to Build an Organism",
-      "credits": 2,
-      "note": "Not in recent schedule data; title and credits from the catalog page (2 hours)."
+      "credits": 2
     },
     "CHEM 4760": {
       "title": "Biocatalysis and Metabolic Engineering",
-      "credits": 3,
-      "note": "Not in recent schedule data; credits from the HMED catalog page (3)."
+      "credits": 3
     },
     "PSYC 4010": {
       "title": "Human Abilities",
-      "credits": 3,
-      "note": "Not in recent schedule data; credits from the catalog course listing (3)."
+      "credits": 3
     },
     "BIOS 4801": {
       "note": "Only these topics are approved: History of Neuroscience."
@@ -186,34 +179,34 @@
       "note": "Only these topics are approved: Mapping Experience and Space in the Mind; Advanced Cognitive Neuroscience Methods; Emotions; Neuroplasticity in Atypical Development."
     },
     "BIOS 2699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "BIOS 4699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "CHEM 2699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "CHEM 4699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "NEUR 2699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "NEUR 4699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "PHYS 2699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "PHYS 4699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "PSYC 2699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     },
     "PSYC 4699": {
-      "note": "Variable credit (1-3); research must be pre-approved by the minor advisor as health-related."
+      "note": "Variable credit (1-3); research must be pre-approved as health-related."
     }
   }
 }

@@ -13,8 +13,9 @@
     "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
   ],
   "notes": [
-    "Three catalog pages: General, Business Option, Pre-Health Option (all 122 hours). Pass-fail only allowed for Free Electives. VIP courses may be used only as free electives. A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted; up to six hours of CHEM 2699 (letter grade) may be used as free electives.",
-    "Offering terms come from the School of Chemistry and Biochemistry course-offering list (PDF dated 7/15/21, \"unofficial and subject to change\"); the catalog itself states no offering terms."
+    "Pass/fail only for free electives. VIP counts only as free electives.",
+    "Max 12 hrs letter-graded CHEM 4699; up to 6 hrs CHEM 2699 as free electives.",
+    "Offered terms come from a 2021 course list and may change. https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
   ],
   "groups": [
     {
@@ -88,7 +89,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any HUM (humanities) courses, 6 hours"
+          "description": "Any HUM course"
         }
       ]
     },
@@ -118,7 +119,7 @@
             "CHEM 1211K",
             "PHYS 2211"
           ],
-          "description": "Lab Science, 8 hours. Catalog footnote: students are highly encouraged to complete CHEM 1211K and PHYS 2211 (4 hrs each) for Core IMPACTS Area T; they are prerequisites for other courses in the program."
+          "description": "CHEM 1211K and PHYS 2211 encouraged; other courses need them."
         },
         {
           "type": "course",
@@ -133,7 +134,7 @@
             "MATH 1554",
             "MATH 1564"
           ],
-          "note": "MATH 1554 or MATH 1564 may be used in place of MATH 1553."
+          "note": "MATH 1554 or 1564 may replace MATH 1553."
         }
       ]
     },
@@ -148,8 +149,8 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any Social Sciences (SS) courses, 9 hours",
-          "note": "In the Business Option, ECON 2106 satisfies 3 of these hours. In the Pre-Health Option, SOC and PSYC courses are suggested."
+          "description": "Any SS course",
+          "note": "Business: ECON 2106 counts for 3 hrs. Pre-Health: SOC, PSYC suggested."
         }
       ]
     },
@@ -321,7 +322,7 @@
                   "BIOS 4607",
                   "CHEM 4765"
                 ],
-                "note": "BIOS 3450 is also required above; it cannot count twice."
+                "note": "Already required above; cannot count twice."
               }
             ]
           },
@@ -336,7 +337,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+                "description": "Pass/fail allowed. VIP counts only as free electives. Max 6 hrs CHEM 2699."
               }
             ]
           }
@@ -398,7 +399,7 @@
                   "BIOS 4607",
                   "CHEM 4765"
                 ],
-                "note": "BIOS 3450 is also required above; it cannot count twice."
+                "note": "Already required above; cannot count twice."
               }
             ]
           },
@@ -410,7 +411,7 @@
                 "type": "course",
                 "course": "ECON 2106",
                 "shared": true,
-                "note": "Required for the Business Option. Also satisfies 3 hours of the Core IMPACTS Social Sciences requirement, so it is not extra hours (the 122-hour total only works with it counted once)."
+                "note": "Required. Also counts for 3 hrs Core Social Sciences, not extra hours."
               },
               {
                 "type": "choose",
@@ -469,7 +470,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+                "description": "Pass/fail allowed. VIP counts only as free electives. Max 6 hrs CHEM 2699."
               }
             ]
           }
@@ -482,7 +483,7 @@
           "https://catalog.gatech.edu/programs/biochemistry-prehealth-option-bs/"
         ],
         "notes": [
-          "Has BIOS 1108/1108L (Organismal Biology) instead of MATH 2551, and no CHEM 4521 requirement. Suggested pre-health courses: SOC and PSYC (social sciences); BIOS, HTS, LMC, PSYC (electives)."
+          "BIOS 1108/1108L replaces MATH 2551; no CHEM 4521."
         ],
         "groups": [
           {
@@ -545,7 +546,7 @@
                   "CHEM 4765",
                   "BIOS 4744"
                 ],
-                "description": "Select 12 credits from the listed BIOS, BMED and CHEM courses"
+                "description": "From listed BIOS, BMED and CHEM courses."
               }
             ]
           },
@@ -560,7 +561,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses; pass/fail only allowed for Free Electives. VIP courses count only as free electives. Up to six hours of CHEM 2699 (letter grade) may be used as free electives."
+                "description": "Pass/fail allowed. VIP counts only as free electives. Max 6 hrs CHEM 2699."
               }
             ]
           }
@@ -574,7 +575,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 1212K": {
@@ -583,7 +584,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring, Summer.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 2214": {
@@ -593,9 +594,9 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "CHEM 2311": {
       "offered": [
@@ -603,7 +604,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring, Summer.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 2312": {
@@ -612,7 +613,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring, Summer.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 2313": {
@@ -622,9 +623,9 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "CHEM 2380": {
       "offered": [
@@ -632,7 +633,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring, Summer. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring, Summer.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 3216": {
@@ -640,7 +641,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 3216L": {
@@ -648,7 +649,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 3371": {
@@ -656,7 +657,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 3411": {
@@ -664,7 +665,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4511": {
@@ -674,9 +675,9 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "CHEM 4512": {
       "title": "Biochemistry II",
@@ -685,15 +686,15 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf",
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "CHEM 4521": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4581": {
@@ -701,7 +702,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4582": {
@@ -709,7 +710,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4601": {
@@ -717,56 +718,56 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Fall Variable, Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Fall Variable, Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4765": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "School of Chemistry & Biochemistry undergraduate course list (\"Semester(s) Offered\"): Spring. Unofficial and subject to change; list dated 7/15/21.",
+      "offeredNote": "Chemistry list (2021): Spring.",
       "offeredSource": "https://chemistry.gatech.edu/sites/default/files/documents/chemistry_courses_website.pdf"
     },
     "CHEM 4695": {
-      "note": "Undergraduate research/internship courses are offered by-student in coordination with a faculty mentor (Chemistry course list), not on a fixed term schedule."
+      "note": "Offered by arrangement with a faculty mentor."
     },
     "CHEM 4699": {
-      "note": "Undergraduate research is offered by-student in coordination with a faculty mentor (Chemistry course list), not on a fixed term schedule. Max 12 hours of letter-graded CHEM 4699 count toward the degree."
+      "note": "Offered by arrangement with a faculty mentor. Max 12 hrs letter-graded."
     },
     "CHEM 3211": {
       "title": "Analytical Chemistry",
       "credits": 5,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "MGT 3150": {
       "title": "Principles of Management",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "MGT 4030": {
       "title": "International Accounting",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "MGT 4191": {
       "title": "The Entrepreneurship Forum",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "MGT 4307": {
       "title": "Strategic Marketing",
       "credits": 3,
-      "note": "Not in data/course_index.txt (not scheduled in last 11 terms); title/credits from the catalog course listing (catalog.gatech.edu/courses-undergrad)."
+      "note": "Not scheduled recently."
     },
     "MGT 4190": {
       "title": "Strategic Quality Management and Competitiveness",
       "credits": 3,
-      "note": "Listed in the program requirements but not found on the catalog course listing pages; title is from the program page and the credit value (3) is an assumption, NOT verified."
+      "note": "Credits (3) assumed, unverified."
     },
     "MGT 4610": {
       "title": "Law, Management, and Economics",
       "credits": 3,
-      "note": "Listed in the program requirements but not found on the catalog course listing pages; title is from the program page and the credit value (3) is an assumption, NOT verified."
+      "note": "Credits (3) assumed, unverified."
     }
   }
 }

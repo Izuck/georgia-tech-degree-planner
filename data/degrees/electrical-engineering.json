@@ -1,1340 +1,1315 @@
 {
- "id": "electrical-engineering",
- "name": "Electrical Engineering",
- "degree": "B.S. in Electrical Engineering",
- "college": "College of Engineering",
- "catalogYear": "2026-2027",
- "totalCredits": 129,
- "sources": [
-  "https://catalog.gatech.edu/programs/electrical-engineering-bs/",
-  "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
-  "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
-  "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
-  "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
-  "https://ece.gatech.edu/sites/default/files/documents/BSEEDegree_Requirements.pdf",
-  "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
- ],
- "notes": [
-  "Students choose TWO of eight EE threads; the catalog publishes one page per thread pair, each totalling 129 hours. The per-thread decomposition here was derived from the SIP+Circuit Technology, Robotics+Bioengineering, Electric Energy Systems+Telecommunications and Electronic Devices+Sensing & Exploration pages (all four share identical common requirements).",
-  "Minimum grade of C is required in all ECE core and EE required courses (including thread picks), CS 1301, MATH 1551, 1552, 1554, 2551, 2552 and PHYS 2211, 2212; a failed course must be repeated before taking follow-on courses (ECE degree sheet).",
-  "Catalog note 8: no single course may satisfy requirements in both threads. If a course is required in both threads, complete it once and replace the second occurrence with equivalent ECE 3000/4000 elective hours (excluding senior design and probability/statistics courses). If required in one thread and optional in the other, it counts for the required one only. If optional in both, it counts once toward either.",
-  "Courses cross-listed with ECE must be taken under the ECE number. Credit is not allowed for courses that substantially duplicate other completed material.",
-  "Maximum 6 hours of special problems/undergraduate research may apply (9 with the Research Option). The ECE degree sheet also requires 39 hours of upper-level (3XXX/4XXX) courses.",
-  "Total = 129: common requirements 91 hrs + senior design 3 + two threads (24 hrs; 25 if Robotics) + free electives (11; 10 with Robotics).",
-  "Georgia Legislative Requirements must be met (https://undergradcurriculum.gatech.edu/glr/); one ethics course must be completed (it may overlap other requirements).",
-  "Offering terms in courseInfo come from the ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): 2026-27 is \"fairly certain\", 2027-28 is \"preliminary\", summer is subject to change."
- ],
- "groups": [
-  {
-   "id": "wellness",
-   "name": "Wellness Requirement",
-   "items": [
+  "id": "electrical-engineering",
+  "name": "Electrical Engineering",
+  "degree": "B.S. in Electrical Engineering",
+  "college": "College of Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 129,
+  "sources": [
+    "https://catalog.gatech.edu/programs/electrical-engineering-bs/",
+    "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
+    "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
+    "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
+    "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
+    "https://ece.gatech.edu/sites/default/files/documents/BSEEDegree_Requirements.pdf",
+    "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+  ],
+  "notes": [
+    "Choose two of eight threads. A course counts toward only one thread.",
+    "Min grade C in ECE core, EE required courses, CS 1301, MATH and PHYS core.",
+    "Max 6 hrs special problems/research; 39 hrs upper-level.",
+    "Offering terms: ECE schedule dated 8/19/2026 (2027-28 preliminary). https://catalog.gatech.edu/programs/electrical-engineering-bs/"
+  ],
+  "groups": [
     {
-     "type": "choose",
-     "label": "Wellness",
-     "count": 1,
-     "options": [
-      "APPH 1040",
-      "APPH 1050",
-      "APPH 1060"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "institutional-priority",
-   "name": "Core IMPACTS: Institutional Priority",
-   "items": [
-    {
-     "type": "course",
-     "course": "CS 1301",
-     "minGrade": "C"
-    }
-   ]
-  },
-  {
-   "id": "math-quant",
-   "name": "Core IMPACTS: Mathematics and Quantitative Skills",
-   "items": [
-    {
-     "type": "course",
-     "course": "MATH 1552",
-     "minGrade": "C"
-    }
-   ]
-  },
-  {
-   "id": "polsci-history",
-   "name": "Core IMPACTS: Political Science and U.S. History",
-   "notes": "Georgia Legislative Requirements must be met; see https://undergradcurriculum.gatech.edu/glr/.",
-   "items": [
-    {
-     "type": "choose",
-     "label": "US history / government",
-     "count": 1,
-     "options": [
-      "HIST 2111",
-      "HIST 2112",
-      "INTA 1200",
-      "POL 1101",
-      "PUBP 3000"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "arts-humanities",
-   "name": "Core IMPACTS: Arts, Humanities, and Ethics",
-   "items": [
-    {
-     "type": "credits",
-     "label": "Humanities (Any HUM)",
-     "credits": 6,
-     "pool": {
-      "flag": "humanities"
-     },
-     "description": "Any Core IMPACTS Arts, Humanities and Ethics (HUM) courses, 6 hours"
-    }
-   ]
-  },
-  {
-   "id": "writing",
-   "name": "Core IMPACTS: Communicating in Writing",
-   "items": [
-    {
-     "type": "course",
-     "course": "ENGL 1101"
-    },
-    {
-     "type": "course",
-     "course": "ENGL 1102"
-    }
-   ]
-  },
-  {
-   "id": "tms",
-   "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
-   "items": [
-    {
-     "type": "course",
-     "course": "PHYS 2211",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "PHYS 2212",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "MATH 1551",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "MATH 1554",
-     "minGrade": "C"
-    }
-   ]
-  },
-  {
-   "id": "social-sciences",
-   "name": "Core IMPACTS: Social Sciences",
-   "items": [
-    {
-     "type": "credits",
-     "label": "Social Sciences (Any SS)",
-     "credits": 9,
-     "pool": {
-      "flag": "social-science"
-     },
-     "description": "Any Core IMPACTS Social Sciences courses, 9 hours. The required economics course (see Major Requirements) counts for 3 of these hours."
-    }
-   ]
-  },
-  {
-   "id": "field-of-study",
-   "name": "Field of Study",
-   "items": [
-    {
-     "type": "course",
-     "course": "ECE 2020",
-     "minGrade": "C"
-    },
-    {
-     "type": "choose",
-     "label": "Chemistry",
-     "count": 1,
-     "options": [
-      "CHEM 1310",
-      "CHEM 1211K"
-     ]
-    },
-    {
-     "type": "course",
-     "course": "MATH 2551",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "MATH 2552",
-     "minGrade": "C"
-    },
-    {
-     "type": "credits",
-     "label": "Science Elective",
-     "credits": 3,
-     "pool": {
-      "subjects": [
-       "BIOS",
-       "CHEM",
-       "EAS",
-       "PHYS"
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
       ]
-     },
-     "description": "Any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply.",
-     "note": "Catalog note 3"
+    },
+    {
+      "id": "institutional-priority",
+      "name": "Core IMPACTS: Institutional Priority",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1301",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "math-quant",
+      "name": "Core IMPACTS: Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "polsci-history",
+      "name": "Core IMPACTS: Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "US history / government",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts-humanities",
+      "name": "Core IMPACTS: Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Humanities (Any HUM)",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any HUM course, 6 hours."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Core IMPACTS: Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "tms",
+      "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1554",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "name": "Core IMPACTS: Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Social Sciences (Any SS)",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Core IMPACTS Social Sciences; the economics course counts for 3 hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "ECE 2020",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Chemistry",
+          "count": 1,
+          "options": [
+            "CHEM 1310",
+            "CHEM 1211K"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552",
+          "minGrade": "C"
+        },
+        {
+          "type": "credits",
+          "label": "Science Elective",
+          "credits": 3,
+          "pool": {
+            "subjects": [
+              "BIOS",
+              "CHEM",
+              "EAS",
+              "PHYS"
+            ]
+          },
+          "description": "Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. No research credit."
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Economics (also counts as Social Sciences)",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true
+        },
+        {
+          "type": "credits",
+          "label": "Ethics course",
+          "credits": 3,
+          "pool": {
+            "flag": "ethics"
+          },
+          "description": "May also count toward another requirement or free electives.",
+          "shared": true
+        },
+        {
+          "type": "choose",
+          "label": "Probability/Statistics",
+          "count": 1,
+          "options": [
+            "CEE 3770",
+            "ISYE 3770",
+            "MATH 3670",
+            "ECE 3077"
+          ],
+          "note": "Must be taken for a letter grade."
+        },
+        {
+          "type": "course",
+          "course": "ECE 1100",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 2026",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 2031",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Programming",
+          "count": 1,
+          "options": [
+            "ECE 2035",
+            "ECE 2036"
+          ],
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 2040",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3005",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3025",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3040",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "ECE 3043",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "senior-design",
+      "name": "Culminating Senior Design (Capstone)",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Senior Design pathway",
+          "count": 1,
+          "options": [
+            [
+              "ECE 4013",
+              "ECE 4014"
+            ],
+            "ECE 4015",
+            "ECE 4723",
+            "ECE 4853"
+          ],
+          "minGrade": "C",
+          "note": "Either ECE Culminating Design I+II (3 hrs) or an approved single-semester capstone (3 hrs), which needs ECE 3011 (counts as free elective). A VIP project may satisfy it."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "fill",
+          "label": "Free Electives",
+          "description": "10-11 hours depending on thread pair (10 with Robotics). ECE 3011 counts here.",
+          "note": "Not allowed: ECE 3710, 3741, HPS 1XXX, LMC 2661/2662/3661/3662, MATH 1113, PHYS 2XXX (AP). Max 6 hours special problems/research."
+        }
+      ]
     }
-   ]
+  ],
+  "concentrations": {
+    "label": "Thread",
+    "pick": 2,
+    "required": true,
+    "options": [
+      {
+        "id": "signal-information-processing",
+        "name": "Signal & Information Processing",
+        "notes": [
+          "ECE 3251, 4252 and 4270 are in both pick lists but count once."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "signal-information-processing",
+            "name": "Signal & Information Processing thread",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Pick one (SIP)",
+                "count": 1,
+                "options": [
+                  "ECE 3251",
+                  "ECE 4252",
+                  "ECE 4270"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Pick two (SIP)",
+                "count": 2,
+                "options": [
+                  "ECE 3084",
+                  "ECE 3251",
+                  "ECE 4122",
+                  "ECE 4180",
+                  "ECE 4252",
+                  "ECE 4258",
+                  "ECE 4260",
+                  "ECE 4270",
+                  "ECE 4271",
+                  "ECE 4783"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "SIP thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "circuit-technology",
+        "name": "Circuit Technology",
+        "sources": [
+          "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "circuit-technology",
+            "name": "Circuit Technology thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECE 3400",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select two (Circuit Technology)",
+                "count": 2,
+                "options": [
+                  "ECE 4043",
+                  "ECE 4445",
+                  "ECE 4446",
+                  "ECE 4415",
+                  "ECE 4420",
+                  "ECE 4430",
+                  "ECE 4435",
+                  "ECE 4502",
+                  "ECE 4452",
+                  "ECE 4450",
+                  "ECE 4448",
+                  "ECE 4370",
+                  "ECE 4391"
+                ],
+                "minGrade": "C",
+                "note": "Lab hours differ from the 6-hour pick; check how they combine."
+              },
+              {
+                "type": "credits",
+                "label": "Circuit Technology thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bioengineering",
+        "name": "Bioengineering",
+        "sources": [
+          "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "bioengineering",
+            "name": "Bioengineering thread",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Bioengineering foundation (select one)",
+                "count": 1,
+                "options": [
+                  "ECE 4781",
+                  "ECE 4782",
+                  "ECE 4784"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Bioengineering topics (select two)",
+                "count": 2,
+                "options": [
+                  "ECE 3084",
+                  "ECE 4350",
+                  "ECE 4370",
+                  "ECE 4435",
+                  "ECE 4781",
+                  "ECE 4782",
+                  "ECE 4784"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Bioengineering thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "robotics-autonomous-systems",
+        "name": "Robotics & Autonomous Systems",
+        "notes": [
+          "13 hours; free electives drop by one when paired with a 12-hour thread."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "robotics-autonomous-systems",
+            "name": "Robotics & Autonomous Systems thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECE 3550",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "ECE 4550",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select one (Robotics)",
+                "count": 1,
+                "options": [
+                  "ECE 3084",
+                  "ECE 3251",
+                  "ECE 4252",
+                  "ECE 4560",
+                  "ECE 4570",
+                  "ECE 4580"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Robotics thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "electric-energy-systems",
+        "name": "Electric Energy Systems",
+        "notes": [
+          "ECE 4803 HVE is not modeled; special topics may count with approval."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "electric-energy-systems",
+            "name": "Electric Energy Systems thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECE 3072",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "ECE 3300",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select one (Electric Energy Systems)",
+                "count": 1,
+                "options": [
+                  "ECE 4320",
+                  "ECE 4321",
+                  "ECE 4330",
+                  "ECE 4335"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Electric Energy Systems thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "electronic-devices",
+        "name": "Electronic Devices",
+        "sources": [
+          "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "electronic-devices",
+            "name": "Electronic Devices thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "ECE 3450",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "ECE 4452",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select one (Electronic Devices)",
+                "count": 1,
+                "options": [
+                  "ECE 4350",
+                  "ECE 4460",
+                  "ECE 4470",
+                  "ECE 4500",
+                  "ECE 4751",
+                  "ECE 4754",
+                  "ECE 4755"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Electronic Devices thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sensing-exploration",
+        "name": "Sensing & Exploration",
+        "sources": [
+          "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "sensing-exploration",
+            "name": "Sensing & Exploration thread",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Select one (Sensing & Exploration)",
+                "count": 1,
+                "options": [
+                  "ECE 4390",
+                  "ECE 4370"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select two (Sensing & Exploration)",
+                "count": 2,
+                "options": [
+                  "ECE 3084",
+                  "ECE 4260",
+                  "ECE 4350",
+                  "ECE 4370",
+                  "ECE 4390",
+                  "ECE 4371",
+                  "ECE 4445",
+                  "ECE 4446",
+                  "ECE 4580",
+                  "ECE 4781"
+                ],
+                "minGrade": "C",
+                "note": "ECE 4371 and 4446 are 1-hour labs; check how they combine."
+              },
+              {
+                "type": "credits",
+                "label": "Sensing & Exploration thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "telecommunications",
+        "name": "Telecommunications",
+        "notes": [
+          "A course used for the second pick (4601/4606) cannot also fill the third pick."
+        ],
+        "sources": [
+          "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
+          "https://ece.gatech.edu/ECE-threads"
+        ],
+        "groups": [
+          {
+            "id": "telecommunications",
+            "name": "Telecommunications thread",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Select one (Networks)",
+                "count": 1,
+                "options": [
+                  "ECE 3600",
+                  "CS 3251"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select one (Communications)",
+                "count": 1,
+                "options": [
+                  "ECE 4601",
+                  "ECE 4606"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Select one (Telecommunications list)",
+                "count": 1,
+                "options": [
+                  "ECE 3084",
+                  "ECE 4350",
+                  "ECE 4370",
+                  "ECE 4500",
+                  "ECE 4502",
+                  "ECE 4601",
+                  "ECE 4605",
+                  "ECE 4606",
+                  "ECE 4607",
+                  "ECE 4612"
+                ],
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Telecommunications thread elective (ECE 3000/4000)",
+                "credits": 3,
+                "pool": {
+                  "subjects": [
+                    "ECE"
+                  ],
+                  "minLevel": 3000,
+                  "maxLevel": 4999,
+                  "exclude": [
+                    "ECE 3011",
+                    "ECE 3077",
+                    "ECE 3710",
+                    "ECE 3741"
+                  ]
+                },
+                "description": "Any 3000+ ECE course; not ECE 3011 or 3077. Research only as one UROP sequence (ECE 4699 for Research Option).",
+                "note": "If also required in the other thread, replace it with ECE 3000/4000 elective hours."
+              }
+            ]
+          }
+        ]
+      }
+    ]
   },
-  {
-   "id": "major-requirements",
-   "name": "Major Requirements",
-   "notes": "A grade of C or better is required in all ECE core and EE required courses.",
-   "items": [
-    {
-     "type": "choose",
-     "label": "Economics (also counts toward Social Sciences)",
-     "count": 1,
-     "options": [
-      "ECON 2100",
-      "ECON 2101",
-      "ECON 2105",
-      "ECON 2106"
-     ],
-     "shared": true,
-     "note": "Catalog note 10: engineering students must complete one of these; it also satisfies 3 hours of Core IMPACTS Social Sciences."
-    },
-    {
-     "type": "credits",
-     "label": "Ethics course",
-     "credits": 3,
-     "pool": {
-      "flag": "ethics"
-     },
-     "description": "One ethics course (catalog Ethics list, plus CS 4002 per ECE degree sheet) must be completed; it may also count toward another requirement or free electives.",
-     "shared": true,
-     "note": "Catalog note 1"
-    },
-    {
-     "type": "choose",
-     "label": "Probability/Statistics",
-     "count": 1,
-     "options": [
-      "CEE 3770",
-      "ISYE 3770",
-      "MATH 3670",
-      "ECE 3077"
-     ],
-     "note": "Must be taken for a letter grade (catalog note 6)."
-    },
-    {
-     "type": "course",
-     "course": "ECE 1100",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 2026",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 2031",
-     "minGrade": "C"
-    },
-    {
-     "type": "choose",
-     "label": "Programming",
-     "count": 1,
-     "options": [
-      "ECE 2035",
-      "ECE 2036"
-     ],
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 2040",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 3005",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 3025",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 3040",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "ECE 3043",
-     "minGrade": "C"
-    }
-   ]
-  },
-  {
-   "id": "senior-design",
-   "name": "Culminating Senior Design (Capstone)",
-   "items": [
-    {
-     "type": "choose",
-     "label": "Senior Design pathway",
-     "count": 1,
-     "options": [
-      [
-       "ECE 4013",
-       "ECE 4014"
+  "courseInfo": {
+    "ECE 1100": {
+      "offered": [
+        "Fall",
+        "Spring"
       ],
-      "ECE 4015",
-      "ECE 4723",
-      "ECE 4853"
-     ],
-     "minGrade": "C",
-     "note": "Catalog note 7: either the two-semester ECE Culminating Design I + II (1+2 hrs), or an approved single-semester capstone (3 hrs), which requires the junior prerequisite ECE 3011 ECE Design Fundamentals (2 hrs, counts as a free elective). A VIP project may satisfy Senior Design (https://vip.gatech.edu/how-vip-credits-count). Single-semester options per ECE degree sheet: ECE 4015, ECE 4723 Interdisciplinary Capstone, and the Create-X capstone (ECE 4723-X on the sheet; ECE 4853 in registration data)."
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2020": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2026": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2031": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2035": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2036": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 2040": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3005": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3011": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3025": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3040": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3043": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3058": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3072": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3084": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3251": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3300": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3400": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3450": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3550": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 3600": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4013": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+      "note": "Not offered in summer."
+    },
+    "ECE 4015": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+      "note": "Not offered in summer."
+    },
+    "ECE 4043": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4053": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4252": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4258": {
+      "title": "Digital Image Processing",
+      "credits": 3,
+      "note": "Not scheduled in the last 11 terms."
+    },
+    "ECE 4260": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4320": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4321": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4330": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4335": {
+      "title": "Electric Machinery Analysis",
+      "credits": 3,
+      "note": "Not scheduled in the last 11 terms."
+    },
+    "ECE 4350": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4370": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4371": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4390": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4391": {
+      "offered": [
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Summer 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4420": {
+      "title": "Digital Integrated Circuits",
+      "credits": 3,
+      "note": "Not scheduled in the last 11 terms."
+    },
+    "ECE 4430": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4435": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4445": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4446": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4452": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+      "note": "Required in Electronic Devices, a pick in Circuit Technology; counts once if both chosen."
+    },
+    "ECE 4470": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4500": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4502": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4550": {
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4560": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4570": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4580": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4601": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4605": {
+      "title": "Topics in Networks",
+      "credits": 4,
+      "note": "Not scheduled in the last 11 terms."
+    },
+    "ECE 4606": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4607": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4612": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4723": {
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Spring 2027, Fall 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
+      "note": "Not offered in summer."
+    },
+    "ECE 4751": {
+      "offered": [
+        "Summer"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Summer 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4781": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026, Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4782": {
+      "offered": [
+        "Spring"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Spring 2027, Spring 2028.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4784": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2027.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4786": {
+      "offered": [
+        "Fall"
+      ],
+      "offeredNote": "ECE schedule (Aug 2026): Fall 2026.",
+      "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
+    },
+    "ECE 4853": {
+      "note": "Create-X single-semester capstone (ECE 4723-X on the degree sheet)."
     }
-   ]
-  },
-  {
-   "id": "free-electives",
-   "name": "Free Electives",
-   "items": [
-    {
-     "type": "fill",
-     "label": "Free Electives",
-     "description": "Enough hours to reach 129 total. Free elective hours are 10-11 depending on the thread pair (11 for most pairs; 10 when Robotics is one thread because Robotics is 13 hours). ECE 3011 counts here when taking a single-semester capstone.",
-     "note": "Not allowed: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, PHYS 2XXX (AP credit). Max 6 hours of special problems/research (9 with the Research Option). The ECE degree sheet also requires 39 hours of upper-level (3XXX/4XXX) courses."
-    }
-   ]
   }
- ],
- "concentrations": {
-  "label": "Thread",
-  "pick": 2,
-  "required": true,
-  "options": [
-   {
-    "id": "signal-information-processing",
-    "name": "Signal & Information Processing",
-    "notes": [
-     "12 hours: pick 1 (3 hrs) + pick 2 (6 hrs nominal; ECE 4271 is 4 hrs) + one ECE 3000/4000 elective (3 hrs). ECE 2026 is in the EE common core. No single course may count toward both chosen threads (catalog note 8).",
-     "ECE 3251, 4252 and 4270 appear in both pick lists but can count only once."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "signal-information-processing",
-      "name": "Signal & Information Processing thread",
-      "items": [
-       {
-        "type": "choose",
-        "label": "Pick one (SIP)",
-        "count": 1,
-        "options": [
-         "ECE 3251",
-         "ECE 4252",
-         "ECE 4270"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Pick two (SIP)",
-        "count": 2,
-        "options": [
-         "ECE 3084",
-         "ECE 3251",
-         "ECE 4122",
-         "ECE 4180",
-         "ECE 4252",
-         "ECE 4258",
-         "ECE 4260",
-         "ECE 4270",
-         "ECE 4271",
-         "ECE 4783"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "SIP thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "circuit-technology",
-    "name": "Circuit Technology",
-    "notes": [
-     "12 hours: ECE 3400 + select two (6 hrs nominal) + one ECE 3000/4000 elective. No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/signal-information-processing-circuit-technology-electrical-engieering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "circuit-technology",
-      "name": "Circuit Technology thread",
-      "items": [
-       {
-        "type": "course",
-        "course": "ECE 3400",
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select two (Circuit Technology)",
-        "count": 2,
-        "options": [
-         "ECE 4043",
-         "ECE 4445",
-         "ECE 4446",
-         "ECE 4415",
-         "ECE 4420",
-         "ECE 4430",
-         "ECE 4435",
-         "ECE 4502",
-         "ECE 4452",
-         "ECE 4450",
-         "ECE 4448",
-         "ECE 4370",
-         "ECE 4391"
-        ],
-        "minGrade": "C",
-        "note": "Catalog shows 6 hours for the pick; ECE 4043 (2), ECE 4446 (1) and ECE 4502 (4) have different credit hours. Check with advising how labs combine toward the 6 hours."
-       },
-       {
-        "type": "credits",
-        "label": "Circuit Technology thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "bioengineering",
-    "name": "Bioengineering",
-    "notes": [
-     "12 hours: foundation pick (3) + two picks (6) + one ECE 3000/4000 elective (3). No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "bioengineering",
-      "name": "Bioengineering thread",
-      "items": [
-       {
-        "type": "choose",
-        "label": "Bioengineering foundation (select one)",
-        "count": 1,
-        "options": [
-         "ECE 4781",
-         "ECE 4782",
-         "ECE 4784"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Bioengineering topics (select two)",
-        "count": 2,
-        "options": [
-         "ECE 3084",
-         "ECE 4350",
-         "ECE 4370",
-         "ECE 4435",
-         "ECE 4781",
-         "ECE 4782",
-         "ECE 4784"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "Bioengineering thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "robotics-autonomous-systems",
-    "name": "Robotics & Autonomous Systems",
-    "notes": [
-     "13 hours: ECE 3550 (3) + ECE 4550 (4) + one pick (3; ECE 4560 and 4570 are 4 hrs) + one ECE 3000/4000 elective (3). One hour more than most threads, so free electives drop by one when paired with a 12-hour thread (Robotics+Bioengineering page shows 10 free hours). No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/robotics-autonomous-systems-bioengineering-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "robotics-autonomous-systems",
-      "name": "Robotics & Autonomous Systems thread",
-      "items": [
-       {
-        "type": "course",
-        "course": "ECE 3550",
-        "minGrade": "C"
-       },
-       {
-        "type": "course",
-        "course": "ECE 4550",
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select one (Robotics)",
-        "count": 1,
-        "options": [
-         "ECE 3084",
-         "ECE 3251",
-         "ECE 4252",
-         "ECE 4560",
-         "ECE 4570",
-         "ECE 4580"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "Robotics thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "electric-energy-systems",
-    "name": "Electric Energy Systems",
-    "notes": [
-     "12 hours: ECE 3072 + ECE 3300 + one pick + one ECE 3000/4000 elective. The ECE projected schedule also lists ECE 4803 HVE High Voltage Engineering (Spring) in this thread pick list; the catalog does not, so it is not modeled (special topics may count with advising approval). No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "electric-energy-systems",
-      "name": "Electric Energy Systems thread",
-      "items": [
-       {
-        "type": "course",
-        "course": "ECE 3072",
-        "minGrade": "C"
-       },
-       {
-        "type": "course",
-        "course": "ECE 3300",
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select one (Electric Energy Systems)",
-        "count": 1,
-        "options": [
-         "ECE 4320",
-         "ECE 4321",
-         "ECE 4330",
-         "ECE 4335"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "Electric Energy Systems thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "electronic-devices",
-    "name": "Electronic Devices",
-    "notes": [
-     "12 hours: ECE 3450 + ECE 4452 + one pick + one ECE 3000/4000 elective. ECE 4452 is also a pick in Circuit Technology (counts once). No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "electronic-devices",
-      "name": "Electronic Devices thread",
-      "items": [
-       {
-        "type": "course",
-        "course": "ECE 3450",
-        "minGrade": "C"
-       },
-       {
-        "type": "course",
-        "course": "ECE 4452",
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select one (Electronic Devices)",
-        "count": 1,
-        "options": [
-         "ECE 4350",
-         "ECE 4460",
-         "ECE 4470",
-         "ECE 4500",
-         "ECE 4751",
-         "ECE 4754",
-         "ECE 4755"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "Electronic Devices thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "sensing-exploration",
-    "name": "Sensing & Exploration",
-    "notes": [
-     "12 hours: select one (3) + select two (6) + one ECE 3000/4000 elective. No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/electronic-devices-sensing-exploration-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "sensing-exploration",
-      "name": "Sensing & Exploration thread",
-      "items": [
-       {
-        "type": "choose",
-        "label": "Select one (Sensing & Exploration)",
-        "count": 1,
-        "options": [
-         "ECE 4390",
-         "ECE 4370"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select two (Sensing & Exploration)",
-        "count": 2,
-        "options": [
-         "ECE 3084",
-         "ECE 4260",
-         "ECE 4350",
-         "ECE 4370",
-         "ECE 4390",
-         "ECE 4371",
-         "ECE 4445",
-         "ECE 4446",
-         "ECE 4580",
-         "ECE 4781"
-        ],
-        "minGrade": "C",
-        "note": "ECE 4371 and ECE 4446 are 1-hour labs; confirm with advising how they combine toward the 6-hour pick."
-       },
-       {
-        "type": "credits",
-        "label": "Sensing & Exploration thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "telecommunications",
-    "name": "Telecommunications",
-    "notes": [
-     "12 hours: three single picks (3 each) + one ECE 3000/4000 elective. ECE 4502 and ECE 4605 are 4 hrs. A course used for the second pick (4601/4606) cannot also fill the third pick. No single course may count toward both chosen threads (catalog note 8)."
-    ],
-    "sources": [
-     "https://catalog.gatech.edu/programs/electric-energy-systems-telecommunications-electrical-engineering-bs/",
-     "https://ece.gatech.edu/ECE-threads"
-    ],
-    "groups": [
-     {
-      "id": "telecommunications",
-      "name": "Telecommunications thread",
-      "items": [
-       {
-        "type": "choose",
-        "label": "Select one (Networks)",
-        "count": 1,
-        "options": [
-         "ECE 3600",
-         "CS 3251"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select one (Communications)",
-        "count": 1,
-        "options": [
-         "ECE 4601",
-         "ECE 4606"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "choose",
-        "label": "Select one (Telecommunications list)",
-        "count": 1,
-        "options": [
-         "ECE 3084",
-         "ECE 4350",
-         "ECE 4370",
-         "ECE 4500",
-         "ECE 4502",
-         "ECE 4601",
-         "ECE 4605",
-         "ECE 4606",
-         "ECE 4607",
-         "ECE 4612"
-        ],
-        "minGrade": "C"
-       },
-       {
-        "type": "credits",
-        "label": "Telecommunications thread elective (ECE 3000/4000)",
-        "credits": 3,
-        "pool": {
-         "subjects": [
-          "ECE"
-         ],
-         "minLevel": 3000,
-         "maxLevel": 4999,
-         "exclude": [
-          "ECE 3011",
-          "ECE 3077",
-          "ECE 3710",
-          "ECE 3741"
-         ]
-        },
-        "description": "Any ECE course at 3000-level or higher (incl. approved ECE 38XX/48XX special topics), subject to School approval. Excludes ECE 3011 (Junior Design Fundamentals) and ECE 3077 (used for Probability & Statistics). Special problems/research excluded except 3 hrs of one ECE UROP sequence (ECE 3951+3952 or 4951+4952), or ECE 4699 for the Research Option.",
-        "note": "Catalog note 4. If a thread course is required in both chosen threads, the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
-       }
-      ]
-     }
-    ]
-   }
-  ]
- },
- "courseInfo": {
-  "ECE 1100": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2020": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2026": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2031": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2035": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2036": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 2040": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3005": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3011": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "Prerequisite junior course for single-semester capstones; counts as a free elective (catalog note 7)."
-  },
-  "ECE 3025": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3040": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3043": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3058": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3072": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3084": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3251": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3300": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "Per projected schedule: not scheduled Spring 2027."
-  },
-  "ECE 3400": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3450": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3550": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 3600": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4013": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "ECE projected schedule: required culminating design courses are not offered in summer terms."
-  },
-  "ECE 4015": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "ECE projected schedule: required culminating design courses are not offered in summer terms."
-  },
-  "ECE 4043": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4053": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4252": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4258": {
-   "title": "Digital Image Processing",
-   "credits": 3,
-   "note": "Listed in the 2026-27 catalog but absent from course_index.txt (not scheduled in the last 11 terms). Credits per catalog course page."
-  },
-  "ECE 4260": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4320": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4321": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4330": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4335": {
-   "title": "Electric Machinery Analysis",
-   "credits": 3,
-   "note": "Listed in the 2026-27 catalog but absent from course_index.txt (not scheduled in the last 11 terms). Credits per catalog course page."
-  },
-  "ECE 4350": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4370": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4371": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4390": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4391": {
-   "offered": [
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Summer 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4420": {
-   "title": "Digital Integrated Circuits",
-   "credits": 3,
-   "note": "Listed in the 2026-27 catalog but absent from course_index.txt (not scheduled in the last 11 terms). Credits per catalog course page."
-  },
-  "ECE 4430": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4435": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4445": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4446": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4452": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "Required in the Electronic Devices thread and a pick in Circuit Technology; if both threads are chosen it counts once and the other slot is replaced by an ECE 3000/4000 elective (catalog note 8)."
-  },
-  "ECE 4470": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4500": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4502": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4550": {
-   "offered": [
-    "Fall",
-    "Spring",
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Summer 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4560": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4570": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4580": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4601": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4605": {
-   "title": "Topics in Networks",
-   "credits": 4,
-   "note": "Listed in the 2026-27 catalog but absent from course_index.txt (not scheduled in the last 11 terms). Credits per catalog course page."
-  },
-  "ECE 4606": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4607": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4612": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4723": {
-   "offered": [
-    "Fall",
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Spring 2027, Fall 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "ECE projected schedule: required culminating design courses are not offered in summer terms."
-  },
-  "ECE 4751": {
-   "offered": [
-    "Summer"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Summer 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4781": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026, Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf",
-   "note": "Bioengineering foundation pick; also appears in the Sensing & Exploration list."
-  },
-  "ECE 4782": {
-   "offered": [
-    "Spring"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Spring 2027, Spring 2028 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4784": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2027 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4786": {
-   "offered": [
-    "Fall"
-   ],
-   "offeredNote": "ECE Projected Schedule of Undergraduate Courses (dated 8/19/2026): scheduled Fall 2026 (2026-27 is \"fairly certain\"; 2027-28 is \"preliminary\"). Terms not listed are not scheduled in the table.",
-   "offeredSource": "https://ece.gatech.edu/sites/default/files/documents/undergraduate/course_schedule.pdf"
-  },
-  "ECE 4853": {
-   "note": "ECE Single-Semester Create-X Capstone Design. The ECE degree sheet calls the Create-X single-semester capstone \"ECE 4723-X\"; ECE 4853 is the Create-X capstone in registration data. Catalog only says \"approved single-semester capstone\"."
-  }
- }
 }

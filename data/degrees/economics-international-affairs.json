@@ -9,14 +9,9 @@
     "https://catalog.gatech.edu/programs/economics-international-affairs-bs/"
   ],
   "notes": [
-    "Minimum grade of C is required in ECON 2105, ECON 2106, ECON 3110, ECON 3120, ECON 3161, ECON 4351/4352, INTA 3203, INTA 4740/ECON 4740, the Modern Language courses, and the ECON and INTA electives (catalog footnote 2).",
-    "At least 39 hours of the degree must be upper division (3000/4000-level). 15 hours of the Cluster, Free electives, ECON/INTA electives, or Technology requirement must be upper division (3000/4000 level). (The catalog mentions a 'Cluster' that does not appear in this degree's table.)",
-    "Modern Language: 12 hours, all in the same language, minimum grade C. The catalog gives no list of languages or courses; the course pool here is an approximation (CHIN, FREN, GRMN, JAPN, KOR, RUSS, SPAN) - confirm with the School of Economics / Sam Nunn School advisors which courses (and whether placement/transfer credit or other languages) count.",
-    "The 'Any ECON or INTA' elective (3 hours) must be 3000-level or higher.",
-    "Technical Requirement: approved instances of CS 2803 may be applied by advisor (catalog footnote 3).",
-    "The catalog gives Core IMPACTS Lab Science as '4 + 4' hours with no course list (see the Core IMPACTS Technology, Mathematics & Sciences list for approved courses); the lab science subject pool here is an approximation.",
-    "Optional designators and programs on the catalog page (not modeled as options): Research Option (9 hours of undergraduate research incl. LMC 4701 and LMC 4702, thesis), International Plan (requires a general Global Economics course - ECON 2101 - a region-specific INTA course, an international capstone, language proficiency and 26 weeks abroad), and BS/MS programs (BS EIA/MS ECON requires 6 hours of 6000-level ECON electives that replace the required ECON electives; BS/MS International Affairs).",
-    "Georgia Legislative Requirements (US/Georgia history and constitution) are satisfied by the Political Science and U.S. History course choice (HIST 2111, HIST 2112, INTA 1200, POL 1101 or PUBP 3000)."
+    "Min grade C in ECON/INTA core, Modern Language and electives.",
+    "39 upper-division hours.",
+    "Modern Language and lab science pools are approximate."
   ],
   "groups": [
     {
@@ -76,7 +71,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "description": "Any approved HUM course."
         },
         {
           "type": "course",
@@ -97,8 +92,7 @@
               "BIOS",
               "EAS"
             ]
-          },
-          "description": "Two approved Core IMPACTS Technology, Mathematics & Sciences lab science courses of 4 hours each (8 hours)."
+          }
         },
         {
           "type": "choose",
@@ -125,7 +119,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "description": "Any approved SS course."
         }
       ]
     },
@@ -158,8 +152,8 @@
               "SPAN"
             ]
           },
-          "description": "12 hours of Modern Language courses, all in the same language (minimum grade C).",
-          "note": "Catalog: 'Modern Language 12' with footnotes 'Modern Language courses must be in the same language' and 'Minimum grade of C required'. No course list is given; the pool is an approximation."
+          "description": "All in the same language; min grade C.",
+          "note": "Approximate: catalog lists no courses."
         }
       ]
     },
@@ -194,7 +188,7 @@
             "ECON 4351",
             "ECON 4352"
           ],
-          "note": "Minimum grade of C."
+          "note": "Min grade C."
         },
         {
           "type": "course",
@@ -229,7 +223,7 @@
             "INTA 4740",
             "ECON 4740"
           ],
-          "note": "Minimum grade of C."
+          "note": "Min grade C."
         }
       ]
     },
@@ -246,7 +240,7 @@
               "ECON"
             ]
           },
-          "description": "Any ECON courses (6 hours), minimum grade C."
+          "description": "Min grade C."
         },
         {
           "type": "credits",
@@ -257,7 +251,7 @@
               "INTA"
             ]
           },
-          "description": "Any INTA courses (6 hours), minimum grade C."
+          "description": "Min grade C."
         },
         {
           "type": "credits",
@@ -270,7 +264,7 @@
             ],
             "minLevel": 3000
           },
-          "description": "Any ECON or INTA course at the 3000 level or higher (3 hours), minimum grade C."
+          "description": "Min grade C."
         },
         {
           "type": "choose",
@@ -326,8 +320,7 @@
             "ME 2016",
             "MGT 2210",
             "MGT 4052"
-          ],
-          "note": "Approved instances of CS 2803 may be applied by advisor."
+          ]
         }
       ]
     },
@@ -341,8 +334,7 @@
           "credits": 4,
           "pool": {
             "any": true
-          },
-          "description": "Any courses (4 hours)."
+          }
         }
       ]
     }

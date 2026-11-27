@@ -11,11 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-industrial-design/"
   ],
   "notes": [
-    "At least 15 hours, of which at least 9 must be upper-division (3000 or above).",
-    "ID 4833 Special Topics: Collaborative is a required course.",
-    "Maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Maximum 3 hours of transfer credit (including AP/IB).",
-    "The page does not name any excluded majors. (Separate College of Design Multidisciplinary Design/Arts History minor exists; not part of this one.)"
+    "At least 15 hours, 9+ upper-division (3000+).",
+    "ID 4833 counts only as Special Topics: Collaborative (required).",
+    "Max 6 hours Special Topics (or 3 plus 3 Special Problems/Research). https://catalog.gatech.edu/programs/minor-industrial-design/",
+    "Max 3 transfer hours (incl. AP/IB)."
   ],
   "groups": [
     {
@@ -36,8 +35,7 @@
         },
         {
           "type": "course",
-          "course": "ID 4833",
-          "note": "Special Topics: Collaborative"
+          "course": "ID 4833"
         }
       ]
     },
@@ -69,22 +67,22 @@
     "ID 3520": {
       "title": "Tangible Interaction",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits (3) assumed; not in catalog."
     },
     "ID 4201": {
       "title": "Design/Research Methods",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits (3) assumed; not in catalog."
     },
     "ID 4210": {
       "title": "Introduction to Universal Design in the Built Environment",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits (3) assumed; not in catalog."
     },
     "ID 4320": {
       "title": "Prototyping Interaction: Designing for Experience",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits (3) assumed; not in catalog."
     }
   }
 }

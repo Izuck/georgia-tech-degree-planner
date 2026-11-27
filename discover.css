@@ -1,0 +1,120 @@
+/* Course search filters and the recommendation feed (discover.js). Uses the tokens from app.css. */
+
+/* ---------- search ---------- */
+.ds-q { position: relative; margin-bottom: 8px; }
+.ds-q > .ic { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-3); pointer-events: none; }
+.ds-q input {
+  width: 100%; padding: 7px 10px 7px 32px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface);
+}
+.ds-q input::placeholder { color: var(--ink-3); }
+.ds-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ds-bar .count { margin-left: auto; color: var(--ink-3); font-size: var(--t-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ds-tbtn {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); background: var(--surface);
+  border-radius: 6px; padding: 4px 9px; font-size: var(--t-xs);
+}
+.ds-tbtn:hover { border-color: var(--ink-3); }
+.ds-tbtn[aria-expanded=true] { background: var(--lane); border-color: var(--ink-3); }
+.ds-tbtn .ic { width: 14px; height: 14px; color: var(--ink-2); }
+.ds-tbtn .n { background: var(--shell); color: #fff; border-radius: 99px; padding: 0 6px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ds-sel { border: 1px solid var(--line-2); background: var(--surface); border-radius: 6px; padding: 4px 6px; font-size: var(--t-xs); max-width: 100%; min-width: 0; }
+
+.ds-filters { display: grid; gap: 12px; padding: 12px; background: var(--lane); border-radius: var(--r); margin-bottom: 12px; }
+.ds-f { display: grid; gap: 6px; justify-items: start; }
+.ds-f > .ds-sel { width: 100%; }
+.ds-fl { font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.ds-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+.ds-pills button {
+  background: var(--surface); border: 1px solid var(--line-2); color: var(--ink); border-radius: 99px; padding: 3px 10px; font-size: var(--t-xs);
+}
+.ds-pills button:hover { border-color: var(--ink-3); }
+.ds-pills button[aria-pressed=true] { background: var(--shell); border-color: var(--shell); color: #fff; font-weight: 600; }
+.ds-check { display: flex; align-items: center; gap: 6px; font-size: var(--t-xs); color: var(--ink-2); cursor: pointer; }
+.ds-check input { margin: 0; accent-color: var(--accent); }
+
+.ds-active { display: flex; flex-wrap: wrap; gap: 5px; margin: -2px 0 12px; }
+.ds-active button {
+  display: inline-flex; align-items: center; gap: 3px; border: 0; border-radius: 99px; padding: 2px 5px 2px 9px;
+  background: var(--info-tint); color: var(--info); font-size: var(--t-xs); font-weight: 600;
+}
+.ds-active button:hover { filter: brightness(.96); }
+.ds-active .ic { width: 13px; height: 13px; }
+
+.ds-hit { display: grid; gap: 2px; cursor: pointer; border-radius: 7px; }
+.ds-hit:hover > .chip { border-color: var(--line-2); }
+.ds-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; padding: 0 8px 2px; font-size: 11px; color: var(--ink-3); }
+.ds-meta > span { display: inline-flex; align-items: center; gap: 4px; min-width: 0; }
+.ds-meta .ic { width: 12px; height: 12px; }
+.ds-meta .fit { color: var(--ok); font-weight: 600; max-width: 100%; }
+.ds-meta .ok { color: var(--ok); }
+.ds-meta .warn { color: var(--warn); }
+.ds-meta .bad { color: var(--err); font-weight: 600; }
+.ds-sea { gap: 2px !important; }
+.ds-sea i {
+  font-style: normal; font-weight: 600; font-size: 10px; line-height: 15px; min-width: 18px; text-align: center; border-radius: 3px;
+}
+.ds-sea i.on { background: var(--ok-tint); color: var(--ok); }
+.ds-sea i.some { background: var(--warn-tint); color: var(--warn); }
+.ds-sea i.off { color: var(--ink-3); opacity: .55; text-decoration: line-through; }
+.ds-snip { padding: 0 8px 2px; font-size: 11px; color: var(--ink-2); }
+.ds-snip mark, .ds-desc mark { background: var(--gold-tint); color: inherit; border-radius: 2px; }
+
+/* ---------- recommendation feed ---------- */
+.ds-tools { display: grid; gap: 8px; margin: 0 0 12px; }
+.ds-seg {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 2px; padding: 2px;
+  background: var(--lane); border-radius: 7px;
+}
+.ds-seg button { border: 0; background: none; border-radius: 5px; padding: 5px 6px; font-size: var(--t-xs); color: var(--ink-2); white-space: nowrap; }
+.ds-seg button:hover { color: var(--ink); }
+.ds-seg button[aria-selected=true] { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(8, 20, 35, .14); }
+.ds-for { display: flex; align-items: center; gap: 8px; font-size: var(--t-xs); color: var(--ink-2); }
+.ds-for .ds-sel { flex: 1; }
+
+.ds-banner {
+  display: flex; align-items: center; gap: 8px; padding: 8px 10px; margin-bottom: 10px; border-radius: var(--r);
+  background: var(--info-tint); color: var(--info); font-size: var(--t-xs);
+}
+.ds-banner span { flex: 1; }
+.ds-banner .btn { padding: 3px 9px; font-size: var(--t-xs); flex: none; }
+.ds-stale { position: sticky; top: -16px; z-index: 5; display: flex; justify-content: center; padding: 4px 0 8px; }
+.ds-stale button {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); background: var(--surface); color: var(--accent);
+  border-radius: 99px; padding: 4px 12px; font-size: var(--t-xs); font-weight: 600; box-shadow: var(--float);
+}
+.ds-stale .ic { width: 14px; height: 14px; }
+
+.ds-feed { display: flex; flex-direction: column; gap: 10px; }
+.ds-card {
+  display: grid; gap: 8px; padding: 8px 10px 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); cursor: pointer;
+}
+.ds-card:hover { border-color: var(--line-2); }
+.ds-card > .chip { background: none; padding: 2px 0 0; border: 0; }
+.ds-card > .chip b { font-size: var(--t-md); }
+.ds-card > .chip .t { color: var(--ink); font-size: var(--t-sm); }
+.ds-card > .chip .add { display: none; } /* the card has its own add button */
+.ds-why { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: var(--t-xs); color: var(--ink-2); }
+.ds-why li { display: flex; gap: 6px; align-items: flex-start; }
+.ds-why .ic { width: 14px; height: 14px; margin-top: 1px; color: var(--ink-3); }
+.ds-why .need { color: var(--ink); font-weight: 600; }
+.ds-why .need .ic { color: var(--gold-ink); }
+.ds-why .ok .ic { color: var(--ok); }
+.ds-why .warn { color: var(--warn); }
+.ds-why .warn .ic { color: var(--warn); }
+.ds-desc {
+  font-size: var(--t-xs); color: var(--ink-2); overflow: hidden;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+}
+.ds-acts { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ds-acts .btn { padding: 4px 10px; font-size: var(--t-xs); }
+.ds-acts .btn .ic { width: 14px; height: 14px; }
+.ds-acts .linkbtn { margin-left: auto; color: var(--ink-3); }
+.ds-acts .linkbtn:hover { color: var(--ink); }
+.ds-empty { color: var(--ink-2); padding: 16px 0; }
+.ds-sentinel, .ds-end { text-align: center; padding: 14px 0 4px; }
+
+@media (prefers-color-scheme: dark) {
+  .ds-pills button[aria-pressed=true], .ds-tbtn .n { background: var(--gold); border-color: var(--gold); color: #17140a; }
+  .ds-seg button[aria-selected=true] { box-shadow: 0 1px 2px rgba(0, 0, 0, .5); }
+}
+@media print { .ds-acts, .ds-stale { display: none; } }

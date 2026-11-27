@@ -11,10 +11,9 @@
     "https://catalog.gatech.edu/programs/minor-economics/"
   ],
   "notes": [
-    "Nine of the 15 credit hours must be upper-division (numbered 3000 or above).",
-    "Maximum of 4 credit hours of Special Topics (ECON 4803, ECON 4811) may count. Special Problems / Individual Research (ECON 4901, ECON 4910) may not be included.",
-    "Transfer credit (including AP/IB) limited to 3 credit hours.",
-    "The catalog lists no specific required courses: any 15 hours of Economics (ECON) courses qualify, subject to the rules above. It names no excluded majors."
+    "9 of 15 hrs at 3000+.",
+    "Special Topics max 4 hrs; no Special Problems or Individual Research.",
+    "Transfer credit max 3 hrs. https://catalog.gatech.edu/programs/minor-economics/"
   ],
   "groups": [
     {
@@ -34,7 +33,7 @@
               "ECON 4910"
             ]
           },
-          "description": "Select 15 credit hours of Economics (ECON) courses; at least 9 hours numbered 3000 or above; at most 4 hours of Special Topics; no Special Problems."
+          "description": "Any ECON course; catalog lists no specific courses."
         }
       ]
     }

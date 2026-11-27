@@ -10,14 +10,10 @@
     "https://catalog.gatech.edu/programs/minor-neuroscience/"
   ],
   "notes": [
-    "Open to students majoring in any subject other than neuroscience.",
-    "The catalog page does not name an offering school; NEUR courses are offered through the Neuroscience program of the College of Sciences.",
-    "Structure: NEUR 2000 (3) + one course from the first list (3) + one additional Neuroscience-designated elective (3) + 6 more elective hours from the NEUR-designated courses or the listed BIOS/BMED/PSYC courses = 15 hours.",
-    "The \"one additional\" elective must be a different course from the one chosen in the first list (NEUR 3001/3002/3003 appear in both lists).",
-    "Footnote 1 (NEUR 4699 Undergraduate Research and NEUR 4803 Special Topics): see the minor advisor for the options and hours that may apply to the minor.",
-    "The catalog counts every course in the Required lists as 3 hours; the NEUR special-topics courses (2801-2804, 3801-3804, 4801-4814) are variable-credit in the course listing (1-6 hours depending on the number), so check hours when planning.",
-    "The page does not restate special-topics/research or transfer limits; Institute defaults apply.",
-    "Validator credit warning: the minimum-credit check sums 11 hours only because the variable-credit special-topics options (e.g. 1-hour NEUR 2801/3801) are counted at their listed credits; the catalog treats each requirement line as 3 hours (3+3+3+6 = 15). Choose 3-hour courses (or combine hours) to reach 15."
+    "Not open to neuroscience majors.",
+    "The additional elective must differ from the first-list course.",
+    "Special-topics NEUR courses are variable credit; check hours.",
+    "Catalog counts variable-credit special topics as 3 hours each (15 total)."
   ],
   "groups": [
     {
@@ -125,7 +121,7 @@
             "PSYC 4740",
             "PSYC 4745"
           ],
-          "description": "6 hours from the NEUR-designated courses above or the following: BIOS 4746, BMED 4803, BMED 4813, PSYC 2103, 2230, 2760, 3012, 3040, 3100, 4011, 4041, 4025, 4090, 4100, 4740, 4745"
+          "description": "NEUR-designated courses or the listed BIOS, BMED and PSYC courses."
         }
       ]
     }
@@ -134,58 +130,47 @@
   "courseInfo": {
     "NEUR 2801": {
       "title": "Special Topics in Neuroscience",
-      "credits": 1,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 1
     },
     "NEUR 2802": {
       "title": "Special Topics in Neuroscience",
-      "credits": 2,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 2
     },
     "NEUR 2803": {
       "title": "Special Topics in Neuroscience",
-      "credits": 3,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 3
     },
     "NEUR 2804": {
       "title": "Special Topics in Neuroscience",
-      "credits": 4,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 4
     },
     "NEUR 3801": {
       "title": "Special Topics in Neuroscience",
-      "credits": 1,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 1
     },
     "NEUR 3802": {
       "title": "Special Topics in Neuroscience",
-      "credits": 2,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 2
     },
     "NEUR 3804": {
       "title": "Special Topics in Neuroscience",
-      "credits": 4,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 4
     },
     "NEUR 4804": {
       "title": "Special Topics",
-      "credits": 4,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 4
     },
     "NEUR 4805": {
       "title": "Special Topics",
-      "credits": 5,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 5
     },
     "NEUR 4806": {
       "title": "Special Topics",
-      "credits": 6,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 6
     },
     "NEUR 4814": {
       "title": "Special Topics",
-      "credits": 4,
-      "note": "Not in recent schedule data; title and credits from the catalog course listing."
+      "credits": 4
     }
   }
 }

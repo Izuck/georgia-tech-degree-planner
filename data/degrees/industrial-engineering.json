@@ -17,14 +17,11 @@
   "https://catalog.gatech.edu/programs/industrial-engineering-supply-chain-engineering-bs/"
  ],
  "notes": [
-  "Pass-fail only allowed for Free Electives.",
-  "Minimum GPA of 2.0 in the BSIE Major Requirements to graduate (3.3 for the Advanced Studies in Operations Research and Statistics concentration).",
-  "A C or better is required in all required MATH courses in the BSIE curriculum.",
-  "Students choose one of eight concentrations (all 128 credit hours). The common groups below are shared; each concentration adds its own concentration courses, engineering electives (lists differ slightly) and 11 free-elective hours.",
-  "Economics, Ethics, Environmental, Human Factors and System Design requirements are listed in the catalog without separate credit hours (they are satisfied by courses counted elsewhere, e.g. Core IMPACTS, Field of Study or concentration courses), so they are modeled as shared items.",
-  "Linear algebra: MATH 1553 (2 cr) is listed; MATH 1554 (+ MATH 2550) may be used instead. The Advanced Studies concentration lists MATH 1553 or 1554 or 1564 (1564 preferred). ",
-  "Lab Science (4 cr, once in Field of Study and once more in most concentrations): the catalog does not enumerate a course list; this app models it as an open pool of BIOS/CHEM/EAS/PHYS 1000-2999 courses (approximation).",
-  "Validator credit-total warnings (126 vs 128) are an artifact: the catalog lists MATH 2550 (2 cr) as an alternative to MATH 2551 (4 cr); the checker counts the lower value. The catalog total is 128 for every concentration."
+  "Pass/fail only for free electives.",
+  "Min GPA 2.0 in BSIE major (3.3 for Advanced Studies in OR).",
+  "Min grade C in required MATH courses. Details: https://catalog.gatech.edu/programs/industrial-engineering-bs/",
+  "Economics, ethics, environmental, human factors and system design carry no credits.",
+  "Lab science list is approximate; catalog lists no specific courses."
  ],
  "groups": [
   {
@@ -80,7 +77,7 @@
      "type": "credits",
      "label": "Arts, Humanities, and Ethics",
      "credits": 6,
-     "description": "Any 6 credit hours of Core IMPACTS approved humanities (HUM) courses",
+     "description": "Any approved HUM course.",
      "pool": {
       "flag": "humanities"
      }
@@ -89,7 +86,7 @@
      "type": "credits",
      "label": "Social Sciences",
      "credits": 9,
-     "description": "Any 9 credit hours of Core IMPACTS approved social science (SS) courses. ECON 2100/2101/2105/2106 (the engineering economics requirement) may count here.",
+     "description": "ECON 2100/2101/2105/2106 may count here.",
      "pool": {
       "flag": "social-science"
      }
@@ -117,7 +114,7 @@
      "type": "course",
      "course": "MATH 1553",
      "minGrade": "C",
-     "note": "Students may also complete MATH 1554 and MATH 2550 instead."
+     "note": "MATH 1554 + MATH 2550 also allowed."
     }
    ]
   },
@@ -139,7 +136,7 @@
       "MATH 2561"
      ],
      "minGrade": "C",
-     "note": "MATH 1554 + MATH 2550 combination allowed (2 hours of MATH 1554 then go to Field of Study to give 18 hours)."
+     "note": "MATH 1554 + MATH 2550 also allowed."
     },
     {
      "type": "choose",
@@ -158,7 +155,7 @@
      "type": "credits",
      "label": "Lab Science",
      "credits": 4,
-     "description": "One 4-credit lab science course (the catalog does not enumerate a list). Only one EAS course can be used toward ISYE Lab Science requirements.",
+     "description": "Max one EAS course across ISYE lab science.",
      "pool": {
       "subjects": [
        "BIOS",
@@ -175,7 +172,6 @@
   {
    "id": "major",
    "name": "Major Requirements",
-   "notes": "Students must achieve a minimum GPA of 2.0 in the BSIE Major Requirements to graduate.",
    "items": [
     {
      "type": "choose",
@@ -187,19 +183,18 @@
       "ECON 2105",
       "ECON 2106"
      ],
-     "shared": true,
-     "note": "Satisfied by one of ECON 2100/2101/2105/2106, which also satisfies 3 hours of Core IMPACTS Social Science."
+     "shared": true
     },
     {
      "type": "credits",
      "label": "Ethics requirement",
      "credits": 3,
-     "description": "Complete one course on the GT Ethics attribute list during the program (may overlap other requirements).",
+     "description": "Any course on the GT Ethics list; may overlap.",
      "pool": {
       "flag": "ethics"
      },
      "shared": true,
-     "note": "PSYC 1101 is strongly recommended; it also satisfies 3 hours of Core IMPACTS Social Sciences."
+     "note": "PSYC 1101 recommended."
     },
     {
      "type": "choose",
@@ -226,7 +221,7 @@
       "PHYS 2750"
      ],
      "shared": true,
-     "note": "ISYE 4803 only when titled \"Energy and Environmental Analysis\". No separate credit hours listed in the catalog."
+     "note": "ISYE 4803 only as \"Energy and Environmental Analysis\"."
     },
     {
      "type": "choose",
@@ -245,7 +240,7 @@
       "PSYC 2270"
      ],
      "shared": true,
-     "note": "ISYE 4803 only as \"System Design for Humans, Environment and Economy\". No separate credit hours listed."
+     "note": "ISYE 4803 only as \"System Design for Humans, Environment and Economy\"."
     },
     {
      "type": "choose",
@@ -267,7 +262,7 @@
       "ISYE 4803"
      ],
      "shared": true,
-     "note": "ISYE 4803 only as System Design for Humans Environment and Economy, Facilities Layout and Warehousing, or System Design for IE. No separate credit hours listed."
+     "note": "ISYE 4803 only as System Design for Humans Environment and Economy, Facilities Layout and Warehousing, or System Design for IE."
     },
     {
      "type": "course",
@@ -313,7 +308,7 @@
     "id": "general",
     "name": "General Industrial Engineering",
     "notes": [
-     "Five concentration courses: at least 3 ISYE courses from the Depth table plus any 2 others from the whole table, with a maximum of one 3000-level course (ISYE 3039 and ISYE 3103 are exceptions). No more than 3 of the 5 may be depth courses from the same concentration. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "Max one 3000-level course; max 3 depth courses from one concentration. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -329,7 +324,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -377,8 +372,7 @@
          "MATH 4262",
          "MATH 4317",
          "MGT 3078"
-        ],
-        "note": "Select three (9 cr) from the list; catalog list includes ISYE 4803 topics Advanced Manufacturing, Facility Layout and Warehousing, Energy Efficiency and Sustainability, Design of Experiments, Reliability Engineering, Intro to Machine Learning, Online Learning and Decision Making, Systems Design for IEs; and ISYE 8803 Math of OR."
+        ]
        },
        {
         "type": "choose",
@@ -418,7 +412,7 @@
          "MGT 3078",
          "ISYE 4510"
         ],
-        "note": "Select two (6 cr) from the list above or from ISYE 3106, ISYE 4501, ISYE 4510, ISYE 4803 (Proj Eval-People, Planet, and Profit)."
+        "note": "Also from list 1, ISYE 3106, 4501, 4510, or ISYE 4803 (Proj Eval-People, Planet, and Profit)."
        }
       ]
      },
@@ -437,8 +431,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -500,8 +493,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -513,7 +506,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -534,7 +527,7 @@
     "id": "asors",
     "name": "Advanced Studies in Operations Research and Statistics",
     "notes": [
-     "Minimum grade of B in MATH 2106 is required to pursue this concentration. Minimum GPA 3.3 in BSIE Major Requirements (math beyond calculus, BSIE required courses and concentration electives). At least four of the five concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "Min grade B in MATH 2106; min GPA 3.3 in BSIE major. 4 of 5 concentration courses must be ISYE."
     ],
     "groups": [
      {
@@ -562,7 +555,7 @@
          "ISYE 8813",
          "MATH 4317"
         ],
-        "note": "ISYE 8813 must carry the title \"Math of Operations Research\"."
+        "note": "ISYE 8813 only as \"Math of Operations Research\"."
        },
        {
         "type": "choose",
@@ -577,8 +570,7 @@
          "ISYE 6664",
          "ISYE 6761",
          "ISYE 6412"
-        ],
-        "note": "Select two (6 cr); 6000-level options preferred, not required."
+        ]
        },
        {
         "type": "choose",
@@ -598,7 +590,7 @@
          "ISYE 4501",
          "ISYE 4803"
         ],
-        "note": "Select two (6 cr). ISYE 4803 topics: Advanced Manufacturing, Facility Layout and Warehousing, Health Systems Engineering, Introduction to Machine Learning, Online Learn/Decision Making, Reliability Engineering, Systems Design for IEs."
+        "note": "ISYE 4803 only as the listed topics."
        }
       ]
      },
@@ -617,8 +609,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -681,8 +672,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 5 additional credits: at least 1 credit from Group 1 and no more than 4 credits from Group 2. Group 2 VIP courses must be approved by the ISyE Associate Chair (3 to 4 VIP credits may count).",
-        "note": "Group 1 also includes CHBE 2130 and ECE 4823 (Game Theory and Multiagent Systems) in this concentration."
+        "description": "Two subjects; max one computing course. Min 1 cr Group 1, max 4 cr Group 2. VIP needs approval.",
+        "note": "CHBE 2130 and ECE 4823 also count as Group 1."
        }
       ]
      },
@@ -694,7 +685,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -715,7 +706,7 @@
     "id": "ads",
     "name": "Analytics and Data Science",
     "notes": [
-     "At least four of the five concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "4 of 5 concentration courses must be ISYE. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -730,7 +721,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -763,7 +754,7 @@
          "ISYE 4803",
          "CS 4641"
         ],
-        "note": "Select two (6 cr). ISYE 4803 topics: Intro to Machine Learning (or CS 4641), On-Line Learning and Decision Making, Nonlin Opt: App to ML&Eng, Foundations of Modern Data Sci."
+        "note": "ISYE 4803 only as the listed topics."
        },
        {
         "type": "choose",
@@ -784,7 +775,7 @@
          "MATH 4262",
          "MGT 3078"
         ],
-        "note": "Two courses (6 cr), or two from any other concentration."
+        "note": "Or two from any other concentration."
        }
       ]
      },
@@ -803,8 +794,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -865,8 +855,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). Total at least 9 engineering-elective credits: 3 ECE plus 6 credits with at least 2 from Group 1 and no more than 4 from Group 2. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -878,7 +868,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -899,7 +889,7 @@
     "id": "aior",
     "name": "Artificial Intelligence and Operations Research for Decisions",
     "notes": [
-     "Five concentration courses: at least 3 ISYE courses from the Depth table plus any 2 others, max one 3000-level course (ISYE 3039 and 3103 exceptions); no more than 3 depth courses from the same concentration. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "Max one 3000-level course; max 3 depth courses from one concentration. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -915,7 +905,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -934,8 +924,7 @@
         "options": [
          "ISYE 3803",
          "ISYE 4600"
-        ],
-        "note": "ISYE 3803 is the Special Topics course Foundations of AI for Decision Systems."
+        ]
        },
        {
         "type": "choose",
@@ -951,8 +940,7 @@
          "ISYE 4134",
          "ISYE 4135",
          "ISYE 4803"
-        ],
-        "note": "ISYE 4803 topic: Foundations of Modern Data Science."
+        ]
        },
        {
         "type": "choose",
@@ -971,8 +959,7 @@
          "ISYE 4113",
          "ISYE 4515",
          "ISYE 4803"
-        ],
-        "note": "Select two (6 cr). ISYE 4803 topic: Facility Layout and Warehousing."
+        ]
        }
       ]
      },
@@ -991,8 +978,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -1054,8 +1040,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -1067,7 +1053,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -1088,7 +1074,7 @@
     "id": "efs",
     "name": "Economic and Financial Systems",
     "notes": [
-     "At least 4 of the 5 concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "4 of 5 concentration courses must be ISYE. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -1104,7 +1090,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -1150,8 +1136,7 @@
          "ISYE 4232",
          "ISYE 4501",
          "ISYE 4803"
-        ],
-        "note": "Select two (6 cr). ISYE 4803 topics: Advanced Manufacturing, Facility Layout and Warehousing, Linear and Convex Optimization."
+        ]
        }
       ]
      },
@@ -1170,8 +1155,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -1233,8 +1217,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -1246,7 +1230,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -1267,7 +1251,7 @@
     "id": "or",
     "name": "Operations Research",
     "notes": [
-     "At least 4 of the 5 concentration courses must be ISYE courses."
+     "4 of 5 concentration courses must be ISYE."
     ],
     "groups": [
      {
@@ -1282,7 +1266,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -1301,8 +1285,7 @@
         "options": [
          "ISYE 4803",
          "ISYE 4133"
-        ],
-        "note": "ISYE 4803 topic: Linear and Convex Optimization."
+        ]
        },
        {
         "type": "course",
@@ -1332,8 +1315,7 @@
          "ISYE 4803",
          "MATH 4262",
          "MGT 3078"
-        ],
-        "note": "Select two (6 cr). ISYE 4803 topics: Advanced Manufacturing, Facility Layout and Warehousing, Business Analytics."
+        ]
        }
       ]
      },
@@ -1352,8 +1334,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -1413,8 +1394,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793, ECE 2040."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -1426,7 +1407,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -1447,7 +1428,7 @@
     "id": "qs",
     "name": "Quality and Statistics",
     "notes": [
-     "At least 4 of the 5 concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "4 of 5 concentration courses must be ISYE. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -1463,7 +1444,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -1481,8 +1462,7 @@
        },
        {
         "type": "course",
-        "course": "ISYE 4803",
-        "note": "Special Topics: Design of Experiments."
+        "course": "ISYE 4803"
        },
        {
         "type": "choose",
@@ -1495,8 +1475,7 @@
          "CS 4641",
          "CX 4240",
          "CX 4242"
-        ],
-        "note": "ISYE 4803 topic: Reliability Engineering."
+        ]
        },
        {
         "type": "choose",
@@ -1518,8 +1497,7 @@
          "ISYE 4501",
          "ISYE 4803",
          "MGT 3078"
-        ],
-        "note": "Select two (6 cr). ISYE 4803 topics: Advanced Manufacturing, Facility Layout and Warehousing, Linear and Convex Optimization."
+        ]
        }
       ]
      },
@@ -1538,8 +1516,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -1601,8 +1578,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -1614,7 +1591,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -1635,7 +1612,7 @@
     "id": "sce",
     "name": "Supply Chain Engineering",
     "notes": [
-     "At least 4 of the 5 concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design."
+     "4 of 5 concentration courses must be ISYE. ISYE 3106, if used, comes before ISYE 4106."
     ],
     "groups": [
      {
@@ -1651,7 +1628,7 @@
         "type": "credits",
         "label": "Lab Science",
         "credits": 4,
-        "description": "A second 4-credit lab science course (concentration requirement). Only one EAS course can be used toward ISYE Lab Science requirements.",
+        "description": "Max one EAS course across ISYE lab science.",
         "pool": {
          "subjects": [
           "BIOS",
@@ -1705,8 +1682,7 @@
          "ISYE 4803",
          "MATH 4262",
          "MGT 3078"
-        ],
-        "note": "Select two (6 cr). ISYE 4803 topic: Linear and Convex Optimization."
+        ]
        }
       ]
      },
@@ -1725,8 +1701,7 @@
           "ECE 3710",
           "ECE 3741"
          ]
-        ],
-        "note": "3 credit hours"
+        ]
        },
        {
         "type": "credits",
@@ -1788,8 +1763,8 @@
          "MSE 4755",
          "MSE 4793"
         ],
-        "description": "Engineering electives. Courses from two different eligible engineering elective subjects; at most one computing course (CS or CX, including cross-lists). At least 9 engineering-elective credits total: 3 from the ECE requirement plus these 6 credits, with at least 2 credits from Group 1. Group 2 VIP courses must be approved by the ISyE Associate Undergraduate Chair; 3 to 4 credits of VIP may count toward the engineering elective requirement.",
-        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Group 2: AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793."
+        "description": "Two subjects; max one computing course. Min 2 cr from Group 1, max 4 from Group 2. VIP needs approval.",
+        "note": "Group 1: AE 2220, BMED 3100, CHBE 2100, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3015, NRE 3301. Other options are Group 2."
        }
       ]
      },
@@ -1801,7 +1776,7 @@
         "type": "credits",
         "label": "Free Electives",
         "credits": 11,
-        "description": "Pass/fail allowed only here. MATH 1113, MGT 2250, ISYE 3770 and PHYS 2XXX (AP credit) not allowed. Engineering elective hours beyond the minimum may count here.",
+        "description": "Pass/fail allowed. MATH 1113, MGT 2250, ISYE 3770, PHYS 2XXX (AP) not allowed.",
         "pool": {
          "any": true,
          "exclude": [
@@ -1821,46 +1796,44 @@
   ]
  },
  "courseInfo": {
-  "ISYE 3106": {
-   "note": "If taken as a breadth elective in a concentration, ISYE 3106 must be taken prior to ISYE 4106 Senior Design."
-  },
+  "ISYE 3106": {},
   "ISYE 4803": {
-   "note": "Counts toward concentration/requirement lists only for the specific special-topics titles named in the catalog (e.g. Advanced Manufacturing, Facility Layout and Warehousing, Design of Experiments, Reliability Engineering, Energy Efficiency and Sustainability, Energy and Environmental Analysis, System Design for Humans Environment and Economy, System Design for IE)."
+   "note": "Counts only for the special-topics titles the catalog names."
   },
   "CHBE 2130": {
    "title": "Chemical Engineering Thermodynamics I",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "ECON 3150": {
    "title": "Economic and Financial Modeling",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "ME 3720": {
    "title": "Introduction to Fluid and Thermal Engineering",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "MSE 3720": {
    "title": "Introduction to Polymer/Fiber Enterprise",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "BIOS 2400": {
    "title": "Math Models in Biology",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "ECE 4823": {
    "title": "Special Topics (Game Theory and Multiagent Systems)",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   },
   "ISYE 3790": {
    "title": "Introduction to Cognitive Science (cross-list of CS 3790/PSYC 3790)",
    "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
+   "note": "Credits assumed 3; not in recent schedules."
   }
  }
 }

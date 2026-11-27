@@ -14,14 +14,11 @@
     "https://neuroscience.cos.gatech.edu/research-option/"
   ],
   "notes": [
-    "The catalog overview page for B.S. Neuroscience describes a \"120 credit-hour curriculum (plus a required 2-credit class in health)\"; the requirement tables (General and Business Option) both total 122 credit hours including the 2-credit wellness course. 122 is used here.",
-    "Breadth electives (15 hours) are a specialization, typically an approved minor (Biology, Chemistry & Biochemistry, Computer Science, Health & Medical Sciences, Law Science & Technology, Mathematics, Physics, Physiology, Psychology...). The neuroscience department keeps the approved list at neuroscience.cos.gatech.edu/breadth-specialization/ and minors list; not enumerated here.",
-    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours. At least 39 hours must be upper division (3000-level or higher).",
-    "Georgia Legislative Requirements (US/Georgia history and constitution) must be met before 90 credit hours: HIST 2111 or HIST 2112 covers US and Georgia History; INTA 1200, POL 1101 or PUBP 3000 covers US and Georgia Constitution (or Canvas module exams, which carry no credit). Students must complete one of HIST 2111/2112, INTA 1200, POL 1101, PUBP 3000 to satisfy Political Science & US History.",
-    "Research Option (optional): 9 credit hours supervised research - first 5 hours from NEUR 2699/4699 (credit) or 2698/4698 (audit), last 4 hours NEUR 4601 (Thesis Research) in place of NEUR 4001 - plus LMC 4701 (1 hr) and LMC 4702 (1 hr, concurrent with NEUR 4601), which count as free electives. A research proposal and thesis are required. Not modelled as a selectable option.",
-    "Neuroscience department page (neuroscience.cos.gatech.edu/degree-requirements) is an older layout (e.g. shows depth electives 18 total vs 11 + 4 on the catalog and curriculum pages); the catalog 2026-2027 pages were used as authoritative.",
-    "No offering-term statements (e.g. fall-only/spring-only) were found for Neuroscience courses on the catalog or department pages. Historical counts are computed separately.",
-    "NEUR 2010 curriculum page lists \"Pre/Co-Reqs: BIOS 1107 and PSYC 1101\" (not clear which may be concurrent)."
+    "122 credits including the 2-credit wellness course.",
+    "Breadth electives are an approved minor or specialization; not listed here.",
+    "MATH and ENGL 1101/1102 within the first 30 hours. 39+ upper-division hours.",
+    "Georgia legislative requirements must be met before 90 credit hours.",
+    "Research Option (9 hours, thesis) is not modeled. Details: https://neuroscience.cos.gatech.edu/research-option/"
   ],
   "groups": [
     {
@@ -90,17 +87,16 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "description": "Any approved HUM course."
         },
         {
           "type": "course",
           "course": "PHYS 2211",
-          "note": "Required Neuroscience degree course and prerequisite for other required courses; satisfies part of the 8-hour Core IMPACTS lab science. If not taken as Core IMPACTS it still must be taken for a letter grade and may count toward free electives."
+          "note": "Counts toward Core IMPACTS lab science; must be taken for a letter grade."
         },
         {
           "type": "course",
-          "course": "PHYS 2212",
-          "note": "Same as PHYS 2211."
+          "course": "PHYS 2212"
         },
         {
           "type": "choose",
@@ -120,7 +116,7 @@
             "MATH 1554",
             "MATH 1564"
           ],
-          "note": "MATH 1553 (2 cr) preferred; MATH 1554 or 1564 (4 cr) satisfy it with the excess 2 credits applied to free electives. A linear algebra course is a prerequisite for NEUR 3002."
+          "note": "MATH 1554/1564 also count; excess 2 credits go to free electives."
         },
         {
           "type": "credits",
@@ -129,8 +125,8 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)",
-          "note": "Business Option: ECON 2106 supplies 3 of these hours."
+          "description": "Any approved SS course.",
+          "note": "Business Option: ECON 2106 supplies 3 hours."
         }
       ]
     },
@@ -155,7 +151,7 @@
             "CHEM 1315",
             "CHEM 2311"
           ],
-          "note": "Both CHEM 2311 and CHEM 2312 (or CHEM 2313) must be completed to meet the prerequisite for CHEM 3511."
+          "note": "Both CHEM 2311 and 2312 (or 2313) needed for CHEM 3511."
         },
         {
           "type": "choose",
@@ -183,7 +179,7 @@
               "NEUR 2010L"
             ]
           ],
-          "note": "PSYC 1101 is a prerequisite for NEUR 2001/NEUR 2010; recommended as a Social Science course."
+          "note": "PSYC 1101 is a prerequisite for NEUR 2001/2010."
         },
         {
           "type": "choose",
@@ -217,7 +213,7 @@
         {
           "type": "course",
           "course": "NEUR 3003",
-          "note": "Credit not allowed for both NEUR 3003 and PSYC 4020."
+          "note": "No credit for both NEUR 3003 and PSYC 4020."
         },
         {
           "type": "course",
@@ -246,7 +242,7 @@
             "NEUR 4001",
             "NEUR 4601"
           ],
-          "note": "NEUR 4601 (Thesis Research) substitutes for NEUR 4001 only for students completing the Georgia Tech Research Option."
+          "note": "NEUR 4601 replaces NEUR 4001 only in the Research Option."
         },
         {
           "type": "credits",
@@ -300,8 +296,8 @@
             "PSYC 4745",
             "PSYC 4803"
           ],
-          "description": "11 credits chosen from the catalog list of additional Neuroscience electives (BIOS, CHEM, MATH, NEUR, PHYS, PSYC courses).",
-          "note": "Research Option: a maximum of 3 credits of NEUR 2699/4699 may apply here; further research credits go to free electives."
+          "description": "From the catalog list of neuroscience electives.",
+          "note": "Max 3 credits of NEUR 2699/4699 here; extra research goes to free electives."
         }
       ]
     }
@@ -317,9 +313,6 @@
         "sources": [
           "https://catalog.gatech.edu/programs/neuroscience-general-bs/"
         ],
-        "notes": [
-          "Standard Neuroscience degree: 15 hours breadth electives, 14 hours free electives."
-        ],
         "groups": [
           {
             "id": "breadth",
@@ -332,7 +325,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Approved 15-hour breadth specialization, typically an approved minor."
+                "description": "Typically an approved minor."
               }
             ]
           },
@@ -347,7 +340,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed). Includes excess hours if MATH 1554/1564 is used, and PHYS 2211/2212 if not used as Core lab science."
+                "description": "Pass/fail allowed."
               }
             ]
           }
@@ -360,7 +353,7 @@
           "https://catalog.gatech.edu/programs/neuroscience-business-bs/"
         ],
         "notes": [
-          "Adds 15 hours of business coursework; ECON 2106 also counts as 3 hours of Core IMPACTS Social Science. Free electives drop to 2 hours."
+          "Adds 15 hours of business; free electives drop to 2 hours."
         ],
         "groups": [
           {
@@ -374,7 +367,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Approved 15-hour breadth specialization, typically an approved minor."
+                "description": "Typically an approved minor."
               }
             ]
           },
@@ -385,8 +378,7 @@
               {
                 "type": "course",
                 "course": "ECON 2106",
-                "shared": true,
-                "note": "Also counts for 3 hours of Core IMPACTS Social Science."
+                "shared": true
               },
               {
                 "type": "choose",
@@ -446,7 +438,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed)."
+                "description": "Pass/fail allowed."
               }
             ]
           }
@@ -456,36 +448,34 @@
   },
   "courseInfo": {
     "NEUR 3002": {
-      "note": "A linear algebra course (MATH 1553/1554/1564) is a prerequisite (catalog/department)."
+      "note": "Needs a linear algebra course (MATH 1553/1554/1564)."
     },
-    "NEUR 4001": {
-      "note": "Department: one of two required research course options (NEUR 4001 or NEUR 4601 for Research Option students)."
-    },
+    "NEUR 4001": {},
     "NEUR 4601": {
-      "note": "Only substitutes for NEUR 4001 for students who complete the Georgia Tech Research Option; taken concurrently with LMC 4702."
+      "note": "Replaces NEUR 4001 only in the Research Option; taken with LMC 4702."
     },
     "LMC 4701": {
-      "note": "Research Option only; 1 credit; counts as a free elective."
+      "note": "Research Option only; counts as free elective."
     },
     "LMC 4702": {
-      "note": "Research Option only; 1 credit; counts as a free elective; taken concurrently with NEUR 4601."
+      "note": "Research Option only; taken with NEUR 4601."
     },
     "NEUR 3003": {
-      "note": "Credit is not allowed for both NEUR 3003 and PSYC 4020."
+      "note": "No credit for both NEUR 3003 and PSYC 4020."
     },
     "BIOS 2600": {
       "offered": [
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 2610": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3450": {
@@ -494,14 +484,14 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3451": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3753": {
@@ -509,14 +499,14 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Spring, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3754": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3755": {
@@ -525,35 +515,35 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 3756": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Spring, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Even-year Spring, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4200": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4238": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4464": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4471": {
@@ -561,7 +551,7 @@
         "Fall",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Even-year Summer, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Even-year Summer, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4651": {
@@ -570,14 +560,14 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4746": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 1107": {
@@ -586,7 +576,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 1107L": {
@@ -595,21 +585,21 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Summer, Odd-year Fall, Even-year Spring, Even-year Summer, Even-year Fall, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 1207": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 1207L": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Fall",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Fall.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "BIOS 4401": {
@@ -618,7 +608,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Biological Sciences 'Typical Two Year Course Rotation' (unofficial, subject to change, last updated 8/8/2025): Odd-year Fall, Even-year Spring, Even-year Summer, Odd-year Spring",
+      "offeredNote": "Biological Sciences rotation (unofficial): Odd-year Fall, Even-year Spring, Even-year Summer, Odd-year Spring.",
       "offeredSource": "https://biosciences.gatech.edu/undergrad/two-year-teaching-plan"
     },
     "PSYC 2015": {
@@ -626,7 +616,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 2020": {
@@ -634,7 +624,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 2103": {
@@ -642,7 +632,7 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 2230": {
@@ -651,7 +641,7 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027, Summer 2024, Summer 2025, Summer 2026.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 3012": {
@@ -660,14 +650,14 @@
         "Spring",
         "Summer"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent), Summer 2024 (frequent), Summer 2025 (frequent), Summer 2026 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027, Summer 2024, Summer 2025, Summer 2026.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 3040": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Spring 2025, Spring 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 4011": {
@@ -675,84 +665,84 @@
         "Fall",
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (frequent), Spring 2025 (frequent), Fall 2025 (frequent), Spring 2026 (frequent), Fall 2026 (frequent), Spring 2027 (frequent). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 4041": {
       "offered": [
         "Spring"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Spring 2025 (1x per year), Spring 2026 (1x per year), Spring 2027 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Spring 2025, Spring 2026, Spring 2027.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 4090": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Fall 2025, Fall 2026.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "PSYC 1101": {
       "offered": [
         "Fall"
       ],
-      "offeredNote": "School of Psychology 3-year course planning grid, 2024-2027 (unofficial): shaded Fall 2024 (1x per year), Fall 2025 (1x per year), Fall 2026 (1x per year). Legend: yellow=frequent offering, green=1x per year, blue=infrequent offering",
+      "offeredNote": "Psychology planning grid (unofficial): Fall 2024, Fall 2025, Fall 2026.",
       "offeredSource": "https://psychology.gatech.edu/courses-semester-syllabi (course_planning_2024-2027.xlsx)"
     },
     "MATH 1555": {
       "title": "Calculus for Life Sciences",
       "credits": 4,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 4)."
+      "note": "Credits assumed 4; not in recent schedules."
     },
     "MATH 3225": {
       "title": "Honors Probability and Statistics",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 3150": {
       "title": "Principles of Management",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 4030": {
       "title": "International Accounting",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 4190": {
       "title": "Strategic Quality Management and Competitiveness",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 4191": {
       "title": "The Entrepreneurship Forum",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 4307": {
       "title": "Strategic Marketing",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "MGT 4610": {
       "title": "Law, Management, and Economics",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "BIOS 4480": {
       "title": "Evolutionary Developmental Biology - How to Build an Organism",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "NEUR 2803": {
       "title": "Special Topics in Neuroscience",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     },
     "PHYS 3250": {
       "title": "Principles of the Physics of Living Systems",
       "credits": 3,
-      "note": "Listed in the 2026-2027 catalog but not in recent schedule data; title from catalog, credit hours not stated on the catalog page (assumed 3)."
+      "note": "Credits assumed 3; not in recent schedules."
     }
   }
 }

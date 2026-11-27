@@ -11,12 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-health-medicine-society/"
   ],
   "notes": [
-    "Multi-disciplinary minor of at least 15 hours, at least 9 of which are upper-division (3000 or above).",
-    "A multidisciplinary minor may contain courses in the major field of study: at most 6 hours of such courses may count, provided they are not also used for any requirement of the major degree program. The major advisor verifies this, that no Core Area A-E courses (including humanities and social sciences) are used, and that no course is used for more than one minor or certificate. Free-elective courses of the major may also count toward the minor.",
-    "PUBP 4843 Special Topics is listed twice in the catalog, as two specific topics: (Health Care Law, Policy, and Ethics) and (Health Inequalities). It appears once in the list below; only those topics count. Whether both topics may count as two of the five courses is not stated.",
-    "Co-sponsored with LMC (per the LMC minors description).",
-    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+    "At least 15 hrs, 9 at 3000+.",
+    "Max 6 hrs from the major field, not used for major requirements or Core Areas A-E. Details: https://catalog.gatech.edu/programs/minor-health-medicine-society/",
+    "Max 6 hrs Special Topics, or 3 hrs plus 3 hrs Special Problems/Research.",
+    "Max 3 hrs transfer credit (incl. AP/IB)."
   ],
   "groups": [
     {
@@ -48,7 +46,7 @@
     "PUBP 4843": {
       "title": "Special Topics",
       "credits": 3,
-      "note": "Only the topics \"Health Care Law, Policy, and Ethics\" and \"Health Inequalities\" count toward this minor."
+      "note": "Only the Health Care Law, Policy, and Ethics and Health Inequalities topics count."
     }
   }
 }

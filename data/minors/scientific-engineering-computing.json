@@ -11,12 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-scientific-engineering-computing/"
   ],
   "notes": [
-    "A CS Minor application is required.",
-    "At least 15 credit hours, of which at least 9 are upper-division (3000 or above). All courses must be letter-graded with a C (2.00) or better; CS 1331 needs an A or B. No Special Problems or Internship coursework may be used. Transfer credit (including AP/IB): at most 3 hours.",
-    "Prerequisites (do not count toward the 15 hours): math through Calculus III and Differential Equations (no specific course numbers given in the catalog) and CS 1331 with a grade of A or B.",
-    "Computer engineering students should take BOTH CX 4220 and CX 4777 / MATH 4777 rather than CX 4010 (footnote 2).",
-    "Numerical Methods: if the student's major already requires Numerical Methods, they may take an additional elective instead. ECE and computer engineering students are restricted to AE 3090, CX 4640 / MATH 4640, or MSE 3025 for this requirement. (Catalog footnote 4 is referenced on CX 4010 but no text for it is published.)",
-    "Elective list quirks: CX 4777 and MATH 4777 appear both in the Parallel Computing choice and in the elective list; PHYS 3266 appears with no title. A course can count only once. The CX 4803 elective is the Special Topics course \"Computational Sustainability\"; ECE 4823 is \"Computational Methods in Electrical Engineering\"."
+    "CS minor application required.",
+    "Min grade C (CS 1331: A or B). 9+ hours 3000-level. No Special Problems or Internship; max 3 transfer hours.",
+    "Prerequisites (not counted): math through Calculus III and Differential Equations.",
+    "A course counts only once. CX 4803 only as \"Computational Sustainability\"."
   ],
   "groups": [
     {
@@ -27,7 +25,7 @@
           "type": "course",
           "course": "CS 1331",
           "minGrade": "B",
-          "note": "Grade of A or B required. Also required but not named in the catalog: math through Calculus III and Differential Equations.",
+          "note": "Min grade A or B.",
           "shared": true
         }
       ]
@@ -39,7 +37,7 @@
         {
           "type": "course",
           "course": "CX 4010",
-          "note": "Computer engineering students take both CX 4220 and CX 4777 / MATH 4777 instead."
+          "note": "Computer engineering students take both CX 4220 and CX 4777/MATH 4777 instead."
         },
         {
           "type": "choose",
@@ -53,7 +51,7 @@
             "ME 2016",
             "MSE 3025"
           ],
-          "note": "ECE and computer engineering students are limited to AE 3090, CX 4640/MATH 4640 or MSE 3025. If the major requires Numerical Methods, an additional elective may be taken instead."
+          "note": "ECE/computer engineering students: AE 3090, CX 4640/MATH 4640 or MSE 3025 only. If your major requires it, take an extra elective."
         },
         {
           "type": "choose",
@@ -107,7 +105,7 @@
     "AE 3090": {
       "title": "Numerical Methods for Aerospace Engineering",
       "credits": 3,
-      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+      "note": "Credits assumed 3; unverified."
     },
     "CHBE 2120": {
       "title": "Numerical Methods in Chemical Engineering",
@@ -116,17 +114,17 @@
     "CX 4777": {
       "title": "Introduction to Parallel and Vector Scientific Computing",
       "credits": 3,
-      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+      "note": "Credits assumed 3; unverified."
     },
     "MATH 4777": {
       "title": "Vector and Parallel Scientific Computation",
       "credits": 3,
-      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+      "note": "Credits assumed 3; unverified."
     },
     "CS 4710": {
       "title": "Introduction to Computing Concepts for Bioinformatics",
       "credits": 3,
-      "note": "Not found in the current catalog course listings or data/course_index.txt; title as printed on the minor page, credits unverified (assumed 3)."
+      "note": "Credits assumed 3; unverified."
     },
     "CX 4641": {
       "title": "Numerical Analysis II",

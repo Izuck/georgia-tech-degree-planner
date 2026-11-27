@@ -63,7 +63,7 @@ Use the catalog's own section names where sensible (Wellness, Core IMPACTS areas
      `flag`: `"humanities"`, `"social-science"` or `"ethics"` (matches GT's official course attribute),
      `any`: true (any course at all - use for free electives),
      `exclude`: array of course IDs that do not count.
-   - `description`: the rule in plain words, always include it.
+   - `description`: optional. Only when the label and course list leave the rule unclear; a few words, e.g. "Any 3000+ AE course".
 4. Free electives whose hour count depends on the concentration/thread combination:
    ```json
    { "type": "fill", "label": "Free Electives", "description": "Enough hours to reach 126 total" }
@@ -123,3 +123,9 @@ Minors use the same format, one file per minor in `data/minors/<id>.json`, with 
 toward those hours go in a group with id `prerequisites` whose items are all `"shared": true`. A minor whose
 requirements all sit in its tracks may have `"groups": []`. Files starting with `_` are not minors;
 `_general-rules.json` holds the institute-wide rules shown under the minor picker.
+
+## Writing style
+
+Keep all text short. Notes are one line each and keep only real rules (grades, caps, exclusions, sequencing,
+restrictions). For anything longer, write a short line and end it with the official URL from the file's
+`sources`; the app shows URLs as short links. No citations, process notes or advisor boilerplate.

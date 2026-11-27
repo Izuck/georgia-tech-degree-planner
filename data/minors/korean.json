@@ -11,14 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-korean/"
   ],
   "notes": [
-    "At most 6 credit hours may come from the following lower-level / English-taught courses: KOR 1001, KOR 1002, KOR 2001, KOR 2002, KOR 2691, KOR 2692, KOR 3410, KOR 3415, or other KOR 34XX, 3813, 4813 courses taught in English.",
-    "At least 9 hours must be 3000-/4000-level KOR courses taught in Korean.",
-    "Transfer credit (other institutions, AP, IB) may count for a maximum of 9 credit hours toward this minor (more than the institute default of 3).",
-    "Advanced Standing: students with prior language study may earn up to 8 credits of lower-level language (from at most two of 1001, 1002, 2001, 2002); up to 6 credits of 1001/1002/2001/2002 can count toward the minor.",
-    "Faculty-led study abroad (including Language for Business and Technology summer programs) can supply up to 12 of the 15 hours in one semester.",
-    "Heritage and native speakers may pursue the minor (some course restrictions may apply). Declare through the minor change form (Docusign) with the minor advisor.",
-    "The catalog gives a single pool (\"Select 15 hours of Korean electives\"), so no specific course is required; the pool is all KOR courses and the footnote limits are in the item text.",
-    "Elementary KOR 1001/1002 are 4 credit hours each, so hour totals can exceed 15 depending on selections; the minor requires 15 hours."
+    "Max 6 hrs from KOR 1001/1002/2001/2002/2691/2692/34XX or English-taught courses. https://catalog.gatech.edu/programs/minor-korean/",
+    "Transfer credit max 9 hrs. Heritage speakers may have course restrictions."
   ],
   "groups": [
     {
@@ -34,11 +28,11 @@
               "KOR"
             ]
           },
-          "description": "15 hours of KOR courses. Max 6 hours total from KOR 1001, KOR 1002, KOR 2001, KOR 2002, KOR 2691, KOR 2692, KOR 3410, KOR 3415, or other KOR 34XX, 3813, 4813 courses taught in English. At least 9 hours must be 3000/4000-level KOR courses taught in Korean."
+          "description": "15 hrs KOR; max 6 hrs lower-level or English-taught."
         },
         {
           "type": "credits",
-          "label": "Upper-level KOR courses taught in Korean (part of the 15 hours)",
+          "label": "Upper-level KOR taught in Korean",
           "credits": 9,
           "shared": true,
           "pool": {
@@ -48,7 +42,7 @@
             "minLevel": 3000,
             "maxLevel": 4999
           },
-          "description": "Minimum of 9 hours of 3000/4000-level KOR courses taught in Korean; these also count toward the 15 hours above. Courses taught in English do not satisfy this."
+          "description": "9+ hours at 3000/4000 level; counts toward the 15."
         }
       ]
     }

@@ -10,15 +10,10 @@
     "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
   ],
   "notes": [
-    "Interdisciplinary minor open to students in the Ivan Allen College of Liberal Arts, College of Engineering, Scheller College of Business and College of Sciences. Eligible majors and advisers are listed at https://sites.gatech.edu/apps-ai-ml-minor/ (not part of the catalog; check there).",
-    "The minor has four tracks (Engineering, Ivan Allen College, Scheller College, College of Sciences). Any admitted student may choose any track; no mix-and-match between tracks. Each track = 3 core courses (9 hours) + 2 electives (6 hours) = 15 hours.",
-    "At least two courses must be taken outside the student's home school; cross-listed courses do not count as outside the home school for students of any school that cross-lists the course. Courses must be taken from two or more schools.",
-    "All courses must be passed with a grade of C or higher; at least 9 credits must be 3000-level or above.",
-    "No course counted toward this minor may be used for any other undergraduate minor or certificate. Beyond the Institute rules there are no additional restrictions on double-counting between the minor and the major.",
-    "Research credits must be AI/ML related and approved by a designated unit reviewer; only 3 credit hours of research may count, as an elective.",
-    "IAC and Scheller students choosing the Engineering track and taking BMED 2400 may satisfy its prerequisites with MATH 1712 and CS 1315 or CS 1301.",
-    "Scheller track students must take CS 1301 or an equivalent approved programming course to satisfy the prerequisite for \"AI in Business\" (MGT 4803).",
-    "Several options are cross-listed or special-topics topics; each is encoded by course number(s) and the approved topic is in the course notes. Combined entries such as \"CEE 4803/LMC 4813\", \"ISYE/CEE 3770\", \"ME/MSE 4710\", \"BMED/ECE 4783\", \"BIOS/CHEM 4710\", \"MATH/PHYS 4782\", \"PHYS/PSYC 4745\" list both course numbers as alternatives. In the Sciences track the entries \"NEUR/PSYC 3803\" and \"NEUR 4740/PSYC 3803\" are both listed as published with the topic \"The Math of the Mind: An Introduction to Computational Cognitive Neuroscience\" (encoded as NEUR 3803, PSYC 3803 and NEUR 4740)."
+    "Four tracks; pick one, no mixing. 3 core + 2 electives = 15 hrs.",
+    "Min grade C; 9+ hrs at 3000+; at least two courses outside your home school.",
+    "No course may count for another minor or certificate.",
+    "Research: 3 hrs max, AI/ML-related and approved. https://sites.gatech.edu/apps-ai-ml-minor/"
   ],
   "groups": [],
   "concentrations": {
@@ -29,7 +24,6 @@
       {
         "id": "engineering",
         "name": "Engineering Track",
-        "notes": [],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
         ],
@@ -112,7 +106,7 @@
                   "ISYE 4601",
                   "ISYE 4803"
                 ],
-                "description": "Select two of the listed courses (6 hours). Research credit (XXXX 4699, 3 hours max) counts only with approval and if AI/ML related."
+                "description": "Two courses from the list."
               }
             ]
           }
@@ -121,7 +115,6 @@
       {
         "id": "ivan-allen",
         "name": "Ivan Allen College Track",
-        "notes": [],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
         ],
@@ -176,7 +169,7 @@
                   "HTS 2087",
                   "HTS 3007"
                 ],
-                "description": "Select 2 of the listed courses (6 hours). Research credit (3 hours max, with approval) may count."
+                "description": "Two courses from the list."
               }
             ]
           }
@@ -185,7 +178,6 @@
       {
         "id": "scheller",
         "name": "Scheller College Track",
-        "notes": [],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
         ],
@@ -231,7 +223,7 @@
                   "MGT 4452",
                   "MGT 4803"
                 ],
-                "description": "Select 2 of the listed courses (6 hours). MGT 4803 counts as an elective only for the topics \"AI and ML in Finance\" and \"NLP and GenAI in Finance\". Research credit (XXXX 4699, 3 hours max, with approval) may count."
+                "description": "MGT 4803 counts only for AI and ML in Finance, NLP and GenAI in Finance."
               }
             ]
           }
@@ -240,7 +232,6 @@
       {
         "id": "sciences",
         "name": "College of Sciences Track",
-        "notes": [],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-artificial-intelligence-machine-learning/"
         ],
@@ -318,7 +309,7 @@
                   "CEE 4803",
                   "PUBP 3042"
                 ],
-                "description": "Select two of the listed courses (6 hours). Research credit (XXXX 4699, 3 hours max, with approval) may count."
+                "description": "Two courses from the list."
               }
             ]
           }
@@ -381,17 +372,17 @@
     "CEE 4161": {
       "title": "AI For Smart Cities",
       "credits": 3,
-      "note": "Not in recent schedule data; from the catalog course listing."
+      "note": "Not scheduled recently."
     },
     "ECE 2028": {
       "title": "AI Foundations",
       "credits": 3,
-      "note": "Not in recent schedule data; from the catalog course listing."
+      "note": "Not scheduled recently."
     },
     "ECE 4258": {
       "title": "Digital Image Processing",
       "credits": 3,
-      "note": "Not in recent schedule data; from the catalog course listing."
+      "note": "Not scheduled recently."
     }
   }
 }

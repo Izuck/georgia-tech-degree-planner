@@ -11,10 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-microeconomics-strategic-analysis/"
   ],
   "notes": [
-    "Students who major in Economics are not eligible for the MESA minor.",
-    "Courses that fulfill economics requirements for a major may not be used toward the MESA minor; courses that fulfill elective requirements may.",
-    "All courses must be taken for a letter grade with an overall GPA of at least 2.0.",
-    "The catalog lists \"ECON 4803 Behavioral Economics\" as an elective (a Special Topics number); the separate course ECON 4401 Behavioral Economics is not on the list. Encoded as published."
+    "Economics majors are not eligible.",
+    "Courses fulfilling major economics requirements may not count.",
+    "Letter grade only, overall GPA of at least 2.0.",
+    "ECON 4803 counts as Behavioral Economics."
   ],
   "groups": [
     {
@@ -45,8 +45,7 @@
             "ECON 4340",
             "ECON 4360",
             "ECON 4803"
-          ],
-          "description": "Select nine (9) hours from: ECON 4170, ECON 4190, ECON 4340, ECON 4360, ECON 4803 (Behavioral Economics)."
+          ]
         }
       ]
     }

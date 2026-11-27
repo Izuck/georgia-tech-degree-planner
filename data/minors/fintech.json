@@ -10,10 +10,8 @@
     "https://catalog.gatech.edu/programs/minor-fintech/"
   ],
   "notes": [
-    "The catalog gives two programs of study, \"Business Majors\" and \"Non-Business Majors\"; pick the one matching your major (the page does not define \"Business Majors\" - presumably Business Administration). Both total 15 hours.",
-    "All courses must be completed with a grade of C or better.",
-    "MGT 4803 counts only as Special Topics in Management (Machine Learning for Business) (business-major list); CS 4803 counts only as Special Topics (Blockchain and Cryptocurrency) (non-business list).",
-    "The business-major list has MGT 4725 and the non-business list has CS 4725; both are titled Information Security Strategies and Policy/Policies (cross-listed)."
+    "Choose the Business or Non-Business program. Min grade C in all courses. https://catalog.gatech.edu/programs/minor-fintech/",
+    "MGT 4803 and CS 4803 count only as the named special topics."
   ],
   "groups": [
     {
@@ -50,9 +48,6 @@
       {
         "id": "business-majors",
         "name": "Business Majors",
-        "notes": [
-          "Select three of the following courses (9 hours)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-fintech/"
         ],
@@ -80,7 +75,7 @@
                   "MGT 4803",
                   "MGT 3745"
                 ],
-                "note": "MGT 4803 counts only as Special Topics in Management (Machine Learning for Business)."
+                "note": "MGT 4803 only as Machine Learning for Business."
               }
             ]
           }
@@ -89,9 +84,6 @@
       {
         "id": "non-business-majors",
         "name": "Non-Business Majors",
-        "notes": [
-          "Adds MGT 3078 and selects two (not three) technology courses; same 15-hour total."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-fintech/"
         ],
@@ -127,7 +119,7 @@
                   "CX 4230",
                   "CX 4640"
                 ],
-                "note": "CS 4803 counts only as Special Topics (Blockchain and Cryptocurrency)."
+                "note": "CS 4803 only as Blockchain and Cryptocurrency."
               }
             ]
           }
@@ -143,7 +135,7 @@
     "CS 4550": {
       "title": "Scientific Data Processing and Visualization",
       "credits": 3,
-      "note": "Unverified: not in the current undergraduate CS course listing; title from the minor page, credits assumed 3."
+      "note": "Unverified; 3 credits assumed."
     },
     "CS 4615": {
       "title": "Knowledge-Based Modeling and Design",
@@ -156,7 +148,7 @@
     "CS 4616": {
       "title": "Pattern Recognition",
       "credits": 3,
-      "note": "Unverified: not in the current undergraduate CS course listing; title from the minor page, credits assumed 3."
+      "note": "Unverified; 3 credits assumed."
     }
   }
 }

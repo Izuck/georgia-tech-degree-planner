@@ -11,11 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-global-development/"
   ],
   "notes": [
-    "The catalog page does not name an offering school; the INTA-prefixed required and capstone courses (INTA 2050, INTA/ME 4744) indicate the Sam Nunn School of International Affairs (the capstone is cross-listed with Mechanical Engineering).",
-    "Special Topics: maximum 6 credit hours of Special Topics, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone is not allowed.",
-    "Transfer credit (including AP/IB): maximum 3 credit hours (same as Institute default).",
-    "Special-topics rows name a specific topic and count only for that topic: INTA 4803 only as Computers, Communication and International Development; Evaluating International Development Projects; or Modernization and Development; ME 2803 only as Engineering and Global Development. CEE 4803 is listed as plain \"Special Topics\" with no topic given.",
-    "Institute rule check: at least 9 of the 15 hours must be 3000-level or above. INTA 2050 is 2000-level, so among the three electives at most one 2000-level course (ECON 2101 or ME 2803) can be used."
+    "Max 6 hours Special Topics, or 3 plus 3 of Special Problems/Research.",
+    "Max 3 transfer hours.",
+    "Special topics count only for named topics (see electives).",
+    "9+ hours at 3000-level; at most one 2000-level elective (ECON 2101 or ME 2803)."
   ],
   "groups": [
     {
@@ -61,7 +60,7 @@
             "ME 2803",
             "MGT 4194"
           ],
-          "note": "INTA 4803 appears three times in the catalog (one per named topic) and counts only for: Computers, Communication and International Development; Evaluating International Development Projects; Modernization and Development. ME 2803 counts only as Engineering and Global Development. CEE 4803 is listed as plain Special Topics. Special-topics limits apply."
+          "note": "INTA 4803 only as Computers, Communication and International Development; Evaluating International Development Projects; or Modernization and Development. ME 2803 only as Engineering and Global Development."
         }
       ]
     },
@@ -76,8 +75,7 @@
           "options": [
             "INTA 4744",
             "ME 4744"
-          ],
-          "note": "Catalog lists the cross-listed course as INTA/ME 4744."
+          ]
         }
       ]
     }
@@ -86,13 +84,11 @@
   "courseInfo": {
     "CP 4210": {
       "title": "Environmental Planning and Impact Assessment",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "INTA 3773": {
       "title": "Global Issues and Leadership",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     }
   }
 }

@@ -11,10 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-sustainable-development-construction/"
   ],
   "notes": [
-    "Total is 17 credit hours: 14 required (BC 2631 is 2 credits, the other four are 3) plus a 3-hour elective.",
-    "The page lists no excluded majors or special-topics limits beyond the institute-wide rules; maximum 3 hours of transfer credit (including AP/IB).",
-    "The catalog lists BC 4270/6270 as one cross-listed row; encoded as BC 4270 (BC 6270 is the graduate number). BC 6675 is a graduate-numbered elective, listed as published.",
-    "Elective BC 4610 Value Engineering and Building Economics was not found in the course index or the catalog course listing; credits unverified (assumed 3)."
+    "Max 3 hrs transfer credit (incl. AP/IB).",
+    "BC 4270 stands in for the cross-listed BC 4270/6270."
   ],
   "groups": [
     {
@@ -75,7 +73,7 @@
     "BC 4610": {
       "title": "Value Engineering and Building Economics",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits unverified; 3 assumed."
     }
   }
 }

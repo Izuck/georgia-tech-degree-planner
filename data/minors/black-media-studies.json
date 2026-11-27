@@ -11,10 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-black-media-studies/"
   ],
   "notes": [
-    "Students who are Computational Media or Literature, Media, & Communication majors may not share minor courses with major requirements; see a minor advisor.",
-    "ENGL 1101 and ENGL 1102 must be completed before the minor courses (they do not count toward the 15 minor hours).",
-    "All minor courses must be completed with a grade of C or higher.",
-    "The page states no special-topics or transfer-credit limits beyond the institute-wide rules."
+    "Min grade C; ENGL 1101/1102 first.",
+    "Computational Media and LMC majors cannot share courses with the major."
   ],
   "groups": [
     {
@@ -70,18 +68,16 @@
   "courseInfo": {
     "LMC 3456": {
       "title": "Technoculture",
-      "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "credits": 3
     },
     "LMC 3457": {
       "title": "Black Cultural Politics and the Southern Experience",
-      "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "credits": 3
     },
     "LMC 3459": {
       "title": "Afrofuturism and the Anthropocene",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Unverified; credits assumed 3."
     }
   }
 }

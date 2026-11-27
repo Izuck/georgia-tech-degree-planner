@@ -9,11 +9,10 @@
   "https://catalog.gatech.edu/programs/biomedical-engineering-bs/"
  ],
  "notes": [
-  "Students must average a 2.0 for all BMED coursework required by name and number.",
-  "Students must earn a 2.0 average in MATH 1551, MATH 1552, MATH 1553, MATH 2551, and MATH 2552.",
-  "A minimum of 39 credit hours of upper-division coursework (3000-level or higher) is required to graduate.",
-  "The degree has no concentrations. Optional designators (Cooperative Plan, International Plan, Research Option: 9 hr undergraduate research BMED 2698/2699/4698/4699 plus LMC 4701 and LMC 4702) can be combined with the electives; the catalog says Research Option hours can often be satisfied through electives without additional credit hours.",
-  "Coulter BME is a joint program of Georgia Tech and Emory."
+  "Min 2.0 average in required BMED courses.",
+  "Min 2.0 average in MATH 1551, 1552, 1553, 2551, 2552.",
+  "At least 39 hrs at 3000+. https://catalog.gatech.edu/programs/biomedical-engineering-bs/",
+  "Optional Co-op, International Plan, Research Option; hours often overlap electives."
  ],
  "groups": [
   {
@@ -86,7 +85,7 @@
      "pool": {
       "flag": "humanities"
      },
-     "description": "Any course carrying the HUM (Arts, Humanities, and Ethics) attribute"
+     "description": "Any HUM course"
     }
    ]
   },
@@ -107,7 +106,7 @@
   {
    "id": "tms",
    "name": "Core IMPACTS: Technology, Mathematics, and Sciences",
-   "notes": "PHYS 2231/2232 may replace PHYS 2211/2212; if taken, the extra hour goes to Free Electives. PHYS 2XXX (AP credit) is not allowed.",
+   "notes": "PHYS 2231/2232 may replace 2211/2212; extra hour goes to free electives.",
    "items": [
     {
      "type": "course",
@@ -144,7 +143,7 @@
      "pool": {
       "flag": "social-science"
      },
-     "description": "Any course carrying the SS (Social Sciences) attribute"
+     "description": "Any SS course"
     }
    ]
   },
@@ -276,7 +275,7 @@
      "pool": {
       "minLevel": 3000
      },
-     "description": "Any course numbered 3000 or above with significant engineering content, or a maximum of 6 credit hours of undergraduate research. Research cannot count in both Depth and Breadth Elective categories."
+     "description": "3000+ with significant engineering content, or up to 6 hrs research (not in both Depth and Breadth)."
     }
    ]
   },
@@ -291,7 +290,7 @@
      "pool": {
       "any": true
      },
-     "description": "Breadth electives can be satisfied with a minor, certificate, the Research Option or other coursework; consult the academic advisor on course selection."
+     "description": "Can be met by a minor, certificate or Research Option."
     }
    ]
   }
@@ -301,7 +300,7 @@
   "BMED 2698": {
    "title": "Undergraduate Research Assistantship",
    "credits": 1,
-   "note": "Research Option course (1-12 credit hours variable). Listed in the catalog but not scheduled in the last 11 terms; title/credits from catalog.gatech.edu course listing."
+   "note": "Research Option course, 1-12 variable credits."
   }
  }
 }

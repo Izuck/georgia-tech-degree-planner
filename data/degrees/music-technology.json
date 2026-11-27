@@ -15,13 +15,10 @@
     "https://catalog.gatech.edu/search/?P=MUSI%203541"
   ],
   "notes": [
-    "A portfolio is required for admission into the BSMT program. Students consult the School of Music undergraduate advisor to choose a concentration or minor.",
-    "All four concentration pages total 122 credit hours. The 4-course music ensemble requirement lists no credit hours in the catalog tables: the footnote says ensemble courses may be used as Core IMPACTS Arts, Humanities, and Ethics (if approved for Humanities credit) and/or as free electives, so their hours are counted inside those requirements. Ensemble courses are mostly 1 credit (MUSI 3018 Marching Band is 2).",
-    "VIP Elective Pathway (catalog footnote): a music technology major may choose one pathway to use VIP participation. Any VIP team qualifies and no advisor approval is needed. Five or fewer credits in the same VIP team count as that many free-elective credits; 6 or more credits in the same team count as 3 credits of upper-division Music Technology elective plus 3 credits of free electives, and any additional credits are free electives.",
-    "Students are highly encouraged to take PHYS 2211 and PHYS 2212 to satisfy the 8-hour lab science requirement.",
-    "The catalog pages state no minimum grades, pass/fail limits or GPA rules for this degree; check with the School of Music advisor and the general Institute rules.",
-    "Catalog footnote numbering is inconsistent between the concentration pages (e.g. the ensemble footnote is [1] on the General page and [2] on the others, and the VIP footnote is only referenced on non-General pages); the text of each footnote is encoded as published.",
-    "Georgia Legislative Requirements (US/Georgia history and constitution) are met through the Political Science and U.S. History choice."
+    "Portfolio required for admission.",
+    "Ensembles may double as Humanities and/or free electives, so carry no separate hours.",
+    "VIP pathway: 6+ credits in one team give 3 hrs of Music Tech elective.",
+    "Catalog states no minimum grade or pass/fail rules. https://catalog.gatech.edu/programs/music-technology-bs/"
   ],
   "groups": [
     {
@@ -67,7 +64,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours). Ensemble courses approved for Humanities credit may be used here."
+          "description": "Any approved HUM course; ensembles approved for Humanities count."
         },
         {
           "type": "course",
@@ -99,8 +96,8 @@
               "NEUR"
             ]
           },
-          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours).",
-          "note": "Students are highly encouraged to enroll in PHYS 2211 and PHYS 2212."
+          "description": "Any approved lab science",
+          "note": "PHYS 2211 and 2212 recommended."
         }
       ]
     },
@@ -115,7 +112,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "description": "Any approved SS course"
         }
       ]
     },
@@ -176,8 +173,7 @@
             "MUSI 3611"
           ],
           "shared": true,
-          "description": "Any four ensemble courses from the catalog list.",
-          "note": "Ensemble courses may also be used as Core IMPACTS Arts, Humanities, and Ethics (if approved for Humanities credit) and/or as free electives; the catalog lists no separate hours for this requirement."
+          "note": "May also count for Humanities (if approved) or free electives."
         },
         {
           "type": "course",
@@ -206,8 +202,8 @@
             "minLevel": 4000,
             "maxLevel": 4999
           },
-          "description": "Any MUSI 4000-level courses (6 hours).",
-          "note": "VIP Elective Pathway: 6 or more credits in the same VIP team give 3 credits of upper-division Music Technology elective."
+          "description": "Any MUSI 4000-level course",
+          "note": "VIP: 6+ credits in one team give 3 hrs."
         },
         {
           "type": "course",
@@ -242,8 +238,7 @@
             "minLevel": 4000,
             "maxLevel": 4999
           },
-          "description": "Any MUSI 4000-level courses or ensemble courses (5 hours).",
-          "note": "Ensemble courses beyond the four required ensembles may count here."
+          "description": "Any MUSI 4000-level or ensemble course"
         }
       ]
     }
@@ -257,8 +252,7 @@
         "id": "general",
         "name": "General",
         "notes": [
-          "Intended for students who use the Non-Major Cluster (Breadth Block) to pursue a minor, e.g. Computing and People (15 hours, College of Computing) or Industrial Design (15 hours, School of Industrial Design); other minors such as Film and Media Studies or Technology and Business are possible.",
-          "General track students must have Non-Major Cluster courses approved by an advisor. If a student completes a minor in this area that requires more than 15 hours, the overage hours may be used toward free electives."
+          "Breadth block: advisor-approved courses, typically a minor. Overage hours go to free electives."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/music-technology-gen-bs/"
@@ -291,7 +285,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Advisor-approved courses (15 hours), typically a minor outside the School of Music. Must be approved by the undergraduate advisor."
+                "description": "Advisor-approved, typically a minor outside the School of Music."
               }
             ]
           },
@@ -306,7 +300,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+                "description": "Pass/fail allowed. Ensembles not used for Humanities may count."
               }
             ]
           }
@@ -315,9 +309,6 @@
       {
         "id": "ece-signal-processing",
         "name": "Electrical and Computer Engineering: Signal Processing",
-        "notes": [
-          "The ECE track uses the Breadth Block for prescribed School of ECE coursework (audio engineering / signal processing)."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/music-technology-ece-bs/"
         ],
@@ -387,7 +378,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+                "description": "Pass/fail allowed. Ensembles not used for Humanities may count."
               }
             ]
           }
@@ -396,9 +387,6 @@
       {
         "id": "me-acoustics-vibrations",
         "name": "Mechanical Engineering: Acoustics and Vibrations",
-        "notes": [
-          "The ME track uses the Breadth Block for prescribed School of Mechanical Engineering coursework. The catalog lists ME 4189 as \"Structural Vibrations\" (the registration index titles it \"Mechanical Vibrations\")."
-        ],
         "sources": [
           "https://catalog.gatech.edu/programs/music-technology-me-av-bs/"
         ],
@@ -468,7 +456,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+                "description": "Pass/fail allowed. Ensembles not used for Humanities may count."
               }
             ]
           }
@@ -478,8 +466,7 @@
         "id": "me-controls-robotics",
         "name": "Mechanical Engineering: Controls and Robotics",
         "notes": [
-          "The ME track uses the Breadth Block for prescribed School of Mechanical Engineering coursework.",
-          "On this page the Institutional Priority computing requirement lists only CS 1371 (no CS 1301/CS 1315 alternatives, unlike the other concentrations)."
+          "Computing requirement is CS 1371 only (no CS 1301/1315)."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/music-technology-me-cr-bs/"
@@ -550,7 +537,7 @@
                 "pool": {
                   "any": true
                 },
-                "description": "Any courses (pass/fail allowed). Ensemble courses not used for Humanities may count here."
+                "description": "Pass/fail allowed. Ensembles not used for Humanities may count."
               }
             ]
           }
@@ -562,12 +549,12 @@
     "MUSI 3411": {
       "title": "Chamber Ensemble",
       "credits": 1,
-      "note": "Not in the recent-schedule index; credits from catalog course search. Audition and permit required."
+      "note": "Audition and permit required."
     },
     "MUSI 3541": {
       "title": "Electronic Percussion Ensemble",
       "credits": 1,
-      "note": "Not in the recent-schedule index; credits from catalog course search. Audition required."
+      "note": "Audition required."
     }
   }
 }

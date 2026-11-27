@@ -11,14 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-sustainable-cities/"
   ],
   "notes": [
-    "Students enrolled in the BS in Urban Planning and Spatial Analytics are not eligible.",
-    "Structure: 3 hours required (CP 2233 or CP 2020), 6 hours of any CP-prefix courses, 3 hours from the sustainability elective list, and 3 further hours of either CP-prefix courses or the sustainability list.",
-    "Footnote 1: the sustainability list is not exhaustive; with permission of the Chair of the School of City and Regional Planning one course with substantial Sustainable Cities content may be substituted (a Chair-approved list is on the School website).",
-    "Special-topics courses count only for named topics: MGT 4803 (Business Decisions for Shared Value; Social Impact: In-depth Exploration and Design) and HTS 2803 (Semester in the City).",
-    "VIP rule (School minor website): a VIP counts only after at least two semesters of the same VIP (1 or 2 credits each semester), and at most 3 credits per VIP count. Only these project teams qualify: VIP Proj Team SO I, VV5 Engineering for Social Innovation, VVS HumaniTech, VZ2 NO-HEAT, VYG GROWER, VYT Africa: Serve, Learn, Sustain, VZ4 Coastal Georgia Climate Solutions, VY8 Innovation-Led Economic Development, VVC Smart City Infrastructure, VYH Surrogate Models for Urban Regeneration, VWZ SDGs: Resilient Infrastructures and Sustainable Innovation. The catalog footnote also lists VIP 4983; it was not found in the course index or catalog, so it is not encoded.",
-    "The catalog only says \"see list of approved Modern Languages courses\"; the 12 Modern Languages options were transcribed from https://planning.gatech.edu/minor-sustainable-cities (not a catalog page); verify they are current.",
-    "BIOS 2301 (Ecology Laboratory) is only 1 credit, so it cannot alone fill a 3-hour slot.",
-    "The catalog places the final elective as either a CP course or any course from the sustainability list; the same options are repeated there."
+    "Not open to BS Urban Planning and Spatial Analytics students.",
+    "Special topics count only for named topics (MGT 4803, HTS 2803). https://catalog.gatech.edu/programs/minor-sustainable-cities/",
+    "VIPs count after 2 semesters of the same VIP, max 3 credits, listed teams only. https://catalog.gatech.edu/programs/minor-sustainable-cities/",
+    "BIOS 2301 is 1 credit; it cannot fill a 3-hour slot alone."
   ],
   "groups": [
     {
@@ -48,8 +44,7 @@
             "subjects": [
               "CP"
             ]
-          },
-          "description": "Six hours from any courses with a CP prefix."
+          }
         }
       ]
     },
@@ -105,7 +100,7 @@
             "VIP 4602",
             "VIP 4603"
           ],
-          "description": "Sustainability list: MGT 4803 only for the topics Business Decisions for Shared Value or Social Impact: In-depth Exploration and Design; HTS 2803 only Semester in the City; approved Modern Languages courses; VIPs from the listed project teams (at least two semesters of the same VIP, max 3 credits per VIP); Study Abroad in Japan (Sustainable Development) or Italy (Sustainable Development & Climate Change); or one Chair-approved substitute course."
+          "description": "Sustainability list: MGT 4803 and HTS 2803 only for named topics; Modern Languages courses; VIPs (see notes); Study Abroad in Japan or Italy; or one Chair-approved substitute."
         }
       ]
     },
@@ -166,7 +161,7 @@
               "CP"
             ]
           },
-          "description": "One additional 3-hour course with a CP prefix or from the sustainability elective list (same restrictions as above)."
+          "description": "A CP-prefix course or a sustainability list course."
         }
       ]
     }
@@ -175,18 +170,15 @@
   "courseInfo": {
     "FREN 3011": {
       "title": "France Today I",
-      "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "credits": 3
     },
     "SPAN 4156": {
       "title": "Spanish Service-Learning Abroad I",
-      "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "credits": 3
     },
     "SPAN 4157": {
       "title": "Spanish Service-Learning Abroad II",
-      "credits": 3,
-      "note": "Credits per catalog course listing (course not in course index)."
+      "credits": 3
     }
   }
 }

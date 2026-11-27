@@ -11,10 +11,9 @@
     "https://catalog.gatech.edu/programs/minor-nuclear-radiological-engineering/"
   ],
   "notes": [
-    "Offered to non-NRE engineering students (the catalog also offers a certificate).",
-    "At least 15 credit hours, of which at least 12 must be upper-division (3000 or above). NRE 2120 is 2000-level, so the other 12 hours (NRE 3301 plus the NRE electives) must in practice all be 3000-level or higher.",
-    "Catalog inconsistency: footnote 1 says the 9 elective hours need only \"at least 6 hours 3000-level or higher and at least 3 hours at the 4000-level\", which is weaker than the 12 upper-division hours rule stated at the top. The pool below encodes the footnote literally; the stricter 12-hour rule still applies.",
-    "Electives can be any NRE course except NRE 4699 and NRE 4903. Each course must be letter-graded with a C (2.00) or better. Transfer credit (including AP/IB): at most 3 hours."
+    "For non-NRE engineering students.",
+    "12+ hours at 3000-level or above.",
+    "Min grade C. Max 3 transfer hours. NRE 4699 and 4903 excluded."
   ],
   "groups": [
     {
@@ -48,7 +47,7 @@
               "NRE 4903"
             ]
           },
-          "description": "9 credit hours from any NRE course except NRE 4699 and NRE 4903. At least 6 hours must be 3000-level or higher and at least 3 hours must be 4000-level (and the minor needs 12 upper-division hours overall)."
+          "description": "Any NRE course except 4699/4903; 3+ hours at 4000-level."
         }
       ]
     }

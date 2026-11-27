@@ -11,11 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-economics-policy-environmental-sustainability/"
   ],
   "notes": [
-    "All courses must be taken for a letter grade (not Pass/Fail) with an overall GPA of at least 2.0 in the minor courses.",
-    "Students majoring in Economics or Public Policy must take at least 9 credit hours from courses outside their major to fulfill the minor, not counting cross-listed ECON/PUBP courses.",
-    "Elective 3 may be any course on its list not already used for Elective 1 or 2 (PUBP 3320, PUBP 3350, ECON 3300 and ECON 4210 appear on that list too); the five courses total 15 hours.",
-    "The catalog page does not name an offering school; it is built from School of Public Policy (PUBP) and School of Economics (ECON) courses, so it is recorded as joint.",
-    "PUBP 4338 is listed by the catalog but could not be found in the undergraduate PUBP course listing (unverified)."
+    "Letter grades only; minor GPA 2.0.",
+    "Economics/Public Policy majors need 9 hours outside their major."
   ],
   "groups": [
     {
@@ -92,7 +89,7 @@
     "PUBP 4338": {
       "title": "Environmental Impact Assessment",
       "credits": 3,
-      "note": "Unverified: listed on the minor page but not found in the catalog PUBP course listing; credits assumed 3."
+      "note": "Unverified; credits assumed 3."
     }
   }
 }

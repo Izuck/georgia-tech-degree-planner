@@ -11,9 +11,7 @@
     "https://catalog.gatech.edu/programs/minor-international-affairs/"
   ],
   "notes": [
-    "The page states that students must follow the Institute minor guidelines (see the general minor rules).",
-    "The 9 elective hours must be INTA courses numbered 3000 or above (catalog footnote 1).",
-    "A student may seek permission from the School to count 3 credit hours of upper-division, non-INTA coursework that is clearly relevant to International Affairs (catalog footnote 2; the page does not attach the footnote marker to a specific row)."
+    "9 elective hours must be INTA 3000+."
   ],
   "groups": [
     {
@@ -38,7 +36,7 @@
               "INTA 2010"
             ]
           },
-          "description": "One INTA course at the 2000 level, not INTA 2010."
+          "description": "Not INTA 2010."
         }
       ]
     },
@@ -56,8 +54,7 @@
             ],
             "minLevel": 3000,
             "maxLevel": 4999
-          },
-          "description": "Nine credit hours of INTA courses numbered 3000 or above. With School permission, 3 of these hours may be upper-division non-INTA coursework clearly relevant to International Affairs."
+          }
         }
       ]
     }

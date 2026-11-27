@@ -10,9 +10,8 @@
     "https://physics.gatech.edu/courses-spring-2027"
   ],
   "notes": [
-    "Students must have an overall GPA of 2.0 in all 3000- and 4000-level PHYS classes.",
-    "Pass-fail is only allowed for Free Electives.",
-    "The catalog states no offering-term restrictions for this degree. The School of Physics schedule pages (courses-fall-2026, courses-spring-2027) list single terms only and state no rotation."
+    "Min 2.0 GPA in all 3000/4000-level PHYS classes.",
+    "Pass/fail only for free electives."
   ],
   "groups": [
     {
@@ -85,7 +84,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) core course"
+          "description": "Any approved HUM course"
         }
       ]
     },
@@ -110,12 +109,12 @@
         {
           "type": "course",
           "course": "PHYS 2211",
-          "note": "Catalog footnote 1: if PHYS 2231 (Honors Physics I, 5 hrs) is taken, the extra hour goes toward Physics Electives."
+          "note": "Extra hour from PHYS 2231 goes to Physics Electives."
         },
         {
           "type": "course",
           "course": "PHYS 2212",
-          "note": "Catalog footnote 2: if PHYS 2232 (Honors Physics II, 5 hrs) is taken, the extra hour goes toward Physics Electives."
+          "note": "Extra hour from PHYS 2232 goes to Physics Electives."
         },
         {
           "type": "course",
@@ -129,8 +128,7 @@
             "MATH 1553",
             "MATH 1554",
             "MATH 1564"
-          ],
-          "note": "Catalog lists 2 credit hours for this slot (MATH 1553 is the 2-credit option)."
+          ]
         }
       ]
     },
@@ -145,7 +143,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Sciences (SS) core courses"
+          "description": "Any approved SS courses"
         }
       ]
     },
@@ -258,8 +256,8 @@
             "PHYS 4699",
             "PHYS 4760"
           ],
-          "description": "9 hours from the listed PHYS courses (PHYS 4699 Undergraduate Research counts for at most 3 hours), or other courses approved by the advisor. Extra hours from PHYS 2231/2232 count here.",
-          "note": "Catalog footnote 3 also allows \"other courses if approved by advisor\" - not representable as a pool; check with the School of Physics advisor."
+          "description": "PHYS 4699 counts for at most 3 hrs. Extra hours from PHYS 2231/2232 count here.",
+          "note": "Other advisor-approved courses may count (not modeled)."
         }
       ]
     },
@@ -274,7 +272,7 @@
           "pool": {
             "any": true
           },
-          "description": "Any courses; pass/fail allowed only here"
+          "description": "Any coursework; pass/fail allowed"
         }
       ]
     }

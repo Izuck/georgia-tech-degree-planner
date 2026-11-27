@@ -11,11 +11,7 @@
     "https://catalog.gatech.edu/programs/minor-law-science-technology/"
   ],
   "notes": [
-    "Open to students of every college and major (per the program description).",
-    "No more than 9 credit hours of Special Topics courses may be included (a higher limit than the usual 6).",
-    "Elective PUBP courses must be numbered 3000 or above; 12 hours of electives plus the 3-hour required course make 15.",
-    "Students who began the LST minor before Fall 2003 may apply under earlier guidelines (see the Director of the Pre-Law Program).",
-    "The page does not state a transfer-credit limit, so the institute-wide rule applies."
+    "Max 9 hrs special topics. PUBP electives must be 3000+. https://catalog.gatech.edu/programs/minor-law-science-technology/"
   ],
   "groups": [
     {
@@ -50,7 +46,7 @@
             "minLevel": 3000,
             "maxLevel": 4999
           },
-          "description": "Elective PUBP courses numbered 3000 or above to reach the 15-hour requirement (12 hours beyond the required course); at most 9 hours of Special Topics."
+          "description": "PUBP courses at 3000+; 12 hours beyond the required course; max 9 hrs special topics."
         }
       ]
     }

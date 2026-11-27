@@ -11,12 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-computation-cognition/"
   ],
   "notes": [
-    "Established by the School of Psychology in collaboration with the College of Computing, with support from the Schools of Physics and Mathematics.",
-    "Cognition Core (6 hours): PSYC 3012 plus one of PSYC 4745 / PSYC 4690 (catalog title shown for PSYC 4690: Sensation and Perception: A Computational Perspective).",
-    "The \"Computation Core 3\" section lists four courses (PSYC 2020, MATH 2552, CS 1332, CS 3510) under a 3-hour heading; encoded as choose one (15 hours total = 6 + 3 + 3 + 3). Confirm with the advisor.",
-    "PSYC 4690 and PSYC 4745 appear both in the Cognition Core and the Computation Elective list; a course can count only once, so use one as core and a different course as the Computation Elective.",
-    "In the Cognition Elective list \"PSYC 3040/4041\" is encoded as two alternatives and \"PSYC/CS 3790\" as PSYC 3790 or CS 3790 (cross-listed).",
-    "The page states no minimum-grade, transfer or special-topics rules; Institute defaults apply."
+    "Computation Core lists four courses under a 3-hour heading; choose one.",
+    "A course counts once (PSYC 4690 and 4745 appear in two lists)."
   ],
   "groups": [
     {
@@ -106,8 +102,7 @@
   "courseInfo": {
     "PSYC 4010": {
       "title": "Human Abilities",
-      "credits": 3,
-      "note": "Not in recent schedule data; credits from the catalog course listing (3)."
+      "credits": 3
     }
   }
 }

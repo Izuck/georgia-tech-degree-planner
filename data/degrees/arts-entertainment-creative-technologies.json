@@ -10,13 +10,9 @@
     "https://catalog.gatech.edu/search/"
   ],
   "notes": [
-    "All students must complete at least 39 hours of 3000/4000-level coursework to graduate (catalog footnote 1); the major elective lists contain many 3000/4000-level courses that can be used for this.",
-    "The catalog page lists no minimum-grade rule, pass/fail rule or GPA rule specific to this major, so none is encoded; the general Institute rules apply.",
-    "The catalog page has no concentrations/tracks and no sub-pages; the whole program is one course list plus six elective-option lists.",
-    "The catalog lists the School of Arts, Entertainment, and Creative Technologies under the College of Design; the program page itself does not name a college or any joint college, so 'College of Design' is taken from the catalog navigation.",
-    "Catalog is ambiguous about double counting: several courses appear in more than one elective list (e.g. LMC 4720 and ARCH 4833 in both Arts History/Theory and Arts Practice; LMC 3451 in Arts History/Theory and Additional Major Electives; ECE 2026 as a required Field of Study option and a Technology Major Elective; CS 2110, CS 4455, CS 4496, CS 4731, PHIL 3101, MGT 3150, MGT 4670 and MUSI 4670 in several lists). The page does not say whether one course may fill two requirements; assume a course counts once unless advised otherwise.",
-    "Courses given as Special Topics in the catalog are listed by their generic number and count only for the topic named in the catalog: MGT 4803 (Sports and Entertainment Law; Start up Lab; Sports and Entertainment Practicum; Sports and Entertainment Marketing), ARCH 4833 (Architectural Technology), JAPN 4813 (Sociolinguistics through Manga), KOR 3813 / JAPN 3813 (East Asian Cinema Masterworks of Genre), and ECE 2806 (AI First).",
-    "Program is new (Georgia Tech's newest degree); several upper-level AECT courses and a few others are not yet in the registration data and are added in courseInfo."
+    "At least 39 hours must be 3000/4000-level.",
+    "A course on several elective lists counts once.",
+    "Special Topics count only for the topic named in the catalog. https://catalog.gatech.edu/programs/arts-entertainment-creative-technologies-bs/"
   ],
   "groups": [
     {
@@ -72,7 +68,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "description": "Any HUM course"
         },
         {
           "type": "course",
@@ -96,7 +92,7 @@
               "NEUR"
             ]
           },
-          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours). The catalog says only 'Lab Science' (8 hours)."
+          "description": "Any lab science courses"
         },
         {
           "type": "course",
@@ -119,7 +115,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "description": "Any SS course"
         }
       ]
     },
@@ -147,7 +143,7 @@
             "ECE 2806",
             "CS 1331"
           ],
-          "note": "Catalog lists 'ECE 2806 Special Topics (AI First)' or CS 1331."
+          "note": "ECE 2806 counts only as AI First."
         },
         {
           "type": "choose",
@@ -198,7 +194,7 @@
         },
         {
           "type": "credits",
-          "label": "Arts, History, Theory, and Aesthetics Elective",
+          "label": "Arts History, Theory & Aesthetics Elective",
           "credits": 3,
           "options": [
             "ARCH 1060",
@@ -256,8 +252,7 @@
             "MUSI 3621",
             "MUSI 3630",
             "MUSI 4456"
-          ],
-          "description": "One course (3 hours) from the Arts, History, Theory and Aesthetics Elective Options list."
+          ]
         },
         {
           "type": "credits",
@@ -311,7 +306,7 @@
             "MUSI 3551",
             "MUSI 3611"
           ],
-          "description": "9 hours from the Arts Practice Elective Options list (includes 1-credit ensemble/production courses, ID 2102 at 2 credits and ID 4062 at 4 credits)."
+          "description": "Credits vary: ensemble/production 1, ID 2102 2, ID 4062 4."
         },
         {
           "type": "credits",
@@ -322,7 +317,7 @@
             "MGT 2106",
             "PHIL 3101"
           ],
-          "description": "One course (3 hours): MGT 4803 (Sports and Entertainment Law), MGT 2106 or PHIL 3101."
+          "description": "MGT 4803 counts only as Sports and Entertainment Law."
         },
         {
           "type": "credits",
@@ -337,7 +332,7 @@
             "MGT 4450",
             "MGT 4670"
           ],
-          "description": "One course (3 hours): MGT 4803 (Start up Lab) or COE 2701 or CS 2701 (cross-listed), MGT 3101, MGT 3150, MGT 4450 or MGT 4670."
+          "description": "MGT 4803 counts only as Start up Lab; COE 2701 and CS 2701 are cross-listed."
         },
         {
           "type": "credits",
@@ -364,7 +359,7 @@
             "ECE 4260",
             "ECE 4270"
           ],
-          "description": "3 hours from the Technology Major Elective list (CS 2110 and CS 2261 are 4-credit courses)."
+          "description": "CS 2110 and CS 2261 are 4 credits."
         },
         {
           "type": "credits",
@@ -412,7 +407,7 @@
             "PSYC 4011",
             "PSYC 4090"
           ],
-          "description": "9 hours from the Additional Major Electives list (MGT 4803 topics: Sports and Entertainment Practicum or Marketing; ARCH 4508 / ID 4803 / CS 4803 Shape Grammars is one cross-listed course)."
+          "description": "MGT 4803 only as Sports and Entertainment Practicum or Marketing; ARCH 4508 / ID 4803 / CS 4803 is one cross-listed course."
         }
       ]
     },
@@ -426,8 +421,7 @@
           "credits": 9,
           "pool": {
             "any": true
-          },
-          "description": "Any courses (9 hours)."
+          }
         }
       ]
     }
@@ -436,93 +430,80 @@
   "courseInfo": {
     "AECT 3100": {
       "title": "Sound for Artistic Expression",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "AECT 3400": {
       "title": "Visual Arts and Design Studio II",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "AECT 3500": {
       "title": "Worldbuilding Studio",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "AECT 4000": {
       "title": "Senior Capstone for Arts, Entertainment, and Creative Technologies I",
       "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search. First semester of the two-semester capstone."
+      "note": "First semester of the two-semester capstone."
     },
     "AECT 4500": {
       "title": "Senior Capstone for Arts, Entertainment, and Creative Technologies II",
       "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search. Second semester of the two-semester capstone."
+      "note": "Second semester of the two-semester capstone."
     },
     "FREN 4160": {
       "title": "Arts and Power in Paris: Architecture, Urban Art, Visual Arts, Literature, and More",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "GRMN 4025": {
       "title": "German Culture & Film",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "GRMN 4026": {
       "title": "German Post-Wall Cinema",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "LMC 3255": {
       "title": "Cinema and Digital Culture",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "MUSI 3541": {
       "title": "Electronic Percussion Ensemble",
       "credits": 1,
-      "note": "Not in course_index.txt (new course); credits from catalog course search. Audition required."
+      "note": "Audition required."
     },
     "ARCH 4413": {
       "title": "Collage Making",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "ID 4418": {
       "title": "Design Sketching",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "MUSI 3411": {
       "title": "Chamber Ensemble",
       "credits": 1,
-      "note": "Not in course_index.txt (new course); credits from catalog course search. Audition and permit required."
+      "note": "Audition and permit required."
     },
     "MGT 3150": {
       "title": "Principles of Management",
       "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search. Catalog: credit not allowed for both MGT 3150 and MGT 3101."
+      "note": "No credit for both MGT 3150 and MGT 3101."
     },
     "CS 4625": {
       "title": "Intelligent and Interactive Systems",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "ECE 4258": {
       "title": "Digital Image Processing",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "MGT 3614": {
       "title": "Law for Entrepreneurs",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     },
     "PSYC 4010": {
       "title": "Human Abilities",
-      "credits": 3,
-      "note": "Not in course_index.txt (new course); credits from catalog course search."
+      "credits": 3
     }
   }
 }

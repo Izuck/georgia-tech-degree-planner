@@ -11,9 +11,7 @@
     "https://catalog.gatech.edu/programs/minor-science-communication-policy/"
   ],
   "notes": [
-    "Open to all undergraduate students in any major.",
-    "Optional 3- to 6-credit-hour study abroad experience in AI and journalism offered by CNN in partnership with LMC (LMC 3813 Special Topics, CNN Academy Dublin, is in the elective list).",
-    "The catalog page states no rules beyond the institute-wide ones. The page labels the electives \"9\" (9 hours = three courses). LMC 3813 counts only as the CNN Academy Dublin topic."
+    "LMC 3813 counts only as the CNN Academy Dublin topic."
   ],
   "groups": [
     {
@@ -52,7 +50,7 @@
             "PUBP 4414",
             "PUBP 4514"
           ],
-          "description": "Nine hours (three courses) from the listed electives."
+          "description": "Three courses from the electives list"
         }
       ]
     }

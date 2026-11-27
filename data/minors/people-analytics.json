@@ -10,11 +10,9 @@
     "https://catalog.gatech.edu/programs/minor-peopleanalytics/"
   ],
   "notes": [
-    "The catalog page does not name an offering unit; filed under the College of Sciences (School of Psychology) because the required courses are PSYC courses (inferred).",
-    "Psychology majors may count up to 6 credit hours from either the Field of Study or the Psychology electives of the major toward this minor; the remaining minor hours must come from courses that would count as free electives for the major.",
-    "PSYC 4803 counts only as Special Topics (Science of Team Dynamics) or (Technology and The Future of Work); PSYC 3803 is required as Special Topics (People Analytics in the Workplace). Other topics do not count.",
-    "A course counts once: the same course cannot satisfy both a category (Organizational Sciences or Analytics) and the Electives requirement.",
-    "Total is 15 hours: 3+3 required, 3 Organizational Sciences, 3 Analytics, 3 elective."
+    "Psychology majors may count up to 6 hours of Field of Study/Psychology electives. https://catalog.gatech.edu/programs/minor-peopleanalytics/",
+    "PSYC 4803 and PSYC 3803 count only for the named topics.",
+    "A course counts once across categories and Electives."
   ],
   "groups": [
     {
@@ -28,7 +26,7 @@
         {
           "type": "course",
           "course": "PSYC 3803",
-          "note": "Counts only as Special Topics (People Analytics in the Workplace)."
+          "note": "Counts only as People Analytics in the Workplace."
         }
       ]
     },
@@ -47,7 +45,7 @@
             "MGT 3607",
             "MGT 4119"
           ],
-          "note": "PSYC 4803 counts only as (Science of Team Dynamics) or (Technology and The Future of Work)."
+          "note": "PSYC 4803 counts only as Science of Team Dynamics or Technology and The Future of Work."
         }
       ]
     },
@@ -85,7 +83,7 @@
             "PSYC 4010",
             "MGT 3745"
           ],
-          "note": "PSYC 4803 counts only as (Science of Team Dynamics) or (Technology and The Future of Work). MGT 4119 is listed under Organizational Sciences only, not under Electives."
+          "note": "Same PSYC 4803 limit. MGT 4119 counts only under Organizational Sciences."
         }
       ]
     }

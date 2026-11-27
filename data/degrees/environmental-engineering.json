@@ -1,465 +1,459 @@
 {
- "id": "environmental-engineering",
- "name": "Environmental Engineering",
- "degree": "B.S. in Environmental Engineering",
- "college": "College of Engineering",
- "catalogYear": "2026-2027",
- "totalCredits": 129,
- "sources": [
-  "https://catalog.gatech.edu/programs/environmental-engineering-bs/"
- ],
- "notes": [
-  "No pass-fail allowed, except for CS 1171. CEE 4801 not allowed toward degree.",
-  "Students must earn a 2.0 average in all CEE courses.",
-  "Students must earn a minimum of 49 credit hours from the College of Engineering (40 credit hours of required courses plus a minimum of nine credit hours from electives).",
-  "Minimum grade of C is required in the courses footnoted 3 in the catalog (MATH 1551, 1552, 1553, 2552, PHYS 2211, CHEM 1310, COE 2001).",
-  "The catalog page lists no concentrations. The overview/BS/MS sections of the CE catalog page (BS/MS, Research Option, co-op) apply to the School and are not separately modeled."
- ],
- "groups": [
-  {
-   "id": "wellness",
-   "name": "Wellness Requirement",
-   "items": [
+  "id": "environmental-engineering",
+  "name": "Environmental Engineering",
+  "degree": "B.S. in Environmental Engineering",
+  "college": "College of Engineering",
+  "catalogYear": "2026-2027",
+  "totalCredits": 129,
+  "sources": [
+    "https://catalog.gatech.edu/programs/environmental-engineering-bs/"
+  ],
+  "notes": [
+    "No pass/fail except CS 1171. CEE 4801 not allowed. Min 2.0 average in CEE courses.",
+    "Min 49 College of Engineering hours. Min grade C in MATH 1551/1552/1553/2552, PHYS 2211, CHEM 1310, COE 2001. https://catalog.gatech.edu/programs/environmental-engineering-bs/"
+  ],
+  "groups": [
     {
-     "type": "choose",
-     "label": "Wellness",
-     "count": 1,
-     "options": [
-      "APPH 1040",
-      "APPH 1050",
-      "APPH 1060"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "core-impacts",
-   "name": "Core IMPACTS",
-   "items": [
-    {
-     "type": "course",
-     "course": "CS 1371"
-    },
-    {
-     "type": "course",
-     "course": "MATH 1552",
-     "minGrade": "C"
-    },
-    {
-     "type": "choose",
-     "label": "Political Science and U.S. History",
-     "count": 1,
-     "options": [
-      "HIST 2111",
-      "HIST 2112",
-      "INTA 1200",
-      "POL 1101",
-      "PUBP 3000"
-     ]
-    },
-    {
-     "type": "course",
-     "course": "ENGL 1101"
-    },
-    {
-     "type": "course",
-     "course": "ENGL 1102"
-    },
-    {
-     "type": "credits",
-     "label": "Arts, Humanities, and Ethics",
-     "credits": 6,
-     "description": "Any 6 credit hours of Core IMPACTS approved humanities (HUM) courses",
-     "pool": {
-      "flag": "humanities"
-     }
-    },
-    {
-     "type": "credits",
-     "label": "Social Sciences",
-     "credits": 9,
-     "description": "Any 9 credit hours of Core IMPACTS approved social science (SS) courses. ECON 2100/2101/2105/2106 (the engineering economics requirement) may count here.",
-     "pool": {
-      "flag": "social-science"
-     }
-    }
-   ]
-  },
-  {
-   "id": "tms",
-   "name": "Technology, Mathematics, and Sciences",
-   "items": [
-    {
-     "type": "course",
-     "course": "PHYS 2211",
-     "minGrade": "C",
-     "note": "If PHYS 2231 is taken, the extra credit hour goes to Free Electives."
-    },
-    {
-     "type": "course",
-     "course": "PHYS 2212"
-    },
-    {
-     "type": "course",
-     "course": "MATH 1551",
-     "minGrade": "C"
-    },
-    {
-     "type": "choose",
-     "label": "Linear Algebra",
-     "count": 1,
-     "options": [
-      "MATH 1553",
-      "MATH 1554",
-      "MATH 1564"
-     ],
-     "minGrade": "C"
-    }
-   ]
-  },
-  {
-   "id": "field-of-study",
-   "name": "Field of Study",
-   "items": [
-    {
-     "type": "course",
-     "course": "COE 2001",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "MATH 2551"
-    },
-    {
-     "type": "course",
-     "course": "MATH 2552",
-     "minGrade": "C"
-    },
-    {
-     "type": "course",
-     "course": "CHEM 1310",
-     "minGrade": "C"
-    },
-    {
-     "type": "choose",
-     "label": "Biological Principles",
-     "count": 1,
-     "options": [
-      [
-       "BIOS 1107",
-       "BIOS 1107L"
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
       ]
-     ],
-     "note": "4 credit hours"
-    }
-   ]
-  },
-  {
-   "id": "major",
-   "name": "Major Requirements",
-   "items": [
-    {
-     "type": "credits",
-     "label": "Ethics requirement",
-     "credits": 3,
-     "description": "Complete one course on the GT Ethics attribute list during the program (may overlap other requirements).",
-     "pool": {
-      "flag": "ethics"
-     },
-     "shared": true
     },
     {
-     "type": "choose",
-     "label": "Economics requirement",
-     "count": 1,
-     "options": [
-      "ECON 2100",
-      "ECON 2101",
-      "ECON 2105",
-      "ECON 2106"
-     ],
-     "shared": true,
-     "note": "Economics requirement carries no separate hours; also counts toward Core IMPACTS Social Science."
-    },
-    {
-     "type": "course",
-     "course": "CEE 1070"
-    },
-    {
-     "type": "course",
-     "course": "CEE 1090"
-    },
-    {
-     "type": "course",
-     "course": "CEE 2040"
-    },
-    {
-     "type": "course",
-     "course": "CEE 2090"
-    },
-    {
-     "type": "course",
-     "course": "CEE 2300"
-    },
-    {
-     "type": "course",
-     "course": "CEE 3040"
-    },
-    {
-     "type": "course",
-     "course": "CEE 3090"
-    },
-    {
-     "type": "course",
-     "course": "CEE 3340"
-    },
-    {
-     "type": "choose",
-     "label": "Statistics",
-     "count": 1,
-     "options": [
-      "CEE 3770",
-      "ISYE 3770"
-     ]
-    },
-    {
-     "type": "course",
-     "course": "CEE 4090"
-    },
-    {
-     "type": "course",
-     "course": "CEE 4200"
-    },
-    {
-     "type": "course",
-     "course": "COE 3001"
-    }
-   ]
-  },
-  {
-   "id": "additional",
-   "name": "Additional Requirements",
-   "items": [
-    {
-     "type": "course",
-     "course": "CHEM 1315"
-    },
-    {
-     "type": "course",
-     "course": "EAS 2600"
-    },
-    {
-     "type": "choose",
-     "label": "Thermodynamics",
-     "count": 1,
-     "options": [
-      "CHBE 2130",
-      "CHEM 3411",
-      "EAS 3603",
-      "ME 3322"
-     ]
-    },
-    {
-     "type": "choose",
-     "label": "Environmental Engineering Technical Elective",
-     "count": 1,
-     "options": [
-      "CEE 4210",
-      "CEE 3400",
-      "CEE 4620",
-      "CEE 4795"
-     ]
-    },
-    {
-     "type": "choose",
-     "label": "Design Elective",
-     "count": 1,
-     "options": [
-      "CEE 4310",
-      "CEE 4320",
-      "CEE 4330",
-      "CEE 4340",
-      "CEE 4370",
-      "CEE 4395"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-electives",
-   "name": "Technical Elective Focus",
-   "items": [
-    {
-     "type": "credits",
-     "label": "Technical Electives",
-     "credits": 12,
-     "options": [
-      "BIOS 3380",
-      "BMED 3400",
-      "BMED 4757",
-      "BMED 4758",
-      "CEE 3010",
-      "CEE 3020",
-      "CEE 3051",
-      "CEE 3052",
-      "CEE 3400",
-      "CEE 4000",
-      "CEE 4005",
-      "CEE 4100",
-      "CEE 4160",
-      "CEE 4180",
-      "CEE 4210",
-      "CEE 4211",
-      "CEE 4225",
-      "CEE 4300",
-      "CEE 4310",
-      "CEE 4320",
-      "CEE 4330",
-      "CEE 4340",
-      "CEE 4350",
-      "CEE 4360",
-      "CEE 4370",
-      "CEE 4395",
-      "CEE 4405",
-      "CEE 4420",
-      "CEE 4430",
-      "CEE 4460",
-      "CEE 4560",
-      "CEE 4600",
-      "CEE 4620",
-      "CEE 4660",
-      "CEE 4670",
-      "CEE 4795",
-      "CHBE 3200",
-      "CHEM 3281",
-      "CHEM 3511",
-      "CHEM 4740",
-      "CP 4210",
-      "CP 4510",
-      "EAS 4110",
-      "EAS 4300",
-      "EAS 4410",
-      "EAS 4420",
-      "EAS 4430",
-      "EAS 4480",
-      "EAS 4610",
-      "EAS 4625",
-      "EAS 4740",
-      "ECE 3710",
-      "ECE 3741",
-      "ME 4171",
-      "ME 4172",
-      "ME 4782",
-      "CEE 4699",
-      "CEE 4900"
-     ],
-     "description": "Choose from the catalog list of technical-elective-focus courses. Maximum 3 credit hours of CEE 4699 and CEE 4900 combined."
-    }
-   ]
-  },
-  {
-   "id": "approved",
-   "name": "Approved Electives",
-   "items": [
-    {
-     "type": "credits",
-     "label": "Approved Electives",
-     "credits": 6,
-     "description": "Free elective hours. Maximum 3 credit hours of CEE 2699. MATH 1113 and PHYS 2XXX (AP credit) not allowed.",
-     "pool": {
-      "any": true,
-      "exclude": [
-       "MATH 1113"
+      "id": "core-impacts",
+      "name": "Core IMPACTS",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1371"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1552",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        },
+        {
+          "type": "credits",
+          "label": "Arts, Humanities, and Ethics",
+          "credits": 6,
+          "description": "Any HUM course, 6 hours.",
+          "pool": {
+            "flag": "humanities"
+          }
+        },
+        {
+          "type": "credits",
+          "label": "Social Sciences",
+          "credits": 9,
+          "description": "Any SS course, 9 hours; ECON 2100/2101/2105/2106 may count.",
+          "pool": {
+            "flag": "social-science"
+          }
+        }
       ]
-     }
+    },
+    {
+      "id": "tms",
+      "name": "Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C",
+          "note": "PHYS 2231: extra hour goes to Free Electives."
+        },
+        {
+          "type": "course",
+          "course": "PHYS 2212"
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1553",
+            "MATH 1554",
+            "MATH 1564"
+          ],
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "COE 2001",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2551"
+        },
+        {
+          "type": "course",
+          "course": "MATH 2552",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "CHEM 1310",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Biological Principles",
+          "count": 1,
+          "options": [
+            [
+              "BIOS 1107",
+              "BIOS 1107L"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Ethics requirement",
+          "credits": 3,
+          "description": "May overlap other requirements.",
+          "pool": {
+            "flag": "ethics"
+          },
+          "shared": true
+        },
+        {
+          "type": "choose",
+          "label": "Economics requirement",
+          "count": 1,
+          "options": [
+            "ECON 2100",
+            "ECON 2101",
+            "ECON 2105",
+            "ECON 2106"
+          ],
+          "shared": true,
+          "note": "Also counts toward Core IMPACTS Social Science."
+        },
+        {
+          "type": "course",
+          "course": "CEE 1070"
+        },
+        {
+          "type": "course",
+          "course": "CEE 1090"
+        },
+        {
+          "type": "course",
+          "course": "CEE 2040"
+        },
+        {
+          "type": "course",
+          "course": "CEE 2090"
+        },
+        {
+          "type": "course",
+          "course": "CEE 2300"
+        },
+        {
+          "type": "course",
+          "course": "CEE 3040"
+        },
+        {
+          "type": "course",
+          "course": "CEE 3090"
+        },
+        {
+          "type": "course",
+          "course": "CEE 3340"
+        },
+        {
+          "type": "choose",
+          "label": "Statistics",
+          "count": 1,
+          "options": [
+            "CEE 3770",
+            "ISYE 3770"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "CEE 4090"
+        },
+        {
+          "type": "course",
+          "course": "CEE 4200"
+        },
+        {
+          "type": "course",
+          "course": "COE 3001"
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "name": "Additional Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "CHEM 1315"
+        },
+        {
+          "type": "course",
+          "course": "EAS 2600"
+        },
+        {
+          "type": "choose",
+          "label": "Thermodynamics",
+          "count": 1,
+          "options": [
+            "CHBE 2130",
+            "CHEM 3411",
+            "EAS 3603",
+            "ME 3322"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Environmental Engineering Technical Elective",
+          "count": 1,
+          "options": [
+            "CEE 4210",
+            "CEE 3400",
+            "CEE 4620",
+            "CEE 4795"
+          ]
+        },
+        {
+          "type": "choose",
+          "label": "Design Elective",
+          "count": 1,
+          "options": [
+            "CEE 4310",
+            "CEE 4320",
+            "CEE 4330",
+            "CEE 4340",
+            "CEE 4370",
+            "CEE 4395"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech-electives",
+      "name": "Technical Elective Focus",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Technical Electives",
+          "credits": 12,
+          "options": [
+            "BIOS 3380",
+            "BMED 3400",
+            "BMED 4757",
+            "BMED 4758",
+            "CEE 3010",
+            "CEE 3020",
+            "CEE 3051",
+            "CEE 3052",
+            "CEE 3400",
+            "CEE 4000",
+            "CEE 4005",
+            "CEE 4100",
+            "CEE 4160",
+            "CEE 4180",
+            "CEE 4210",
+            "CEE 4211",
+            "CEE 4225",
+            "CEE 4300",
+            "CEE 4310",
+            "CEE 4320",
+            "CEE 4330",
+            "CEE 4340",
+            "CEE 4350",
+            "CEE 4360",
+            "CEE 4370",
+            "CEE 4395",
+            "CEE 4405",
+            "CEE 4420",
+            "CEE 4430",
+            "CEE 4460",
+            "CEE 4560",
+            "CEE 4600",
+            "CEE 4620",
+            "CEE 4660",
+            "CEE 4670",
+            "CEE 4795",
+            "CHBE 3200",
+            "CHEM 3281",
+            "CHEM 3511",
+            "CHEM 4740",
+            "CP 4210",
+            "CP 4510",
+            "EAS 4110",
+            "EAS 4300",
+            "EAS 4410",
+            "EAS 4420",
+            "EAS 4430",
+            "EAS 4480",
+            "EAS 4610",
+            "EAS 4625",
+            "EAS 4740",
+            "ECE 3710",
+            "ECE 3741",
+            "ME 4171",
+            "ME 4172",
+            "ME 4782",
+            "CEE 4699",
+            "CEE 4900"
+          ],
+          "description": "Max 3 hrs CEE 4699 + CEE 4900 combined."
+        }
+      ]
+    },
+    {
+      "id": "approved",
+      "name": "Approved Electives",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Approved Electives",
+          "credits": 6,
+          "description": "Max 3 hrs CEE 2699. Not MATH 1113 or PHYS 2XXX (AP).",
+          "pool": {
+            "any": true,
+            "exclude": [
+              "MATH 1113"
+            ]
+          }
+        }
+      ]
     }
-   ]
+  ],
+  "concentrations": null,
+  "courseInfo": {
+    "CEE 4699": {},
+    "CEE 4420": {
+      "title": "Subsurface Characterization",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4430": {
+      "title": "Environmental Geotechnics",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4340": {
+      "title": "Environmental Modeling and Health Risk Analysis",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4395": {
+      "title": "Environmental Systems Design Project",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4795": {
+      "title": "Groundwater Hydrology",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CHBE 2130": {
+      "title": "Chemical Engineering Thermodynamics I",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "BMED 3400": {
+      "title": "BMED 3400 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 3052": {
+      "title": "CEE 3052 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4660": {
+      "title": "CEE 4660 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CEE 4670": {
+      "title": "CEE 4670 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CHEM 3281": {
+      "title": "CHEM 3281 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "CP 4210": {
+      "title": "CP 4210 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "EAS 4110": {
+      "title": "EAS 4110 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "EAS 4430": {
+      "title": "EAS 4430 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "EAS 4625": {
+      "title": "EAS 4625 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    },
+    "ME 4172": {
+      "title": "ME 4172 (title not verified)",
+      "credits": 3,
+      "note": "Not in registration data; 3 credits assumed."
+    }
   }
- ],
- "concentrations": null,
- "courseInfo": {
-  "CEE 4699": {
-   "note": "Maximum 3 credit hours of CEE 4699 and CEE 4900 combined count toward Technical Electives."
-  },
-  "CEE 4420": {
-   "title": "Subsurface Characterization",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4430": {
-   "title": "Environmental Geotechnics",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4340": {
-   "title": "Environmental Modeling and Health Risk Analysis",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4395": {
-   "title": "Environmental Systems Design Project",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4795": {
-   "title": "Groundwater Hydrology",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CHBE 2130": {
-   "title": "Chemical Engineering Thermodynamics I",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "BMED 3400": {
-   "title": "BMED 3400 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 3052": {
-   "title": "CEE 3052 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4660": {
-   "title": "CEE 4660 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CEE 4670": {
-   "title": "CEE 4670 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CHEM 3281": {
-   "title": "CHEM 3281 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "CP 4210": {
-   "title": "CP 4210 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "EAS 4110": {
-   "title": "EAS 4110 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "EAS 4430": {
-   "title": "EAS 4430 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "EAS 4625": {
-   "title": "EAS 4625 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  },
-  "ME 4172": {
-   "title": "ME 4172 (title not verified)",
-   "credits": 3,
-   "note": "Not in data/course_index.txt (not scheduled in last 11 terms or renumbered); catalog lists it. Credits ASSUMED 3 - not stated on the program page."
-  }
- }
 }

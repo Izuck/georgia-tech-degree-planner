@@ -11,13 +11,12 @@
     "https://catalog.gatech.edu/programs/minor-public-policy/"
   ],
   "notes": [
-    "Catalog total is 18 hours: POL 1101 (or equivalent as determined by the minor administrator) is required in addition to the 15 hours of PUBP electives. (General rules say Core IMPACTS courses may not count toward a minor; the catalog nonetheless lists POL 1101 as required.)",
-    "At least 12 of the 15 elective hours must be upper-division (3000 or above).",
-    "Students should have their program of study approved in writing by the public policy minor supervisor before enrolling in a course they intend to count. The School may grant prior permission for 3 hours of upper-division public-policy coursework taught outside the School to count.",
-    "A course may not be used to satisfy the requirements of more than one minor or certificate (stricter than the institute-wide 3-hour sharing allowance).",
-    "Maximum of 6 hours of Special Topics, or 3 hours Special Topics plus 3 hours Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone are not allowed.",
-    "Transfer credit (including AP/IB) limited to 3 credit hours.",
-    "The catalog does not state that Public Policy majors are excluded."
+    "POL 1101 (or equivalent) is required on top of 15 PUBP hrs.",
+    "12 of 15 elective hrs at 3000+.",
+    "Get your program of study approved in writing before enrolling.",
+    "A course cannot count for more than one minor or certificate.",
+    "Special Topics max 6 hrs (or 3 plus 3 Special Problems/Research).",
+    "Transfer credit max 3 hrs. https://catalog.gatech.edu/programs/minor-public-policy/"
   ],
   "groups": [
     {
@@ -27,7 +26,7 @@
         {
           "type": "course",
           "course": "POL 1101",
-          "note": "Or equivalent as determined by the administrator of the minor program; required in addition to the 15 elective hours."
+          "note": "Or equivalent, per the minor administrator."
         }
       ]
     },
@@ -44,7 +43,7 @@
               "PUBP"
             ]
           },
-          "description": "Select 15 credit hours of PUBP electives, at least 12 of which are upper-division (3000 or above). With School permission, 3 hours of upper-division public-policy coursework taught outside the School may count."
+          "description": "With School permission, 3 hrs of upper-division policy courses outside the School may count."
         }
       ]
     }

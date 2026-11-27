@@ -9,9 +9,8 @@
     "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
   ],
   "notes": [
-    "The catalog states no offering-term restrictions for this degree.",
-    "Lab Science (8 hours) is listed on the program page with no course list; follow the Core Area D lab science rules.",
-    "Cross-listed courses are recorded under the ID present in the registration index: MATH/CS 2740 as CS 2740, MATH/CX 3740 as MATH 3740, MATH/CX 4740 as MATH 4740, CX/MATH 4641 as MATH 4641, MATH/CX 4640 as CX 4640 (MATH 4640 also exists)."
+    "Lab science has no course list; follow Core Area D rules.",
+    "Cross-listed courses use their registration-index ID, e.g. CX 4640. https://catalog.gatech.edu/programs/mathematics-computing-bs/"
   ],
   "groups": [
     {
@@ -79,7 +78,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) core course"
+          "description": "Any approved HUM course"
         }
       ]
     },
@@ -105,7 +104,7 @@
           "type": "credits",
           "label": "Lab Science",
           "credits": 8,
-          "description": "8 hours of Lab Science (core Area D); the program page gives no course list.",
+          "description": "Approximate: program page lists no courses.",
           "pool": {
             "subjects": [
               "PHYS",
@@ -126,7 +125,7 @@
             "MATH 1551",
             "MATH 1550"
           ],
-          "note": "MATH 1551 is 2 credits; MATH 1550 is 3 credits (total assumes 2 as listed)."
+          "note": "Assumes MATH 1551 (2 cr); MATH 1550 is 3 cr."
         },
         {
           "type": "choose",
@@ -150,7 +149,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Sciences (SS) core courses"
+          "description": "Any approved SS course"
         }
       ]
     },
@@ -186,8 +185,7 @@
         },
         {
           "type": "course",
-          "course": "CS 2740",
-          "note": "Catalog: MATH/CS 2740 Foundations of Mathematics and Computing"
+          "course": "CS 2740"
         }
       ]
     },
@@ -213,8 +211,7 @@
         },
         {
           "type": "course",
-          "course": "MATH 3740",
-          "note": "Catalog: MATH/CX 3740"
+          "course": "MATH 3740"
         }
       ]
     },
@@ -255,7 +252,7 @@
               "ECE 3077"
             ]
           },
-          "description": "Any 3000/4000-level course with prefix AE, BIOS, BMED, CHBE, CHEM, CEE, COE, COS, EAS, ECON, ECE, ISYE, MSE, ME, NEUR, NRE, PHYS, PSYC except ISYE 3770, CEE 3770, ECE 3077. MATH, CS and CX courses do not count."
+          "description": "3000/4000-level science/engineering, not MATH, CS, CX, ISYE 3770, CEE 3770, ECE 3077."
         }
       ]
     },
@@ -270,7 +267,7 @@
           "pool": {
             "any": true
           },
-          "description": "Any courses"
+          "description": "Any courses."
         }
       ]
     }
@@ -285,9 +282,6 @@
         "name": "Theoretical Computer Science and Discrete Math",
         "sources": [
           "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
-        ],
-        "notes": [
-          "27 credit hours"
         ],
         "groups": [
           {
@@ -326,7 +320,6 @@
               },
               {
                 "type": "credits",
-                "label": "List A (two courses)",
                 "credits": 6,
                 "options": [
                   "MATH 4012",
@@ -343,12 +336,12 @@
                   "MATH 4580",
                   "MATH 4803"
                 ],
-                "description": "List A (two courses)",
-                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning."
+                "note": "Only these MATH 4803 topics count: Advanced Statistical Theory for Machine Learning.",
+                "label": "List A (two courses)",
+                "description": "Two courses from List A."
               },
               {
                 "type": "credits",
-                "label": "List B (two courses)",
                 "credits": 6,
                 "options": [
                   "CS 3235",
@@ -364,8 +357,8 @@
                   "ECE 3251",
                   "ISYE 4133"
                 ],
-                "description": "List B (two courses)",
-                "note": "Catalog lists CX/MATH 4640 and CX/MATH 4641."
+                "label": "List B (two courses)",
+                "description": "Two courses from List B."
               }
             ]
           }
@@ -376,9 +369,6 @@
         "name": "Modeling, Simulation, Data and Applied Math",
         "sources": [
           "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
-        ],
-        "notes": [
-          "27 credit hours"
         ],
         "groups": [
           {
@@ -399,8 +389,7 @@
               },
               {
                 "type": "course",
-                "course": "CX 4640",
-                "note": "Catalog: MATH/CX 4640"
+                "course": "CX 4640"
               },
               {
                 "type": "choose",
@@ -414,7 +403,6 @@
               },
               {
                 "type": "credits",
-                "label": "List A (two courses)",
                 "credits": 6,
                 "options": [
                   "MATH 3012",
@@ -431,12 +419,12 @@
                   "MATH 4782",
                   "MATH 4803"
                 ],
-                "description": "List A (two courses)",
-                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus."
+                "note": "Only these MATH 4803 topics count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus.",
+                "label": "List A (two courses)",
+                "description": "Two courses from List A."
               },
               {
                 "type": "credits",
-                "label": "List B (two courses)",
                 "credits": 6,
                 "options": [
                   "CS 4644",
@@ -450,8 +438,9 @@
                   "EAS 4610",
                   "EAS 4630"
                 ],
-                "description": "List B (two courses)",
-                "note": "CX/MATH 4803 Special Topics (Inverse Problems) listed as CX 4803."
+                "note": "CX 4803 counts only for Inverse Problems.",
+                "label": "List B (two courses)",
+                "description": "Two courses from List B."
               }
             ]
           }
@@ -462,9 +451,6 @@
         "name": "Mathematical Intelligence and Data Science",
         "sources": [
           "https://catalog.gatech.edu/programs/mathematics-computing-bs/"
-        ],
-        "notes": [
-          "27 credit hours"
         ],
         "groups": [
           {
@@ -477,8 +463,7 @@
               },
               {
                 "type": "course",
-                "course": "MATH 4740",
-                "note": "Catalog: MATH/CX 4740"
+                "course": "MATH 4740"
               },
               {
                 "type": "choose",
@@ -512,7 +497,6 @@
               },
               {
                 "type": "credits",
-                "label": "List A (two courses)",
                 "credits": 6,
                 "options": [
                   "MATH 3012",
@@ -529,12 +513,12 @@
                   "MATH 4580",
                   "MATH 4803"
                 ],
-                "description": "List A (two courses)",
-                "note": "MATH 4803 Special Topics appears in the catalog with specific topic titles; only these count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus; Introduction to Geometric Methods in Machine Learning; Introduction to Measure Transport and Generative Models."
+                "note": "Only these MATH 4803 topics count: Advanced Statistical Theory for Machine Learning; Introduction to Stochastic Calculus; Introduction to Geometric Methods in Machine Learning; Introduction to Measure Transport and Generative Models.",
+                "label": "List A (two courses)",
+                "description": "Two courses from List A."
               },
               {
                 "type": "credits",
-                "label": "List B (two courses)",
                 "credits": 6,
                 "options": [
                   "CS 4476",
@@ -552,8 +536,9 @@
                   "ECE 4271",
                   "ISYE 4133"
                 ],
-                "description": "List B (two courses)",
-                "note": "CX/MATH 4640, CX 4641 and CX/MATH 4803 (Inverse Problems) mapped to CX 4640, MATH 4641 and CX 4803."
+                "note": "CX 4803 counts only for Inverse Problems.",
+                "label": "List B (two courses)",
+                "description": "Two courses from List B."
               }
             ]
           }
@@ -565,20 +550,18 @@
     "CS 4646": {
       "title": "Machine Learning for Trading",
       "credits": 3,
-      "note": "Listed in catalog MIDS List B; not in the scheduled-course index (no recent offerings). Credits assumed 3 per catalog list."
+      "note": "Not scheduled recently; credits assumed 3."
     },
     "MATH 2562": {
       "title": "Honors Differential Equations",
       "credits": 4,
-      "note": "Listed by the catalog as the honors alternative to MATH 2552; not in the scheduled-course index."
+      "note": "Honors alternative to MATH 2552; not scheduled recently."
     },
     "MATH 4222": {
       "title": "Stochastic Processes II",
       "credits": 3,
-      "note": "Listed in catalog concentration lists; not in the scheduled-course index (no recent offerings)."
+      "note": "Not scheduled recently."
     },
-    "CX 4640": {
-      "note": "Catalog lists MATH/CX 4640 Numerical Analysis I (MATH 4640 is the cross-listed ID)."
-    }
+    "CX 4640": {}
   }
 }

@@ -11,13 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-social-justice/"
   ],
   "notes": [
-    "Multi-disciplinary minor of at least 15 hours, at least 9 of which are upper-division (3000 or above).",
-    "A multidisciplinary minor may contain courses in the major field of study: at most 6 hours of such courses may count, provided they are not also used for any requirement of the major degree program.",
-    "The third requirement reads \"Select one additional course from above or SOCI 1101\". There is no SOCI subject; the course shown in the table is SOC 1101 (Introduction to Sociology), which is also in the first list. It is encoded as SOC 1101.",
-    "Several listed courses are lower-division (HTS 2016, SOC 1101, LMC 2200, LMC 2350); at least 9 of the 15 hours must still be 3000 or above.",
-    "The School of History and Sociology participates in this interdisciplinary minor with LMC.",
-    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+    "9+ of 15 hrs at 3000+, though some listed courses are lower-division.",
+    "Max 6 hrs in your major's field, if not used for the major.",
+    "Special Topics max 6 hrs (or 3 plus 3 Special Problems/Research).",
+    "Transfer credit max 3 hrs. https://catalog.gatech.edu/programs/minor-social-justice/"
   ],
   "groups": [
     {
@@ -116,7 +113,7 @@
             "LMC 3316",
             "LMC 3318"
           ],
-          "description": "One additional course (3 hours) from either list above (the catalog also names SOC 1101 here, written as \"SOCI 1101\")."
+          "description": "One more course from either list above."
         }
       ]
     }

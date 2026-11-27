@@ -11,12 +11,10 @@
   ],
   "totalCredits": 22,
   "notes": [
-    "Competitive-admission minor through the Steven A. Denning Technology & Management (T&M) Program; students apply (applications accepted each October). Admission: https://www.scheller.gatech.edu/centers-and-initiatives/steven-a-denning-tech-and-management-program/admissions.html",
-    "The 22 hours are taken after acceptance to T&M. This exceeds the general 15-18 hour minor range; the catalog states 22.",
-    "Applicants need a cumulative GPA of at least 3.0 on a minimum of 12 hours earned at Georgia Tech. To remain in the program: cumulative GPA of at least 2.9 and at least 3.0 GPA in the courses required by the Denning T&M curriculum.",
-    "All courses must be taken for a letter grade (no pass/fail) with a grade of C or better.",
-    "Choose the track by home major: Business Administration students take the CS-prefixed track; Computer Science and Computational Media students take the MGT-prefixed track. CS 3743/3744/4741/4742 and MGT 3743/3744/4741/4742 appear to be the same courses cross-listed; the page lists them under each track prefix. The catalog page gives no prerequisites; the T&M curriculum page (https://www.scheller.gatech.edu/centers-and-initiatives/steven-a-denning-tech-and-management-program/curriculum.html) was not consulted.",
-    "This page does not repeat the CS minor rules (CS 1331 grade, no special problems, 3-hour transfer limit); the general minor rules apply unless T&M states otherwise."
+    "Competitive admission via the Denning T&M Program. https://www.scheller.gatech.edu/centers-and-initiatives/steven-a-denning-tech-and-management-program/admissions.html",
+    "22 hrs, letter grades only, C or better.",
+    "Apply with 3.0 GPA on 12+ hrs; stay at 2.9 overall and 3.0 in T&M courses.",
+    "Business Administration takes the CS track; CS and Computational Media take the MGT track."
   ],
   "groups": [],
   "concentrations": {
@@ -97,8 +95,7 @@
                 "options": [
                   "MGT 3078",
                   "MGT 3062"
-                ],
-                "note": "MGT 3078 Finance and Investments or MGT 3062 Financial Management"
+                ]
               },
               {
                 "type": "course",

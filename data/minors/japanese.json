@@ -11,14 +11,11 @@
     "https://catalog.gatech.edu/programs/minor-japanese/"
   ],
   "notes": [
-    "At most 6 credit hours may come from the following lower-level / English-taught courses: JAPN 1001, JAPN 1002, JAPN 2001, JAPN 2002, JAPN 3401, or other JAPN 34XX, 3813, 4813 courses taught in English.",
-    "At least 9 hours must be 3000-/4000-level JAPN courses taught in Japanese.",
-    "Transfer credit (other institutions, AP, IB) may count for a maximum of 9 credit hours toward this minor (more than the institute default of 3).",
-    "Advanced Standing: students with prior language study may earn up to 8 credits of lower-level language (from at most two of 1001, 1002, 2001, 2002); up to 6 credits of 1001/1002/2001/2002 can count toward the minor.",
-    "Faculty-led study abroad (including Language for Business and Technology summer programs) can supply up to 12 of the 15 hours in one semester.",
-    "Heritage and native speakers may pursue the minor (some course restrictions may apply). Declare through the minor change form (Docusign) with the minor advisor.",
-    "The catalog gives a single pool (\"Select 15 hours of Japanese electives\"), so no specific course is required; the pool is all JAPN courses and the footnote limits are in the item text.",
-    "Elementary JAPN 1001/1002 are 4 credit hours each, so hour totals can exceed 15 depending on selections; the minor requires 15 hours."
+    "Max 6 hours from JAPN 1001/1002/2001/2002 and English-taught courses.",
+    "9+ hours at 3000/4000-level taught in Japanese.",
+    "Max 9 transfer hours.",
+    "Advanced standing: up to 8 lower-level credits earned; max 6 count.",
+    "Faculty-led study abroad can supply up to 12 hours in one semester."
   ],
   "groups": [
     {
@@ -34,11 +31,11 @@
               "JAPN"
             ]
           },
-          "description": "15 hours of JAPN courses. Max 6 hours total from JAPN 1001, JAPN 1002, JAPN 2001, JAPN 2002, JAPN 3401, or other JAPN 34XX, 3813, 4813 courses taught in English. At least 9 hours must be 3000/4000-level JAPN courses taught in Japanese."
+          "description": "Max 6 hours from lower-level or English-taught courses; 9+ hours taught in Japanese."
         },
         {
           "type": "credits",
-          "label": "Upper-level JAPN courses taught in Japanese (part of the 15 hours)",
+          "label": "Upper-level JAPN courses taught in Japanese",
           "credits": 9,
           "shared": true,
           "pool": {
@@ -48,7 +45,7 @@
             "minLevel": 3000,
             "maxLevel": 4999
           },
-          "description": "Minimum of 9 hours of 3000/4000-level JAPN courses taught in Japanese; these also count toward the 15 hours above. Courses taught in English do not satisfy this."
+          "description": "9+ hours; count toward the 15 above. English-taught courses do not qualify."
         }
       ]
     }

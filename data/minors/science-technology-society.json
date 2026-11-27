@@ -11,13 +11,11 @@
     "https://catalog.gatech.edu/programs/minor-science-technology-society/"
   ],
   "notes": [
-    "Multi-disciplinary minor of at least 15 hours, at least 9 of which are upper-division (3000 or above).",
-    "A multidisciplinary minor may contain courses in the major field of study: at most 6 hours of such courses may count, provided they are not also used for any requirement of the major degree program.",
-    "Three credit hours taken outside of STS courses may count toward the minor, with approval of the HTS minor advisor.",
-    "The catalog lists HTS 3001, HTS 3083 and HTS 3085 with no title, and they do not appear in the undergraduate course listing; they are kept as published (credits and titles unverified).",
-    "The page does not say what the final 3 hours (\"any of the above courses\") must be beyond coming from either list; it is encoded as one extra course from the combined lists.",
-    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+    "15 hours, 9+ at 3000-level or above.",
+    "Max 6 hours in your major field, and not used for your major.",
+    "3 hours outside STS courses with HTS advisor approval.",
+    "Max 6 hours Special Topics, or 3 plus 3 of Special Problems/Research.",
+    "Max 3 transfer hours."
   ],
   "groups": [
     {
@@ -108,7 +106,7 @@
             "LMC 3318",
             "LMC 3352"
           ],
-          "description": "Any one more course (3 hours) from the two lists above."
+          "description": "From either list."
         }
       ]
     }
@@ -118,17 +116,17 @@
     "HTS 3001": {
       "title": "Title not published in catalog",
       "credits": 3,
-      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+      "note": "Credits assumed 3; unverified."
     },
     "HTS 3083": {
       "title": "Title not published in catalog",
       "credits": 3,
-      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+      "note": "Credits assumed 3; unverified."
     },
     "HTS 3085": {
       "title": "Title not published in catalog",
       "credits": 3,
-      "note": "Unverified: listed on the minor page with no title and not found in the HTS course listing; credits assumed 3."
+      "note": "Credits assumed 3; unverified."
     },
     "HTS 3076": {
       "title": "History of Intelligence and National Security",

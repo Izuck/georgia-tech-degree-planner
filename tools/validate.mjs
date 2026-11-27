@@ -60,7 +60,8 @@ for (const file of process.argv.slice(2)) {
         } else if (it.type === 'credits') {
           if (!it.label) errors.push(`${iw}: credits needs a label`);
           if (typeof it.credits !== 'number' || it.credits <= 0) errors.push(`${iw}: credits needs a positive number "credits"`);
-          if (!it.description) warnings.push(`${iw}: add a plain-language "description"`);
+          // a description is optional: add one only when the label and course list do not make the rule clear
+          if (!it.description && it.pool && !it.pool.any && !(it.options && it.options.length) && !it.pool.subjects) warnings.push(`${iw}: say in a few words which courses count`);
           (it.options || []).forEach((c) => checkCourse(c, iw));
           if (!(it.options && it.options.length) && !it.pool) errors.push(`${iw}: credits needs "options" and/or "pool"`);
           if (it.pool) {

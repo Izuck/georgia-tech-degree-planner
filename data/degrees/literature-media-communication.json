@@ -21,17 +21,10 @@
     "https://catalog.gatech.edu/programs/literature-media-communication-thread-social-justice-science-technology-culture/"
   ],
   "notes": [
-    "Students choose two of six threads: Literature, Media, Communication, Design, Social Justice, and Science, Technology, and Culture. The catalog publishes one page per thread PAIR, 12 pairs in all, all with identical shared requirements and 122 total hours. Each thread contributes 18 hours (1 intro + 2 Foundation + 3 Specialty courses); this file encodes each thread on its own (union of the course lists shown for that thread across its pair pages) and the shared requirements at the top level.",
-    "Only these 12 pairs have a catalog page: Literature+Media, Literature+Communication, Literature+Social Justice, Literature+STC, Media+Communication, Media+Design, Media+Social Justice, Media+STC, Communication+Design, Communication+Social Justice, Communication+STC, Social Justice+STC. The other 3 of the 15 possible pairs (Literature+Design, Design+Social Justice, Design+STC) have no catalog page; check with an LMC advisor before choosing one of them.",
-    "Credit check (same on every page): 2 wellness + 3 computing + 4 math + 3 history/government + 6 HUM + 6 ENGL + 8 lab science + 4 math (MATH 1711, or MATH 1551+1553) + 9 SS + 18 field of study + 3 major + 36 thread hours + 6 LMC electives + 14 free electives = 122. Free electives are 14 hours in every published pair, so they are encoded as a fixed 14 rather than a fill.",
-    "Minimum grade of C is required in LMC 2000, the two introductory LMC courses, the senior seminar/thesis, every thread course and the LMC Electives (catalog footnote 2).",
-    "The \"Select two of the following\" introductory courses in Field of Study cannot also be counted toward either thread (catalog footnote 5/7).",
-    "Technical Electives (6 hours): the catalog says \"Any CoS or CS course\" (College of Sciences or Computer Science). It is modeled as a pool of College of Sciences subjects (APPH, BIOS, CHEM, EAS, MATH, NEUR, PHYS, PSYC) plus CS; this is an approximation, so check eligibility with an advisor.",
-    "Ethics Requirement (3 hours, Field of Study): \"one 2000-level or higher Ethics course during their program\". The catalog counts it as its own 3 hours in the 122, so it is modeled as a separate ethics-attribute course at the 2000 level or above.",
-    "Lab Science (two 4-hour courses): the catalog does not enumerate a list; it is modeled as an open pool of lab-science subjects (PHYS, CHEM, BIOS, EAS, PSYC, NEUR), which is an approximation. For the Technology, Mathematics, and Sciences math requirement, MATH 1711 or MATH 1551 + 1553 are the table options, and catalog footnote 4 also allows MATH 1551 + 1554, MATH 1551 + 1564, or MATH 1550 with 1553, 1554 or 1564.",
-    "Students must complete a MATH course and ENGL 1101/1102 within their first 30 credit hours (state Communication and Quantitative Outcomes rule), and the Georgia legislative requirements (US/Georgia history and constitution) before 90 hours; the Political Science and U.S. History item covers them.",
-    "The thread pair pages are not fully consistent with each other (see each thread's notes): they disagree on a few thread course lists and on the Social Justice intro course (LMC 3302 vs LMC 2350). On the Literature & STC page only, the Field of Study required intro course reads LMC 2600 Introduction to Performance Studies where every other page has LMC 2000; this file follows the majority (LMC 2000 for every pair).",
-    "The Social Justice & STC page omits LMC 2450 from the \"Select two\" Field of Study introductory list; every other page includes it, so it is listed here."
+    "Pick two of six threads; only 12 of the 15 pairs have catalog pages. https://catalog.gatech.edu/programs/literature-media-communication-bs/",
+    "Min grade C in LMC 2000, intro LMCs, senior seminar, thread courses, LMC electives.",
+    "Field of Study intro courses cannot also count toward a thread.",
+    "Pair pages differ slightly; the union of course lists is shown."
   ],
   "groups": [
     {
@@ -91,7 +84,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "description": "Any HUM course"
         },
         {
           "type": "course",
@@ -115,7 +108,7 @@
               "NEUR"
             ]
           },
-          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science course (4 hours)."
+          "description": "Any lab science course"
         },
         {
           "type": "credits",
@@ -131,11 +124,11 @@
               "NEUR"
             ]
           },
-          "description": "A second approved lab science course (4 hours)."
+          "description": "A second lab science course"
         },
         {
           "type": "choose",
-          "label": "Finite Mathematics / Differential Calculus + Linear Algebra",
+          "label": "Finite Math, or Calculus + Linear Algebra",
           "count": 1,
           "options": [
             "MATH 1711",
@@ -164,7 +157,7 @@
               "MATH 1564"
             ]
           ],
-          "note": "MATH 1711, or MATH 1551 + MATH 1553; catalog footnote 4 also allows MATH 1551 + 1554, MATH 1551 + 1564, MATH 1550 + 1553, MATH 1550 + 1554, or MATH 1550 + 1564."
+          "note": "MATH 1711, or MATH 1551 + 1553. Also allowed: MATH 1550 or 1551 with 1554 or 1564, or 1550 + 1553."
         }
       ]
     },
@@ -179,7 +172,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "description": "Any SS course"
         }
       ]
     },
@@ -204,8 +197,8 @@
               "CS"
             ]
           },
-          "description": "Any College of Sciences (CoS) or Computer Science (CS) course (6 hours)",
-          "note": "Catalog footnote 1: \"Any CoS or CS course.\" Subject pool is an approximation."
+          "description": "Any College of Sciences or CS course",
+          "note": "Approximate pool."
         },
         {
           "type": "credits",
@@ -215,8 +208,7 @@
             "flag": "ethics",
             "minLevel": 2000
           },
-          "description": "One 2000-level or higher Ethics course (3 hours)",
-          "note": "Catalog footnote 3."
+          "description": "2000-level or higher Ethics course"
         },
         {
           "type": "course",
@@ -238,7 +230,7 @@
             "LMC 2500",
             "LMC 2600"
           ],
-          "note": "Minimum grade of C. Courses applied here cannot double count toward any thread requirement (footnote 5)."
+          "note": "Min grade C. Cannot also count toward a thread."
         }
       ]
     },
@@ -255,7 +247,7 @@
             "LMC 4500",
             "LMC 4102"
           ],
-          "note": "Minimum grade of C. Select one: Senior Seminar in LMC, Seminar in Film Studies, or Senior Thesis."
+          "note": "Min grade C."
         }
       ]
     },
@@ -272,8 +264,8 @@
               "LMC"
             ]
           },
-          "description": "6 hours of LMC electives (any LMC course not used elsewhere)",
-          "note": "Minimum grade of C. The catalog gives no list or level restriction."
+          "description": "Any LMC courses not used elsewhere",
+          "note": "Min grade C."
         }
       ]
     },
@@ -288,7 +280,7 @@
           "pool": {
             "any": true
           },
-          "description": "Any courses (14 hours); every published thread pair lists 14 hours."
+          "description": "Any courses"
         }
       ]
     }
@@ -301,22 +293,18 @@
       {
         "id": "literature",
         "name": "Literature",
-        "notes": [
-          "All four pair pages that include Literature (with Media, Communication, Social Justice, Science/Technology/Culture) list the same Literature courses."
-        ],
         "groups": [
           {
             "id": "literature-thread",
             "name": "Literature Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 2060",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
@@ -333,8 +321,7 @@
                   "LMC 3514",
                   "LMC 3516",
                   "LMC 3518"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
@@ -356,8 +343,7 @@
                   "LMC 3520",
                   "LMC 3813",
                   "LMC 4204"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -366,22 +352,18 @@
       {
         "id": "media",
         "name": "Media",
-        "notes": [
-          "The Media & Design page omits LMC 3253, 3263 and 3407 from the Media Specialty list and adds LMC 3234; the other four pages that include Media list 3253, 3263 and 3407 and not 3234. This file lists the union of all pages; confirm with the School of LMC if it matters."
-        ],
         "groups": [
           {
             "id": "media-thread",
             "name": "Media Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 2400",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
@@ -398,8 +380,7 @@
                   "LMC 3314",
                   "LMC 3404",
                   "LMC 3405"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
@@ -423,8 +404,7 @@
                   "LMC 3813",
                   "LMC 4730",
                   "LMC 4733"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -433,22 +413,18 @@
       {
         "id": "communication",
         "name": "Communication",
-        "notes": [
-          "The five pair pages that include Communication are not identical. LMC 3410 (a Foundation on the Media & Communication and Literature & Communication pages) is not in the course catalog; the other pages show LMC 3411 (The Rhetoric of Visual Communication) instead (Foundation on Communication & Design, Communication & Social Justice and Communication & STC; Specialty on Literature & Communication). LMC 3402 is a Foundation only on the Communication & Design page (Specialty elsewhere); LMC 3813 and LMC 4406 are missing from some pages; LMC 4602 appears only on the Communication & STC page. This file lists the union of all pages; confirm with the School of LMC."
-        ],
         "groups": [
           {
             "id": "communication-thread",
             "name": "Communication Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 3403",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
@@ -467,8 +443,7 @@
                   "LMC 3410",
                   "LMC 3411",
                   "LMC 3412"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
@@ -492,8 +467,7 @@
                   "LMC 4406",
                   "LMC 4602",
                   "LMC 4720"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -502,22 +476,18 @@
       {
         "id": "design",
         "name": "Design",
-        "notes": [
-          "Design is published only in the Media & Design and Communication & Design pages, and they differ: Media & Design lists LMC 3402 (Foundation) and LMC 3410 (Specialty); Communication & Design has LMC 3411 instead of 3410 and no LMC 3402 in the Design Foundations. This file lists the union."
-        ],
         "groups": [
           {
             "id": "design-thread",
             "name": "Design Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 2720",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
@@ -534,8 +504,7 @@
                   "LMC 3710",
                   "LMC 4725",
                   "LMC 4733"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
@@ -558,8 +527,7 @@
                   "LMC 3813",
                   "LMC 4720",
                   "LMC 4730"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -569,21 +537,20 @@
         "id": "social-justice",
         "name": "Social Justice",
         "notes": [
-          "The thread intro course is inconsistent: the Literature & Social Justice and Media & Social Justice pages show LMC 3302 (which is also in the Foundations list on every page), while Communication & Social Justice and Social Justice & STC show LMC 2350 Introduction to Social Justice. LMC 2350 is encoded as the required intro; on the other two pages LMC 3302 would be the intro."
+          "Intro is LMC 2350 on some pages, LMC 3302 on others; LMC 2350 is used."
         ],
         "groups": [
           {
             "id": "social-justice-thread",
             "name": "Social Justice Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 2350",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
@@ -600,8 +567,7 @@
                   "LMC 3304",
                   "LMC 3306",
                   "LMC 3318"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
@@ -623,8 +589,7 @@
                   "LMC 3511",
                   "LMC 3520",
                   "LMC 3813"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -633,26 +598,22 @@
       {
         "id": "science-technology-culture",
         "name": "Science, Technology, and Culture",
-        "notes": [
-          "The Specialty lists differ slightly: Literature & STC and Media & STC list LMC 3410 (not in the course catalog); Communication & STC and Social Justice & STC list LMC 3411 instead. Union listed."
-        ],
         "groups": [
           {
             "id": "science-technology-culture-thread",
             "name": "Science, Technology, and Culture Thread",
             "notes": [
-              "Each thread: 1 introductory course + 2 Foundation courses + 3 Specialty courses = 18 hours. Minimum grade of C in all thread courses."
+              "Min grade C in all thread courses."
             ],
             "items": [
               {
                 "type": "course",
                 "course": "LMC 2100",
-                "minGrade": "C",
-                "note": "Thread introductory course."
+                "minGrade": "C"
               },
               {
                 "type": "choose",
-                "label": "Science, Technology, and Culture Foundation courses",
+                "label": "STC Foundation courses",
                 "count": 2,
                 "options": [
                   "LMC 3104",
@@ -665,12 +626,11 @@
                   "LMC 3306",
                   "LMC 3310",
                   "LMC 3318"
-                ],
-                "note": "Minimum grade of C."
+                ]
               },
               {
                 "type": "choose",
-                "label": "Science, Technology, and Culture Specialty courses",
+                "label": "STC Specialty courses",
                 "count": 3,
                 "options": [
                   "LMC 3206",
@@ -689,8 +649,7 @@
                   "LMC 4725",
                   "LMC 4730",
                   "LMC 4733"
-                ],
-                "note": "Minimum grade of C."
+                ]
               }
             ]
           }
@@ -718,7 +677,7 @@
     "LMC 3410": {
       "title": "The Rhetoric of Nonlinear Documents",
       "credits": 3,
-      "note": "Listed on some thread pages but NOT found in the catalog course search (catalog.gatech.edu) or the scheduling index, so credits are UNVERIFIED (3 assumed from the other LMC 3xxx courses). Later pages list LMC 3411 in the same spots, so this may be a stale reference."
+      "note": "Credits (3) assumed; not in catalog. May be a stale reference to LMC 3411."
     },
     "LMC 3411": {
       "title": "The Rhetoric of Visual Communication",

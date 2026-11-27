@@ -11,11 +11,9 @@
     "https://catalog.gatech.edu/programs/minor-health-systems/"
   ],
   "notes": [
-    "The catalog page does not name the offering unit; the College of Engineering / ISyE attribution is inferred from the ISYE-heavy course list. It is described as serving students from across campus and gives no ISyE-specific rules.",
-    "Double-counting: no restriction on counting courses toward both the minor and the major, except Biomedical Engineering (BME) majors, who may not double-count BME courses toward both the BME major and this minor, except BMED 2400.",
-    "Electives: six credit hours with at least two courses, drawn from the five categories. The categories are guidance; students are encouraged to choose electives from more than one category for breadth (footnote 1). Students are advised to take the machine-learning course most aligned with their major; ISYE 4600 is preferred but another ML course is allowed (footnotes 2-3).",
-    "Cross-listed courses on the page (ISYE/CEE 3770; BIOS/BMED/ISYE/ME/MSE 4740; CP 4813/6850; ISYE 4803/CP 6543) are listed once per cross-listing; only one of each counts. Special Topics entries are limited to the named topics: CP 4813/6850 (Public Health and Built Environment), ISYE 4803/CP 6543 (Public Health Analytics), PUBP 4813 (Cost Benefit Analysis). HS 6000, CP 6850 and CP 6543 are graduate-numbered.",
-    "Optional experiential learning component (project-based course or high-impact practice such as Senior Design, undergraduate research, Serve-Learn-Sustain, VIP, or 4698/4699 with a healthcare focus). It is not required for the minor and does not appear on the transcript; students whose project is not health-related complete a structured addendum."
+    "Electives: 6 hrs, 2+ courses, from more than one category if possible. https://catalog.gatech.edu/programs/minor-health-systems/",
+    "BME majors cannot double-count BME courses (except BMED 2400).",
+    "Cross-listed courses count once. Special topics limited to the named topics."
   ],
   "groups": [
     {
@@ -98,7 +96,7 @@
             "MGT 4655",
             "MGT 4452"
           ],
-          "description": "Six credit hours, at least two courses, from the categories: Health Systems Analytics & Modeling (ISYE 4031, ISYE 4034, HS 4001, HS 6000, CP 4813, CP 6850, ISYE 4803, CP 6543); Health Policy, Economics & Management (PUBP 3210, PUBP 4813, ECON 4160, ECON 4510, MGT 4052, MGT 4366, MGT 4341, MGT 3662); Environmental, Public Health & Bio-Inspired Systems (CEE 4620, CEE 4340, BIOS 4740, BMED 4740, ISYE 4740, ME 4740, MSE 4740); Health Systems Modeling & Optimization (ISYE 3133, ISYE 3044, ISYE 4133, ISYE 4232); Machine Learning & Data Science for Health (ISYE 4600, CS 4641, ECE 4252, BMED 3201, BMED 3211, ECON 4161, MGT 4655, MGT 4452)."
+          "description": "6 hrs, 2+ courses, from the five elective categories."
         }
       ]
     }

@@ -11,13 +11,9 @@
     "https://catalog.gatech.edu/programs/minor-leadership-studies/"
   ],
   "notes": [
-    "Application required: students apply to a specific track, must be accepted and formally admitted. To enroll they need at least 30 credit hours with a cumulative GPA of 2.5 or greater (apply at http://leadership.gatech.edu).",
-    "Each course counting toward the minor needs a C or above, and the overall GPA in the courses counting toward the minor must be 2.75 or better (stricter than the institute-wide rule).",
-    "The minor has three tracks (Global Engineering, Policy, Business); the Business track has two programs of study, one for Business Administration majors and one for non-Business Administration majors.",
-    "Business majors may count a maximum of 6 credit hours toward both the Leadership Studies minor and a BSBA degree.",
-    "Special topics: a maximum of 6 credit hours of Special Topics (or 3 Special Topics plus 3 Special Problems/Undergraduate Research); not 6 of Special Problems or Undergraduate Research. The Policy track footnote separately says up to 12 hours of approved Special Topics may be used, which conflicts with the 6-hour bullet on the same page; ask the program which applies.",
-    "Transfer credit: at most 3 hours (including AP/IB).",
-    "Global Engineering track: the catalog table gives no hours for the internship row and totals 15 hours, which equals PUBP 4140 (3) + CEE 4000 (3) + at least 3 engineering-track courses (9). INTN 3011 is a 12-credit course in the schedule data, so the planner may show 27 hours for this track; whether the internship counts toward the 15 hours is not stated. Confirm with the program."
+    "Application required; 30+ hours and 2.5 GPA to enroll.",
+    "C or above in each course; minor GPA 2.75.",
+    "Max 6 hours Special Topics; Policy track footnote says 12. Confirm."
   ],
   "groups": [],
   "concentrations": {
@@ -29,8 +25,7 @@
         "id": "business-bsba",
         "name": "Business Track (for Business Administration majors)",
         "notes": [
-          "Select 1 or 2 Capstone Cluster courses. Elective Cluster: 4 courses if you take 1 capstone course, or 3 courses if you take 2 capstone courses (total 15 hours).",
-          "MGT 4803 counts only as Special Topics in Management (Negotiation) or (Leading Talent in Organizations)."
+          "MGT 4803 counts only as Special Topics (Negotiation) or (Leading Talent in Organizations)."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-leadership-studies/"
@@ -48,8 +43,7 @@
                   "MGT 4189",
                   "MGT 4369",
                   "MGT 4611"
-                ],
-                "description": "Select at least 1 and at most 2 courses from the Capstone Cluster. The first course counts here (3 hours); a second capstone course counts in place of one elective course."
+                ]
               }
             ]
           },
@@ -82,8 +76,7 @@
                   "MGT 4803",
                   "PUBP 4140"
                 ],
-                "description": "Select 4 courses (12 hours), or 3 courses (9 hours) if you took 2 Capstone Cluster courses. MGT 4191 or MGT 4192 (either). MGT 4803 only for the approved topics.",
-                "note": "MGT 4803 counts only as Special Topics in Management (Negotiation) or (Leading Talent in Organizations)."
+                "description": "MGT 4191 or MGT 4192 (either)."
               }
             ]
           }
@@ -93,8 +86,7 @@
         "id": "business-non-bsba",
         "name": "Business Track (for non-Business Administration majors)",
         "notes": [
-          "Select 1 to 3 Leadership Cluster courses and 1 to 2 Capstone Cluster courses, then the remaining courses from the Elective Cluster, for 15 hours total.",
-          "MGT 4803 counts only as Special Topics in Management (Negotiation) or (Leading Talent in Organizations)."
+          "MGT 4803 counts only as Special Topics (Negotiation) or (Leading Talent in Organizations)."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-leadership-studies/"
@@ -113,7 +105,7 @@
                   "MGT 4185",
                   "MGT 4193"
                 ],
-                "description": "Select at least 1 and up to 3 courses from the Leadership Cluster (the first counts here; additional ones count toward the remaining hours below)."
+                "description": "At least 1, up to 3 courses."
               }
             ]
           },
@@ -130,7 +122,7 @@
                   "MGT 4369",
                   "MGT 4611"
                 ],
-                "description": "Select at least 1 and at most 2 courses from the Capstone Cluster (the first counts here; a second counts toward the remaining hours below)."
+                "description": "At least 1, up to 2 courses."
               }
             ]
           },
@@ -169,8 +161,7 @@
                   "MGT 4369",
                   "MGT 4611"
                 ],
-                "description": "The remaining 9 hours (up to 3 courses) from the Elective Cluster; extra Leadership Cluster courses (max 3 in total) and a second Capstone Cluster course (max 2 in total) may also fill these hours. MGT 3101 or MGT 3150 (either); MGT 4191 or MGT 4192 (either).",
-                "note": "MGT 4803 counts only as Special Topics in Management (Negotiation) or (Leading Talent in Organizations)."
+                "description": "Elective Cluster plus extra Leadership/Capstone courses. MGT 3101 or 3150; MGT 4191 or 4192."
               }
             ]
           }
@@ -180,7 +171,7 @@
         "id": "global-engineering",
         "name": "Global Engineering Track",
         "notes": [
-          "Offered through the School of Civil and Environmental Engineering. Internship: INTN 3011 International Internship Spring Term (Global Engineering Leadership Experience); students may also select a Global Engineering Leadership Development Internship."
+          "Internship: INTN 3011 or a Global Engineering Leadership Development Internship."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-leadership-studies/"
@@ -220,8 +211,7 @@
                   "CEE 4460",
                   "CEE 4560",
                   "CEE 4660"
-                ],
-                "description": "Select at least 3 of the listed Engineering Track courses (9 hours)."
+                ]
               }
             ]
           },
@@ -231,8 +221,7 @@
             "items": [
               {
                 "type": "course",
-                "course": "INTN 3011",
-                "note": "Students may instead select a Global Engineering Leadership Development Internship (not otherwise specified in the catalog)."
+                "course": "INTN 3011"
               }
             ]
           }
@@ -242,7 +231,7 @@
         "id": "policy",
         "name": "Policy Track",
         "notes": [
-          "Offered through the School of Public Policy. Approved Special Topics for PUBP 4803: Ethical Responsibility in Leadership; also approved: PUBP 4813 Managerial and Leadership Skill Building and PSYC 4803 Exploring Multicultural Identities."
+          "PUBP 4803, PUBP 4813 and PSYC 4803 count only for approved leadership topics."
         ],
         "sources": [
           "https://catalog.gatech.edu/programs/minor-leadership-studies/"
@@ -273,8 +262,7 @@
                   "PUBP 4803",
                   "PUBP 4813",
                   "PSYC 4803"
-                ],
-                "description": "Select at least 3 courses from the Policy Track (9 hours). PUBP 4803 counts only as Special Topics: Ethical Responsibility in Leadership; PUBP 4813 only as Managerial and Leadership Skill Building; PSYC 4803 only as Exploring Multicultural Identities."
+                ]
               }
             ]
           },

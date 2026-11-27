@@ -11,12 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-history/"
   ],
   "notes": [
-    "Students majoring in HTS may not minor in History.",
-    "The catalog says only \"Select 15 credit hours of History courses\" (no course list). History courses are offered under the HTS subject (which also holds the sociology courses), so the pool is approximated as HTS courses; the school determines which count as History.",
-    "At least 9 of the 15 hours must be numbered 3000 or higher. Up to 3 hours taken outside of history may count toward the minor, with the approval of the school.",
-    "All courses must be letter-graded with a C or better (institute-wide).",
-    "Special Topics limit: a maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of either Special Problems or Undergraduate Research. 6 hours of Special Problems or Undergraduate Research alone may not be used.",
-    "Transfer credit: a maximum of 3 hours (including AP/IB) may count toward the minor."
+    "HTS majors may not minor in History.",
+    "Approximate: pool is HTS courses; the school decides which count.",
+    "Letter grade, C or better. Max 3 transfer hours.",
+    "Max 6 hours Special Topics (or 3 plus 3 Special Problems/Research). https://catalog.gatech.edu/programs/minor-history/"
   ],
   "groups": [
     {
@@ -33,7 +31,7 @@
             ],
             "minLevel": 3000
           },
-          "description": "History courses numbered 3000 or above (at least 9 of the 15 hours must be 3000-level or higher)."
+          "description": "Min 9 hours at 3000 or above."
         },
         {
           "type": "credits",
@@ -44,7 +42,7 @@
               "HTS"
             ]
           },
-          "description": "Remaining 6 hours of History courses at any level. Up to 3 hours taken outside of history may count, with school approval."
+          "description": "Remaining 6 hours, any level. Up to 3 hours outside history may count with school approval."
         }
       ]
     }

@@ -10,10 +10,7 @@
     "https://catalog.gatech.edu/programs/minor-business-sports-entertainment/"
   ],
   "notes": [
-    "The catalog page does not name an offering unit; the minor is filed under Scheller College of Business because most of its courses are MGT courses (inferred).",
-    "MGT 4803 and HTS/PUBP 4813 are special-topics numbers that count only for the named topics: Legal Aspects - HTS/PUBP 4813 (Sports Law and Public Policy) or MGT 4803 (Sports and Entertainment Law); Electives - MGT 4803 (Sports and Entertainment Practicum) or MGT 4803 (Sports and Entertainment Marketing). A different MGT 4803 topic does not count.",
-    "Because the legal MGT 4803 topic and the two elective MGT 4803 topics share one course number, a planner may show a conflict if you use more than one; they are different topics/sections.",
-    "Total is 15 hours: 3 (Context) + 3 (Legal) + 9 (three electives)."
+    "MGT 4803 topics share one number; ignore any conflict warning."
   ],
   "groups": [
     {
@@ -48,7 +45,7 @@
             "PUBP 4813",
             "MGT 4803"
           ],
-          "note": "HTS/PUBP 4813 counts only as Special Topics: Sports Law and Public Policy (cross-listed HTS and PUBP number). MGT 4803 counts only as Special Topics in Management: Sports and Entertainment Law."
+          "note": "Counts only as Sports Law and Public Policy (HTS/PUBP 4813) or Sports and Entertainment Law (MGT 4803)."
         }
       ]
     },
@@ -71,7 +68,7 @@
             "MGT 4056",
             "MGT 4670"
           ],
-          "note": "MGT 4803 counts only as Special Topics in Management: Sports and Entertainment Practicum or Sports and Entertainment Marketing."
+          "note": "MGT 4803 counts only as Sports and Entertainment Practicum or Marketing."
         }
       ]
     }

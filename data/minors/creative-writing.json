@@ -11,9 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-creative-writing/"
   ],
   "notes": [
-    "Not open to Literature, Media and Communication or Computational Media majors.",
-    "LMC 3234 Creative Writing is taken twice (6 hours); the catalog footnote says it \"should be taken twice depending on topic\".",
-    "Structure: 6 hours LMC 3234, 6 hours from three listed LMC courses (pick two), and 3 hours of LMC literature elective (15 total)."
+    "Not open to LMC or Computational Media majors. https://catalog.gatech.edu/programs/minor-creative-writing/",
+    "LMC 3234 is taken twice (6 hours)."
   ],
   "groups": [
     {
@@ -27,7 +26,7 @@
           "options": [
             "LMC 3234"
           ],
-          "description": "LMC 3234 Creative Writing, 3 hours, taken twice depending on topic (6 hours total)."
+          "description": "Taken twice by topic, 6 hours total."
         },
         {
           "type": "choose",

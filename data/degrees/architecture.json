@@ -9,12 +9,10 @@
     "https://catalog.gatech.edu/programs/architecture-bs/"
   ],
   "notes": [
-    "Pass/fail is allowed for Free Electives only.",
-    "Every architectural design studio (ARCH 1016, 1017, 2016, 2017, 3016, 3017, 4016, 4017) requires a grade of C or higher. International Plan students must also complete each studio with a C or above to move forward in the sequence.",
-    "Catalog footnote 2: a cluster option of 11 hours of Architecture courses with a grade of C or higher may be used in place of ARCH 4016 and ARCH 4017 (5 + 6 = 11 hours). This requires advisor approval; it is encoded here as the standard ARCH 4016 + ARCH 4017 pair.",
-    "International Plan (optional): students need a minimum 2.5 GPA at the time of application, and may not study abroad until the first four foundational studios are complete. Its requirements (foreign language proficiency, globally focused courses, international experience, capstone) are not itemized on the catalog page, so they are not encoded here.",
-    "The catalog's MATH 1553 (Introduction to Linear Algebra) is listed at 2 credit hours, which is what the catalog table totals (124) assume.",
-    "The catalog page has no concentrations, tracks or options; the program page has a 'Designators and Options' tab that contains only the International Plan description."
+    "Pass/fail only for free electives.",
+    "All studios (ARCH 1016-4017) require min grade C.",
+    "An approved 11-hour Architecture cluster may replace ARCH 4016 and 4017.",
+    "MATH 1553 counts as 2 credit hours here."
   ],
   "groups": [
     {
@@ -69,7 +67,7 @@
           "pool": {
             "flag": "humanities"
           },
-          "description": "Any approved Humanities (HUM) course (6 hours)"
+          "description": "Any HUM course"
         },
         {
           "type": "course",
@@ -93,7 +91,7 @@
               "NEUR"
             ]
           },
-          "description": "Any approved Core IMPACTS Technology, Mathematics & Sciences lab science courses (8 hours)."
+          "description": "Any lab science courses"
         },
         {
           "type": "course",
@@ -116,7 +114,7 @@
           "pool": {
             "flag": "social-science"
           },
-          "description": "Any approved Social Science (SS) course (9 hours)"
+          "description": "Any SS course"
         }
       ]
     },
@@ -196,13 +194,13 @@
           "type": "course",
           "course": "ARCH 4016",
           "minGrade": "C",
-          "note": "Catalog footnote 2: an approved 11-hour cluster of Architecture courses (grade C or higher) may replace ARCH 4016 and ARCH 4017; see advisor."
+          "note": "An approved 11-hour Architecture cluster (min C) may replace ARCH 4016 + 4017."
         },
         {
           "type": "course",
           "course": "ARCH 4017",
           "minGrade": "C",
-          "note": "Catalog footnote 2: an approved 11-hour cluster of Architecture courses (grade C or higher) may replace ARCH 4016 and ARCH 4017; see advisor."
+          "note": "An approved 11-hour Architecture cluster (min C) may replace ARCH 4016 + 4017."
         },
         {
           "type": "course",
@@ -221,7 +219,7 @@
           "pool": {
             "any": true
           },
-          "description": "Any courses (pass/fail allowed)."
+          "description": "Any courses; pass/fail allowed."
         }
       ]
     }

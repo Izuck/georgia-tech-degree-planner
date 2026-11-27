@@ -11,77 +11,288 @@
     "https://www.cc.gatech.edu/student-alerts"
   ],
   "notes": [
-    "Every student picks TWO of nine threads; the catalog publishes one page per thread pair (all show 126 total hours = 124 + 2-hour Wellness). The thread groups below were derived by comparing 15 pair pages; where two threads share a course (e.g. CS 2110, CS 2200, CS 3510) it only needs to be taken once, and the free-elective hours grow accordingly.",
-    "All required CS courses, whether Thread or non-Thread, and all courses required for a Thread (CS or non-CS), must be completed with a C or better.",
-    "Except free electives, all coursework must be taken for a letter grade. Up to 6 hours of free electives may be pass/fail.",
-    "No 1000- or 2000-level HPS hours or precalculus hours (currently MATH 1113) may be used as free electives, and no course covering the same material as another course in the plan can be a free elective.",
-    "Two of the three lab sciences MUST form a sequence (the 8 lab-science hours plus PHYS 2211 are the three labs).",
-    "Two credit hours of MATH 1554 may count along with MATH 2550 to give 18 credit hours of Field of Study.",
-    "PSYC 1101 is highly encouraged (not required since the 2025-2026 catalog) for the AI and People threads because it is a prerequisite to other required courses; it satisfies a Social Science requirement.",
-    "College of Computing student alerts (cc.gatech.edu/student-alerts): MATH 3235 + MATH 3236 (both) may be used for the Probability/Statistics requirement (extra 3 hours count as free electives); double majors with MATH cannot declare Modeling-Simulation or Theory as a thread; CS 1100 is letter-grade only from fall 2026.",
-    "Catalog footnotes are pair-specific in places (e.g. CS 4261, CS 3630, CS 4476, CS 4605, CS 4641, CS 4460 and CS 4726 can double-count between two requirements, in which case extra thread-elective or free-elective hours are added). See each thread's notes and re-check the specific pair page."
+    "Pick two of nine threads; a course shared by both is taken once. Details: https://catalog.gatech.edu/programs/computer-science-bs/",
+    "Min grade C in all required CS and thread courses.",
+    "Letter grade required, except up to 6 hours of free electives.",
+    "No 1000/2000-level HPS, MATH 1113 or duplicate-content courses as free electives.",
+    "Two of the three lab sciences must form a sequence.",
+    "PSYC 1101 recommended for the AI and People threads.",
+    "Double majors with MATH cannot take the Modeling-Simulation or Theory thread. Details: https://www.cc.gatech.edu/student-alerts",
+    "Some courses double-count within a thread pair; check the pair page."
   ],
   "groups": [
-    { "id": "wellness", "name": "Wellness Requirement", "items": [
-      { "type": "choose", "label": "Wellness (2 hours)", "count": 1, "options": ["APPH 1040", "APPH 1050", "APPH 1060"] }
-    ]},
-    { "id": "core-institutional", "name": "Core IMPACTS - Institutional Priority", "items": [
-      { "type": "course", "course": "CS 1301", "minGrade": "C" }
-    ]},
-    { "id": "core-math", "name": "Core IMPACTS - Mathematics and Quantitative Skills", "items": [
-      { "type": "course", "course": "MATH 1552" }
-    ]},
-    { "id": "core-polisci", "name": "Core IMPACTS - Political Science and U.S. History", "items": [
-      { "type": "choose", "label": "Political Science and U.S. History", "count": 1, "options": ["HIST 2111", "HIST 2112", "INTA 1200", "POL 1101", "PUBP 3000"] }
-    ]},
-    { "id": "core-humanities", "name": "Core IMPACTS - Arts, Humanities, and Ethics", "items": [
-      { "type": "credits", "label": "Any HUM", "credits": 6, "pool": { "flag": "humanities" }, "description": "Any approved Humanities (HUM) courses, 6 hours" }
-    ]},
-    { "id": "core-writing", "name": "Core IMPACTS - Communicating in Writing", "items": [
-      { "type": "course", "course": "ENGL 1101" },
-      { "type": "course", "course": "ENGL 1102" }
-    ]},
-    { "id": "core-tms", "name": "Core IMPACTS - Technology, Mathematics, and Sciences", "items": [
-      { "type": "credits", "label": "Lab Science", "credits": 8, "pool": { "subjects": ["BIOL", "CHEM", "EAS", "PHYS"] },
-        "description": "8 hours of approved lab science. Together with PHYS 2211 (Field of Study) these are the three labs; two of the three must be a sequence.",
-        "note": "The catalog degree page does not list the approved lab courses; the subject pool is an approximation." },
-      { "type": "course", "course": "MATH 1551" },
-      { "type": "choose", "label": "Linear Algebra", "count": 1, "options": ["MATH 1554", "MATH 1564"] }
-    ]},
-    { "id": "core-social", "name": "Core IMPACTS - Social Sciences", "items": [
-      { "type": "credits", "label": "Any SS", "credits": 9, "pool": { "flag": "social-science" }, "description": "Any approved Social Sciences (SS) courses, 9 hours" }
-    ]},
-    { "id": "field-of-study", "name": "Field of Study", "items": [
-      { "type": "course", "course": "PHYS 2211", "minGrade": "C", "note": "Counts as one of the three labs (two of the three labs must be a sequence)." },
-      { "type": "course", "course": "CS 1100", "minGrade": "C" },
-      { "type": "course", "course": "CS 1331", "minGrade": "C" },
-      { "type": "course", "course": "CS 1332", "minGrade": "C" },
-      { "type": "choose", "label": "Discrete Mathematics", "count": 1, "options": ["CS 2050", "CS 2051"] },
-      { "type": "course", "course": "MATH 2550", "note": "Two credit hours of MATH 1554 may count with MATH 2550 to give 18 hours of Field of Study." }
-    ]},
-    { "id": "major", "name": "Major Requirements", "items": [
-      { "type": "course", "course": "CS 2340", "minGrade": "C" },
-      { "type": "choose", "label": "Professionalism/Ethics", "count": 1, "options": ["CS 3001", "CS 4001", "CS 4002", "CS 4003", "CS 4726", "SLS 3110"],
-        "note": "Student alerts: CS 3001 is the standard course; CS 4001 is abroad programs only. With the Cybersecurity & Privacy thread, CS 4726 counts for Ethics OR Society and Systems, not both." },
-      { "type": "choose", "label": "Junior Design Options (Capstone) - 6 hours count as major requirements", "count": 1,
-        "options": [
-          ["LMC 3432", "LMC 3431", "CS 3311", "CS 3312"],
-          ["VIP 3600", "VIP 3601", "VIP 3602", "LMC 3403"],
-          ["CS 4699", "LMC 3403"],
-          ["CS 2701", "CS 4699", "LMC 3403"],
-          ["CS 4723", "LMC 3403"]
-        ],
-        "note": "Pick one option and do not change. Option 1 = LMC 3432, LMC 3431, CS 3311, CS 3312. Option 2 = ECE VIP courses (at least three semesters, VIP 1+2+3 = 5 hours) + LMC 3403 (8 VIP hours; overage may be free electives); the VIP course IDs listed are placeholders, actual VIP courses vary by team. Option 3 = satisfy the Georgia Tech Research Option (CS 4699 listed only as a placeholder). Option 4 (CREATE-X) = CS 2701 (3) + CS 4699-I2P (3) + LMC 3403 (3), OR CS 4699-I2P (6) + LMC 3403 (3); at least 3 of the CS 4699 hours must be I2P; the extra 3 hours can be free electives. Option 5 = CS 4723 (3) + LMC 3403 (3). Option 5 is not listed on the Theory & Systems and Architecture or Theory & People pages. Spring 2027 special capstone options per student alerts: CX 3803 + CS 3803 (6 hours), or CS 4803 section ICD + LMC 3403/CS 3803 (6 hours)." }
-    ]},
-    { "id": "other-required", "name": "Other Required Courses", "items": [
-      { "type": "course", "course": "MATH 3012", "minGrade": "C" },
-      { "type": "choose", "label": "Probability and Statistics", "count": 1,
-        "options": ["MATH 3215", "MATH 3670", "CEE 3770", "ISYE 3770", ["ISYE 2027", "ISYE 3030"], ["MATH 3235", "MATH 3236"]],
-        "note": "Catalog: MATH 3215, MATH 3670, CEE 3770, ISYE 3770, or ISYE 2027 + ISYE 3030. MATH 3235 + MATH 3236 is an additional option per College of Computing student alerts (extra 3 hours become free electives)." }
-    ]},
-    { "id": "free-electives", "name": "Free Electives", "items": [
-      { "type": "fill", "label": "Free Electives", "description": "Enough hours to reach 126 total. Catalog shows 3 to 17 hours depending on the thread pair (the more courses two threads share, the more free electives). Up to 6 hours may be pass/fail." }
-    ]}
+    {
+      "id": "wellness",
+      "name": "Wellness Requirement",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Wellness (2 hours)",
+          "count": 1,
+          "options": [
+            "APPH 1040",
+            "APPH 1050",
+            "APPH 1060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-institutional",
+      "name": "Core IMPACTS - Institutional Priority",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 1301",
+          "minGrade": "C"
+        }
+      ]
+    },
+    {
+      "id": "core-math",
+      "name": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 1552"
+        }
+      ]
+    },
+    {
+      "id": "core-polisci",
+      "name": "Core IMPACTS - Political Science and U.S. History",
+      "items": [
+        {
+          "type": "choose",
+          "label": "Political Science and U.S. History",
+          "count": 1,
+          "options": [
+            "HIST 2111",
+            "HIST 2112",
+            "INTA 1200",
+            "POL 1101",
+            "PUBP 3000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-humanities",
+      "name": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any HUM",
+          "credits": 6,
+          "pool": {
+            "flag": "humanities"
+          },
+          "description": "Any approved HUM courses."
+        }
+      ]
+    },
+    {
+      "id": "core-writing",
+      "name": "Core IMPACTS - Communicating in Writing",
+      "items": [
+        {
+          "type": "course",
+          "course": "ENGL 1101"
+        },
+        {
+          "type": "course",
+          "course": "ENGL 1102"
+        }
+      ]
+    },
+    {
+      "id": "core-tms",
+      "name": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Lab Science",
+          "credits": 8,
+          "pool": {
+            "subjects": [
+              "BIOL",
+              "CHEM",
+              "EAS",
+              "PHYS"
+            ]
+          },
+          "description": "Any approved lab science.",
+          "note": "Approximate: catalog lists no specific courses."
+        },
+        {
+          "type": "course",
+          "course": "MATH 1551"
+        },
+        {
+          "type": "choose",
+          "label": "Linear Algebra",
+          "count": 1,
+          "options": [
+            "MATH 1554",
+            "MATH 1564"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-social",
+      "name": "Core IMPACTS - Social Sciences",
+      "items": [
+        {
+          "type": "credits",
+          "label": "Any SS",
+          "credits": 9,
+          "pool": {
+            "flag": "social-science"
+          },
+          "description": "Any approved SS courses."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "name": "Field of Study",
+      "items": [
+        {
+          "type": "course",
+          "course": "PHYS 2211",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "CS 1100",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "CS 1331",
+          "minGrade": "C"
+        },
+        {
+          "type": "course",
+          "course": "CS 1332",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Discrete Mathematics",
+          "count": 1,
+          "options": [
+            "CS 2050",
+            "CS 2051"
+          ]
+        },
+        {
+          "type": "course",
+          "course": "MATH 2550"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "name": "Major Requirements",
+      "items": [
+        {
+          "type": "course",
+          "course": "CS 2340",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Professionalism/Ethics",
+          "count": 1,
+          "options": [
+            "CS 3001",
+            "CS 4001",
+            "CS 4002",
+            "CS 4003",
+            "CS 4726",
+            "SLS 3110"
+          ],
+          "note": "CS 4001 is abroad programs only. CS 4726 counts for ethics or Society and Systems, not both."
+        },
+        {
+          "type": "choose",
+          "label": "Junior Design Options (Capstone)",
+          "count": 1,
+          "options": [
+            [
+              "LMC 3432",
+              "LMC 3431",
+              "CS 3311",
+              "CS 3312"
+            ],
+            [
+              "VIP 3600",
+              "VIP 3601",
+              "VIP 3602",
+              "LMC 3403"
+            ],
+            [
+              "CS 4699",
+              "LMC 3403"
+            ],
+            [
+              "CS 2701",
+              "CS 4699",
+              "LMC 3403"
+            ],
+            [
+              "CS 4723",
+              "LMC 3403"
+            ]
+          ],
+          "note": "Pick one option and keep it. VIP and CS 4699 courses are placeholders. Details: https://catalog.gatech.edu/programs/computer-science-bs/"
+        }
+      ]
+    },
+    {
+      "id": "other-required",
+      "name": "Other Required Courses",
+      "items": [
+        {
+          "type": "course",
+          "course": "MATH 3012",
+          "minGrade": "C"
+        },
+        {
+          "type": "choose",
+          "label": "Probability and Statistics",
+          "count": 1,
+          "options": [
+            "MATH 3215",
+            "MATH 3670",
+            "CEE 3770",
+            "ISYE 3770",
+            [
+              "ISYE 2027",
+              "ISYE 3030"
+            ],
+            [
+              "MATH 3235",
+              "MATH 3236"
+            ]
+          ],
+          "note": "MATH 3235 + MATH 3236 also allowed (extra 3 hours become free electives)."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "name": "Free Electives",
+      "items": [
+        {
+          "type": "fill",
+          "label": "Free Electives",
+          "description": "Up to 6 hours pass/fail."
+        }
+      ]
+    }
   ],
   "concentrations": {
     "label": "Thread",
@@ -89,158 +300,612 @@
     "required": true,
     "options": [
       {
-        "id": "cybersecurity-privacy", "name": "Cybersecurity and Privacy",
-        "sources": ["https://catalog.gatech.edu/programs/cybersecurity-privacy-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/cybersecurity-privacy-media-computer-science-bs/", "https://catalog.gatech.edu/programs/cybersecurity-privacy-theory-computer-science-bs/"],
-        "notes": [
-          "Derived from the Embedded Devices, Media and Theory pair pages. Launched in the 2024-2025 catalog.",
-          "CS 3510/3511 appears as a fixed requirement on the Embedded Devices & Cybersecurity page and on Theory & Cybersecurity (via Theory) but NOT on the Media & Cybersecurity page.",
-          "CS 4726 satisfies the Professionalism/Ethics requirement or Society and Systems, but not both.",
-          "Student alerts: CS 4271 (Cybersecurity of Autonomous Vehicles) is approved for Society and Systems."
+        "id": "cybersecurity-privacy",
+        "name": "Cybersecurity and Privacy",
+        "sources": [
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-media-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-theory-computer-science-bs/"
         ],
-        "groups": [ { "id": "cyber", "name": "Cybersecurity and Privacy Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "course", "course": "CS 2200", "minGrade": "C" },
-          { "type": "course", "course": "CS 3235", "minGrade": "C" },
-          { "type": "course", "course": "CS 3237", "minGrade": "C" },
-          { "type": "credits", "label": "Society and Systems", "credits": 9, "options": ["CS 4117", "CS 4238", "CS 4239", "CS 4243", "CS 4262", "CS 4263", "CS 4265", "CS 4267", "CS 4725", "CS 4726"], "description": "At least nine credit hours from the list (CS 4271 also approved per student alerts)" }
-        ]} ]
+        "notes": [
+          "CS 4726 counts for ethics or Society and Systems, not both."
+        ],
+        "groups": [
+          {
+            "id": "cyber",
+            "name": "Cybersecurity and Privacy Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 2200",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 3235",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 3237",
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Society and Systems",
+                "credits": 9,
+                "options": [
+                  "CS 4117",
+                  "CS 4238",
+                  "CS 4239",
+                  "CS 4243",
+                  "CS 4262",
+                  "CS 4263",
+                  "CS 4265",
+                  "CS 4267",
+                  "CS 4725",
+                  "CS 4726"
+                ],
+                "description": "CS 4271 also approved."
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "embedded-devices", "name": "Embedded Devices",
-        "sources": ["https://catalog.gatech.edu/programs/embedded-devices-information-internetworks-computer-science-bs/", "https://catalog.gatech.edu/programs/theory-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/media-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/people-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/systems-architecture-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/modeling-simulation-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/cybersecurity-privacy-embedded-devices-computer-science-bs/"],
-        "notes": [
-          "Renamed from Devices to Embedded Devices in the 2026-2027 catalog.",
-          "Algorithm Fundamentals is shown as a choice (CS 3240/3510/3511) on the Embedded Devices & Media and & People pages; on pairs where the partner thread requires CS 3510/3511 (Information Internetworks, Theory, Systems and Architecture, AI, Cybersecurity, Modeling-Simulation) the page lists CS 3510 or 3511 directly.",
-          "Overlap rules: with Information Internetworks, if CS 4261 is completed an additional 3-hour Thread Elective is required (list: CS 3220, 3240, 3600, 3630, 3651, 4210, 4220, 4235, 4251, 4365, 4400, 4420, 4440, 4470, 4495, 4605, 4641, 4649, 4675, or ECE 4180). With AI, CS 3630 satisfies both Devices in the Real World and Embodied Intelligence (+3 free hours); CS 4476 satisfies Devices in the Real World and one Approaches to Intelligence course (+3 free hours). With People, CS 4605 satisfies both Devices in the Real World and one Human-Centered Technology (+3 free hours).",
-          "Student alerts: CS 4476 is approved for Devices in the Real World."
+        "id": "embedded-devices",
+        "name": "Embedded Devices",
+        "sources": [
+          "https://catalog.gatech.edu/programs/embedded-devices-information-internetworks-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/theory-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/media-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/people-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/systems-architecture-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/modeling-simulation-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-embedded-devices-computer-science-bs/"
         ],
-        "groups": [ { "id": "devices", "name": "Embedded Devices Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "course", "course": "CS 2200", "minGrade": "C" },
-          { "type": "course", "course": "CS 3251", "minGrade": "C" },
-          { "type": "course", "course": "ECE 2031", "minGrade": "C" },
-          { "type": "choose", "label": "Algorithm Fundamentals", "count": 1, "options": ["CS 3240", "CS 3510", "CS 3511"] },
-          { "type": "choose", "label": "Building Devices (4 hours)", "count": 1, "options": ["CS 3651", "ECE 4180"] },
-          { "type": "choose", "label": "Devices in the Real World", "count": 1, "options": ["CS 3630", "CS 4261", "CS 4605", "CS 4476"] }
-        ]} ]
+        "notes": [
+          "Some courses double-count with partner threads (extra electives added). Details: https://catalog.gatech.edu/programs/computer-science-bs/"
+        ],
+        "groups": [
+          {
+            "id": "devices",
+            "name": "Embedded Devices Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 2200",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 3251",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "ECE 2031",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Algorithm Fundamentals",
+                "count": 1,
+                "options": [
+                  "CS 3240",
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Building Devices (4 hours)",
+                "count": 1,
+                "options": [
+                  "CS 3651",
+                  "ECE 4180"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Devices in the Real World",
+                "count": 1,
+                "options": [
+                  "CS 3630",
+                  "CS 4261",
+                  "CS 4605",
+                  "CS 4476"
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "information-internetworks", "name": "Information Internetworks",
-        "sources": ["https://catalog.gatech.edu/programs/embedded-devices-information-internetworks-computer-science-bs/", "https://catalog.gatech.edu/programs/people-information-internetworks-computer-science-bs/"],
-        "notes": [
-          "On the Embedded Devices & Information Internetworks page CS 3251 is already required by Devices, so Introduction to Information Management is a single choice of CS 3235 or CS 4400 and a 3-hour Thread Elective is added (list in the Embedded Devices thread notes).",
-          "Student alerts: CS 3235 replaces CS 4235; CS 4423 is approved for Advanced Information Management."
+        "id": "information-internetworks",
+        "name": "Information Internetworks",
+        "sources": [
+          "https://catalog.gatech.edu/programs/embedded-devices-information-internetworks-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/people-information-internetworks-computer-science-bs/"
         ],
-        "groups": [ { "id": "ii", "name": "Information Internetworks Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "course", "course": "CS 2200", "minGrade": "C" },
-          { "type": "choose", "label": "Design and Analysis of Algorithms", "count": 1, "options": ["CS 3510", "CS 3511"] },
-          { "type": "credits", "label": "Introduction to Information Management", "credits": 6, "options": ["CS 3235", "CS 3251", "CS 4400"], "description": "Six credit hours from CS 3235, CS 3251, CS 4400" },
-          { "type": "choose", "label": "Advanced Information Management", "count": 1, "options": ["CS 3235", "CS 3251", "CS 4251", "CS 4261", "CS 4262", "CS 4365", "CS 4400", "CS 4420", "CS 4440", "CS 4675"], "note": "CS 3235, CS 3251 and CS 4400 only if not used for Introduction to Information Management. CS 4423 also approved per student alerts." }
-        ]} ]
+        "notes": [
+          "With Embedded Devices, CS 3251 is already required; add a 3-hour thread elective.",
+          "CS 3235 replaces CS 4235."
+        ],
+        "groups": [
+          {
+            "id": "ii",
+            "name": "Information Internetworks Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 2200",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Design and Analysis of Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Introduction to Information Management",
+                "credits": 6,
+                "options": [
+                  "CS 3235",
+                  "CS 3251",
+                  "CS 4400"
+                ],
+                "description": "Six hours from CS 3235, 3251, 4400."
+              },
+              {
+                "type": "choose",
+                "label": "Advanced Information Management",
+                "count": 1,
+                "options": [
+                  "CS 3235",
+                  "CS 3251",
+                  "CS 4251",
+                  "CS 4261",
+                  "CS 4262",
+                  "CS 4365",
+                  "CS 4400",
+                  "CS 4420",
+                  "CS 4440",
+                  "CS 4675"
+                ],
+                "note": "CS 3235, 3251, 4400 only if not used above. CS 4423 also approved."
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "artificial-intelligence", "name": "Artificial Intelligence",
-        "sources": ["https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/modeling-simulation-artificial-intelligence-computer-science-bs/", "https://catalog.gatech.edu/programs/media-artificial-intelligence-computer-science-bs/"],
-        "notes": [
-          "Renamed from Intelligence to Artificial Intelligence in the 2026-2027 catalog.",
-          "Student alerts: CS 4644 approved for Approaches to Intelligence; CS 4510 is required for the AI & Theory combination; PSYC 1101 highly recommended.",
-          "With Modeling-Simulation, CS 4641 counts toward both Approaches to Intelligence and Computational Science and Engineering (+3 free elective hours).",
-          "The AI & Media page lists 'CS 1301 or CS 1315 Introduction to Media Computation' for the intro computing requirement; other pages list only CS 1301."
+        "id": "artificial-intelligence",
+        "name": "Artificial Intelligence",
+        "sources": [
+          "https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/modeling-simulation-artificial-intelligence-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/media-artificial-intelligence-computer-science-bs/"
         ],
-        "groups": [ { "id": "ai", "name": "Artificial Intelligence Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "choose", "label": "Design and Analysis of Algorithms", "count": 1, "options": ["CS 3510", "CS 3511"] },
-          { "type": "course", "course": "CS 3600", "minGrade": "C" },
-          { "type": "choose", "label": "Embodied Intelligence", "count": 1, "options": ["CS 3630", "CS 3790", "PSYC 3040"] },
-          { "type": "credits", "label": "Approaches to Intelligence", "credits": 9, "options": ["CS 4476", "CS 4510", "CS 4635", "CS 4641", "CS 4644", "CS 4646", "CS 4649", "CS 4650", "CS 4731"], "description": "Three courses (9 hours) from the list" }
-        ]} ]
+        "notes": [
+          "CS 4510 required for AI with Theory.",
+          "With Modeling-Simulation, CS 4641 counts for both lists (+3 free hours)."
+        ],
+        "groups": [
+          {
+            "id": "ai",
+            "name": "Artificial Intelligence Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Design and Analysis of Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "CS 3600",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Embodied Intelligence",
+                "count": 1,
+                "options": [
+                  "CS 3630",
+                  "CS 3790",
+                  "PSYC 3040"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Approaches to Intelligence",
+                "credits": 9,
+                "options": [
+                  "CS 4476",
+                  "CS 4510",
+                  "CS 4635",
+                  "CS 4641",
+                  "CS 4644",
+                  "CS 4646",
+                  "CS 4649",
+                  "CS 4650",
+                  "CS 4731"
+                ],
+                "description": "Three from the list."
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "media", "name": "Media",
-        "sources": ["https://catalog.gatech.edu/programs/media-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/media-people-computer-science-bs/", "https://catalog.gatech.edu/programs/media-artificial-intelligence-computer-science-bs/", "https://catalog.gatech.edu/programs/cybersecurity-privacy-media-computer-science-bs/"],
-        "notes": [
-          "Media Architectures (CS 2110 or CS 2261) is satisfied by CS 2110 when the partner thread (Devices, AI, Cybersecurity...) already requires it.",
-          "On the Media & People page: if CS 4460 is completed, one Media Technologies and one Human-Centered Technology requirement are fulfilled and an additional 3-hour Thread Elective is required (list: CS 2110, 2261, 3240, 3510, 3790, 4455, 4464, 4470, 4472, 4475, 4496, 4590, 4605, 4660, 4665, 4670, 4690, 4770, 4745, PSYC 2020, 2210, 2760, 3012, 3040, 4090, 4260).",
-          "Student alerts: CS 4497 approved for Media Technology; CS 4458 approved as a Thread Elective."
+        "id": "media",
+        "name": "Media",
+        "sources": [
+          "https://catalog.gatech.edu/programs/media-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/media-people-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/media-artificial-intelligence-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-media-computer-science-bs/"
         ],
-        "groups": [ { "id": "media", "name": "Media Thread", "items": [
-          { "type": "choose", "label": "Media Architectures (4 hours)", "count": 1, "options": ["CS 2110", "CS 2261"] },
-          { "type": "credits", "label": "Media Technologies", "credits": 9, "options": ["CS 3451", "CS 4455", "CS 4460", "CS 4464", "CS 4475", "CS 4488", "CS 4496", "CS 4590"], "description": "Three courses (9 hours) from the list (CS 4497 also approved per student alerts)" }
-        ]} ]
+        "notes": [
+          "CS 2110 satisfies Media Architectures if the partner thread requires it.",
+          "With People, CS 4460 fills one Media Technologies and one Human-Centered Technology slot (+3-hour thread elective)."
+        ],
+        "groups": [
+          {
+            "id": "media",
+            "name": "Media Thread",
+            "items": [
+              {
+                "type": "choose",
+                "label": "Media Architectures (4 hours)",
+                "count": 1,
+                "options": [
+                  "CS 2110",
+                  "CS 2261"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Media Technologies",
+                "credits": 9,
+                "options": [
+                  "CS 3451",
+                  "CS 4455",
+                  "CS 4460",
+                  "CS 4464",
+                  "CS 4475",
+                  "CS 4488",
+                  "CS 4496",
+                  "CS 4590"
+                ],
+                "description": "CS 4497 also approved."
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "modeling-simulation", "name": "Modeling and Simulation",
-        "sources": ["https://catalog.gatech.edu/programs/modeling-simulation-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/modeling-simulation-artificial-intelligence-computer-science-bs/", "https://catalog.gatech.edu/programs/modeling-simulation-people-computer-science-bs/"],
-        "notes": [
-          "Double majors with MATH cannot declare Modeling-Simulation as a thread (student alerts).",
-          "With AI, CS 4641 counts toward both lists and 3 extra free-elective hours are added."
+        "id": "modeling-simulation",
+        "name": "Modeling and Simulation",
+        "sources": [
+          "https://catalog.gatech.edu/programs/modeling-simulation-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/modeling-simulation-artificial-intelligence-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/modeling-simulation-people-computer-science-bs/"
         ],
-        "groups": [ { "id": "modsim", "name": "Modeling and Simulation Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "course", "course": "CS 2200", "minGrade": "C" },
-          { "type": "choose", "label": "Design and Analysis of Algorithms", "count": 1, "options": ["CS 3510", "CS 3511"] },
-          { "type": "course", "course": "MATH 2552", "minGrade": "C" },
-          { "type": "credits", "label": "Computational Science and Engineering", "credits": 6, "options": ["CS 4641", "CX 4140", "CX 4220", "CX 4230", "CX 4640"], "description": "Two courses (6 hours) from the list" }
-        ]} ]
+        "notes": [
+          "Not open to double majors with MATH.",
+          "With AI, CS 4641 counts for both lists (+3 free hours)."
+        ],
+        "groups": [
+          {
+            "id": "modsim",
+            "name": "Modeling and Simulation Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 2200",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Design and Analysis of Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "MATH 2552",
+                "minGrade": "C"
+              },
+              {
+                "type": "credits",
+                "label": "Computational Science and Engineering",
+                "credits": 6,
+                "options": [
+                  "CS 4641",
+                  "CX 4140",
+                  "CX 4220",
+                  "CX 4230",
+                  "CX 4640"
+                ],
+                "description": "Two from the list."
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "people", "name": "People",
-        "sources": ["https://catalog.gatech.edu/programs/people-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/media-people-computer-science-bs/", "https://catalog.gatech.edu/programs/theory-people-computer-science-bs/", "https://catalog.gatech.edu/programs/modeling-simulation-people-computer-science-bs/", "https://catalog.gatech.edu/programs/people-information-internetworks-computer-science-bs/"],
-        "notes": [
-          "PSYC 1101 is highly encouraged. PSYC 2012 replaced PSYC 2015 (3 hours, no lab).",
-          "CS 3751 covers the same material as CS 3750 in a different format.",
-          "Student alerts: LING 2100 approved for Social/Behavioral Science for Computing and as a Thread Elective; CS 4711 (CS 4803 HSI) approved for Human-Centered Technology; CS 4458 approved as a Thread Elective."
+        "id": "people",
+        "name": "People",
+        "sources": [
+          "https://catalog.gatech.edu/programs/people-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/media-people-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/theory-people-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/modeling-simulation-people-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/people-information-internetworks-computer-science-bs/"
         ],
-        "groups": [ { "id": "people", "name": "People Thread", "items": [
-          { "type": "course", "course": "PSYC 2012", "minGrade": "C" },
-          { "type": "choose", "label": "Human Computer Interface Design", "count": 1, "options": ["CS 3750", "CS 3751"] },
-          { "type": "credits", "label": "Human-Centered Technology", "credits": 6, "options": ["CS 3790", "CS 4660", "CS 4460", "CS 4470", "CS 4605", "CS 4472", "CS 4711", "CS 4745"], "description": "Two courses (6 hours) from the list" },
-          { "type": "choose", "label": "Social/Behavioral Science for Computing", "count": 1, "options": ["PSYC 2210", "PSYC 2760", "PSYC 3040"] }
-        ]} ]
+        "notes": [
+          "PSYC 2012 replaced PSYC 2015.",
+          "LING 2100 approved for Social/Behavioral Science and as a thread elective."
+        ],
+        "groups": [
+          {
+            "id": "people",
+            "name": "People Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "PSYC 2012",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Human Computer Interface Design",
+                "count": 1,
+                "options": [
+                  "CS 3750",
+                  "CS 3751"
+                ]
+              },
+              {
+                "type": "credits",
+                "label": "Human-Centered Technology",
+                "credits": 6,
+                "options": [
+                  "CS 3790",
+                  "CS 4660",
+                  "CS 4460",
+                  "CS 4470",
+                  "CS 4605",
+                  "CS 4472",
+                  "CS 4711",
+                  "CS 4745"
+                ],
+                "description": "Two from the list."
+              },
+              {
+                "type": "choose",
+                "label": "Social/Behavioral Science for Computing",
+                "count": 1,
+                "options": [
+                  "PSYC 2210",
+                  "PSYC 2760",
+                  "PSYC 3040"
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "systems-architecture", "name": "Systems and Architecture",
-        "sources": ["https://catalog.gatech.edu/programs/systems-architecture-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/theory-systems-architecture-computer-science-bs/"],
-        "notes": ["Derived from the Embedded Devices and Theory pair pages only; the Systems and Architecture & People page (and others) were not fetched."],
-        "groups": [ { "id": "sa", "name": "Systems and Architecture Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "course", "course": "CS 2200", "minGrade": "C" },
-          { "type": "course", "course": "CS 3210", "minGrade": "C" },
-          { "type": "course", "course": "CS 3220", "minGrade": "C" },
-          { "type": "choose", "label": "Design and Analysis of Algorithms", "count": 1, "options": ["CS 3510", "CS 3511"] },
-          { "type": "course", "course": "ECE 2031", "minGrade": "C" },
-          { "type": "choose", "label": "Systems Software Tools", "count": 1, "options": ["CS 3300", "CS 4240"] },
-          { "type": "choose", "label": "Advanced Systems Architectures", "count": 1, "options": ["CS 4210", "CS 4220", "CS 4290"] }
-        ]} ]
+        "id": "systems-architecture",
+        "name": "Systems and Architecture",
+        "sources": [
+          "https://catalog.gatech.edu/programs/systems-architecture-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/theory-systems-architecture-computer-science-bs/"
+        ],
+        "groups": [
+          {
+            "id": "sa",
+            "name": "Systems and Architecture Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 2200",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 3210",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 3220",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Design and Analysis of Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "ECE 2031",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Systems Software Tools",
+                "count": 1,
+                "options": [
+                  "CS 3300",
+                  "CS 4240"
+                ]
+              },
+              {
+                "type": "choose",
+                "label": "Advanced Systems Architectures",
+                "count": 1,
+                "options": [
+                  "CS 4210",
+                  "CS 4220",
+                  "CS 4290"
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "theory", "name": "Theory",
-        "sources": ["https://catalog.gatech.edu/programs/theory-embedded-devices-computer-science-bs/", "https://catalog.gatech.edu/programs/theory-systems-architecture-computer-science-bs/", "https://catalog.gatech.edu/programs/theory-people-computer-science-bs/", "https://catalog.gatech.edu/programs/cybersecurity-privacy-theory-computer-science-bs/"],
-        "notes": [
-          "Double majors with MATH cannot declare Theory as a thread (student alerts). CS 4510 is required in Theory (and AI & Theory).",
-          "Theory & Systems and Architecture lists only junior design options 1-4; Theory & People also omits option 5."
+        "id": "theory",
+        "name": "Theory",
+        "sources": [
+          "https://catalog.gatech.edu/programs/theory-embedded-devices-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/theory-systems-architecture-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/theory-people-computer-science-bs/",
+          "https://catalog.gatech.edu/programs/cybersecurity-privacy-theory-computer-science-bs/"
         ],
-        "groups": [ { "id": "theory", "name": "Theory Thread", "items": [
-          { "type": "course", "course": "CS 2110", "minGrade": "C" },
-          { "type": "choose", "label": "Design and Analysis of Algorithms", "count": 1, "options": ["CS 3510", "CS 3511"] },
-          { "type": "course", "course": "CS 4510", "minGrade": "C" },
-          { "type": "course", "course": "CS 4540", "minGrade": "C" },
-          { "type": "course", "course": "MATH 3406", "minGrade": "C" },
-          { "type": "choose", "label": "Advanced Mathematics", "count": 1, "options": ["MATH 4022", "MATH 4150", "MATH 4032"] }
-        ]} ]
+        "notes": [
+          "Not open to double majors with MATH. CS 4510 required.",
+          "Junior design option 5 is not offered with Systems and Architecture or People."
+        ],
+        "groups": [
+          {
+            "id": "theory",
+            "name": "Theory Thread",
+            "items": [
+              {
+                "type": "course",
+                "course": "CS 2110",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Design and Analysis of Algorithms",
+                "count": 1,
+                "options": [
+                  "CS 3510",
+                  "CS 3511"
+                ]
+              },
+              {
+                "type": "course",
+                "course": "CS 4510",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "CS 4540",
+                "minGrade": "C"
+              },
+              {
+                "type": "course",
+                "course": "MATH 3406",
+                "minGrade": "C"
+              },
+              {
+                "type": "choose",
+                "label": "Advanced Mathematics",
+                "count": 1,
+                "options": [
+                  "MATH 4022",
+                  "MATH 4150",
+                  "MATH 4032"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   },
   "courseInfo": {
-    "CS 3240": { "title": "Languages and Computation", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms; CS 4510 is the only complexity option per student alerts." },
-    "CS 4002": { "title": "Robots and Society", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms. Credits taken from the catalog's 3-hour ethics line." },
-    "CS 4003": { "title": "AI, Ethics, and Society", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms. Credits taken from the catalog's 3-hour ethics line." },
-    "CS 4464": { "title": "Computational Journalism", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms." },
-    "CS 4646": { "title": "Machine Learning for Trading", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms." },
-    "SLS 3110": { "title": "Technology and Sustainable Community Development", "credits": 3, "note": "Listed in the catalog but not scheduled in the last 11 terms. Credits taken from the catalog's 3-hour ethics line." },
-    "CS 4001": { "note": "Student alerts: satisfies the ethics requirement only through abroad programs." },
-    "CS 1100": { "note": "Restricted to CS, CM and MACS students; letter grade only effective fall 2026 (College of Computing student alerts)." },
-    "CS 4699": { "note": "Used in the CREATE-X (I2P) junior design option: at least 3 of the 6 hours must be I2P. Also used for the research option." }
+    "CS 3240": {
+      "title": "Languages and Computation",
+      "credits": 3,
+      "note": "Not in recent schedules; CS 4510 is the only complexity option."
+    },
+    "CS 4002": {
+      "title": "Robots and Society",
+      "credits": 3,
+      "note": "Not in recent schedules."
+    },
+    "CS 4003": {
+      "title": "AI, Ethics, and Society",
+      "credits": 3,
+      "note": "Not in recent schedules."
+    },
+    "CS 4464": {
+      "title": "Computational Journalism",
+      "credits": 3,
+      "note": "Not in recent schedules."
+    },
+    "CS 4646": {
+      "title": "Machine Learning for Trading",
+      "credits": 3,
+      "note": "Not in recent schedules."
+    },
+    "SLS 3110": {
+      "title": "Technology and Sustainable Community Development",
+      "credits": 3,
+      "note": "Not in recent schedules."
+    },
+    "CS 4001": {
+      "note": "Ethics requirement only via abroad programs."
+    },
+    "CS 1100": {
+      "note": "CS, CM and MACS students only; letter grade only from fall 2026."
+    },
+    "CS 4699": {
+      "note": "CREATE-X junior design option: at least 3 of the 6 hours must be I2P."
+    }
   }
 }

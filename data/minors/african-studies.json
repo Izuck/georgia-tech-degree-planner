@@ -11,14 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-african-studies/"
   ],
   "notes": [
-    "Offered jointly by the Schools of Economics; Literature, Media, and Communication; Modern Languages; Public Policy; and the Sam Nunn School of International Affairs. Declare with the minor change form via the Student Advisor in Modern Languages.",
-    "Of the four 3-credit electives (12 hours): at least two language courses (6 credits) in the same target language (Arabic, French, Portuguese, Swahili or Wolof) at 1000-level or above are required; all four electives (12 credits) may be language courses, in up to two different languages. Only 6 credits of 1000-/2000-level courses may count toward the minor.",
-    "Up to two electives (6 credits) may be English-language courses on African, African-American and other African-diaspora topics (list B.1). One of those B.1 courses may be replaced by one 3-credit English course on topics and skills essential to understanding Africa (list B.2; up to 3 credits from B.2).",
-    "Other courses may count with approval of the African Studies minor advisor or the ADUS/DUS in Modern Languages: other 3000/4000-level Arabic courses; other 3000/4000-level French or Portuguese courses taught with 50% or more content on Africa; any 3000/4000-level Swahili or Wolof course; other (non-ML) Ivan Allen College courses with 50% or more content on Africa/African diaspora (B.1) or on topics and skills essential to working in Africa (B.2). The catalog footnote numbers on this page are misaligned with the headings; the rules are recorded here as stated.",
-    "A maximum of 6 credit hours of Special Topics (with more than 50% content on Africa and African diasporas) is allowed. The Special Topics, Special Problems, internship and research rows (ARBC 4694-4902) are listed under Arabic.",
-    "Study abroad and internship courses may be approved by the minor advisor or ADUS/DUS if they take place in Africa and/or include topics on Africa and its diasporas (an Atlanta community internship related to African-American or African-diaspora topics is also fine).",
-    "Transfer credit: no more than 6 credit hours may be completed at another university (differs from the Institute default of 3), and this must be approved by the minor advisor or ADUS/DUS.",
-    "There are no prerequisites for ML courses (placement tests are used instead)."
+    "12 hours; at least two courses in one language, up to two languages.",
+    "Max 6 credits at 1000/2000 level and 6 transfer hours."
   ],
   "groups": [
     {
@@ -34,15 +28,13 @@
             "FREN 3420",
             "SWAH 3420",
             "WOLO 3420"
-          ],
-          "note": "Catalog lists the course as ARBC/FREN/PORT/SWAH/WOLO 3420; a PORT 3420 section is not in the course index, so only the four cross-lists found there are offered."
+          ]
         }
       ]
     },
     {
       "id": "electives",
       "name": "Electives",
-      "notes": "12 credit hours (four courses).",
       "items": [
         {
           "type": "credits",
@@ -95,12 +87,12 @@
             "WOLO 2001",
             "WOLO 2002"
           ],
-          "description": "At least two courses (6 credits) in the SAME target language (Arabic, French, Portuguese, Swahili or Wolof) at 1000-level or above; only 6 credits of 1000/2000-level courses may count toward the minor. Courses may be taken in up to two languages.",
-          "note": "Special Topics rows (ARBC 4813/4823/4833) count only when more than 50% of the content is on Africa and African diasporas; max 6 credits of Special Topics. Arabic: other 3000/4000-level Arabic courses with advisor approval. French/Portuguese: other 3000/4000-level courses only when 50%+ Africa content and approved. Swahili/Wolof: any 3000/4000-level course counts."
+          "description": "At least two courses in the same language; up to two languages.",
+          "note": "Special Topics (ARBC 4813/4823/4833) need 50%+ Africa content (max 6 cr). Other 3000/4000 language courses may need approval."
         },
         {
           "type": "credits",
-          "label": "Remaining electives (A-list language courses, B.1 and B.2 English courses)",
+          "label": "Remaining electives (language, B.1, B.2)",
           "credits": 6,
           "options": [
             "ARBC 1001",
@@ -167,8 +159,8 @@
             "LMC 3306",
             "PUBP 3520"
           ],
-          "description": "The other two electives: further language courses from the A-list (up to all 12 elective credits may be language courses), up to 6 credits in total from English-language list B.1 (African / African-American / diaspora topics), and at most 3 credits from list B.2 (topics and skills essential to working in Africa), which may substitute for one B.1 course.",
-          "note": "LMC 3257 (Global Cinema) is listed with its recitation LMC 3257R in B.2. ML 2500 and the other B.1/B.2 rows are listed as published. Other non-ML Ivan Allen courses with 50%+ Africa content count with approval."
+          "description": "Further A-list language courses, up to 6 credits from B.1, at most 3 from B.2 (may replace one B.1).",
+          "note": "Non-ML Ivan Allen courses with 50%+ Africa content count with approval."
         }
       ]
     }
@@ -177,158 +169,153 @@
   "courseInfo": {
     "ARBC 2301": {
       "title": "Arabic Arts, Science and Technology Through History",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "ARBC 3691": {
       "title": "Intensive Advanced Arabic",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "ARBC 3692": {
       "title": "Arabic for Business and Technology I",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "ARBC 3693": {
       "title": "Arabic for Business and Technology II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "ARBC 4694": {
       "title": "Internship Assistantship",
       "credits": 3,
-      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Variable credit; 3 assumed. Unverified."
     },
     "ARBC 4695": {
       "title": "Arabic Internship",
       "credits": 3,
-      "note": "Variable credit (1-3); 3 used as a placeholder. Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "note": "Variable credit; 3 assumed."
     },
     "ARBC 4698": {
       "title": "Research Assistantship",
       "credits": 3,
-      "note": "Variable credit (1-12); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Variable credit; 3 assumed. Unverified."
     },
     "ARBC 4813": {
       "title": "Special Topics",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "ARBC 4823": {
       "title": "Special Topics",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "ARBC 4833": {
       "title": "Special Topics",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "ARBC 4901": {
       "title": "Special Problems",
       "credits": 3,
-      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Variable credit; 3 assumed. Unverified."
     },
     "ARBC 4902": {
       "title": "Special Problems",
       "credits": 3,
-      "note": "Variable credit (1-21); 3 used as a placeholder. Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Variable credit; 3 assumed. Unverified."
     },
     "FREN 4102": {
       "title": "Literature of the Francophone World II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "FREN 4107": {
       "title": "(title not given in catalog)",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 1001": {
       "title": "Elementary Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 1002": {
       "title": "Elementary Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 1501": {
       "title": "Heritage Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 2001": {
       "title": "Intermediate Portuguese I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 2002": {
       "title": "Intermediate Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PORT 2501": {
       "title": "Heritage Portuguese II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "PUBP 3520": {
       "title": "Globalization and Public Policy",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "SWAH 1001": {
       "title": "Elementary Swahili I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "SWAH 1002": {
       "title": "Elementary Swahili II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "SWAH 1501": {
       "title": "Heritage Swahili I",
-      "credits": 3,
-      "note": "Not in course_index.txt (not scheduled in the last 11 terms); title/credits from the catalog course listing."
+      "credits": 3
     },
     "SWAH 2001": {
       "title": "Intrmediate Swahili I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "SWAH 2002": {
       "title": "Intermediate Swahili II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "SWAH 2501": {
       "title": "Heritage Swahili II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "WOLO 1001": {
       "title": "Elementary Wolof I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "WOLO 1002": {
       "title": "Elementary Wolof II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "WOLO 2001": {
       "title": "Intermediate Wolof I",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     },
     "WOLO 2002": {
       "title": "Intermediate Wolof II",
       "credits": 3,
-      "note": "Not in course_index.txt and not found in the catalog course listing for its subject; title/credits taken from the minor's program page - unverified."
+      "note": "Unverified; credits from minor page."
     }
   }
 }

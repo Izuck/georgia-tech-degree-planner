@@ -11,11 +11,7 @@
     "https://catalog.gatech.edu/programs/minor-quantum-sciences-technology/"
   ],
   "notes": [
-    "Offered by the School of Physics and open to all Georgia Tech students regardless of major.",
-    "PHYS 3143 prerequisites: (PHYS 2213 or PHYS 2304) and MATH 2551 and MATH 2552 (from the catalog footnote; not counted toward the minor).",
-    "Cross-listed courses are written PHYS/ECE 4751 and PHYS/MATH 4782 on the page; both prefixes are listed here and count as the same course. CS 3510/3511 are alternatives (regular or honors).",
-    "Additional electives: any Quantum Physics elective not already taken, PHYS 4699 Undergraduate Research (up to 3 credit hours), the listed chemistry, computer science, ECE and math courses, or other courses approved by the Minor Advisor (the Minor Advisor approval cannot be modeled as a pool).",
-    "CS 4550 is listed on the page with no title; it is not in the recent-schedule index and could not be verified."
+    "Cross-listed: PHYS/ECE 4751, PHYS/MATH 4782. CS 3510/3511 are alternatives."
   ],
   "groups": [
     {
@@ -49,8 +45,7 @@
             "PHYS 4782",
             "MATH 4782",
             "PHYS 4260"
-          ],
-          "note": "PHYS 4751 = ECE 4751; PHYS 4782 = MATH 4782."
+          ]
         }
       ]
     },
@@ -88,7 +83,7 @@
             "MATH 4317",
             "MATH 4318"
           ],
-          "description": "Six hours: any Quantum Physics elective above not already taken, PHYS 4699 (up to 3 credit hours), or the listed CHEM/CS/ECE/MATH courses; other courses may be approved by the Minor Advisor."
+          "description": "Quantum Physics elective not already taken, PHYS 4699 (max 3 cr), listed CHEM/CS/ECE/MATH courses, or Minor Advisor-approved courses."
         }
       ]
     }
@@ -98,7 +93,7 @@
     "CS 4550": {
       "title": "(title not stated on minor page)",
       "credits": 3,
-      "note": "unverified: named on the minor page but absent from the recent-schedule index and catalog course listing; 3 credits assumed."
+      "note": "Unverified; 3 credits assumed."
     }
   }
 }

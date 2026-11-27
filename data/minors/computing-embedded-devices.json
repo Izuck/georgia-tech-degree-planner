@@ -12,15 +12,11 @@
   ],
   "totalCredits": 17,
   "notes": [
-    "A CS Minor application is required.",
-    "Minimum 17 credit hours of computer science coursework, of which at least 9 must be numbered 3000 or above. Only CS courses are included in the minor.",
-    "Catalog: a grade of A or B is required for CS 1301 / CS 1315 / CS 1371 and CS 1331; all other minor courses must be completed with a grade of C or higher.",
-    "No Special Problems or Internship coursework may be used toward the CS minor.",
-    "A maximum of 3 credit hours of transfer credit (including AP/IB) may count toward the minor.",
-    "Offered by the College of Computing for students majoring outside computer science; this page lists no other excluded majors.",
-    "ECE students with credit for ECE 2035 and either ECE 2020 or ECE 2030 may substitute one CS 3000/4000-level Intelligence Thread course for CS 2110 and complete the minor with 16 hours instead of 17. (Catalog footnote reads \"either ECE 2020 or\" with the second course missing; ECE 2030 assumed as on the sibling minor pages.)",
-    "AMBIGUOUS: the catalog row \"Select one of the following sequences\" is worth 6 hours and reads \"CS 3651 (and one CS course from Devices in the Real World)\" and \"One CS 3000/4000-level course from one of the elective categories in the Embedded Devices Thread\". CS 3651 is 4 credit hours, so CS 3651 plus a 3-hour course is 7 hours and the listed courses add up to 18, not the catalog total of 17. Encoded literally: CS 3651 plus one course from Devices in the Real World; the second line is recorded here only. Confirm with a College of Computing advisor.",
-    "The Devices in the Real World list was transcribed from the B.S. CS Embedded Devices thread (https://catalog.gatech.edu/programs/artificial-intelligence-embedded-devices-computer-science-bs/). The thread categories are Algorithm Fundamentals (CS 3240, 3510, 3511), Building Devices (CS 3651 or ECE 4180) and Devices in the Real World."
+    "CS Minor application required; 17 CS hours, 9+ at 3000 level or above.",
+    "Grade A or B in CS 1301/1315/1371 and CS 1331; C or higher in the rest.",
+    "No Special Problems or Internship. Max 3 transfer hours.",
+    "ECE students may substitute for CS 2110 and complete 16 hours. https://catalog.gatech.edu/programs/minor-computing-embedded-devices/",
+    "Ambiguous: sequence row worth 6 hours but CS 3651 is 4 credits; encoded as CS 3651 + one Devices course."
   ],
   "groups": [
     {
@@ -58,8 +54,7 @@
         {
           "type": "course",
           "course": "CS 3651",
-          "minGrade": "C",
-          "note": "Part of the required \"sequence\" (see notes)"
+          "minGrade": "C"
         },
         {
           "type": "choose",
@@ -70,8 +65,7 @@
             "CS 4261",
             "CS 4605",
             "CS 4476"
-          ],
-          "note": "Catalog also mentions one CS 3000/4000-level course from an elective category of the Embedded Devices thread (see notes)"
+          ]
         }
       ]
     }

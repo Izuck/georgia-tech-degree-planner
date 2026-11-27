@@ -11,11 +11,10 @@
     "https://catalog.gatech.edu/programs/minor-science-fiction-studies/"
   ],
   "notes": [
-    "Not allowed for BS Literature, Media, and Communication (LMC) or BS Computational Media (CM) students; they should consult advisors about an equivalent degree thread or a science fiction studies concentration.",
-    "At least 15 credit hours, of which at least 9 must be upper-division (3000 or above).",
-    "Maximum of 6 hours of Special Topics courses, or 3 hours of Special Topics plus 3 hours of Special Problems or Undergraduate Research; 6 hours of Special Problems or Undergraduate Research alone may not be used. Permission from an LMC advisor, the LMC DUS or ADUS is required to use a special-topics course toward the minor.",
-    "Maximum 3 hours of transfer credit (including AP/IB).",
-    "The catalog has a footnote (\"with approval of the Director of Undergraduate Studies\") not attached to any listed course; ask the LMC DUS about electives not in the list."
+    "Not open to LMC or Computational Media majors.",
+    "9+ of 15 hrs at 3000+.",
+    "Special Topics max 6 hrs (or 3 plus 3 Special Problems/Research). Needs LMC advisor permission.",
+    "Transfer credit max 3 hrs. https://catalog.gatech.edu/programs/minor-science-fiction-studies/"
   ],
   "groups": [
     {
@@ -63,7 +62,7 @@
     "LMC 3459": {
       "title": "Afrofuturism and the Anthropocene",
       "credits": 3,
-      "note": "Listed on the minor catalog page but not found in the course index or the catalog course listing; title taken from the minor page; credits unverified (assumed 3)."
+      "note": "Credits assumed 3; not in catalog listings."
     }
   }
 }

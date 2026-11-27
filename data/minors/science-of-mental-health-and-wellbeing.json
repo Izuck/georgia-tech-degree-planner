@@ -11,12 +11,8 @@
     "https://catalog.gatech.edu/programs/minor-science-of-mental-health-and-wellbeing/"
   ],
   "notes": [
-    "Open to undergraduates in all majors, including psychology majors.",
-    "Footnote 1: of the 9 elective hours, at least 6 must be 3000/4000-level.",
-    "No more than 6 credit hours of Advanced Standing may be included.",
-    "A maximum of 3 hours of Special Problems or Undergraduate Research and a maximum of 3 hours of Special Topics may count.",
-    "PSYC 3000, 3005 and 3009 appear both as the \"select one\" requirement and in the elective list; a course can only count once.",
-    "The page does not name the offering school; the courses are all PSYC and the minor is administered through the School of Psychology."
+    "At least 6 of the 9 elective hours at 3000/4000 level.",
+    "Max 6 hours Advanced Standing."
   ],
   "groups": [
     {
@@ -57,8 +53,7 @@
             "PSYC 4025",
             "PSYC 4260",
             "PSYC 4270"
-          ],
-          "description": "Select 9 hours from the list; at least 6 hours must be 3000/4000-level"
+          ]
         }
       ]
     }
@@ -67,8 +62,7 @@
   "courseInfo": {
     "PSYC 4010": {
       "title": "Human Abilities",
-      "credits": 3,
-      "note": "Not in recent schedule data; credits from the catalog course listing (3)."
+      "credits": 3
     }
   }
 }

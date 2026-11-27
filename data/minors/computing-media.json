@@ -12,14 +12,9 @@
   ],
   "totalCredits": 19,
   "notes": [
-    "A CS Minor application is required.",
-    "Minimum 19 credit hours of computer science coursework, of which at least 9 must be numbered 3000 or above. Only CS courses are included in the minor.",
-    "Catalog: a grade of A or B is required for CS 1301 / CS 1315 / CS 1371 and CS 1331; all other minor courses must be completed with a grade of C or higher.",
-    "No Special Problems or Internship coursework may be used toward the CS minor.",
-    "A maximum of 3 credit hours of transfer credit (including AP/IB) may count toward the minor.",
-    "Offered by the College of Computing for students majoring outside computer science; this page lists no other excluded majors.",
-    "ECE students with credit for ECE 2035 and either ECE 2020 or ECE 2030 may substitute one CS 3000/4000-level Information Internetworks Thread course for CS 2110 and complete the minor with 18 hours instead of 19.",
-    "The Media Technologies list is not on the minor page; transcribed from the B.S. CS Media thread (https://catalog.gatech.edu/programs/media-people-computer-science-bs/). CS 3451 is on that list but is already a separate requirement, so it is left out of the two-course pick-list (a course cannot count twice)."
+    "19 CS hours, 9+ at 3000 level. Min grade A/B in CS 1301/1315/1371 and 1331; C elsewhere. https://catalog.gatech.edu/programs/minor-computing-media/",
+    "No special problems or internship. Transfer credit max 3 hrs.",
+    "Media Technologies list taken from the BS CS Media thread."
   ],
   "groups": [
     {
@@ -31,7 +26,7 @@
           "course": "CS 1331",
           "minGrade": "B",
           "shared": true,
-          "note": "Grade of A or B required. Does NOT count toward the minor hours."
+          "note": "Min grade A or B. Does not count toward minor hours."
         }
       ]
     },
@@ -51,8 +46,7 @@
           "options": [
             "CS 2110",
             "CS 2261"
-          ],
-          "note": "Both are 4 credit hours"
+          ]
         },
         {
           "type": "course",
@@ -77,7 +71,7 @@
             "CS 4496",
             "CS 4590"
           ],
-          "description": "Two CS courses from Media Technologies (CS 3451 is already required)"
+          "description": "Two Media Technologies CS courses (CS 3451 is already required)."
         }
       ]
     }
@@ -87,7 +81,7 @@
     "CS 4464": {
       "title": "Computational Journalism",
       "credits": 3,
-      "note": "Not in recent schedule data; credits from the catalog course listing"
+      "note": "Not in registration data."
     }
   }
 }

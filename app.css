@@ -484,3 +484,10 @@ body.bottom-off #bottom, body.bottom-off #sash-bottom { display: none; }
   #topbar #degSel { max-width: 200px; }
 }
 @media (max-width: 880px) { .tb-long { display: none; } #topbar #degSel { max-width: 160px; } #topbar #planSel { max-width: 120px; } }
+a.ext { color: var(--accent); text-decoration: none; white-space: nowrap; }
+a.ext:hover { text-decoration: underline; }
+a.ext::after { content: ""; display: inline-block; width: 10px; height: 10px; margin-left: 3px; vertical-align: 0; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3H3v10h10v-3M9 3h4v4M13 3L7 9'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3H3v10h10v-3M9 3h4v4M13 3L7 9'/%3E%3C/svg%3E") center / contain no-repeat; }
+.sources { margin: 8px 0 0; font-size: var(--t-xs); color: var(--ink-3); }
+.sub a.ext { color: inherit; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 2px; }

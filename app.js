@@ -12,6 +12,7 @@
   // Department/catalog facts gathered per degree, merged across all degrees.
   const MINORS = (window.GT_MINORS || []).slice().sort((a, b) => a.name.localeCompare(b.name));
   const MINOR_RULES = window.GT_MINOR_RULES || null;
+  const MINOR_RULE_SUMMARY = ['15–18 hours, at least 9 at 3000+', 'Minimum grade C', 'No Core IMPACTS courses', 'Letter grade only', 'At most 3 hours shared with another minor'];
   const INFO = {};
   for (const d of [...DEGREES, ...MINORS]) {
     for (const [id, ci] of Object.entries(d.courseInfo || {})) {
@@ -47,6 +48,25 @@
   };
   const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+  // Official pages are shown as short named links instead of raw addresses.
+  const URL_RE = /https?:\/\/[^\s<>"')]+[^\s<>"').,;:]/g;
+  function linkName(u) {
+    let h = ''; let p = '';
+    try { const x = new URL(u); h = x.hostname.replace(/^www\./, ''); p = x.pathname.toLowerCase(); } catch { return 'Link'; }
+    // "ece.gatech.edu" -> "ECE", "biosciences.gatech.edu" -> "Biosciences"
+    const NAMES = { math: 'Math', cc: 'CoC', cos: 'CoS', computationalmedia: 'CM' };
+    const dept = () => { const s = h.replace(/\.gatech\.edu$/, '').split('.').pop(); return NAMES[s] || (s.length <= 4 ? s.toUpperCase() : s[0].toUpperCase() + s.slice(1)); };
+    if (h === 'catalog.gatech.edu') return p.endsWith('.pdf') ? 'Catalog PDF' : 'Catalog';
+    if (h.endsWith('gatech.edu')) return dept() + (p.endsWith('.pdf') ? ' PDF' : ' site');
+    return h;
+  }
+  const extLink = (u, label) => `<a class="ext" href="${esc(u)}" target="_blank" rel="noopener">${esc(label || linkName(u))}</a>`;
+  // escape text, turning any web address in it into a short link
+  const rich = (s) => { const t = String(s ?? ''); let out = ''; let at = 0; for (const m of t.matchAll(URL_RE)) { out += esc(t.slice(at, m.index)) + extLink(m[0]); at = m.index + m[0].length; } return out + esc(t.slice(at)); };
+  // plain text with the addresses removed, for tooltips
+  const plain = (s) => String(s ?? '').replace(URL_RE, '').replace(/\s*(Details|See|Source):?\s*$/i, '').trim();
+  // one link per kind of source (a program can cite several catalog pages; the first is its main page)
+  const sourceRow = (urls) => { const seen = new Set(); const links = (urls || []).filter((u) => { if (!u) return false; const n = linkName(u); if (seen.has(n)) return false; seen.add(n); return true; }).map((u) => extLink(u)); return links.length ? `<p class="sources">Sources: ${links.join(' · ')}</p>` : ''; };
   const uid = () => Math.random().toString(36).slice(2, 10);
   const termLabel = (t) => t ? ({ '08': 'Fall', '02': 'Spring', '05': 'Summer' }[t.slice(4)] + ' ' + t.slice(0, 4)) : '';
   const level = (id) => parseInt((id.split(' ')[1] || ''), 10);
@@ -120,11 +140,11 @@
     const c = CAT.courses[id];
     if (i && i.offered && i.offered.length && !i.offered.includes(name)) {
       if (c && c.o[s] >= 2) return { sev: 'info', msg: `Department schedule lists ${i.offered.join(' / ')} only, but it ran in ${c.o[s]} of the last ${TC[s]} ${name} terms — confirm before relying on it` };
-      return { sev: 'warn', msg: `Listed as offered ${i.offered.join(' / ')} only${i.offeredNote ? ' — ' + i.offeredNote : ''}` };
+      return { sev: 'warn', msg: `Offered ${i.offered.join(' / ')} only (department schedule)` };
     }
     if (!c) return ID_RE.test(id) ? { sev: 'info', msg: `Not in any of the last ${CAT.terms.length} term schedules — confirm it is still offered` } : null;
     const [f, sp, u] = c.o;
-    if (f + sp + u === 0) return { sev: 'info', msg: 'Recently scheduled only off the Atlanta campus (study abroad / GT-Europe)' };
+    if (f + sp + u === 0) return { sev: 'info', msg: 'Only offered off the Atlanta campus recently' };
     if (c.o[s] === 0) {
       return { sev: 'warn', msg: `Not offered in any of the last ${TC[s]} ${name} terms (Fall ${f}/${TC[0]}, Spring ${sp}/${TC[1]}, Summer ${u}/${TC[2]})` };
     }
@@ -207,8 +227,8 @@
     if (saved.status === 'saving') return { cls: 'busy', icon: 'clock', text: 'Saving…', title: 'Writing your changes' };
     if (saved.status === 'error') {
       return disk
-        ? { cls: 'bad', icon: 'alert', text: 'Not saved — retrying', title: 'Your plan could not be written to disk. Changes are kept in this window; use Export to keep a copy.' }
-        : { cls: 'bad', icon: 'alert', text: 'Not saved', title: 'The planner is not running inside the GT Degree Planner app, so changes cannot be saved.' };
+        ? { cls: 'bad', icon: 'alert', text: 'Not saved — retrying', title: 'Could not write to disk. Use Export to keep a copy.' }
+        : { cls: 'bad', icon: 'alert', text: 'Not saved', title: 'Saving needs the desktop app.' };
     }
     return { cls: 'ok', icon: 'check', text: `Saved${time ? ' ' + time : ''}`, title: 'Every change is saved automatically to ' + (saved.file || 'Documents\\GT Degree Planner\\plans.json') };
   }
@@ -572,7 +592,7 @@
       }
     }
     let pending = [...new Set(want)].filter((id) => !lastEval.cred.has(id)).sort((a, b) => (level(a) || 0) - (level(b) || 0) || a.localeCompare(b));
-    if (!pending.length) return toast('All fixed required courses are already in the plan');
+    if (!pending.length) return toast('Required courses are already placed');
     const count = pending.length;
     undoStack.push(JSON.stringify(plan));
     const put = (id, s) => semEntries(s.key).push({ u: uid(), c: id });
@@ -595,7 +615,7 @@
       }
     }
     save(); render();
-    toast(`Placed ${count} required courses${picked ? ` (the first listed option was used for ${picked} either/or choices — swap any you like)` : ''}. Review the warnings, then add your electives.`);
+    toast(`Placed ${count} required courses${picked ? ` (${picked} either/or choices used the first option)` : ''}.`);
   }
 
   // ------------------------------------------------------------------ rendering
@@ -629,7 +649,7 @@
       `<label class="tb-field"><span class="tb-label">First fall</span><input id="startYear" type="number" min="2015" max="2040" value="${plan.startYear}"></label>` +
       '<span class="tb-spacer"></span>' +
       `<button class="tb-icon" data-act="undo" title="Undo (Ctrl+Z)" aria-label="Undo">${icon('undo')}</button>` +
-      `<button class="tb-primary" data-act="auto" title="Place every fixed required course in the earliest semester where its prerequisites are met and it is offered"${deg ? '' : ' disabled'}>Auto-place<span class="tb-long"> required</span></button>` +
+      `<button class="tb-primary" data-act="auto" title="Place required courses in the earliest term that works"${deg ? '' : ' disabled'}>Auto-place<span class="tb-long"> required</span></button>` +
       `<details class="menu"><summary title="More actions" aria-label="More actions">${icon('more')}</summary><div class="menu-list" role="menu">` +
       '<button data-act="audit">Import a degree audit…</button><hr>' +
       '<button data-act="new">New plan…</button><button data-act="rename">Rename this plan…</button><button data-act="dup">Duplicate this plan…</button><hr>' +
@@ -712,7 +732,7 @@
       `<span class="sev err">${icon('alert')}</span>${n.err}<span class="sev warn" style="margin-left:6px">${icon('alert')}</span>${n.warn}<span class="sev info" style="margin-left:6px">${icon('info')}</span>${n.info}</button>` +
       `<span id="saveState" class="sb-item save ${l.cls}" title="${esc(l.title)}">${saveInner(l)}</span>` +
       '<span class="sb-spacer"></span>' +
-      `<span class="sb-item" title="Credits in this plan, including earned and in-progress courses">${esc(total)}</span>` +
+      `<span class="sb-item" title="Credits in this plan">${esc(total)}</span>` +
       (z !== 100 ? `<button data-act="zoomreset" title="Reset zoom (Ctrl+0)">${z}%</button>` : '') +
       `<button data-act="side" title="${layout().side ? 'Hide' : 'Show'} side bar (Ctrl+B)" aria-label="Toggle side bar">${icon('sidebar')}</button>`;
   }
@@ -720,11 +740,11 @@
   function itemHtml(rec) {
     const it = rec.it;
     const pill = (txt) => `<span class="pill ${rec.status === 'none' ? '' : rec.status}">${txt}</span>`;
-    const note = it.note ? `<div class="item-desc">${esc(it.note)}</div>` : '';
+    const note = it.note ? `<div class="item-desc">${rich(it.note)}</div>` : '';
     const extras = rec.used.filter((id) => (it.type === 'course' ? id !== it.course : !(it.options || []).flat().includes(id)));
     const extraHtml = extras.length ? `<div class="chips" style="margin-top:5px">${extras.map((id) => chip(id)).join('')}</div>` : '';
     if (it.type === 'course') {
-      return `<div class="item">${chip(it.course, { wide: true })}${it.minGrade ? `<div class="item-desc" style="margin:3px 0 0">Minimum grade ${esc(it.minGrade)}</div>` : ''}${note}${extras.length ? `<div class="item-desc" style="margin:3px 0 0">Satisfied by substitution:</div>${extraHtml}` : ''}</div>`;
+      return `<div class="item">${chip(it.course, { wide: true })}${it.minGrade ? `<div class="item-desc" style="margin:3px 0 0">Min grade ${esc(it.minGrade)}</div>` : ''}${note}${extras.length ? `<div class="item-desc" style="margin:3px 0 0">Substituted by:</div>${extraHtml}` : ''}</div>`;
     }
     if (it.type === 'choose') {
       const opts = it.options || [];
@@ -741,16 +761,16 @@
       const shown = open ? opts : [...new Set([...opts.filter((id) => rec.used.includes(id)), ...opts.slice(0, 5)])];
       const q = ui.poolQ[rec.key] || '';
       return `<div class="item"><div class="item-head"><span class="lbl">${esc(it.label)}</span>${pill(`${Math.min(rec.have, rec.need)}/${rec.need} cr`)}</div>` +
-        (it.description ? `<div class="item-desc">${esc(it.description)}</div>` : '') + note +
+        (it.description ? `<div class="item-desc">${rich(it.description)}</div>` : '') + note +
         (shown.length ? `<div class="chips">${shown.map((id) => chip(id)).join('')}</div>` : '') +
         (opts.length > 8 ? `<button class="more" data-expand="${esc(rec.key)}">${open ? 'Show fewer' : `Show all ${opts.length} courses`}</button>` : '') + extraHtml +
-        (it.pool ? `<input class="pool-search" data-pool="${esc(rec.key)}" placeholder="Search courses that count here…" value="${esc(q)}"><div class="results" data-pool-results="${esc(rec.key)}" style="margin-top:5px">${poolResults(rec, q)}</div>` : '') +
+        (it.pool ? `<input class="pool-search" data-pool="${esc(rec.key)}" placeholder="Search eligible courses…" value="${esc(q)}"><div class="results" data-pool-results="${esc(rec.key)}" style="margin-top:5px">${poolResults(rec, q)}</div>` : '') +
         '</div>';
     }
     // fill
     return `<div class="item"><div class="item-head"><span class="lbl">${esc(it.label || 'Free electives')}</span>${pill(`${Math.min(rec.have, rec.need)}/${rec.need} cr`)}</div>` +
-      `<div class="item-desc">${esc(it.description || 'Any courses, enough to reach the degree total')}</div>${note}` +
-      (lastEval && lastEval.deg.concentrations && lastEval.deg.concentrations.required && plan.conc.length < lastEval.deg.concentrations.pick ? `<div class="item-desc"><b>This number is too high until you choose your ${esc(lastEval.deg.concentrations.label.toLowerCase())}${lastEval.deg.concentrations.pick > 1 ? 's' : ''}</b> — their hours come out of it.</div>` : '') +
+      (it.description ? `<div class="item-desc">${rich(it.description)}</div>` : '') + note +
+      (lastEval && lastEval.deg.concentrations && lastEval.deg.concentrations.required && plan.conc.length < lastEval.deg.concentrations.pick ? `<div class="item-desc">Shrinks once you choose your ${esc(lastEval.deg.concentrations.label.toLowerCase())}${lastEval.deg.concentrations.pick > 1 ? 's' : ''}.</div>` : '') +
       (rec.used.length ? `<div class="chips">${rec.used.map((id) => chip(id)).join('')}</div>` : '') + '</div>';
   }
   function poolResults(rec, q) {
@@ -765,7 +785,7 @@
     // course search with filters and the Recommended feed are drawn by discover.js
     if (window.GT_DISCOVER && window.GT_DISCOVER.owns(ui.tab)) return window.GT_DISCOVER.render(ui.tab, panel);
     if (ui.tab === 'search') {
-      panel.innerHTML = `<input class="search-box" id="searchBox" placeholder="Search all GT courses — “CS 13”, “thermodynamics”…" value="${esc(ui.search)}">` +
+      panel.innerHTML = `<input class="search-box" id="searchBox" placeholder="Search courses" value="${esc(ui.search)}">` +
         `<div class="results" id="searchResults">${searchResultsHtml()}</div>`;
       return;
     }
@@ -773,27 +793,27 @@
     const ev = lastEval;
     if (!ev) {
       panel.innerHTML = DEGREES.length
-        ? '<header class="deg"><h2>Choose a degree</h2><p class="sub">Pick your degree in the bar above to list its requirements. You can still build a schedule from Course search.</p></header>'
-        : '<header class="deg"><h2>No degree data loaded</h2><p class="sub">data/degrees.js is missing or empty. Run <code>node tools/build-degrees.mjs</code>.</p></header>';
+        ? '<header class="deg"><h2>Choose a degree</h2><p class="sub">Pick one in the top bar.</p></header>'
+        : '<header class="deg"><h2>No degree data</h2><p class="sub">Run <code>npm run build:data</code>.</p></header>';
       return;
     }
     const d = ev.deg;
     const pct = Math.min(100, Math.round((ev.total / d.totalCredits) * 100));
     const conc = d.concentrations;
     const scopeNotes = ev.scopes.filter((s) => s.opt && s.opt.notes && s.opt.notes.length);
-    let html = `<header class="deg"><h2>${esc(d.degree || d.name)}</h2><p class="sub">${esc(d.college || '')} · ${esc(d.catalogYear || '')} catalog</p>` +
+    let html = `<header class="deg"><h2>${esc(d.degree || d.name)}</h2><p class="sub">${esc(d.college || '')} · ${(d.sources || [])[0] ? extLink(d.sources[0], (d.catalogYear || '') + ' catalog') : esc((d.catalogYear || '') + ' catalog')}</p>` +
       `<div class="bar${pct >= 100 ? ' done' : ''}"><i style="width:${pct}%"></i></div>` +
       `<p class="sub"><b>${ev.total}</b> of ${d.totalCredits} credits planned · <b>${ev.done}</b> of ${ev.count} requirements met</p>` +
-      `<details class="notes"><summary>Degree notes and sources</summary><ul>${(d.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}` +
-      scopeNotes.map((s) => s.opt.notes.map((n) => `<li><b>${esc(s.opt.name)}:</b> ${esc(n)}</li>`).join('')).join('') +
-      `${(d.sources || []).map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}</ul></details></header>`;
+      `<details class="notes"><summary>Notes and sources</summary><ul>${(d.notes || []).map((n) => `<li>${rich(n)}</li>`).join('')}` +
+      scopeNotes.map((s) => s.opt.notes.map((n) => `<li><b>${esc(s.opt.name)}:</b> ${rich(n)}</li>`).join('')).join('') +
+      `</ul>${sourceRow([...(d.sources || []), ...scopeNotes.flatMap((s) => s.opt.sources || [])])}</details></header>`;
     if (conc) {
       // threads / concentrations are chosen here, next to the requirements they add
       const short = plan.conc.length < (conc.required ? conc.pick : 0);
       const word = esc(conc.label.toLowerCase()) + (conc.pick > 1 ? 's' : '');
       html += `<section class="pick${short ? ' need' : ''}"><h3>${esc(conc.label)}${conc.pick > 1 ? 's' : ''} <span>· ${conc.required ? `choose ${conc.pick}` : 'optional'}</span></h3><div class="conc">` +
         conc.options.map((o) => `<button data-conc="${esc(o.id)}" aria-pressed="${plan.conc.includes(o.id)}">${esc(o.name)}</button>`).join('') + '</div>' +
-        (short ? `<p class="hint">Only the shared requirements are listed until you choose your ${word}.</p>` : '') + '</section>';
+        (short ? `<p class="hint">Choose to see their requirements.</p>` : '') + '</section>';
     }
     const groupHtml = (sc, g) => {
       const recs = ev.items.filter((r) => r.scope === sc.id && r.group === g);
@@ -802,7 +822,7 @@
       const gk = `${sc.id}/${g.id}`;
       const open = ui.groups[gk] != null ? ui.groups[gk] : st !== 'done';
       return `<details class="group" data-group="${esc(gk)}"${open ? ' open' : ''}><summary><span class="gname">${esc(g.name)}</span><span class="pill ${st}">${done}/${recs.length}</span></summary>` +
-        `<div class="gbody">${g.notes ? `<div class="gnote">${esc(g.notes)}</div>` : ''}${recs.map(itemHtml).join('')}</div></details>`;
+        `<div class="gbody">${g.notes ? `<div class="gnote">${rich(g.notes)}</div>` : ''}${recs.map(itemHtml).join('')}</div></details>`;
     };
     for (const sc of ev.scopes.filter((s) => !s.minor)) {
       html += `<h3 class="scope">${esc(sc.title)}</h3>` + sc.groups.map((g) => groupHtml(sc, g)).join('');
@@ -822,29 +842,29 @@
         const notes = [...(mn.notes || []), ...sc.tracks.flatMap((o) => (o.notes || []).map((n) => `${o.name}: ${n}`))];
         html += `<section class="minor"><header class="minor-head"><h3 class="scope">${esc(sc.title)}</h3>` +
           `<span class="pill ${allDone ? 'done' : cr ? 'partial' : ''}">${Math.min(cr, mn.totalCredits)}/${mn.totalCredits} cr</span>` +
-          `<button class="linkbtn" data-rmminor="${esc(mn.id)}" title="Remove this minor from the plan. Your courses stay.">Remove</button></header>` +
+          `<button class="linkbtn" data-rmminor="${esc(mn.id)}" title="Remove minor (courses stay)">Remove</button></header>` +
           `<p class="sub">${esc(mn.school || mn.college || '')}</p>` +
-          (notes.length || (mn.sources || []).length ? `<details class="notes"><summary>Rules and sources for this minor</summary><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join('')}${(mn.sources || []).map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}</ul></details>` : '') +
+          (notes.length || (mn.sources || []).length ? `<details class="notes"><summary>Notes and sources</summary><ul>${notes.map((n) => `<li>${rich(n)}</li>`).join('')}</ul>${sourceRow(mn.sources)}</details>` : '') +
           (c ? `<section class="pick${short ? ' need' : ''}"><h3>${esc(c.label)} <span>· ${c.required ? `choose ${c.pick}` : 'optional'}</span></h3><div class="conc">` +
             c.options.map((o) => `<button data-mconc="${esc(mn.id)}|${esc(o.id)}" aria-pressed="${(sc.entry.conc || []).includes(o.id)}">${esc(o.name)}</button>`).join('') + '</div>' +
-            (short ? `<p class="hint">${sc.groups.length ? 'More requirements appear' : 'This minor’s requirements appear'} once you choose.</p>` : '') + '</section>' : '') +
+            (short ? '<p class="hint">Choose to see its requirements.</p>' : '') + '</section>' : '') +
           sc.groups.map((g) => groupHtml(sc, g)).join('') + '</section>';
       }
       html += `<h3 class="scope">${have.size ? 'Add another minor' : 'Minors'}</h3>` +
         `<select id="minorAdd" class="minor-add" aria-label="Add a minor"><option value="">Add a minor…</option>${MINORS.filter((m) => !have.has(m.id)).map((m) => `<option value="${esc(m.id)}">${esc(m.name)} (${m.totalCredits} cr)</option>`).join('')}</select>` +
-        (MINOR_RULES && (MINOR_RULES.rules || []).length ? `<details class="notes"><summary>Georgia Tech’s rules for every minor</summary><ul>${[...MINOR_RULES.rules, ...(MINOR_RULES.otherGuidelines || [])].map((r) => `<li>${esc(r)}</li>`).join('')}${MINOR_RULES.source ? `<li><a href="${esc(MINOR_RULES.source)}" target="_blank" rel="noopener">${esc(MINOR_RULES.source)}</a></li>` : ''}</ul></details>` : '');
+        (MINOR_RULES && (MINOR_RULES.rules || []).length ? `<details class="notes"><summary>Rules for all minors</summary><ul>${MINOR_RULE_SUMMARY.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>${sourceRow([MINOR_RULES.source])}</details>` : '');
     }
     if (ev.leftovers.length) {
       html += '<h3 class="scope">Not counted toward a requirement</h3>' +
         `<div class="chips" style="margin-top:8px">${ev.leftovers.map((id) => chip(id)).join('')}</div>` +
-        '<p class="hint" style="margin-top:8px">Open a course to count it toward a specific requirement.</p>';
+        '<p class="hint" style="margin-top:8px">Open a course to assign it.</p>';
     }
     panel.innerHTML = html;
     panel.scrollTop = top;
   }
   function searchResultsHtml() {
     const q = ui.search.trim();
-    if (!q) return '<div class="hint">Type a course number or title, then drag a result into a semester (or press +). Every result shows when the course has actually been offered.</div>';
+    if (!q) return '<div class="hint">Drag a result into a term, or press +.</div>';
     const ids = searchCourses(q, 40);
     let html = ids.map((id) => chip(id, { wide: true })).join('');
     const up = q.toUpperCase().replace(/^([A-Z]{2,4})\s*(\d{4}[A-Z]?)$/, '$1 $2');
@@ -860,7 +880,7 @@
     $('#bottom-head').innerHTML = `<h2>Problems</h2>${total ? `<span class="count">${total}</span>` : ''}<span class="spacer"></span>` +
       `<button class="icon-btn" data-act="bottom" title="Hide panel (Ctrl+J)" aria-label="Hide the Problems panel">${icon('x')}</button>`;
     $('#issues').innerHTML = total
-      ? `<ul class="issuelist">${a.all.map((i) => `<li data-goto="${esc(i.uid || '')}" data-gosem="${esc(i.sem || '')}"><span class="sev ${i.sev}" title="${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}">${icon(i.sev === 'info' ? 'info' : 'alert')}</span><span class="where">${esc(i.where)}${i.course ? ' · ' + esc(i.course) : ''}</span><span>${esc(i.msg)}</span></li>`).join('')}</ul>`
+      ? `<ul class="issuelist">${a.all.map((i) => `<li data-goto="${esc(i.uid || '')}" data-gosem="${esc(i.sem || '')}"><span class="sev ${i.sev}" title="${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}">${icon(i.sev === 'info' ? 'info' : 'alert')}</span><span class="where">${esc(i.where)}${i.course ? ' · ' + esc(i.course) : ''}</span><span>${rich(i.msg)}</span></li>`).join('')}</ul>`
       : `<p class="issue-ok">${icon('check', 'ok')}<span>No scheduling problems</span></p>`;
   }
 
@@ -874,7 +894,7 @@
     // problems only colour the card and add a small flag; the wording is in the tooltip and the Problems panel
     const problems = iss.filter((i) => i.sev !== 'info');
     const notes = iss.filter((i) => i.sev === 'info');
-    const lines = [...problems, ...notes].map((i) => `${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}: ${i.msg}`);
+    const lines = [...problems, ...notes].map((i) => `${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}: ${plain(i.msg)}`);
     const tip = `${c.title}${e.src ? '\n' + e.src : ''}${lines.length ? '\n\n' + lines.join('\n') : ''}\n\nClick for details · right-click for actions`;
     const flag = problems.length ? `<span class="c-flag ${worst}" aria-label="${problems.length} ${worst === 'err' ? 'problem' : 'warning'}${problems.length > 1 ? 's' : ''}">${icon('alert')}</span>`
       : notes.length ? `<span class="c-note">${icon('info')}</span>` : '';
@@ -897,9 +917,9 @@
     const tcr = plan.transfer.reduce((t, e) => t + entryCredits(e), 0);
     const eopen = ui.groups.earned != null ? ui.groups.earned : plan.transfer.length === 0;
     let html = `<details class="earned sem" data-sem="T" data-group="earned"${eopen ? ' open' : ''}><summary><h3>Already earned</h3><span class="hint">` +
-      (plan.transfer.length ? `${plan.transfer.length} course${plan.transfer.length > 1 ? 's' : ''} · ${tcr} credits from AP, transfer or exam` : 'AP, transfer or exam credit. Counts toward requirements and prerequisites.') + '</span></summary>' +
+      (plan.transfer.length ? `${plan.transfer.length} course${plan.transfer.length > 1 ? 's' : ''} · ${tcr} cr` : 'AP, transfer and exam credit') + '</span></summary>' +
       `<div class="sem-body">${plan.transfer.length ? plan.transfer.map((e) => cardHtml(e, true)).join('') : '<div class="empty">Drop courses you already have credit for here</div>'}</div>` +
-      '<div class="sem-add"><input data-addto="T" placeholder="Add credit you already have…" aria-label="Add credit you already have" autocomplete="off"></div></details>';
+      '<div class="sem-add"><input data-addto="T" placeholder="Add a course…" aria-label="Add credit you already have" autocomplete="off"></div></details>';
     for (let y = 0; y < plan.years; y++) {
       const ys = sems.filter((s) => s.y === y);
       const yearLoad = ys.reduce((t, s) => t + (lastAnalysis.loads[s.key] || 0), 0);
@@ -937,7 +957,7 @@
       const st = idx == null ? -1 : leafStatus(node, idx, first, okSame);
       const cls = st === 2 ? 'met' : (quiet ? '' : (st === 1 ? 'same' : (st === 0 ? 'unmet' : '')));
       const t = CAT.courses[node] ? ' — ' + esc(CAT.courses[node].t) : '';
-      return `<span class="${cls}" title="${st === 2 ? 'Completed earlier in your plan' : st === 1 ? 'Planned in the same semester' : st === 0 ? 'Not completed before this semester' : ''}">${esc(node)}</span>${t}`;
+      return `<span class="${cls}" title="${st === 2 ? 'Done earlier' : st === 1 ? 'Same term' : st === 0 ? 'Not done by this term' : ''}">${esc(node)}</span>${t}`;
     }
     const kids = node.slice(1);
     const q = quiet || (node[0] === 'or' && idx != null && preStatus(node, idx, first, okSame) === 2);
@@ -970,24 +990,24 @@
       `<div class="m-head"><h2>${esc(id)} <span class="cr" style="font-weight:400;color:var(--ink-2)">· ${f ? entryCredits(f.e) : c.credits} credit${c.credits === 1 ? '' : 's'}</span><small>${esc(c.title)}</small></h2><button data-close aria-label="Close">${icon('x')}</button></div>` +
       '<div class="m-body">' +
       (c.desc ? `<p>${esc(c.desc)}</p>` : '') +
-      (iss.length ? `<div class="kv"><h3>Checks for ${esc(cur.label)}</h3>${iss.map((i) => `<div><span class="iss ${i.sev}">${esc(i.msg)}</span></div>`).join('')}</div>` : '') +
-      (f && f.e.src ? `<div><h3>Where the credit came from</h3><p>${esc(f.e.src)}</p></div>` : '') +
+      (iss.length ? `<div class="kv"><h3>Checks for ${esc(cur.label)}</h3>${iss.map((i) => `<div><span class="iss ${i.sev}">${rich(i.msg)}</span></div>`).join('')}</div>` : '') +
+      (f && f.e.src ? `<div><h3>Credit from</h3><p>${esc(f.e.src)}</p></div>` : '') +
       '<div><h3>When it is offered</h3>' +
       (o ? `<div class="offer"><span>Fall</span>${bar(o[0], TC[0])}<span>${o[0]} of last ${TC[0]}</span><span>Spring</span>${bar(o[1], TC[1])}<span>${o[1]} of last ${TC[1]}</span><span>Summer</span>${bar(o[2], TC[2])}<span>${o[2]} of last ${TC[2]}</span></div>` +
-        `<p class="hint" style="margin-top:6px">${tag ? `<span class="tag ${tag.cls}">${esc(tag.text)}</span> ` : ''}From Atlanta-campus registration schedules, ${esc(termLabel(CAT.terms[0]))} – ${esc(termLabel(CAT.terms[CAT.terms.length - 1]))}${c.last ? `; last offered ${esc(termLabel(c.last))}` : ''}. Past offerings do not guarantee future ones.</p>`
-        : `<p class="hint">${ID_RE.test(id) ? 'This course does not appear in any registration schedule from the last ' + CAT.terms.length + ' terms. Check with the department that it is still taught.' : 'Placeholder entry — no offering data.'}</p>`) +
-      (c.info && c.info.offered ? `<p style="margin-top:6px"><b>Department / catalog:</b> offered ${esc(c.info.offered.join(' / '))}${c.info.offeredNote ? ' — ' + esc(c.info.offeredNote) : ''}${c.info.offeredSource ? ` (<a href="${esc(c.info.offeredSource)}" target="_blank" rel="noopener">source</a>)` : ''}</p>` : '') +
+        `<p class="hint" style="margin-top:6px">${tag ? `<span class="tag ${tag.cls}">${esc(tag.text)}</span> ` : ''}${esc(termLabel(CAT.terms[0]))} – ${esc(termLabel(CAT.terms[CAT.terms.length - 1]))}${c.last ? ` · last ${esc(termLabel(c.last))}` : ''}</p>`
+        : `<p class="hint">${ID_RE.test(id) ? 'Not offered in the last ' + CAT.terms.length + ' terms.' : 'Placeholder, no offering data.'}</p>`) +
+      (c.info && c.info.offered ? `<p style="margin-top:6px"><b>Department:</b> ${esc(c.info.offered.join(' / '))}${c.info.offeredNote ? ' · ' + rich(c.info.offeredNote) : ''}${c.info.offeredSource && !String(c.info.offeredNote || '').includes(c.info.offeredSource) ? ' · ' + extLink(c.info.offeredSource) : ''}</p>` : '') +
       '</div>' +
-      `<div class="pre"><h3>Prerequisites</h3>${c.prereq ? preHtml(c.prereq, idx, a.first, c.concurrentOk) : '<span class="hint">None listed in registration data.</span>'}` +
-      (c.concurrentOk.length ? `<p class="hint">May be taken concurrently: ${esc(c.concurrentOk.join(', '))}</p>` : '') + '</div>' +
+      `<div class="pre"><h3>Prerequisites</h3>${c.prereq ? preHtml(c.prereq, idx, a.first, c.concurrentOk) : '<span class="hint">None</span>'}` +
+      (c.concurrentOk.length ? `<p class="hint">Concurrent OK: ${esc(c.concurrentOk.join(', '))}</p>` : '') + '</div>' +
       (c.coreqs.length ? `<div class="pre"><h3>Corequisites</h3>${c.coreqs.map((k) => `<span class="${idx == null ? '' : (a.first.has(k) && a.first.get(k) <= idx ? 'met' : 'unmet')}">${esc(k)}</span>`).join(', ')}</div>` : '') +
-      (c.info && c.info.notes ? `<div><h3>Notes</h3>${c.info.notes.map((n) => `<p>${esc(n)}</p>`).join('')}</div>` : '') +
-      (lastEval ? `<div><h3>Counts toward</h3><p>${usedBy.length ? usedBy.map((r) => esc(reqLabel(r))).join('<br>') : '<span class="hint">Not currently counted toward a requirement.</span>'}</p></div>` : '') +
+      (c.info && c.info.notes ? `<div><h3>Notes</h3>${c.info.notes.map((n) => `<p>${rich(n)}</p>`).join('')}</div>` : '') +
+      (lastEval ? `<div><h3>Counts toward</h3><p>${usedBy.length ? usedBy.map((r) => esc(reqLabel(r))).join('<br>') : '<span class="hint">Nothing yet</span>'}</p></div>` : '') +
       '</div><div class="m-actions">' +
       (f
         ? `<label>Semester <select id="mMove">${semOpts(f.key)}</select></label>` +
           `<label>Credits <input id="mCredits" type="number" min="0" max="21" step="1" value="${entryCredits(f.e)}"></label>` +
-          (f.key === 'T' ? '' : `<label title="IP = in progress or registered · T = transfer · ✓ done = completed, grade not entered">Grade <select id="mGrade">${gradeOptions(f.e.g)}</select></label>`) +
+          (f.key === 'T' ? '' : `<label title="IP: in progress · T: transfer · Done: no grade entered">Grade <select id="mGrade">${gradeOptions(f.e.g)}</select></label>`) +
           (lastEval ? `<label>Count toward <select id="mReq" style="max-width:220px"><option value="">Automatic</option>${canCount.map((r) => `<option value="${esc(r.key)}"${f.e.req === r.key ? ' selected' : ''}>${esc(reqLabel(r))}</option>`).join('')}</select></label>` : '') +
           `<label><input id="mOk" type="checkbox"${f.e.ok ? ' checked' : ''}> Ignore warnings (I have an override)</label>` +
           '<span style="flex:1"></span><button class="btn danger" id="mRemove">Remove</button>'
@@ -1043,22 +1063,21 @@
     const stat = (v, label, title) => `<div title="${esc(title || '')}"><dt>${esc(label)}</dt><dd>${esc(v)}</dd></div>`;
     let html = '<section class="standing"><h2>Current standing</h2><dl class="stats">' +
       stat(s.cls, 'Classification', 'By credits earned: 30 sophomore, 60 junior, 90 senior') +
-      stat(s.gpa == null ? '—' : s.gpa.toFixed(2), `GPA · ${s.gpaHrs} graded hrs`, 'Calculated from the letter grades entered below for Georgia Tech terms') +
+      stat(s.gpa == null ? '—' : s.gpa.toFixed(2), `GPA · ${s.gpaHrs} graded hrs`, 'From grades entered below') +
       stat(s.earned, `Credits earned${s.transfer ? ` (${s.transfer} transfer / AP)` : ''}`) +
       stat(s.progress, 'In progress or registered') +
       stat(s.planned, 'Planned, not yet taken') +
-      (d ? stat(Math.max(0, d.totalCredits - total), `Credits still to plan (of ${d.totalCredits})`, 'Degree total minus everything earned, in progress and planned. Extra credit that fits no requirement can make the real number higher — see the Requirements tab.') : '') +
-      stat(`${s.upper} / 39`, '3000-level+ hours', 'Georgia requires at least 39 upper-division hours. Counts earned, in-progress and planned courses.') +
-      stat(`${s.resident} / 45`, 'Hours taken at Georgia Tech', 'At least 45 hours must be taken in residence. Counts earned, in-progress and planned courses.') +
+      (d ? stat(Math.max(0, d.totalCredits - total), `Left to plan (of ${d.totalCredits})`, 'Degree total minus all courses in the plan') : '') +
+      stat(`${s.upper} / 39`, '3000-level+ hours', '39 required') +
+      stat(`${s.resident} / 45`, 'Hours at GT', '45 required') +
       '</dl>' +
-      '<p class="hint">These figures come from the courses below and update as you edit them. IP means in progress or registered, T is transfer, AP or exam credit, and Done is finished with no grade entered.</p>' +
-      '<div style="margin-top:12px"><button class="btn primary" data-act="audit">Import a degree audit…</button></div></section>';
+            '<div style="margin-top:12px"><button class="btn primary" data-act="audit">Import a degree audit…</button></div></section>';
     const au = plan.audit;
     if (au) {
       html += `<details class="group"${ui.groups.audit ? ' open' : ''} data-group="audit"><summary><span class="gname">From your audit${au.date ? ' of ' + esc(au.date) : ''}</span><span class="pill">${(au.needed || []).length} still needed</span></summary><div class="gbody">` +
         `<div class="gnote">${[au.degree, au.classification, au.gpa ? 'GPA ' + au.gpa : '', au.applied != null ? `${au.applied} of ${au.required} credits applied` : '', au.catalog ? au.catalog + ' catalog' : ''].filter(Boolean).map(esc).join(' · ')}</div>` +
         ((au.needed || []).length ? `<ul class="needed">${au.needed.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '') +
-        '<div class="gnote">This is a snapshot of what the audit said on that date; it does not update. Import a newer audit to refresh it.</div></div></details>';
+        '<div class="gnote">Snapshot; import a newer audit to refresh.</div></div></details>';
     }
     const row = (p) => {
       const c = course(p.e.c);
@@ -1150,12 +1169,12 @@
     m.innerHTML =
       '<div class="m-head"><h2>Import a degree audit<small>Fills in your earned, in-progress and registered courses from DegreeWorks</small></h2><button data-close aria-label="Close">' + icon('x') + '</button></div>' +
       '<div class="m-body">' +
-      '<p>In DegreeWorks open your audit and use <b>Save as PDF</b>, then choose that file here. If the PDF cannot be read, open the audit, select everything (Ctrl+A), copy, and paste it into the box.</p>' +
+      '<p>In DegreeWorks use <b>Save as PDF</b> and choose the file, or paste the audit text.</p>' +
       '<div><input type="file" id="auditFile" accept=".pdf,.txt,application/pdf,text/plain"></div>' +
-      '<textarea id="auditText" rows="6" placeholder="…or paste the audit text here" spellcheck="false"></textarea>' +
-      '<div id="auditPreview" class="hint">Nothing is uploaded: the audit is read on this computer, and your name and student ID are not kept.</div>' +
+      '<textarea id="auditText" rows="6" placeholder="Paste audit text" spellcheck="false"></textarea>' +
+      '<div id="auditPreview" class="hint">Read locally. Name and ID are not saved.</div>' +
       '</div><div class="m-actions"><button class="btn" id="auditRead">Read pasted text</button><span style="flex:1"></span>' +
-      '<button class="btn" id="auditMerge" disabled title="Adds these courses to the plan that is open, keeping everything already in it">Add to this plan</button>' +
+      '<button class="btn" id="auditMerge" disabled title="Add to the open plan">Add to this plan</button>' +
       '<button class="btn primary" id="auditNew" disabled>Create a new plan</button></div>';
     if (!m.open) m.showModal();
     const read = () => {
@@ -1170,10 +1189,10 @@
       const did = matchDegree(parsed.degree);
       $('#auditPreview', m).innerHTML =
         `<p><b>${esc(parsed.degree || 'Degree not recognised')}</b>${parsed.date ? ' · audit of ' + esc(parsed.date) : ''}${parsed.classification ? ' · ' + esc(parsed.classification) : ''}${parsed.applied != null ? ` · ${parsed.applied} of ${parsed.required} credits applied` : ''}</p>` +
-        (did ? '' : '<p><span class="iss warn">This degree is not one the planner has requirements for, so pick the degree yourself afterwards.</span></p>') +
-        (parsed.format === 'pdf' ? `<p>Requirements in the audit: ${parsed.counts.complete} complete, ${parsed.counts.inProgress} in progress, ${parsed.counts.incomplete + parsed.counts.nearlyComplete} still needed</p>` : '') +
+        (did ? '' : '<p><span class="iss warn">Degree not recognized; pick it afterwards.</span></p>') +
+        (parsed.format === 'pdf' ? `<p>Requirements: ${parsed.counts.complete} done, ${parsed.counts.inProgress} in progress, ${parsed.counts.incomplete + parsed.counts.nearlyComplete} needed</p>` : '') +
         (parsed.warnings || []).map((w) => `<p><span class="iss warn">${esc(w)}</span></p>`).join('') +
-        `<p>${tr.length} courses of transfer / AP / exam credit (${tr.reduce((t, c) => t + c.credits, 0)} cr)` +
+        `<p>${tr.length} transfer/AP courses (${tr.reduce((t, c) => t + c.credits, 0)} cr)` +
         Object.entries(terms).map(([t, list]) => `<br>${esc(t)}: ${list.map((c) => `${esc(c.id)}${c.grade ? ' (' + esc(c.grade) + ')' : ''}`).join(', ')}`).join('') + '</p>';
     };
     $('[data-close]', m).addEventListener('click', () => m.close());
@@ -1192,8 +1211,8 @@
         $('#auditPreview', m).innerHTML = '<span class="iss err">That PDF could not be read. Open the audit, press Ctrl+A then Ctrl+C, and paste it into the box above.</span>';
       }
     });
-    $('#auditNew', m).addEventListener('click', () => { m.close(); applyAudit(parsed, true); toast('Plan created from your audit. Check it in My record.'); });
-    $('#auditMerge', m).addEventListener('click', () => { m.close(); applyAudit(parsed, false); toast('Record added to this plan.'); });
+    $('#auditNew', m).addEventListener('click', () => { m.close(); applyAudit(parsed, true); toast('Plan created'); });
+    $('#auditMerge', m).addEventListener('click', () => { m.close(); applyAudit(parsed, false); toast('Added to plan'); });
   }
 
   function askText(title, value) {
@@ -1477,7 +1496,7 @@
         if (!p || typeof p.sems !== 'object' || !Array.isArray(p.transfer)) throw new Error('not a planner export');
         p.id = uid(); p.name = (p.name || 'Imported plan') + ' (imported)';
         store.plans[p.id] = p; store.current = p.id; save(); render(); toast('Plan imported');
-      }).catch(() => toast('That file is not a plan exported from this planner')).finally(() => { t.value = ''; });
+      }).catch(() => toast('Not a planner export')).finally(() => { t.value = ''; });
     }
   });
 
