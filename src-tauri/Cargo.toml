@@ -1,6 +1,6 @@
 [package]
 name = "gt-degree-planner"
-version = "1.0.0"
+version = "1.1.0"
 description = "Unofficial Georgia Tech degree planner"
 edition = "2021"
 

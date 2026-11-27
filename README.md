@@ -24,8 +24,11 @@ corequisites and **when each course is actually offered**.
   summers it ran. Putting a spring-only course in a fall semester raises a warning. Department schedules
   (ECE, Math, Biology, Psychology, ChBE, Chemistry, EAS) are included where they are published.
 - **Hover a course** to highlight its prerequisites and draw a thread to each one.
-- **Drag and drop** between semesters, add summer terms, add years, and right-click a course to move,
-  mark or remove it.
+- **Drag and drop** any course from search, requirements or the plan into any term. Warnings show but
+  never block. Right-click a course to move, mark or remove it.
+- **Course search filters** and a **Recommended** feed of courses that fit your plan.
+- **VS Code-style layout**: resizable, collapsible side bar (Ctrl+B), Problems panel (Ctrl+J), zoom
+  (Ctrl+= / Ctrl+-), and the window remembers its size and layout.
 - **Import your DegreeWorks audit.** Save your audit as a PDF, drop it in, and your AP, transfer,
   completed and registered courses are filled in. The file is read on your computer and your name and
   student ID are not stored.
