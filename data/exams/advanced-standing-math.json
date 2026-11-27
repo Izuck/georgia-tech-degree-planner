@@ -1,0 +1,504 @@
+{
+  "department": "School of Mathematics",
+  "sources": [
+    "https://math.gatech.edu/node/19499",
+    "https://registrar.gatech.edu/info/advanced-standing",
+    "https://math.gatech.edu/node/97",
+    "https://math.gatech.edu/node/100",
+    "https://math.gatech.edu/node/106"
+  ],
+  "notes": [
+    "No ASE for MATH 1564, 2106, 3235, 3236, 3406 or any 4000-level Math course",
+    "Max 9 credits of advanced standing count toward degree requirements",
+    "Exam is mid-term and results come after: cannot be used to register for a follow-on course in the same term",
+    "Registrar catalog rule says up to two attempts per course; Math page says one attempt (stricter, follow Math)",
+    "Incoming students: optional free New Student Placement exams (MATH 1551-1554, not 2550-2552) are separate, do not count toward the 9 credits, and bar a later ASE for that course",
+    "AP Calculus AB 4-5 earns MATH 1551; BC 4-5 earns MATH 1551 and 1552 (math.gatech.edu/node/106)",
+    "Transfer students with unproctored courses may take free Credit Confirmation Exams instead (see node/97)",
+    "Fee of $90 is from the registrar page; Math page does not state a fee"
+  ],
+  "exams": [
+    {
+      "course": "MATH 1551",
+      "credit": [
+        "MATH 1551"
+      ],
+      "hours": 2,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration",
+        "Incoming students may instead take the free New Student Placement exam before term"
+      ],
+      "exam": "MATH ASE: MATH 1551",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 1552",
+      "credit": [
+        "MATH 1552"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration",
+        "Page lists no prerequisite for this exam; GT prerequisite is MATH 1551 (in progress counts)",
+        "Incoming students may instead take the free New Student Placement exam before term"
+      ],
+      "exam": "MATH ASE: MATH 1552",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 1553",
+      "credit": [
+        "MATH 1553"
+      ],
+      "hours": 2,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration",
+        "Credits the 2-hour course; also see Bridge to MATH 1554",
+        "Incoming students may instead take the free New Student Placement exam before term"
+      ],
+      "exam": "MATH ASE: MATH 1553",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 1554",
+      "credit": [
+        "MATH 1554"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration",
+        "Incoming students may instead take the free New Student Placement exam before term"
+      ],
+      "exam": "MATH ASE: MATH 1554",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 2550",
+      "credit": [
+        "MATH 2550"
+      ],
+      "hours": 2,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration",
+        "Credits the 2-hour course; also see Bridge to MATH 2551"
+      ],
+      "exam": "MATH ASE: MATH 2550",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 2551",
+      "credit": [
+        "MATH 2551"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 2551",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 2552",
+      "credit": [
+        "MATH 2552"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 2552",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 2603",
+      "credit": [
+        "MATH 2603"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 2603",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 3012",
+      "credit": [
+        "MATH 3012"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 3012",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 3215",
+      "credit": [
+        "MATH 3215"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 3215",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 3670",
+      "credit": [
+        "MATH 3670"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Currently enrolled at GT in the term; good standing",
+        "Not if you took the course at GT with any grade (incl. W) or are enrolled in it",
+        "Prerequisites met (in progress counts); no D, F or W in any attempt at the prerequisite",
+        "One credit-by-exam attempt per course (ASE or placement exam); max 2 Math ASEs per term"
+      ],
+      "format": "In person on a GT campus, about 2 hours, no calculators or notes; 70% (C) needed",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499",
+        "https://registrar.gatech.edu/info/advanced-standing",
+        "https://math.gatech.edu/node/97"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Spring 2027 applications Jan 18-Feb 12; payment Feb 12; decision Mar 1; results by email on or after Apr 6",
+        "Same term is impossible: Spring 2026 page said results arrive before Summer and Fall registration"
+      ],
+      "exam": "MATH ASE: MATH 3670",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 1554",
+      "credit": [
+        "MATH 1554"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Already have credit for MATH 1553 or 15X4 (lower-credit version)",
+        "Transferred and took it elsewhere, or earned lower-credit version at GT while in a major requiring only that course",
+        "Otherwise take the regular MATH 1554 ASE",
+        "Same general ASE rules apply"
+      ],
+      "format": "In person; covers only Lay 5th ed. sections 2.5, 2.8, 4.9, 6.4, 7.1-7.4, 10.2",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Exam name: Bridge to MATH 1554; bridges 2-credit to 4-credit course"
+      ],
+      "exam": "Bridge to MATH 1554",
+      "maxPerTerm": 2
+    },
+    {
+      "course": "MATH 2551",
+      "credit": [
+        "MATH 2551"
+      ],
+      "hours": 4,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "mid",
+      "windowText": "Spring 2027: Mar 19, 5-7 PM (make-up Mar 22); Fall: mid-term, typically October (Fall 2026 dates not posted)",
+      "sameTerm": false,
+      "postsAs": "S/U, resident credit; only satisfactory posts; no GPA effect",
+      "eligibility": [
+        "Already have credit for MATH 2550 or 25X1 (lower-credit version)",
+        "Transferred and took it elsewhere, or earned lower-credit version at GT while in a major requiring only that course",
+        "Otherwise take the regular MATH 2551 ASE",
+        "Same general ASE rules apply"
+      ],
+      "format": "In person; covers only Thomas Calculus ET 14th ed. Chapter 16",
+      "fee": "$90 per exam (registrar); paid with the online application, refunded if denied",
+      "register": "https://math.gatech.edu/node/19499",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://math.gatech.edu/node/19499"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Exam name: Bridge to MATH 2551; bridges 2-credit to 4-credit course"
+      ],
+      "exam": "Bridge to MATH 2551",
+      "maxPerTerm": 2
+    }
+  ]
+}

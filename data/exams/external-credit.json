@@ -1,0 +1,1322 @@
+{
+ "sources": [
+  "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-placement-exams/",
+  "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/international-baccalaureate-exams/",
+  "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+  "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/transfer-credit/"
+ ],
+ "catalogYear": "2026-2027",
+ "notes": [
+  "Catalog pages state no year; read 2026-11 (IB page mentions 2025-26 changes), so year is assumed current.",
+  "Credit only if exams are taken before enrolling at Georgia Tech.",
+  "A-level minScore is the minimum grade; AS-Level and O-Level earn no credit.",
+  "IB hours are null where GT lists none; foreign-language IB credit uses bare course numbers (prefix is the exam language).",
+  "CLEP: Georgia Tech does not grant credit for CLEP or GED tests (transfer credit policy)."
+ ],
+ "ap": [
+  {
+   "exam": "African American Studies",
+   "minScore": 4,
+   "credit": [
+    "HTS 1XXX"
+   ],
+   "hours": 3,
+   "note": "HTS 1XXX is a 1000-level elective usable toward a social science requirement"
+  },
+  {
+   "exam": "Art History",
+   "minScore": 4,
+   "credit": [
+    "ID 2242"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Biology",
+   "minScore": 4,
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Calculus AB",
+   "minScore": 4,
+   "credit": [
+    "MATH 1551"
+   ],
+   "hours": 2,
+   "note": "Subscores not accepted"
+  },
+  {
+   "exam": "Calculus BC",
+   "minScore": 4,
+   "credit": [
+    "MATH 1551",
+    "MATH 1552"
+   ],
+   "hours": 6,
+   "note": "Subscores not accepted"
+  },
+  {
+   "exam": "Precalculus",
+   "minScore": 4,
+   "credit": [
+    "MATH 1113"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Chemistry",
+   "minScore": 4,
+   "credit": [
+    "CHEM 1211K"
+   ],
+   "hours": 4,
+   "note": "Effective Summer 2010"
+  },
+  {
+   "exam": "Chemistry",
+   "minScore": 5,
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Chinese Language and Culture",
+   "minScore": 3,
+   "credit": [
+    "CHIN 1001",
+    "CHIN 1002"
+   ],
+   "hours": 8,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "Chinese Language and Culture",
+   "minScore": 4,
+   "credit": [
+    "CHIN 1002",
+    "CHIN 2001",
+    "CHIN 2002"
+   ],
+   "hours": 10,
+   "note": ""
+  },
+  {
+   "exam": "Chinese Language and Culture",
+   "minScore": 5,
+   "credit": [
+    "CHIN 2001",
+    "CHIN 2002",
+    "CHIN 3XXX"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Computer Science A",
+   "minScore": 4,
+   "credit": [
+    "CS 1301"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Computer Science Principles",
+   "minScore": 4,
+   "credit": [
+    "CS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "English Language and Composition",
+   "minScore": 4,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "English Literature and Composition",
+   "minScore": 4,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Environmental Science",
+   "minScore": 4,
+   "credit": [
+    "EAS 1600"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "European History",
+   "minScore": 4,
+   "credit": [
+    "HTS 1031"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "French Language and Culture",
+   "minScore": 3,
+   "credit": [
+    "FREN 1001",
+    "FREN 1002"
+   ],
+   "hours": 6,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "French Language and Culture",
+   "minScore": 4,
+   "credit": [
+    "FREN 1002",
+    "FREN 2001",
+    "FREN 2002"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "French Language and Culture",
+   "minScore": 5,
+   "credit": [
+    "FREN 2001",
+    "FREN 2002",
+    "FREN 3XXX"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "German Language and Culture",
+   "minScore": 3,
+   "credit": [
+    "GRMN 1001",
+    "GRMN 1002"
+   ],
+   "hours": 6,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "German Language and Culture",
+   "minScore": 4,
+   "credit": [
+    "GRMN 1002",
+    "GRMN 2001",
+    "GRMN 2002"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "German Language and Culture",
+   "minScore": 5,
+   "credit": [
+    "GRMN 2001",
+    "GRMN 2002",
+    "GRMN 3XXX"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Government and Politics: Comparative",
+   "minScore": 4,
+   "credit": [
+    "INTA 1200"
+   ],
+   "hours": 3,
+   "note": "Cannot receive credit for both INTA 1200 and POL 1101"
+  },
+  {
+   "exam": "Government and Politics: U.S.",
+   "minScore": 4,
+   "credit": [
+    "POL 1101"
+   ],
+   "hours": 3,
+   "note": "Cannot receive credit for both INTA 1200 and POL 1101"
+  },
+  {
+   "exam": "Human Geography",
+   "minScore": 4,
+   "credit": [
+    "SS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Italian Language and Culture",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit awarded"
+  },
+  {
+   "exam": "Japanese Language and Culture",
+   "minScore": 3,
+   "credit": [
+    "JAPN 1001",
+    "JAPN 1002"
+   ],
+   "hours": 8,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "Japanese Language and Culture",
+   "minScore": 4,
+   "credit": [
+    "JAPN 1002",
+    "JAPN 2001",
+    "JAPN 2002"
+   ],
+   "hours": 10,
+   "note": ""
+  },
+  {
+   "exam": "Japanese Language and Culture",
+   "minScore": 5,
+   "credit": [
+    "JAPN 2001",
+    "JAPN 2002",
+    "JAPN 3001"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Latin (Language and Culture)",
+   "minScore": 4,
+   "credit": [
+    "LATN 2XXX"
+   ],
+   "hours": 6,
+   "note": ""
+  },
+  {
+   "exam": "Macroeconomics",
+   "minScore": 4,
+   "credit": [
+    "ECON 2105"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Microeconomics",
+   "minScore": 4,
+   "credit": [
+    "ECON 2106"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Music Theory",
+   "minScore": 4,
+   "credit": [
+    "MUSI 2700"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Physics B",
+   "minScore": 4,
+   "credit": [
+    "PHYS 2XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Physics C: Mechanics",
+   "minScore": 5,
+   "credit": [
+    "PHYS 2211"
+   ],
+   "hours": 4,
+   "note": "GT lists credit for 5 only; students with a 4 are contacted by the School of Physics about a placement test to validate credit"
+  },
+  {
+   "exam": "Physics C: Electricity and Magnetism",
+   "minScore": 5,
+   "credit": [
+    "PHYS 2212"
+   ],
+   "hours": 4,
+   "note": "GT lists credit for 5 only; students with a 4 are contacted by the School of Physics about a placement test to validate credit"
+  },
+  {
+   "exam": "Physics 1",
+   "minScore": 4,
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Physics 2",
+   "minScore": 4,
+   "credit": [
+    "PHYS 2XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Psychology",
+   "minScore": 4,
+   "credit": [
+    "PSYC 1101"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Spanish Language and Culture",
+   "minScore": 3,
+   "credit": [
+    "SPAN 1001",
+    "SPAN 1002"
+   ],
+   "hours": 6,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "Spanish Language and Culture",
+   "minScore": 4,
+   "credit": [
+    "SPAN 1002",
+    "SPAN 2001",
+    "SPAN 2002"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Spanish Language and Culture",
+   "minScore": 5,
+   "credit": [
+    "SPAN 2001",
+    "SPAN 2002",
+    "SPAN 3XXX"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Spanish Literature and Culture",
+   "minScore": 3,
+   "credit": [
+    "SPAN 1001",
+    "SPAN 1002"
+   ],
+   "hours": 6,
+   "note": "Language credit is only awarded with a score of 3 for first-year students starting 2020-2021"
+  },
+  {
+   "exam": "Spanish Literature and Culture",
+   "minScore": 4,
+   "credit": [
+    "SPAN 1002",
+    "SPAN 2001",
+    "SPAN 2002"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Spanish Literature and Culture",
+   "minScore": 5,
+   "credit": [
+    "SPAN 2001",
+    "SPAN 2002",
+    "SPAN 3050"
+   ],
+   "hours": 9,
+   "note": ""
+  },
+  {
+   "exam": "Statistics",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit awarded"
+  },
+  {
+   "exam": "Studio Art: 2-D Design",
+   "minScore": 4,
+   "credit": [
+    "ARCH 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Studio Art: 3-D Design",
+   "minScore": 4,
+   "credit": [
+    "ARCH 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Studio Art: Drawing",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit awarded"
+  },
+  {
+   "exam": "United States History",
+   "minScore": 4,
+   "credit": [
+    "HIST 2111"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "World History",
+   "minScore": 4,
+   "credit": [
+    "HTS 1XXX"
+   ],
+   "hours": 3,
+   "note": "HTS 1XXX is a 1000-level elective usable toward a social science requirement"
+  }
+ ],
+ "ib": [
+  {
+   "exam": "Biology HL",
+   "minScore": 4,
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Biology HL",
+   "minScore": 6,
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L",
+    "BIOS 1108",
+    "BIOS 1108L"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Biology SL",
+   "minScore": 6,
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Chemistry HL",
+   "minScore": 5,
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Chemistry SL",
+   "minScore": 6,
+   "credit": [
+    "CHEM 1XXX"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Computer Science HL",
+   "minScore": 5,
+   "credit": [
+    "CS 1301"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Computer Science SL",
+   "minScore": 6,
+   "credit": [
+    "CS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Economics HL",
+   "minScore": 5,
+   "credit": [
+    "ECON 2105",
+    "ECON 2106"
+   ],
+   "hours": null,
+   "note": "Prior to 2025-26 GT awarded ECON 2010 for the HL exam"
+  },
+  {
+   "exam": "Economics SL",
+   "minScore": 6,
+   "credit": [
+    "ECON 2100"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English A: Language and Literature HL",
+   "minScore": 5,
+   "credit": [
+    "LMC 2060"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English A: Language and Literature SL",
+   "minScore": 5,
+   "credit": [
+    "LMC 2060"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English A: Literature HL",
+   "minScore": 4,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English A: Literature SL",
+   "minScore": 6,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English B HL",
+   "minScore": 4,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "English B SL",
+   "minScore": 6,
+   "credit": [
+    "ENGL 1101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Film HL",
+   "minScore": 7,
+   "credit": [
+    "LMC 3406"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Film SL",
+   "minScore": 6,
+   "credit": [
+    "LMC 2500"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Foreign Language Ab Initio",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature HL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "2001",
+    "2002",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature HL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "2002",
+    "3XXX",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature SL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 4,
+   "credit": [
+    "1001",
+    "1002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature SL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "1001",
+    "1002",
+    "2001"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature SL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "1002",
+    "2001",
+    "2002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Language and Literature SL (Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 7,
+   "credit": [
+    "2001",
+    "2002",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature HL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "2001",
+    "2002",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature HL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "2002",
+    "3XXX",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature SL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 4,
+   "credit": [
+    "1001",
+    "1002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature SL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "1001",
+    "1002",
+    "2001"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature SL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "1002",
+    "2001",
+    "2002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language A: Literature SL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Persian, Portuguese, Russian, Spanish)",
+   "minScore": 7,
+   "credit": [
+    "2001",
+    "2002",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language B HL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 4,
+   "credit": [
+    "1001",
+    "1002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language B HL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "1001",
+    "1002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language B HL (Arabic, Chinese, French, German, Hindi, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "2001",
+    "2002",
+    "3XXX"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language B SL (Arabic, Chinese, French, German, Hebrew, Hindi, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 5,
+   "credit": [
+    "1001",
+    "1002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Foreign Language B SL (Arabic, Chinese, French, German, Hebrew, Hindi, Japanese, Korean, Portuguese, Russian, Spanish)",
+   "minScore": 6,
+   "credit": [
+    "1002",
+    "2001",
+    "2002"
+   ],
+   "hours": null,
+   "note": "Credit is in the exam language; course numbers take that language's prefix (e.g. 1001 = SPAN 1001 for Spanish)"
+  },
+  {
+   "exam": "Geography HL",
+   "minScore": 5,
+   "credit": [
+    "SS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Geography SL",
+   "minScore": 6,
+   "credit": [
+    "SS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Global Politics HL",
+   "minScore": 5,
+   "credit": [
+    "INTA 1050",
+    "INTA 3101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Global Politics SL",
+   "minScore": 6,
+   "credit": [
+    "INTA 1050"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "History SL",
+   "minScore": 6,
+   "credit": [
+    "HTS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "History of Africa and the Middle East HL",
+   "minScore": 5,
+   "credit": [
+    "HTS 2XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "History of Americas HL",
+   "minScore": 5,
+   "credit": [
+    "HIST 2112"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "History of Asia and Oceania HL",
+   "minScore": 5,
+   "credit": [
+    "HTS 2XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "History of Europe HL",
+   "minScore": 5,
+   "credit": [
+    "HTS 2037"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Latin B HL",
+   "minScore": 4,
+   "credit": [
+    "LATN 2XXX"
+   ],
+   "hours": 6,
+   "note": ""
+  },
+  {
+   "exam": "Latin B SL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Mathematics: Analysis and Approaches HL",
+   "minScore": 6,
+   "credit": [
+    "MATH 1551"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Mathematics: Analysis and Approaches SL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Mathematics: Applications and Interpretation HL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Mathematics: Applications and Interpretation SL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Philosophy HL",
+   "minScore": 7,
+   "credit": [
+    "PHIL 2010"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Philosophy SL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Physics HL",
+   "minScore": 7,
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Physics SL",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No credit"
+  },
+  {
+   "exam": "Psychology HL",
+   "minScore": 5,
+   "credit": [
+    "PSYC 1101"
+   ],
+   "hours": null,
+   "note": ""
+  },
+  {
+   "exam": "Psychology SL",
+   "minScore": 6,
+   "credit": [
+    "PSYC 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Social and Cultural Anthropology HL",
+   "minScore": 5,
+   "credit": [
+    "SS 1XXX"
+   ],
+   "hours": 3,
+   "note": ""
+  }
+ ],
+ "alevel": [
+  {
+   "exam": "GCE A-Level Biology",
+   "minScore": "A",
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "GCE A-Level Chemistry",
+   "minScore": "B",
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": 4,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "GCE A-Level Economics",
+   "minScore": "A",
+   "credit": [
+    "ECON 2100"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "GCE A-Level English",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT credit awarded"
+  },
+  {
+   "exam": "GCE A-Level Math/Further Math",
+   "minScore": "B",
+   "credit": [
+    "MATH 1551"
+   ],
+   "hours": 2,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "GCE A-Level Physics",
+   "minScore": "A",
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Cambridge A-Level Biology (9700)",
+   "minScore": "A",
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Cambridge A-Level Chemistry (9701)",
+   "minScore": "B",
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": 4,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "Cambridge A-Level Economics (9708)",
+   "minScore": "A",
+   "credit": [
+    "ECON 2105",
+    "ECON 2106"
+   ],
+   "hours": 6,
+   "note": ""
+  },
+  {
+   "exam": "Cambridge A-Level English (9596 and 9903)",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT credit awarded"
+  },
+  {
+   "exam": "Cambridge A-Level Math (9709 and 9231)",
+   "minScore": "B",
+   "credit": [
+    "MATH 1551"
+   ],
+   "hours": 2,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "Cambridge A-Level Physics (9702)",
+   "minScore": "A",
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "AS-Level (all subjects)",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "GT does not grant credit for AS-Level or O-Level results"
+  },
+  {
+   "exam": "Indian CBSE Class XII Biology",
+   "minScore": "A1",
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": 4,
+   "note": "Discuss course options with the Biology department"
+  },
+  {
+   "exam": "Indian CBSE Class XII Chemistry",
+   "minScore": "B1",
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": 4,
+   "note": "Grade A1, A2 or B1"
+  },
+  {
+   "exam": "Indian CBSE Class XII Economics",
+   "minScore": "A1",
+   "credit": [
+    "ECON 2100"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Indian CBSE Class XII English",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT credit awarded"
+  },
+  {
+   "exam": "Indian CBSE Class XII Math",
+   "minScore": "B1",
+   "credit": [
+    "MATH 1551"
+   ],
+   "hours": 2,
+   "note": "Grade A1, A2 or B1"
+  },
+  {
+   "exam": "Indian CBSE Class XII Physics",
+   "minScore": "A1",
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Indian ICSE Class X Biology",
+   "minScore": "A",
+   "credit": [
+    "BIOS 1220"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Indian ICSE Class X Chemistry",
+   "minScore": "B",
+   "credit": [
+    "CHEM 1211K"
+   ],
+   "hours": 4,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "Indian ICSE Class X Economics",
+   "minScore": "A",
+   "credit": [
+    "ECON 2101"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Indian ICSE Class X English",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT credit awarded"
+  },
+  {
+   "exam": "Indian ICSE Class X Math",
+   "minScore": "B",
+   "credit": [
+    "MATH 1113"
+   ],
+   "hours": 4,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "Indian ICSE Class X Physics",
+   "minScore": "A",
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Singapore Cambridge Biology",
+   "minScore": "A",
+   "credit": [
+    "BIOS 1107",
+    "BIOS 1107L"
+   ],
+   "hours": 4,
+   "note": ""
+  },
+  {
+   "exam": "Singapore Cambridge Chemistry",
+   "minScore": "B",
+   "credit": [
+    "CHEM 1310"
+   ],
+   "hours": 4,
+   "note": "Grade A or B"
+  },
+  {
+   "exam": "Singapore Cambridge Economics",
+   "minScore": "A",
+   "credit": [
+    "ECON 2100"
+   ],
+   "hours": 3,
+   "note": ""
+  },
+  {
+   "exam": "Singapore Cambridge English",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT credit awarded"
+  },
+  {
+   "exam": "Singapore Cambridge Math",
+   "minScore": null,
+   "credit": [],
+   "hours": 0,
+   "note": "No GT math credit"
+  },
+  {
+   "exam": "Singapore Cambridge Physics",
+   "minScore": "A",
+   "credit": [
+    "PHYS 1111K"
+   ],
+   "hours": 4,
+   "note": ""
+  }
+ ],
+ "clep": []
+}

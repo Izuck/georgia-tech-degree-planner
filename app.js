@@ -92,8 +92,20 @@
   }
   const entryCredits = (e) => (e.cr != null ? e.cr : course(e.c).credits);
 
+  // ---- exam credit: Georgia Tech advanced standing exams, and AP / IB / A-level / CLEP tables
+  const EXAMS = window.GT_EXAMS || { standing: [], departments: [], policy: null, external: null };
+  const EXAM_FOR = new Map();
+  for (const x of EXAMS.standing) for (const id of [x.course, ...(x.credit || [])]) if (id && !EXAM_FOR.has(id)) EXAM_FOR.set(id, x);
+  const examFor = (id) => EXAM_FOR.get(id) || null;
+  // early exams (before classes or in week 1) let a passed exam count as a prerequisite in the same term
+  const examEarly = (x) => !!x && (x.sameTerm === true || ((x.sameTerm == null) && ['before-term', 'first-week'].includes(x.window)));
+  const WINDOW_TEXT = { 'before-term': 'before classes start', 'first-week': 'week 1', early: 'weeks 2–4', mid: 'mid-semester', late: 'end of term', 'on-demand': 'by appointment', unknown: 'timing unknown' };
+  const examWhen = (x) => x.windowText || WINDOW_TEXT[x.window] || 'timing unknown';
+  const examShort = (x) => WINDOW_TEXT[x.window] || 'timing unknown'; // for warnings: the full dates live in the course details
+  let EXAM_FIRST = new Map(); // course id -> exam record, when its earliest placement in the plan is an exam
+
   // ---- academic record: each course in the plan can carry a grade / status
-  const GRADES = [['', 'Planned'], ['IP', 'IP'], ['A', 'A'], ['B', 'B'], ['C', 'C'], ['D', 'D'], ['F', 'F'], ['S', 'S'], ['U', 'U'], ['W', 'W'], ['T', 'T'], ['DONE', 'Done']];
+  const GRADES = [['', 'Planned'], ['IP', 'IP'], ['A', 'A'], ['B', 'B'], ['C', 'C'], ['D', 'D'], ['F', 'F'], ['S', 'S'], ['U', 'U'], ['W', 'W'], ['T', 'T'], ['GT', 'Exam'], ['DONE', 'Done']];
   const GRADE_POINTS = { A: 4, B: 3, C: 2, D: 1, F: 0 };
   const NO_CREDIT = new Set(['F', 'W', 'U', 'I']);
   const gradeOptions = (g) => GRADES.map(([v, label]) => `<option value="${v}"${(g || '') === v ? ' selected' : ''}>${label}</option>`).join('');
@@ -308,7 +320,7 @@
     const p = first.get(id);
     if (p === undefined && absentOk) return 2;
     if (p === undefined || p > idx) return 0;
-    if (p === idx) return okSame.includes(id) ? 2 : 1;
+    if (p === idx) return okSame.includes(id) || examEarly(EXAM_FIRST.get(id)) ? 2 : 1;
     return 2;
   }
   // absentOk: courses that are not in the plan at all count as satisfied (used when suggesting a semester)
@@ -323,7 +335,7 @@
       const st = leafStatus(node, idx, first, okSame);
       if (st >= want) return null;
       const p = first.get(node);
-      return node + (p !== undefined && p > idx ? ' (planned later)' : (st === 1 ? ' (same semester)' : ''));
+      return node + (p !== undefined && p > idx ? ' (planned later)' : (st === 1 ? (EXAM_FIRST.has(node) ? ` (exam is ${examShort(EXAM_FIRST.get(node))})` : ' (same semester)') : ''));
     }
     if (preStatus(node, idx, first, okSame) >= want) return null;
     const kids = node.slice(1);
@@ -347,17 +359,35 @@
       if (p.st === 'failed') continue; // a failed or withdrawn attempt satisfies nothing
       if (!first.has(p.e.c) || p.idx < first.get(p.e.c)) { first.set(p.e.c, p.idx); firstPlaced.set(p.e.c, p); }
     }
+    EXAM_FIRST = new Map();
+    for (const [id, p] of firstPlaced) if (p.e.x && p.idx >= 0) EXAM_FIRST.set(id, examFor(id) || { window: 'unknown' });
     const perEntry = new Map();
     const all = [];
     const loads = {};
     const open = {}; // terms that still contain planned courses
     for (const p of placed) {
-      loads[p.key] = (loads[p.key] || 0) + entryCredits(p.e);
+      if (!p.e.x) loads[p.key] = (loads[p.key] || 0) + entryCredits(p.e); // an exam is not a class: no load
       if (p.st !== 'planned') continue; // the record is history: nothing to check
       open[p.key] = true;
       const c = course(p.e.c);
       const list = [];
       if (firstPlaced.get(c.id) !== p) list.push({ sev: 'info', msg: `Also planned in ${firstPlaced.get(c.id).label} — fine only if the course is repeatable` });
+      if (p.e.x) {
+        // planned by advanced standing exam: check the exam, not the class
+        const x = examFor(c.id);
+        if (!x) list.push({ sev: 'warn', msg: 'No advanced standing exam on record for this course' });
+        else {
+          if (x.terms && x.terms.length && p.season >= 0 && !x.terms.includes(SEASONS[p.season])) list.push({ sev: 'warn', msg: `Exam offered ${x.terms.join(' / ')} only` });
+          const took = placed.find((q) => q !== p && q.e.c === c.id && !q.e.x && q.idx >= 0 && q.idx <= p.idx && (q.st !== 'planned' || q.idx === p.idx));
+          if (took) list.push({ sev: 'warn', msg: `Not allowed: already ${took.idx === p.idx ? 'enrolled' : 'taken'} in ${took.label}` });
+          const sameDept = placed.filter((q) => q.e.x && q.idx === p.idx && (examFor(q.e.c) || {}).department === x.department).length;
+          if (x.maxPerTerm && sameDept > x.maxPerTerm) list.push({ sev: 'warn', msg: `Max ${x.maxPerTerm} ${x.department.replace(/^School of /, '')} exams per term` });
+          list.push({ sev: 'info', msg: `Exam ${examShort(x)}; counts for prerequisites ${examEarly(x) ? 'this term' : 'from next term'}` });
+        }
+        if (list.length) perEntry.set(p.e.u, list);
+        if (!p.e.ok) for (const it of list) all.push({ ...it, uid: p.e.u, where: p.label, course: c.id });
+        continue;
+      }
       if (c.prereq) {
         const st = preStatus(c.prereq, p.idx, first, c.concurrentOk);
         if (st === 0) list.push({ sev: 'err', msg: 'Prerequisite not met: needs ' + describeUnmet(c.prereq, p.idx, first, c.concurrentOk, 1) });
@@ -381,6 +411,10 @@
       else if (s.s !== 2 && l > 18) all.push({ sev: 'info', msg: `${l} credit hours is a heavy load`, where: s.label, sem: s.key });
       else if (s.s !== 2 && l > 0 && l < 12) all.push({ sev: 'info', msg: `${l} credit hours is below full-time (12)`, where: s.label, sem: s.key });
     }
+    // Georgia Tech counts at most 9 advanced standing (exam) credits toward a degree
+    const examCr = placed.filter((p) => p.e.x && p.idx >= 0 && p.st !== 'failed').reduce((t, p) => t + entryCredits(p.e), 0);
+    const cap = (EXAMS.policy && EXAMS.policy.maxCredits) || 9;
+    if (examCr > cap) all.push({ sev: 'warn', msg: `${examCr} exam credits planned; at most ${cap} count toward a degree`, where: 'Plan', sem: '' });
     const rank = { err: 0, warn: 1, info: 2 };
     all.sort((a, b) => rank[a.sev] - rank[b.sev]);
     return { placed, first, firstPlaced, perEntry, all, loads, history };
@@ -889,7 +923,7 @@
     const iss = (!inTransfer && lastAnalysis.perEntry.get(e.u)) || [];
     const worst = iss.some((i) => i.sev === 'err') ? 'err' : (iss.some((i) => i.sev === 'warn') ? 'warn' : '');
     const st = statusOf(e, inTransfer ? -1 : 0);
-    const mark = inTransfer ? '' : (e.g === 'DONE' ? 'Done' : e.g);
+    const mark = inTransfer ? '' : e.x ? 'Exam' : (e.g === 'DONE' ? 'Done' : e.g);
     const badge = mark ? `<span class="grade ${st}" title="${st === 'earned' ? 'Credit earned' : st === 'progress' ? 'In progress or registered' : 'No credit'}">${esc(mark)}</span>` : '';
     // problems only colour the card and add a small flag; the wording is in the tooltip and the Problems panel
     const problems = iss.filter((i) => i.sev !== 'info');
@@ -898,7 +932,7 @@
     const tip = `${c.title}${e.src ? '\n' + e.src : ''}${lines.length ? '\n\n' + lines.join('\n') : ''}\n\nClick for details · right-click for actions`;
     const flag = problems.length ? `<span class="c-flag ${worst}" aria-label="${problems.length} ${worst === 'err' ? 'problem' : 'warning'}${problems.length > 1 ? 's' : ''}">${icon('alert')}</span>`
       : notes.length ? `<span class="c-note">${icon('info')}</span>` : '';
-    return `<div class="card ${e.ok ? 'muted' : worst} st-${st}${ui.flash === e.u ? ' flash' : ''}" draggable="true" tabindex="0" data-uid="${e.u}" data-course="${esc(c.id)}" title="${esc(tip)}">` +
+    return `<div class="card ${e.ok ? 'muted' : worst} st-${st}${e.x ? ' exam' : ''}${ui.flash === e.u ? ' flash' : ''}" draggable="true" tabindex="0" data-uid="${e.u}" data-course="${esc(c.id)}" title="${esc(tip)}">` +
       `<div class="c-top"><span class="cid">${esc(c.id)}</span>${badge}${flag}` +
       `<span class="ccr">${entryCredits(e)} cr</span></div><div class="ctitle">${esc(c.title)}</div></div>`;
   }
@@ -992,6 +1026,7 @@
       (c.desc ? `<p>${esc(c.desc)}</p>` : '') +
       (iss.length ? `<div class="kv"><h3>Checks for ${esc(cur.label)}</h3>${iss.map((i) => `<div><span class="iss ${i.sev}">${rich(i.msg)}</span></div>`).join('')}</div>` : '') +
       (f && f.e.src ? `<div><h3>Credit from</h3><p>${esc(f.e.src)}</p></div>` : '') +
+      examHtml(id) +
       '<div><h3>When it is offered</h3>' +
       (o ? `<div class="offer"><span>Fall</span>${bar(o[0], TC[0])}<span>${o[0]} of last ${TC[0]}</span><span>Spring</span>${bar(o[1], TC[1])}<span>${o[1]} of last ${TC[1]}</span><span>Summer</span>${bar(o[2], TC[2])}<span>${o[2]} of last ${TC[2]}</span></div>` +
         `<p class="hint" style="margin-top:6px">${tag ? `<span class="tag ${tag.cls}">${esc(tag.text)}</span> ` : ''}${esc(termLabel(CAT.terms[0]))} – ${esc(termLabel(CAT.terms[CAT.terms.length - 1]))}${c.last ? ` · last ${esc(termLabel(c.last))}` : ''}</p>`
@@ -1009,6 +1044,7 @@
           `<label>Credits <input id="mCredits" type="number" min="0" max="21" step="1" value="${entryCredits(f.e)}"></label>` +
           (f.key === 'T' ? '' : `<label title="IP: in progress · T: transfer · Done: no grade entered">Grade <select id="mGrade">${gradeOptions(f.e.g)}</select></label>`) +
           (lastEval ? `<label>Count toward <select id="mReq" style="max-width:220px"><option value="">Automatic</option>${canCount.map((r) => `<option value="${esc(r.key)}"${f.e.req === r.key ? ' selected' : ''}>${esc(reqLabel(r))}</option>`).join('')}</select></label>` : '') +
+          (f.key !== 'T' && (examFor(id) || f.e.x) ? `<label><input id="mExam" type="checkbox"${f.e.x ? ' checked' : ''}> By exam</label>` : '') +
           `<label><input id="mOk" type="checkbox"${f.e.ok ? ' checked' : ''}> Ignore warnings (I have an override)</label>` +
           '<span style="flex:1"></span><button class="btn danger" id="mRemove">Remove</button>'
         : `<label>Add to <select id="mAddTo">${semOpts((bestSem(id, false) || {}).key)}</select></label><button class="btn primary" id="mAdd">Add to plan</button>`) +
@@ -1022,6 +1058,7 @@
     on('#mGrade', 'change', (e) => { setGrade(u, e.target.value); openCourse(id, u); });
     on('#mCredits', 'change', (e) => { const v = Math.max(0, Math.min(21, Number(e.target.value) || 0)); mutate(() => { const g = findEntry(u); if (v === course(id).credits) delete g.e.cr; else g.e.cr = v; }); openCourse(id, u); });
     on('#mReq', 'change', (e) => { mutate(() => { const g = findEntry(u); if (e.target.value) g.e.req = e.target.value; else delete g.e.req; }); openCourse(id, u); });
+    on('#mExam', 'change', (e) => { setExam(u, e.target.checked); openCourse(id, u); });
     on('#mOk', 'change', (e) => { mutate(() => { const g = findEntry(u); if (e.target.checked) g.e.ok = true; else delete g.e.ok; }); });
   }
 
@@ -1041,6 +1078,140 @@
     s.gpa = s.gpaHrs ? s.pts / s.gpaHrs : null;
     s.cls = s.earned >= 90 ? 'Senior' : s.earned >= 60 ? 'Junior' : s.earned >= 30 ? 'Sophomore' : 'Freshman';
     return s;
+  }
+  // ---- the list of advanced standing exams that matter for this plan
+  function examListHtml() {
+    if (!EXAMS.standing.length) return '';
+    const want = new Set();
+    if (lastEval) for (const r of lastEval.items) { const it = r.it; if (it.course) want.add(it.course); for (const o of it.options || []) for (const id of [].concat(o)) want.add(id); }
+    for (const p of lastAnalysis.placed) want.add(p.e.c);
+    const seen = new Set();
+    const rows = EXAMS.standing.filter((x) => { const k = x.course; if (seen.has(k) || !(want.has(k) || (x.credit || []).some((c) => want.has(c)))) return false; seen.add(k); return true; });
+    if (!rows.length) return '';
+    const done = (id) => { const p = lastAnalysis.firstPlaced.get(id); return p && p.st === 'earned'; };
+    const open = ui.groups.exams != null ? ui.groups.exams : true;
+    return `<details class="group" data-group="exams"${open ? ' open' : ''}><summary><span class="gname">Advanced standing exams</span><span class="pill">${rows.length}</span></summary><div class="gbody exam-list">` +
+      rows.map((x) => {
+        const p = lastAnalysis.firstPlaced.get(x.course);
+        const state = done(x.course) ? 'Earned' : p && p.e.x ? 'Planned' : '';
+        return `<div class="exam-row"><b data-open-course="${esc(x.course)}">${esc(x.course)}</b>` +
+          `<span class="t">${esc(WINDOW_TEXT[x.window] || 'timing unknown')}${x.terms && x.terms.length ? ' · ' + esc(x.terms.map((t) => t.slice(0, 2)).join('/')) : ''}${examEarly(x) ? ' · <span class="tag ok">same term</span>' : ''}</span>` +
+          (state ? `<span class="hint">${state}</span>` : `<button class="btn small" data-plan-exam="${esc(x.course)}">Plan</button>`) + '</div>';
+      }).join('') +
+      '<p class="hint">Same term: a pass counts toward prerequisites that term.</p></div></details>';
+  }
+  // put a course into the plan as an exam, in the first open term the exam is offered
+  function planExam(id) {
+    const x = examFor(id);
+    const a = lastAnalysis;
+    const existing = a.placed.find((p) => p.e.c === id && p.idx >= 0 && p.st === 'planned');
+    if (existing) return setExam(existing.e.u, true);
+    const term = semList().find((s) => s.idx > a.history && s.s !== 2 && (!x || !x.terms || !x.terms.length || x.terms.includes(SEASONS[s.s]))) || semList().find((s) => s.idx > a.history);
+    if (!term) return toast('No open term');
+    mutate(() => { semEntries(term.key).push({ u: uid(), c: id, x: 1 }); });
+    toast(`${id} exam planned for ${term.label}`);
+  }
+
+  // ---- AP / IB / A-level / CLEP credit
+  const EXT_TYPES = [['ap', 'AP'], ['ib', 'IB'], ['alevel', 'A-level'], ['clep', 'CLEP']];
+  // IB language exams list credit as bare course numbers ("2001", "3XXX") in the exam's language
+  const LANG_CODE = { Arabic: 'ARBC', Chinese: 'CHIN', French: 'FREN', German: 'GRMN', Japanese: 'JAPN', Korean: 'KOR', Russian: 'RUSS', Spanish: 'SPAN', Persian: 'PERS', Portuguese: 'PORT', Hindi: 'HIND', Hebrew: 'HEBR' };
+  const examLanguages = (name) => { const m = /\(([^)]+)\)\s*$/.exec(name || ''); return m ? m[1].split(/,\s*/).filter((l) => LANG_CODE[l]) : []; };
+  const bare = (c) => /^[0-9][0-9X]{3}$/.test(c);
+  function openExternal() {
+    const X = EXAMS.external;
+    if (!X) return;
+    const types = EXT_TYPES.filter(([k]) => (X[k] || []).length);
+    const m = $('#modal');
+    let type = types[0][0];
+    const names = () => [...new Set(X[type].map((r) => r.exam))].sort((a, b) => a.localeCompare(b));
+    const scores = (name) => { const rs = X[type].filter((r) => r.exam === name); const lo = type === 'ib' ? 1 : type === 'alevel' ? 0 : 1; const hi = type === 'ib' ? 7 : type === 'clep' ? 80 : 5; return { rs, lo, hi }; };
+    const draw = () => {
+      const list = names();
+      m.innerHTML = '<div class="m-head"><h2>Add exam credit</h2><button data-close aria-label="Close">' + icon('x') + '</button></div>' +
+        '<div class="m-body"><div class="ext-form">' +
+        `<label>Type <select id="xType">${types.map(([k, l]) => `<option value="${k}"${k === type ? ' selected' : ''}>${l}</option>`).join('')}</select></label>` +
+        `<label>Exam <select id="xExam">${list.map((n) => `<option>${esc(n)}</option>`).join('')}</select></label>` +
+        (examLanguages(list[0]).length ? '<label id="xLangWrap">Language <select id="xLang"></select></label>' : '<label id="xLangWrap" hidden>Language <select id="xLang"></select></label>') +
+        (type === 'alevel' ? '<label>Grade <select id="xScore">' + ['A*', 'A', 'B', 'C', 'D', 'E'].map((g) => `<option>${g}</option>`).join('') + '</select></label>' : '<label>Score <input id="xScore" type="number" min="1" max="' + (type === 'ib' ? 7 : type === 'clep' ? 80 : 5) + '" value="' + (type === 'clep' ? 50 : type === 'ib' ? 6 : 5) + '"></label>') +
+        '</div><div id="xResult"></div>' + (X.sources && X.sources[0] ? `<p class="sources">Source: ${extLink(X.sources[0], 'Credit table')}</p>` : '') + '</div>' +
+        '<div class="m-actions"><span style="flex:1"></span><button class="btn primary" id="xAdd" disabled>Add credit</button></div>';
+      if (!m.open) m.showModal();
+      $('[data-close]', m).addEventListener('click', () => m.close());
+      $('#xType', m).addEventListener('change', (e) => { type = e.target.value; draw(); });
+      $('#xExam', m).addEventListener('change', result);
+      $('#xLang', m).addEventListener('change', result);
+      $('#xScore', m).addEventListener('input', result);
+      $('#xScore', m).addEventListener('change', result);
+      $('#xAdd', m).addEventListener('click', add);
+      result();
+    };
+    const gradeRank = (g) => ['E', 'D', 'C', 'B', 'A', 'A*'].indexOf(String(g).toUpperCase());
+    let pick = null;
+    function result() {
+      const name = $('#xExam', m).value;
+      const langs = examLanguages(name);
+      const ls = $('#xLang', m);
+      $('#xLangWrap', m).hidden = !langs.length;
+      if (langs.length && ls.dataset.exam !== name) { ls.innerHTML = langs.map((l) => `<option>${l}</option>`).join(''); ls.dataset.exam = name; }
+      const v = $('#xScore', m).value;
+      const rs = X[type].filter((r) => r.exam === name);
+      const meets = (r) => (type === 'alevel' ? gradeRank(v) >= gradeRank(r.minScore ?? r.minGrade) : Number(v) >= Number(r.minScore));
+      pick = rs.filter(meets).sort((a, b) => (b.credit || []).length - (a.credit || []).length || (b.hours || 0) - (a.hours || 0))[0] || null;
+      const out = $('#xResult', m);
+      if (!pick) { out.innerHTML = `<p class="hint">No credit at this score${rs.length ? ' (needs ' + esc(rs.map((r) => r.minScore ?? r.minGrade).sort()[0]) + '+)' : ''}.</p>`; $('#xAdd', m).disabled = true; return; }
+      const cr = credits();
+      out.innerHTML = cr.length ? `<p>${cr.map((c) => `<b>${esc(c)}</b>`).join(', ')}${pick.hours ? ` · ${pick.hours} cr` : ''}</p>${pick.note ? `<p class="hint">${rich(pick.note)}</p>` : ''}` : `<p class="hint">No course credit${pick.note ? ': ' + rich(pick.note) : '.'}</p>`;
+      $('#xAdd', m).disabled = !cr.length;
+    }
+    // the row's credit with language prefixes filled in, duplicates ("3XXX" twice) kept apart
+    function credits() {
+      if (!pick) return [];
+      const ls = $('#xLang', m);
+      const code = ls && !$('#xLangWrap', m).hidden ? LANG_CODE[ls.value] : '';
+      const seen = {};
+      return (pick.credit || []).map((c) => { const id = bare(c) && code ? `${code} ${c}` : c; seen[id] = (seen[id] || 0) + 1; return seen[id] > 1 ? `${id} (${seen[id]})` : id; });
+    }
+    function add() {
+      if (!pick) return;
+      const name = $('#xExam', m).value;
+      const lang = !$('#xLangWrap', m).hidden ? $('#xLang', m).value : '';
+      const label = `${EXT_TYPES.find(([k]) => k === type)[1]} ${lang ? name.replace(/\s*\([^)]*\)\s*$/, '') + ', ' + lang : name} (${$('#xScore', m).value})`;
+      const have = new Set(lastAnalysis.placed.map((p) => p.e.c));
+      const cr = credits().filter((c) => !have.has(c));
+      const known = cr.filter((c) => CAT.courses[c]).reduce((t, c) => t + CAT.courses[c].c, 0);
+      const generic = cr.filter((c) => !CAT.courses[c]);
+      mutate(() => {
+        for (const c of cr) {
+          if (!CAT.courses[c]) { plan.custom ||= {}; plan.custom[c] ||= { title: name, credits: Math.max(1, Math.round(((pick.hours || 3) - known) / Math.max(1, generic.length))) }; }
+          plan.transfer.push({ u: uid(), c, g: 'T', src: label });
+        }
+      });
+      m.close();
+      toast(cr.length ? `Added ${cr.join(', ')}` : 'Already in your plan');
+    }
+    draw();
+  }
+
+  // plan a course by advanced standing exam instead of as a class (or back)
+  function setExam(u, on) {
+    mutate(() => {
+      const f = findEntry(u);
+      if (!f) return;
+      if (on) { f.e.x = 1; if (f.e.g && !['GT', 'IP'].includes(f.e.g)) delete f.e.g; } else { delete f.e.x; if (f.e.g === 'GT') delete f.e.g; }
+    });
+  }
+  // the advanced standing exam block in a course's details
+  function examHtml(id) {
+    const x = examFor(id);
+    if (!x) return '';
+    const same = x.sameTerm === true ? 'Pass it and take the next course the same term' : x.sameTerm === false ? 'Results come too late to register for the next course that term' : examEarly(x) ? 'Week 1, so a pass should let you take the next course that term' : '';
+    const facts = [x.exam && !/(ASE|advanced standing exam)/i.test(x.exam) ? x.exam : '', examWhen(x)[0].toUpperCase() + examWhen(x).slice(1), x.terms && x.terms.length ? x.terms.join(' / ') : '', x.credit && x.credit.length && (x.credit.length > 1 || x.credit[0] !== id) ? 'Credits ' + x.credit.join(', ') : ''].filter(Boolean).join(' · ');
+    const link = (x.register || (x.sources || [])[0]);
+    return `<div><h3>Advanced standing exam</h3><p>${esc(facts)}${link ? ' · ' + extLink(link) : ''}</p>` +
+      (same ? `<p class="hint">${esc(same)}.</p>` : '') +
+      ((x.eligibility || []).length ? `<p class="hint">${x.eligibility.map(esc).join(' · ')}</p>` : '') +
+      (x.confidence && x.confidence !== 'confirmed' ? `<p class="hint">${x.confidence === 'likely' ? 'Official page is vague; check before relying on it.' : 'Unofficial source; check with the department.'}</p>` : '') + '</div>';
   }
   function setGrade(u, v) {
     mutate(() => { const f = findEntry(u); if (!f) return; if (v) f.e.g = v; else delete f.e.g; });
@@ -1071,7 +1242,9 @@
       stat(`${s.upper} / 39`, '3000-level+ hours', '39 required') +
       stat(`${s.resident} / 45`, 'Hours at GT', '45 required') +
       '</dl>' +
-            '<div style="margin-top:12px"><button class="btn primary" data-act="audit">Import a degree audit…</button></div></section>';
+            '<div class="btn-row"><button class="btn primary" data-act="audit">Import a degree audit…</button>' +
+      (EXAMS.external ? '<button class="btn" data-act="apcredit">Add AP / IB credit…</button>' : '') + '</div></section>' +
+      examListHtml();
     const au = plan.audit;
     if (au) {
       html += `<details class="group"${ui.groups.audit ? ' open' : ''} data-group="audit"><summary><span class="gname">From your audit${au.date ? ' of ' + esc(au.date) : ''}</span><span class="pill">${(au.needed || []).length} still needed</span></summary><div class="gbody">` +
@@ -1346,6 +1519,7 @@
         { label: i < sems.length - 1 ? `Move to ${sems[i + 1].label}` : 'Move later', disabled: i >= sems.length - 1, run: () => moveEntry(f.e.u, sems[i + 1].key) },
         { label: 'Move to Already earned', run: () => moveEntry(f.e.u, 'T') },
       );
+      if (examFor(f.e.c) || f.e.x) items.push('-', { label: f.e.x ? 'Take as a class instead' : 'Take by advanced standing exam', run: () => setExam(f.e.u, !f.e.x) });
     }
     items.push('-', { label: `Remove ${f.e.c} from plan`, icon: 'trash', danger: true, run: () => removeEntry(f.e.u) });
     return items;
@@ -1456,6 +1630,10 @@
       if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
       return;
     }
+    const pe = t.closest('[data-plan-exam]');
+    if (pe) return planExam(pe.dataset.planExam);
+    const oc = t.closest('[data-open-course]');
+    if (oc) { const p = lastAnalysis.firstPlaced.get(oc.dataset.openCourse); return openCourse(oc.dataset.openCourse, p ? p.e.u : null); }
     const rm = t.closest('[data-rm]');
     if (rm) return removeEntry(rm.dataset.rm);
     const op = t.closest('[data-open]');
@@ -1543,6 +1721,7 @@
     if (name === 'addyear') return mutate(() => { plan.years++; });
     if (name === 'rmyear') return mutate(() => { plan.years--; plan.summers.length = Math.min(plan.summers.length, plan.years); });
     if (name === 'audit') return openAudit();
+    if (name === 'apcredit') return openExternal();
     if (name === 'new' || name === 'dup') {
       return askText('Name for the new plan', name === 'dup' ? plan.name + ' copy' : 'New plan').then((nm) => {
         if (!nm) return;

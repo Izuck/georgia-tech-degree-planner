@@ -1,0 +1,23 @@
+{
+  "department": "School of Modern Languages",
+  "sources": [
+    "https://catalog.gatech.edu/rules/12/",
+    "https://modlangs.gatech.edu/students/advanced-standing",
+    "https://modlangs.gatech.edu/students/placement-tests",
+    "https://catalog.gatech.edu/colleges/cola/modern-languages/ugrad/",
+    "https://registrar.gatech.edu/records/credit-by-examination"
+  ],
+  "notes": [
+    "No advanced standing exam and placement tests give no credit; credit comes only after passing GT courses with C or higher, then applying.",
+    "Only 1001, 1002, 2001, 2002 can be credited; never 3000/4000. Up to 2 courses (6-8 credits) per language.",
+    "Counts toward the 9-credit advanced standing cap; fee $90 per course (modlangs page); Advanced Standing Form from the Registrar emailed to the School.",
+    "Placement tests are online (Canvas, WebCAPE or Netzwerk), required before registering; you may not enroll below your placement level.",
+    "Languages with tests: Chinese, French, German, Japanese, Korean, Russian, Spanish; Arabic via the language advisor.",
+    "WebCAPE levels (French, Russian, Spanish): 0-150 1001; 151-250 1002; 251-350 2001; 351-450 2002; 451+ 3000-level.",
+    "Older catalog route: 6-8 hours for 2+ years of high school study with 6 credit hours at 2000+ level at C average; not for students who took 1000-level courses in that language.",
+    "Credit entered with no grade; it can fulfill the humanities requirement (older catalog text).",
+    "One course: credit 1001 needs 1002 and 2001 passed; 1002 needs 2001; 2001 needs 2002; 2002 needs one 3000/4000 course (all C or higher).",
+    "Two courses: 1001+1002 needs 2001 and 2002; 1002+2001 needs 2002 and one 3000/4000; 2001+2002 needs two 3000/4000 courses."
+  ],
+  "exams": []
+}

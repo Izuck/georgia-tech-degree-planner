@@ -1,0 +1,75 @@
+{
+  "department": "School of Physics",
+  "sources": [
+    "https://physics.gatech.edu/node/6006",
+    "https://registrar.gatech.edu/records/credit-by-examination"
+  ],
+  "notes": [
+    "Exam is usually given during Final Exams, alongside students enrolled in the course.",
+    "Request for a term is due by Drop Day; fee receipt due the Monday two weeks before Exam Week.",
+    "Apply within one calendar year of first enrollment at Georgia Tech.",
+    "Results are held until all examinees finish, then sent to the Registrar; ask the School in advance if you need them sooner.",
+    "Institute rules: must be currently enrolled, max 2 attempts per course, max 9 credit hours of advanced standing toward a degree, prerequisites must be met.",
+    "Meet with Dr. Andrew Scherbakov, then pay and email him the receipt."
+  ],
+  "exams": [
+    {
+      "course": "PHYS 2211",
+      "credit": ["PHYS 2211"],
+      "hours": 4,
+      "terms": [],
+      "window": "late",
+      "windowText": "Usually during Final Exams (Exam Week)",
+      "sameTerm": false,
+      "postsAs": "S/U grade; only S is recorded, resident credit, no GPA effect",
+      "eligibility": [
+        "Currently enrolled at Georgia Tech",
+        "High school performance or algebra-based college courses are not sufficient justification",
+        "Independent study alone is generally not accepted",
+        "Request within one calendar year of first enrollment"
+      ],
+      "format": "Same test given to students enrolled in the course; graded S/U against them",
+      "fee": "$90 per test (Registrar)",
+      "register": "https://physics.gatech.edu/node/6006",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://physics.gatech.edu/node/6006",
+        "https://registrar.gatech.edu/records/credit-by-examination"
+      ],
+      "notes": [
+        "Terms offered not stated; request is per term, so likely any term the course runs.",
+        "Results arrive after finals, too late to register for PHYS 2212 the same term."
+      ],
+      "confidence": "confirmed"
+    },
+    {
+      "course": "PHYS 2212",
+      "credit": ["PHYS 2212"],
+      "hours": 4,
+      "terms": [],
+      "window": "late",
+      "windowText": "Usually during Final Exams (Exam Week)",
+      "sameTerm": false,
+      "postsAs": "S/U grade; only S is recorded, resident credit, no GPA effect (DegreeWorks shows grade GT, GTEXAM)",
+      "eligibility": [
+        "Currently enrolled at Georgia Tech",
+        "High school performance or algebra-based college courses are not sufficient justification",
+        "Independent study alone is generally not accepted",
+        "Request within one calendar year of first enrollment",
+        "Prerequisites must be met unless the School consents"
+      ],
+      "format": "Same test given to students enrolled in the course; graded S/U against them",
+      "fee": "$90 per test (Registrar)",
+      "register": "https://physics.gatech.edu/node/6006",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://physics.gatech.edu/node/6006",
+        "https://registrar.gatech.edu/records/credit-by-examination"
+      ],
+      "notes": [
+        "GT grade display comes from the student's own audit, not an official page."
+      ],
+      "confidence": "confirmed"
+    }
+  ]
+}

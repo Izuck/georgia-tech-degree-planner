@@ -1,0 +1,71 @@
+{
+  "sources": [
+    "https://catalog.gatech.edu/rules/12/",
+    "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-standing/",
+    "https://registrar.gatech.edu/records/credit-by-examination",
+    "https://catalog.gatech.edu/rules/13/",
+    "https://registrar.gatech.edu/info/residency-rule",
+    "https://catalog.gatech.edu/policies/grading-gpa/grading-system/",
+    "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/departmental-exams/",
+    "https://catalog.gatech.edu/colleges/cola/modern-languages/ugrad/"
+  ],
+  "rules": [
+    {
+      "rule": "Credit for a course by examination is called an Examination for Advanced Standing; undergraduates only.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "Needs the recommendation of the department that teaches the course, payment of the fee, and Registrar authorization.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "Exams are usually offered during the Final Examination Period and are arranged with each department directly.",
+      "source": "https://registrar.gatech.edu/records/credit-by-examination"
+    },
+    {
+      "rule": "You may take the exam for a given course at most twice.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "No exam for a course whose prerequisite is unmet, unless the offering school consents.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "Not allowed for laboratory or studio classes unless the offering school consents.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "Maximum 9 credits of advanced standing may be used toward degree requirements.",
+      "source": "https://catalog.gatech.edu/rules/12/"
+    },
+    {
+      "rule": "Fee is $90 per exam, paid through TouchNet after the school recommends you; one course per request.",
+      "source": "https://registrar.gatech.edu/records/credit-by-examination"
+    },
+    {
+      "rule": "You must be currently enrolled to request one; Special Students may not.",
+      "source": "https://registrar.gatech.edu/records/credit-by-examination"
+    },
+    {
+      "rule": "Results are reported as S or U; every result is reported, but only S results are recorded on the academic record.",
+      "source": "https://registrar.gatech.edu/records/credit-by-examination"
+    },
+    {
+      "rule": "Math offers optional GT Exam placement exams for incoming freshmen to test out of MATH 1113, 1551, 1552, 1553.",
+      "source": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/departmental-exams/"
+    }
+  ],
+  "transcript": "Catalog and Registrar say reported as S or U, not in GPA; passed exams are recorded as resident credit. The DegreeWorks 'GT' grade / 'GTEXAM - Georgia Tech Exam' label is not defined in the catalog pages read (unverified).",
+  "limits": "No more than 9 credits of advanced standing may be used to meet degree requirements; max 2 attempts per course exam; no lab/studio courses without school consent.",
+  "residency": "Registrar says only courses with satisfactory results are recorded and are classified as resident credit, so exam credit counts as in-residence (45-hour rule is in Rule XIII.B). The Registrar page does not say explicitly whether it counts toward the 45 hours.",
+  "notes": [
+    "Catalog gives no explicit rule that a student already enrolled in or failed in the course cannot take the exam; only the prerequisite rule and the 'currently enrolled' requirement are stated. Confirm with the department.",
+    "Catalog does not say whether exam credit can replace a failed course; the GPA page says repeating a course with prior credit and failing forfeits the original credit (applies to class, AP/IB and transfer credit; exam credit not named).",
+    "Pass/fail and deadlines: only S/U reporting and 'usually final exam period' are stated; no institute-wide deadline or calendar of exam dates found.",
+    "Residency rule (Rule XIII.B): 45 hours of the degree must be taken in residence; of the final 45, at most 7 may be transfer credit.",
+    "The School of Modern Languages does not give advanced standing exams; see advanced-standing-modern-languages.json.",
+    "No English (ENGL 1101/1102) exemption exam was found; ENGL 1101 credit is via AP/IB/transfer only (search summary, not read in full).",
+    "The Registrar page title says 'Office Closure Notice' in search results; confirm current process and fee with the Registrar."
+  ],
+  "maxCredits": 9
+}

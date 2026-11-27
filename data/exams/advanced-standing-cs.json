@@ -1,0 +1,195 @@
+{
+  "department": "School of Computer Science",
+  "sources": [
+    "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+    "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+    "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-standing/",
+    "https://registrar.gatech.edu/records/credit-by-examination",
+    "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-placement-exams/"
+  ],
+  "notes": [
+    "Official CS page is www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms; read via Wayback capture 2026-07-20",
+    "Only CS 1301, CS 1331, CS 1371 have exams; none listed for CS 1315, 1332, 2050, 2110, 2340",
+    "Catalog: exams usually in final exam period, but CS page schedules them in week 1",
+    "AP Computer Science A score 4 or 5 gives CS 1301 credit (catalog AP page, per search result)",
+    "Questions: advising@cc.gatech.edu"
+  ],
+  "exams": [
+    {
+      "course": "CS 1301",
+      "exam": "CS 1301 advanced standing exam",
+      "credit": [
+        "CS 1301"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "first-week",
+      "windowText": "Fall 2026: tentatively first week of class; Spring 2027 not confirmed",
+      "sameTerm": null,
+      "postsAs": "S (satisfactory), not in GPA; only passing results recorded, as resident credit",
+      "eligibility": [
+        "Not after attempting the course at Georgia Tech with a letter grade or W",
+        "Prerequisites must be met unless the School consents",
+        "Max 2 attempts per course",
+        "Max 9 advanced standing hours toward a degree",
+        "Must be currently enrolled"
+      ],
+      "format": "In person (Fall 2026); topics list on CS page; no study materials",
+      "fee": "$90 per exam per registrar page",
+      "register": "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+        "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-standing/",
+        "https://registrar.gatech.edu/records/credit-by-examination"
+      ],
+      "notes": [
+        "Fall 2026 dates and eligibility confirmed by the department in August 2026; results timing not stated",
+        "Same-term use for next course unclear: exam is first week but no source says when credit posts",
+        "The 4-day window on the admissions page is unverified for this exam"
+      ],
+      "confidence": "confirmed"
+    },
+    {
+      "course": "CS 1331",
+      "exam": "CS 1331 advanced standing exam",
+      "credit": [
+        "CS 1331"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "first-week",
+      "windowText": "Fall 2026: tentatively first week of class; Spring 2027 not confirmed",
+      "sameTerm": null,
+      "postsAs": "S (satisfactory), not in GPA; only passing results recorded, as resident credit",
+      "eligibility": [
+        "Not after attempting the course at Georgia Tech with a letter grade or W",
+        "Prerequisites must be met unless the School consents",
+        "Max 2 attempts per course",
+        "Max 9 advanced standing hours toward a degree",
+        "Must be currently enrolled"
+      ],
+      "format": "In person (Fall 2026); topics list on CS page; no study materials",
+      "fee": "$90 per exam per registrar page",
+      "register": "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+        "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-standing/",
+        "https://registrar.gatech.edu/records/credit-by-examination"
+      ],
+      "notes": [
+        "Fall 2026 dates and eligibility confirmed by the department in August 2026; results timing not stated",
+        "Same-term use for next course unclear: exam is first week but no source says when credit posts",
+        "The 4-day window on the admissions page is unverified for this exam"
+      ],
+      "confidence": "confirmed"
+    },
+    {
+      "course": "CS 1371",
+      "exam": "CS 1371 advanced standing exam",
+      "credit": [
+        "CS 1371"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "window": "first-week",
+      "windowText": "Fall 2026: tentatively first week of class; Spring 2027 not confirmed",
+      "sameTerm": null,
+      "postsAs": "S (satisfactory), not in GPA; only passing results recorded, as resident credit",
+      "eligibility": [
+        "Not after attempting the course at Georgia Tech with a letter grade or W",
+        "Prerequisites must be met unless the School consents",
+        "Max 2 attempts per course",
+        "Max 9 advanced standing hours toward a degree",
+        "Must be currently enrolled"
+      ],
+      "format": "In person (Fall 2026); topics list on CS page; no study materials",
+      "fee": "$90 per exam per registrar page",
+      "register": "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+        "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-standing/",
+        "https://registrar.gatech.edu/records/credit-by-examination"
+      ],
+      "notes": [
+        "Fall 2026 dates and eligibility confirmed by the department in August 2026; results timing not stated",
+        "Same-term use for next course unclear: exam is first week but no source says when credit posts",
+        "The 4-day window on the admissions page is unverified for this exam"
+      ],
+      "confidence": "confirmed"
+    },
+    {
+      "course": "CS 1301",
+      "exam": "CS 1301 placement exam",
+      "credit": [
+        "CS 1301"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall"
+      ],
+      "window": "first-week",
+      "windowText": "When available, Fall semesters; dates not stated",
+      "sameTerm": null,
+      "postsAs": "unknown",
+      "eligibility": [
+        "First-semester freshmen only",
+        "Summer first-year students may take it in Fall"
+      ],
+      "format": "unknown",
+      "fee": "unknown",
+      "register": "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms"
+      ],
+      "notes": [
+        "Offered only when available",
+        "Page does not say whether passing posts credit or only places out"
+      ],
+      "confidence": "likely"
+    },
+    {
+      "course": "CS 1371",
+      "exam": "CS 1371 placement exam",
+      "credit": [
+        "CS 1371"
+      ],
+      "hours": 3,
+      "terms": [
+        "Fall"
+      ],
+      "window": "first-week",
+      "windowText": "When available, Fall semesters; dates not stated",
+      "sameTerm": null,
+      "postsAs": "unknown",
+      "eligibility": [
+        "First-semester freshmen only",
+        "Summer first-year students may take it in Fall"
+      ],
+      "format": "unknown",
+      "fee": "unknown",
+      "register": "https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms",
+      "lastVerified": "2026-11",
+      "sources": [
+        "https://web.archive.org/web/20260720094856/https://www.cc.gatech.edu/undergraduate-academic-policies-procedures-and-forms"
+      ],
+      "notes": [
+        "Offered only when available",
+        "Page does not say whether passing posts credit or only places out"
+      ],
+      "confidence": "likely"
+    }
+  ]
+}

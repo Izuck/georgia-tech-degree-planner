@@ -32,6 +32,9 @@ corequisites and **when each course is actually offered**.
 - **Import your DegreeWorks audit.** Save your audit as a PDF, drop it in, and your AP, transfer,
   completed and registered courses are filled in. The file is read on your computer and your name and
   student ID are not stored.
+- **Advanced standing exams and AP / IB credit.** Plan a course by GT exam: CS exams are in week 1, so a pass
+  counts that term; Math (mid-semester) and Physics (finals) count from the next term. Enter AP, IB or
+  A-level scores to add the credit from GT's official tables.
 - **Current standing.** Classification, GPA, credits earned, upper-division hours and hours in residence,
   all editable.
 - **Auto-place.** One click places every fixed required course in the earliest semester where its
