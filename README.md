@@ -6,7 +6,7 @@ An unofficial, free desktop app for Georgia Tech (GT / gatech) students. Pick yo
 concentration, and any minors; drag courses into semesters; and the planner checks prerequisites,
 corequisites and **when each course is actually offered**.
 
-**[Download the Windows installer](../../releases/latest)** (about 1.5 MB).
+**[Download the Windows installer](https://github.com/Izuck/georgia-tech-degree-planner/releases/latest)** (about 1.5 MB).
 
 ![GT Degree Planner showing a semester plan with a prerequisite thread](docs/screenshot.jpg)
 
@@ -37,7 +37,7 @@ corequisites and **when each course is actually offered**.
 
 ## Install
 
-1. Download `GT-Degree-Planner-Setup-<version>.exe` from the [latest release](../../releases/latest).
+1. Download `GT-Degree-Planner-Setup-<version>.exe` from the [latest release](https://github.com/Izuck/georgia-tech-degree-planner/releases/latest).
 2. Run it. It installs for your Windows account only, needs no administrator rights, and adds Start menu
    and desktop shortcuts. Uninstall it from Windows Settings > Apps like any other program.
 3. The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Choose
@@ -81,8 +81,8 @@ npm run build:installer  # build the setup wizard into installer/
 ```
 
 `node tools/build-courses.mjs` refreshes the course catalog (prerequisites and offering history) from
-registration data when new terms are published. Pushing a tag such as `v1.0.1` builds the installer on
-GitHub and attaches it to a draft release.
+registration data when new terms are published. The **Release** workflow in the Actions tab builds the
+installer on GitHub and attaches it to a draft release.
 
 | Path | What it is |
 | --- | --- |

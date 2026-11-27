@@ -1,10 +1,14 @@
-# Builds the Windows installer and attaches it to a draft release whenever a version tag is pushed:
-#   git tag v1.0.0 && git push origin v1.0.0
+# Builds the Windows installer on GitHub and attaches it to a draft release.
+# Run it from the Actions tab ("Release" > "Run workflow") after bumping the version in
+# src-tauri/tauri.conf.json, giving the new tag, e.g. v1.0.1.
 name: Release
 
 on:
-  push:
-    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, e.g. v1.0.1
+        required: true
 
 permissions:
   contents: write
@@ -23,7 +27,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tagName: ${{ github.ref_name }}
-          releaseName: GT Degree Planner ${{ github.ref_name }}
+          tagName: ${{ inputs.tag }}
+          releaseName: GT Degree Planner ${{ inputs.tag }}
           releaseBody: Windows installer for GT Degree Planner. Not code-signed, so SmartScreen may ask you to confirm.
           releaseDraft: true
