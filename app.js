@@ -945,7 +945,7 @@
     return `<section class="sem${s.s === 2 ? ' summer' : ''}" data-sem="${s.key}"><header class="sem-head"><h4>${esc(s.label)}</h4><span class="load ${cls}">${load} cr</span>` +
       (lastAnalysis.examLoads[s.key] ? `<span class="exam-load" title="Exam credit: not part of this term's load">+${lastAnalysis.examLoads[s.key]} exam</span>` : '') +
       (s.s === 2 && !list.length ? `<button class="linkbtn" data-summer="${s.y}">Remove</button>` : '') + '</header>' +
-      `<div class="sem-body">${list.length ? list.map((e) => cardHtml(e)).join('') : '<div class="empty">Drop courses here</div>'}</div>` +
+      `<div class="sem-body">${list.length ? termBody(list) : '<div class="empty">Drop courses here</div>'}</div>` +
       `<div class="sem-add"><input data-addto="${s.key}" placeholder="Add a course…" aria-label="Add a course to ${esc(s.label)}" autocomplete="off"></div></section>`;
   }
   function renderPlan() {
@@ -1775,7 +1775,7 @@
     if (el.dataset.uid) {
       const f = findEntry(el.dataset.uid);
       if (!f) return;
-      drag = { uid: f.e.u, course: f.e.c };
+      drag = { uid: f.e.u, course: f.e.c, exam: !!f.e.x };
       document.querySelectorAll(`.card[data-uid="${f.e.u}"]`).forEach((c) => c.classList.add('dragging'));
       document.body.classList.add('dragging-card');
     } else drag = { course: el.dataset.course };
@@ -1798,9 +1798,40 @@
     }
     return best;
   }
+  // Exams sit in blocks by when they are given: before classes / week 1 / weeks 2-4 at the top of the
+  // term, mid-semester and finals week at the bottom, classes in between. Exams cannot leave their block.
+  const EXAM_SLOTS = [
+    { id: 'before-term', label: 'Before classes', top: true },
+    { id: 'first-week', label: 'Week 1', top: true },
+    { id: 'early', label: 'Weeks 2–4', top: true },
+    { id: 'mid', label: 'Mid-semester', top: false },
+    { id: 'late', label: 'Finals week', top: false },
+    { id: 'other', label: 'Exam, date varies', top: false },
+  ];
+  const examSlot = (e) => { const x = examFor(e.c); const w = x && x.window; return EXAM_SLOTS.find((s) => s.id === w) || EXAM_SLOTS[EXAM_SLOTS.length - 1]; };
+  function termBody(list) {
+    const block = (slot) => {
+      const es = list.filter((e) => e.x && examSlot(e) === slot);
+      return es.length ? `<div class="exam-block ${slot.top ? 'top' : 'bottom'}" data-slot="${slot.id}"><div class="exam-block-head">${icon('clock')}<span>${esc(slot.label)}</span><span class="hint">exam${es.length > 1 ? 's' : ''}</span></div>${es.map((e) => cardHtml(e)).join('')}</div>` : '';
+    };
+    return EXAM_SLOTS.filter((s) => s.top).map(block).join('') +
+      list.filter((e) => !e.x).map((e) => cardHtml(e)).join('') +
+      EXAM_SLOTS.filter((s) => !s.top).map(block).join('');
+  }
+  // a drop position among the term's classes, as an index into its stored list (exams keep their blocks)
+  function listIndex(key, classAt, dragUid) {
+    const list = semEntries(key);
+    let n = 0;
+    for (let i = 0; i < list.length; i++) {
+      if (list[i].x || list[i].u === dragUid) continue;
+      if (n === classAt) return i;
+      n++;
+    }
+    return list.length;
+  }
   function insertIndex(sem, y) {
     if (sem.dataset.sem === 'T') return null;
-    const cards = [...sem.querySelectorAll('.card')].filter((c) => !c.classList.contains('dragging'));
+    const cards = [...sem.querySelectorAll('.card:not(.exam)')].filter((c) => !c.classList.contains('dragging'));
     const i = cards.findIndex((c) => { const r = c.getBoundingClientRect(); return y < r.top + r.height / 2; });
     return { cards, at: i < 0 ? cards.length : i };
   }
@@ -1844,7 +1875,7 @@
     ev.preventDefault();
     ev.dataTransfer.dropEffect = drag.uid ? 'move' : 'copy';
     if (trash) { dropAt = null; if (!$('#trash').classList.contains('over')) { clearOver(); $('#trash').classList.add('over'); } return; }
-    const ins = insertIndex(sem, ev.clientY);
+    const ins = drag.exam ? null : insertIndex(sem, ev.clientY); // an exam snaps into its timing block
     const index = ins ? ins.at : null;
     if (dropAt && dropAt.sem === sem && dropAt.index === index) return;
     clearOver();
@@ -1867,13 +1898,14 @@
     let at = dropAt;
     if (!at) {
       const sem = termAt(ev.clientX, ev.clientY, ev.target);
-      if (sem) { const ins = insertIndex(sem, ev.clientY); at = { key: sem.dataset.sem, index: ins ? ins.at : null }; }
+      if (sem) { const ins = d.exam ? null : insertIndex(sem, ev.clientY); at = { key: sem.dataset.sem, index: ins ? ins.at : null }; }
     }
     if (!trash && !at) return;
     ev.preventDefault();
     endDrag();
     if (trash) return removeEntry(d.uid);
-    if (d.uid) moveEntry(d.uid, at.key, at.index); else addCourse(d.course, at.key, at.index);
+    const idx = at.index == null ? null : listIndex(at.key, at.index, d.uid);
+    if (d.uid) moveEntry(d.uid, at.key, idx); else addCourse(d.course, at.key, idx);
   });
   function endDrag() {
     drag = null; dropAt = null; clearOver(); clearInterval(scrollTimer);

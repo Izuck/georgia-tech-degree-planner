@@ -511,3 +511,10 @@ a.ext::after { content: ""; display: inline-block; width: 10px; height: 10px; ma
 /* exam credit sits outside the term's load: shown with a "+" and a dashed outline */
 .card .ccr.exam-cr, .exam-load { color: var(--accent); border: 1px dashed currentColor; border-radius: 4px; padding: 0 5px; font-size: 11px; font-weight: 600; line-height: 16px; }
 .exam-load { margin-left: -2px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* exam blocks: week-1 exams pinned to the top of a term, mid-semester and finals exams to the bottom */
+.exam-block { display: flex; flex-direction: column; gap: 6px; padding: 6px; border: 1px dashed var(--accent); border-radius: 7px; background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.exam-block-head { display: flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; padding: 0 2px; }
+.exam-block-head .ic { width: 13px; height: 13px; }
+.exam-block-head .hint { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--ink-3); }
+.exam-block .card.exam { border-style: solid; }
