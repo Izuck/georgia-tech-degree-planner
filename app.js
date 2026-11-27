@@ -38,6 +38,12 @@
     clock: '<circle cx="8" cy="8" r="5.75"/><path d="M8 4.8V8l2.2 1.6"/>',
     trash: '<path d="M3 4.5h10M6.5 4.5V3h3v1.5M4.5 4.5l.6 8.5h5.8l.6-8.5"/>',
     arrow: '<path d="M3 8h10M9.5 4.5L13 8l-3.5 3.5"/>',
+    reqs: '<path d="M7 4.5h6.5M7 8h6.5M7 11.5h6.5"/><path d="M2.5 4.3l.9.9 1.6-1.9M2.5 7.8l.9.9 1.6-1.9M2.5 11.3l.9.9 1.6-1.9"/>',
+    person: '<circle cx="8" cy="5.3" r="2.6"/><path d="M2.8 13.6c.8-2.5 2.8-3.8 5.2-3.8s4.4 1.3 5.2 3.8"/>',
+    search: '<circle cx="7" cy="7" r="4.3"/><path d="M10.3 10.3l3.4 3.4"/>',
+    sidebar: '<rect x="2" y="3" width="12" height="10" rx="1.6"/><path d="M6.2 3v10"/>',
+    panel: '<rect x="2" y="3" width="12" height="10" rx="1.6"/><path d="M2 9.6h12"/>',
+    chevron: '<path d="M4.5 6.5L8 10l3.5-3.5"/>',
   };
   const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
@@ -615,31 +621,100 @@
     const degOpts = Object.entries(byCollege).sort((a, b) => a[0].localeCompare(b[0])).map(([col, list]) =>
       `<optgroup label="${esc(col)}">${list.map((d) => `<option value="${esc(d.id)}"${d.id === plan.degreeId ? ' selected' : ''}>${esc(d.name)}</option>`).join('')}</optgroup>`).join('');
     const planOpts = Object.values(store.plans).map((p) => `<option value="${p.id}"${p.id === plan.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
-    const l = saveLabel();
     // one primary action; everything occasional lives in the More menu
     $('#topbar').innerHTML =
-      '<h1 class="brand"><img src="assets/icon.png" width="26" height="26" alt="">GT Degree Planner</h1>' +
-      `<label class="tb-field"><span>Plan</span><select id="planSel">${planOpts}</select></label>` +
-      `<label class="tb-field"><span>Degree</span><select id="degSel"><option value="">Choose a degree…</option>${degOpts}</select></label>` +
-      `<label class="tb-field"><span>First fall</span><input id="startYear" type="number" min="2015" max="2040" value="${plan.startYear}"></label>` +
+      '<h1 class="brand"><img src="assets/icon.png" width="26" height="26" alt=""><span class="brand-text">GT Degree Planner</span></h1>' +
+      `<label class="tb-field"><span class="tb-label">Plan</span><select id="planSel">${planOpts}</select></label>` +
+      `<label class="tb-field"><span class="tb-label">Degree</span><select id="degSel"><option value="">Choose a degree…</option>${degOpts}</select></label>` +
+      `<label class="tb-field"><span class="tb-label">First fall</span><input id="startYear" type="number" min="2015" max="2040" value="${plan.startYear}"></label>` +
       '<span class="tb-spacer"></span>' +
-      `<span id="saveState" class="save ${l.cls}" title="${esc(l.title)}">${saveInner(l)}</span>` +
       `<button class="tb-icon" data-act="undo" title="Undo (Ctrl+Z)" aria-label="Undo">${icon('undo')}</button>` +
-      `<button class="tb-primary" data-act="auto" title="Place every fixed required course in the earliest semester where its prerequisites are met and it is offered"${deg ? '' : ' disabled'}>Auto-place required</button>` +
+      `<button class="tb-primary" data-act="auto" title="Place every fixed required course in the earliest semester where its prerequisites are met and it is offered"${deg ? '' : ' disabled'}>Auto-place<span class="tb-long"> required</span></button>` +
       `<details class="menu"><summary title="More actions" aria-label="More actions">${icon('more')}</summary><div class="menu-list" role="menu">` +
       '<button data-act="audit">Import a degree audit…</button><hr>' +
       '<button data-act="new">New plan…</button><button data-act="rename">Rename this plan…</button><button data-act="dup">Duplicate this plan…</button><hr>' +
       '<button data-act="export">Export plan to a file</button><button data-act="import">Import plan from a file…</button><button data-act="print">Print</button>' +
       (desktop && desktop.openFolder ? '<button data-act="folder">Open save folder</button>' : '') + '<hr>' +
+      `<button data-act="side">${layout().side ? 'Hide' : 'Show'} side bar<span class="kbd">Ctrl+B</span></button>` +
+      `<button data-act="bottom">${layout().bottom ? 'Hide' : 'Show'} Problems panel<span class="kbd">Ctrl+J</span></button>` +
+      '<button data-act="zoomin">Zoom in<span class="kbd">Ctrl+=</span></button><button data-act="zoomout">Zoom out<span class="kbd">Ctrl+-</span></button>' +
+      '<button data-act="zoomreset">Reset zoom and layout<span class="kbd">Ctrl+0</span></button><hr>' +
       '<button class="danger" data-act="del">Delete this plan…</button></div></details>';
+  }
+
+  // ---- workbench layout: activity bar, resizable side bar, Problems panel, status bar (kept in plans.json as store.ui)
+  const VIEWS = [
+    { id: 'req', label: 'Requirements', icon: 'reqs', key: 'Ctrl+Shift+E' },
+    { id: 'record', label: 'My record', icon: 'person', key: 'Ctrl+Shift+D' },
+    { id: 'search', label: 'Course search', icon: 'search', key: 'Ctrl+Shift+F' },
+  ];
+  const ZOOMS = [0.67, 0.75, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
+  const LAYOUT_DEFAULT = { side: true, sideW: 380, bottom: false, bottomH: 200, zoom: 1 };
+  const layout = () => {
+    const u = (store.ui ||= {});
+    for (const [k, v] of Object.entries(LAYOUT_DEFAULT)) if (u[k] == null) u[k] = v;
+    return u;
+  };
+  const sideMax = () => Math.max(240, Math.min(720, innerWidth - 420));
+  const bottomMax = () => Math.max(100, ($('#work') ? $('#work').clientHeight : innerHeight) - 140);
+  function applyLayout() {
+    const L = layout();
+    const root = document.documentElement.style;
+    root.setProperty('--side-w', Math.round(Math.min(Math.max(L.sideW, 240), sideMax())) + 'px');
+    root.setProperty('--bottom-h', Math.round(Math.min(Math.max(L.bottomH, 100), bottomMax())) + 'px');
+    document.body.classList.toggle('side-off', !L.side);
+    document.body.classList.toggle('bottom-off', !L.bottom);
+  }
+  function setLayout(changes, quiet) {
+    Object.assign(layout(), changes);
+    applyLayout();
+    if (!quiet) { save(); renderTabs(); renderStatus(); renderTopbar(); }
+  }
+  function setZoom(z) {
+    z = Math.min(2, Math.max(0.67, Math.round(z * 100) / 100));
+    layout().zoom = z;
+    if (desktop && desktop.setZoom) desktop.setZoom(z).catch(() => {});
+    save(); renderStatus();
+  }
+  const stepZoom = (dir) => {
+    const z = layout().zoom;
+    const next = dir > 0 ? ZOOMS.find((x) => x > z + 0.001) : [...ZOOMS].reverse().find((x) => x < z - 0.001);
+    if (next) setZoom(next);
+  };
+  function showView(id) {
+    // like VS Code: picking the open view again hides the side bar
+    if (layout().side && ui.tab === id) return setLayout({ side: false });
+    ui.tab = id;
+    setLayout({ side: true }, true); save();
+    renderTabs(); renderPanel(); renderStatus();
+    if (id === 'search') { const b = $('#searchBox'); if (b) b.focus(); }
   }
 
   function renderTabs() {
     const n = lastEval ? lastEval.count : 0;
-    $('#tabs').innerHTML =
-      `<button role="tab" data-tab="req" aria-selected="${ui.tab === 'req'}">Requirements${n ? ` (${lastEval.done}/${n})` : ''}</button>` +
-      `<button role="tab" data-tab="record" aria-selected="${ui.tab === 'record'}">My record</button>` +
-      `<button role="tab" data-tab="search" aria-selected="${ui.tab === 'search'}">Course search</button>`;
+    const v = VIEWS.find((x) => x.id === ui.tab) || VIEWS[0];
+    const on = layout().side;
+    $('#activity').innerHTML = VIEWS.map((x) => `<button data-view="${x.id}" aria-pressed="${on && ui.tab === x.id}" title="${esc(x.label)} (${x.key})" aria-label="${esc(x.label)}">${icon(x.icon)}</button>`).join('') +
+      `<span class="act-spacer"></span><button data-act="bottom" aria-pressed="false" title="${layout().bottom ? 'Hide' : 'Show'} Problems panel (Ctrl+J)" aria-label="Toggle the Problems panel">${icon('panel')}</button>`;
+    $('#tabs').innerHTML = `<h2>${esc(v.label)}${v.id === 'req' && n ? `<span>${lastEval.done}/${n} met</span>` : ''}</h2>` +
+      `<button class="icon-btn" data-act="side" title="Hide side bar (Ctrl+B)" aria-label="Hide side bar">${icon('sidebar')}</button>`;
+  }
+
+  function renderStatus() {
+    const a = lastAnalysis;
+    const n = { err: 0, warn: 0, info: 0 };
+    for (const i of a.all) n[i.sev]++;
+    const l = saveLabel();
+    const z = Math.round(layout().zoom * 100);
+    const total = lastEval ? `${lastEval.total} of ${lastEval.deg.totalCredits} credits` : `${a.placed.reduce((t, p) => t + (p.st === 'failed' ? 0 : entryCredits(p.e)), 0)} credits`;
+    $('#statusbar').innerHTML =
+      `<button data-act="bottom" title="${layout().bottom ? 'Hide' : 'Show'} the Problems panel (Ctrl+J)">` +
+      `<span class="sev err">${icon('alert')}</span>${n.err}<span class="sev warn" style="margin-left:6px">${icon('alert')}</span>${n.warn}<span class="sev info" style="margin-left:6px">${icon('info')}</span>${n.info}</button>` +
+      `<span id="saveState" class="sb-item save ${l.cls}" title="${esc(l.title)}">${saveInner(l)}</span>` +
+      '<span class="sb-spacer"></span>' +
+      `<span class="sb-item" title="Credits in this plan, including earned and in-progress courses">${esc(total)}</span>` +
+      (z !== 100 ? `<button data-act="zoomreset" title="Reset zoom (Ctrl+0)">${z}%</button>` : '') +
+      `<button data-act="side" title="${layout().side ? 'Hide' : 'Show'} side bar (Ctrl+B)" aria-label="Toggle side bar">${icon('sidebar')}</button>`;
   }
 
   function itemHtml(rec) {
@@ -687,6 +762,8 @@
   function renderPanel() {
     const panel = $('#panel');
     const top = panel.scrollTop;
+    // course search with filters and the Recommended feed are drawn by discover.js
+    if (window.GT_DISCOVER && window.GT_DISCOVER.owns(ui.tab)) return window.GT_DISCOVER.render(ui.tab, panel);
     if (ui.tab === 'search') {
       panel.innerHTML = `<input class="search-box" id="searchBox" placeholder="Search all GT courses — “CS 13”, “thermodynamics”…" value="${esc(ui.search)}">` +
         `<div class="results" id="searchResults">${searchResultsHtml()}</div>`;
@@ -780,18 +857,11 @@
     const n = { err: 0, warn: 0, info: 0 };
     for (const i of a.all) n[i.sev]++;
     const total = a.all.length;
-    if (!total) {
-      $('#issues').innerHTML = `<p class="issue-ok">${icon('check', 'ok')}<span>No scheduling problems</span></p>`;
-      return;
-    }
-    const worst = n.err ? 'err' : n.warn ? 'warn' : 'info';
-    const plural = (k, one, many) => (k ? `${k} ${k > 1 ? many : one}` : '');
-    const parts = [plural(n.err, 'problem to fix', 'problems to fix'), plural(n.warn, 'warning', 'warnings'), plural(n.info, 'note', 'notes')].filter(Boolean);
-    $('#issues').innerHTML = `<details class="issuebar"${ui.issuesOpen ? ' open' : ''}><summary>` +
-      `${icon(worst === 'info' ? 'info' : 'alert', worst)}<span>${parts[0]}</span>${parts.length > 1 ? `<span class="rest">· ${parts.slice(1).join(' · ')}</span>` : ''}` +
-      '</summary>' +
-      `<ul class="issuelist">${a.all.map((i) => `<li data-goto="${esc(i.uid || '')}" data-gosem="${esc(i.sem || '')}"><span class="sev ${i.sev}" title="${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}">${icon(i.sev === 'info' ? 'info' : 'alert')}</span><span class="where">${esc(i.where)}${i.course ? ' · ' + esc(i.course) : ''}</span><span>${esc(i.msg)}</span></li>`).join('')}</ul>` +
-      '</details>';
+    $('#bottom-head').innerHTML = `<h2>Problems</h2>${total ? `<span class="count">${total}</span>` : ''}<span class="spacer"></span>` +
+      `<button class="icon-btn" data-act="bottom" title="Hide panel (Ctrl+J)" aria-label="Hide the Problems panel">${icon('x')}</button>`;
+    $('#issues').innerHTML = total
+      ? `<ul class="issuelist">${a.all.map((i) => `<li data-goto="${esc(i.uid || '')}" data-gosem="${esc(i.sem || '')}"><span class="sev ${i.sev}" title="${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}">${icon(i.sev === 'info' ? 'info' : 'alert')}</span><span class="where">${esc(i.where)}${i.course ? ' · ' + esc(i.course) : ''}</span><span>${esc(i.msg)}</span></li>`).join('')}</ul>`
+      : `<p class="issue-ok">${icon('check', 'ok')}<span>No scheduling problems</span></p>`;
   }
 
   function cardHtml(e, inTransfer) {
@@ -801,15 +871,16 @@
     const st = statusOf(e, inTransfer ? -1 : 0);
     const mark = inTransfer ? '' : (e.g === 'DONE' ? 'Done' : e.g);
     const badge = mark ? `<span class="grade ${st}" title="${st === 'earned' ? 'Credit earned' : st === 'progress' ? 'In progress or registered' : 'No credit'}">${esc(mark)}</span>` : '';
-    // problems stay on the card; notes fold into one quiet icon
+    // problems only colour the card and add a small flag; the wording is in the tooltip and the Problems panel
     const problems = iss.filter((i) => i.sev !== 'info');
     const notes = iss.filter((i) => i.sev === 'info');
-    const tip = `${c.title}${e.src ? '\n' + e.src : ''}\nClick for details · right-click for actions`;
+    const lines = [...problems, ...notes].map((i) => `${i.sev === 'err' ? 'Problem' : i.sev === 'warn' ? 'Warning' : 'Note'}: ${i.msg}`);
+    const tip = `${c.title}${e.src ? '\n' + e.src : ''}${lines.length ? '\n\n' + lines.join('\n') : ''}\n\nClick for details · right-click for actions`;
+    const flag = problems.length ? `<span class="c-flag ${worst}" aria-label="${problems.length} ${worst === 'err' ? 'problem' : 'warning'}${problems.length > 1 ? 's' : ''}">${icon('alert')}</span>`
+      : notes.length ? `<span class="c-note">${icon('info')}</span>` : '';
     return `<div class="card ${e.ok ? 'muted' : worst} st-${st}${ui.flash === e.u ? ' flash' : ''}" draggable="true" tabindex="0" data-uid="${e.u}" data-course="${esc(c.id)}" title="${esc(tip)}">` +
-      `<div class="c-top"><span class="cid">${esc(c.id)}</span>${badge}` +
-      (notes.length ? `<span class="c-note" title="${esc(notes.map((i) => i.msg).join('\n'))}">${icon('info')}</span>` : '') +
-      `<span class="ccr">${entryCredits(e)} cr</span></div><div class="ctitle">${esc(c.title)}</div>` +
-      problems.map((i) => `<div class="cissue ${i.sev}">${icon('alert')}<span>${esc(i.msg)}</span></div>`).join('') + '</div>';
+      `<div class="c-top"><span class="cid">${esc(c.id)}</span>${badge}${flag}` +
+      `<span class="ccr">${entryCredits(e)} cr</span></div><div class="ctitle">${esc(c.title)}</div></div>`;
   }
   function semHtml(s) {
     const list = semEntries(s.key);
@@ -855,7 +926,8 @@
     plan.minors = (plan.minors || []).filter((m) => m && MINORS.some((x) => x.id === m.id) || !MINORS.length);
     lastAnalysis = analyze();
     lastEval = evaluate(lastAnalysis.placed);
-    renderTopbar(); renderTabs(); renderPanel(); renderIssues(); renderPlan();
+    applyLayout();
+    renderTopbar(); renderTabs(); renderPanel(); renderIssues(); renderPlan(); renderStatus();
   }
 
   // ------------------------------------------------------------------ course details dialog
@@ -990,7 +1062,7 @@
     }
     const row = (p) => {
       const c = course(p.e.c);
-      return `<div class="rec-row st-${p.st}" data-uid="${p.e.u}" data-course="${esc(c.id)}"><b data-open="${p.e.u}" title="Open details">${esc(c.id)}</b>` +
+      return `<div class="rec-row st-${p.st}" draggable="true" data-uid="${p.e.u}" data-course="${esc(c.id)}"><b data-open="${p.e.u}" title="Open details">${esc(c.id)}</b>` +
         `<span class="t" title="${esc(c.title + (p.e.src ? ' — ' + p.e.src : ''))}">${esc(c.title)}${p.e.src ? `<i>${esc(p.e.src)}</i>` : ''}</span>` +
         `<span class="cr">${entryCredits(p.e)}</span>` +
         (p.idx < 0 ? '<span class="grade earned">T</span>' : `<select data-grade="${p.e.u}" title="Grade or status">${gradeOptions(p.e.g)}</select>`) +
@@ -1068,7 +1140,7 @@
       }
     }
     plan.audit = { date: A.date, degree: A.degree, classification: A.classification, gpa: A.gpa, required: A.required, applied: A.applied, catalog: A.catalog, needed: A.needed };
-    ui.tab = 'record';
+    ui.tab = 'record'; layout().side = true;
     save(); render();
   }
   function openAudit() {
@@ -1331,8 +1403,8 @@
     if (custom) return addCustom(custom.dataset.custom);
     const expand = t.closest('[data-expand]');
     if (expand) { ui.expanded[expand.dataset.expand] = !ui.expanded[expand.dataset.expand]; return renderPanel(); }
-    const tab = t.closest('[data-tab]');
-    if (tab) { ui.tab = tab.dataset.tab; renderTabs(); renderPanel(); if (ui.tab === 'search') $('#searchBox').focus(); return; }
+    const view = t.closest('[data-view]');
+    if (view) return showView(view.dataset.view);
     const concBtn = t.closest('[data-conc]');
     if (concBtn) {
       const id = concBtn.dataset.conc; const c = degree().concentrations;
@@ -1380,7 +1452,6 @@
   document.addEventListener('toggle', (ev) => {
     const g = ev.target.closest && ev.target.closest('details[data-group]');
     if (g && g === ev.target) ui.groups[g.dataset.group] = g.open;
-    if (ev.target.classList && ev.target.classList.contains('issuebar')) ui.issuesOpen = ev.target.open;
   }, true);
 
   document.addEventListener('input', (ev) => {
@@ -1413,6 +1484,19 @@
   document.addEventListener('keydown', (ev) => {
     const t = ev.target;
     if (ev.key === 'Escape') { closeCtx(); document.querySelectorAll('details.menu[open]').forEach((d) => { d.open = false; }); }
+    // workbench shortcuts, as in VS Code
+    if ((ev.ctrlKey || ev.metaKey) && !ev.altKey) {
+      const k = ev.key.toLowerCase();
+      const hit = (fn) => { ev.preventDefault(); fn(); };
+      if (!ev.shiftKey && k === 'b') return hit(() => setLayout({ side: !layout().side }));
+      if (!ev.shiftKey && k === 'j') return hit(() => setLayout({ bottom: !layout().bottom }));
+      if (k === '=' || k === '+') return hit(() => stepZoom(1));
+      if (k === '-' || k === '_') return hit(() => stepZoom(-1));
+      if (!ev.shiftKey && k === '0') return hit(() => setZoom(1));
+      if (ev.shiftKey && k === 'e') return hit(() => { ui.tab = ''; showView('req'); });
+      if (ev.shiftKey && k === 'd') return hit(() => { ui.tab = ''; showView('record'); });
+      if (ev.shiftKey && k === 'f') return hit(() => { ui.tab = ''; showView('search'); });
+    }
     if (t.classList && t.classList.contains('card') && t.dataset.uid) {
       // cards are keyboard reachable: Enter opens, Delete removes, the menu key opens the same menu as right-click
       if (ev.key === 'Enter') { ev.preventDefault(); const f = findEntry(t.dataset.uid); if (f) openCourse(f.e.c, f.e.u); return; }
@@ -1454,6 +1538,11 @@
       if (!Object.keys(store.plans).length) { const p = newPlan(); store.plans[p.id] = p; }
       store.current = Object.keys(store.plans)[0]; undoStack.length = 0; save(); return render();
     }
+    if (name === 'side') return setLayout({ side: !layout().side });
+    if (name === 'bottom') return setLayout({ bottom: !layout().bottom });
+    if (name === 'zoomin') return stepZoom(1);
+    if (name === 'zoomout') return stepZoom(-1);
+    if (name === 'zoomreset') { setLayout({ ...LAYOUT_DEFAULT, side: true, bottom: layout().bottom }); return setZoom(1); }
     if (name === 'folder') return desktop.openFolder().catch(() => toast('Could not open the save folder'));
     if (name === 'export' && desktop && desktop.exportPlan) {
       return desktop.exportPlan(plan.name.replace(/[^\w-]+/g, '_') + '.gtplan.json', JSON.stringify(plan, null, 2))
@@ -1471,50 +1560,179 @@
   }
 
   // ------------------------------------------------------------------ drag & drop
+  // Any course can be dragged from anywhere (plan cards, search results, requirement lists, My record) and
+  // dropped anywhere over the plan: onto a term, between cards, or beside a term (the nearest term wins).
+  // Nothing is refused; problems such as a term the course is not usually offered in are shown, not enforced.
+  // Only the red Remove target at the bottom of the window removes a course.
+  const DRAGGABLE = '.card[data-uid], .rec-row[data-uid], .chip[data-course]';
+  let dropAt = null; // { sem, key, index } under the pointer
+  let scrollTimer = null;
   document.addEventListener('dragstart', (ev) => {
-    const card = ev.target.closest && ev.target.closest('.card[data-uid]');
-    const ch = ev.target.closest && ev.target.closest('.chip[data-course]');
-    clearThreads(); closeCtx();
-    if (card) { drag = { uid: card.dataset.uid }; card.classList.add('dragging'); document.body.classList.add('dragging-card'); } else if (ch) drag = { course: ch.dataset.course };
-    else return;
+    const el = ev.target.closest && ev.target.closest(DRAGGABLE);
+    clearThreads(); closeCtx(); hoverTo(null);
+    if (!el) return;
+    if (el.dataset.uid) {
+      const f = findEntry(el.dataset.uid);
+      if (!f) return;
+      drag = { uid: f.e.u, course: f.e.c };
+      document.querySelectorAll(`.card[data-uid="${f.e.u}"]`).forEach((c) => c.classList.add('dragging'));
+      document.body.classList.add('dragging-card');
+    } else drag = { course: el.dataset.course };
     ev.dataTransfer.effectAllowed = 'copyMove';
-    ev.dataTransfer.setData('text/plain', drag.uid ? findEntry(drag.uid).e.c : drag.course);
+    ev.dataTransfer.setData('text/plain', drag.course);
   });
-  const clearOver = () => document.querySelectorAll('.over').forEach((e) => e.classList.remove('over'));
+  // the term under the pointer, or the nearest one when the pointer is over the plan but between terms
+  function termAt(x, y, target) {
+    const direct = target && target.closest && target.closest('.sem[data-sem]');
+    if (direct) return direct;
+    if (!(target && target.closest && target.closest('#main'))) return null;
+    let best = null; let bestD = Infinity;
+    for (const s of document.querySelectorAll('#plan .sem[data-sem]')) {
+      const r = s.getBoundingClientRect();
+      if (!r.width) continue;
+      const dx = x < r.left ? r.left - x : x > r.right ? x - r.right : 0;
+      const dy = y < r.top ? r.top - y : y > r.bottom ? y - r.bottom : 0;
+      const d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = s; }
+    }
+    return best;
+  }
+  function insertIndex(sem, y) {
+    if (sem.dataset.sem === 'T') return null;
+    const cards = [...sem.querySelectorAll('.card')].filter((c) => !c.classList.contains('dragging'));
+    const i = cards.findIndex((c) => { const r = c.getBoundingClientRect(); return y < r.top + r.height / 2; });
+    return { cards, at: i < 0 ? cards.length : i };
+  }
+  const clearOver = () => {
+    document.querySelectorAll('.over, .over-warn, .ins-before, .ins-end').forEach((e) => e.classList.remove('over', 'over-warn', 'ins-before', 'ins-end'));
+    document.querySelectorAll('.drop-note').forEach((e) => e.remove());
+  };
+  // a soft note for the term being hovered: not offered then, or prerequisites not done by then
+  function dropNote(id, sem) {
+    const s = semList().find((x) => x.key === sem.dataset.sem);
+    if (!s) return '';
+    const si = seasonIssue(id, s.s);
+    if (si && si.sev === 'warn') return `Not usually offered in ${SEASONS[s.s]} (you can still drop it)`;
+    const c = course(id);
+    if (c.prereq && lastAnalysis && preStatus(c.prereq, s.idx, lastAnalysis.first, c.concurrentOk) === 0) return 'Prerequisites not done by then (you can still drop it)';
+    return '';
+  }
+  // scroll the plan while dragging near its top or bottom edge
+  function autoScroll(y) {
+    clearInterval(scrollTimer);
+    if (!Number.isFinite(y)) return;
+    const m = $('#main').getBoundingClientRect();
+    const edge = 56;
+    const v = y < m.top + edge ? -1 : y > m.bottom - edge ? 1 : 0;
+    if (v) scrollTimer = setInterval(() => { $('#main').scrollTop += v * 14; }, 16);
+  }
+  // claim the drag on entry too, not only while moving: an element that does not accept dragenter can make
+  // the browser forget the target between the last move and the drop
+  document.addEventListener('dragenter', (ev) => {
+    if (!drag) return;
+    const over = (sel) => ev.target.closest && ev.target.closest(sel);
+    if ((drag.uid && over('#trash')) || over('#main')) { ev.preventDefault(); ev.dataTransfer.dropEffect = drag.uid ? 'move' : 'copy'; }
+  });
   document.addEventListener('dragover', (ev) => {
     if (!drag) return;
-    const sem = ev.target.closest('.sem[data-sem]');
-    const trash = ev.target.closest('#trash') || (drag.uid && ev.target.closest('#sidebar'));
-    if (!sem && !trash) return clearOver();
+    const over = (sel) => ev.target.closest && ev.target.closest(sel);
+    const trash = drag.uid && over('#trash');
+    const sem = trash ? null : termAt(ev.clientX, ev.clientY, ev.target);
+    autoScroll(over('#main') ? ev.clientY : NaN);
+    if (!sem && !trash) { dropAt = null; clearOver(); return; }
     ev.preventDefault();
     ev.dataTransfer.dropEffect = drag.uid ? 'move' : 'copy';
-    const el = sem || $('#trash');
-    if (!el.classList.contains('over')) { clearOver(); el.classList.add('over'); }
+    if (trash) { dropAt = null; if (!$('#trash').classList.contains('over')) { clearOver(); $('#trash').classList.add('over'); } return; }
+    const ins = insertIndex(sem, ev.clientY);
+    const index = ins ? ins.at : null;
+    if (dropAt && dropAt.sem === sem && dropAt.index === index) return;
+    clearOver();
+    dropAt = { sem, key: sem.dataset.sem, index };
+    sem.classList.add('over');
+    if (ins) { if (ins.at < ins.cards.length) ins.cards[ins.at].classList.add('ins-before'); else sem.classList.add('ins-end'); }
+    const note = sem.dataset.sem === 'T' ? '' : dropNote(drag.course, sem);
+    if (note) {
+      sem.classList.add('over-warn');
+      const n = document.createElement('div');
+      n.className = 'drop-note';
+      n.textContent = note;
+      sem.appendChild(n); // floats over the term, so nothing moves under the pointer
+    }
   });
   document.addEventListener('drop', (ev) => {
     if (!drag) return;
     const d = drag;
-    const sem = ev.target.closest('.sem[data-sem]');
-    const trash = ev.target.closest('#trash') || (d.uid && ev.target.closest('#sidebar'));
-    if (!sem && !trash) return;
+    const trash = d.uid && ev.target.closest && ev.target.closest('#trash');
+    let at = dropAt;
+    if (!at) {
+      const sem = termAt(ev.clientX, ev.clientY, ev.target);
+      if (sem) { const ins = insertIndex(sem, ev.clientY); at = { key: sem.dataset.sem, index: ins ? ins.at : null }; }
+    }
+    if (!trash && !at) return;
     ev.preventDefault();
     endDrag();
     if (trash) return removeEntry(d.uid);
-    const key = sem.dataset.sem;
-    let index = null;
-    if (key !== 'T') {
-      const cards = [...sem.querySelectorAll('.card')];
-      const before = cards.findIndex((c) => { const r = c.getBoundingClientRect(); return ev.clientY < r.top + r.height / 2; });
-      index = before < 0 ? cards.length : before;
-    }
-    if (d.uid) moveEntry(d.uid, key, index); else addCourse(d.course, key, index);
+    if (d.uid) moveEntry(d.uid, at.key, at.index); else addCourse(d.course, at.key, at.index);
   });
   function endDrag() {
-    drag = null; clearOver();
+    drag = null; dropAt = null; clearOver(); clearInterval(scrollTimer);
     document.body.classList.remove('dragging-card');
     document.querySelectorAll('.dragging').forEach((e) => e.classList.remove('dragging'));
   }
   document.addEventListener('dragend', endDrag);
+
+  // ------------------------------------------------------------------ resizing (sashes) and zoom
+  function sash(el, axis) {
+    el.addEventListener('pointerdown', (ev) => {
+      if (ev.button !== 0) return;
+      ev.preventDefault();
+      el.setPointerCapture(ev.pointerId);
+      el.classList.add('active');
+      document.body.classList.add('resizing');
+      document.documentElement.style.setProperty('--resize-cursor', axis === 'x' ? 'ew-resize' : 'ns-resize');
+      clearThreads();
+      const move = (e) => {
+        if (axis === 'x') {
+          const w = e.clientX - $('#sidebar').getBoundingClientRect().left;
+          // dragging well past the minimum snaps the side bar shut, like VS Code
+          if (w < 150) { if (layout().side) setLayout({ side: false }, true); return; }
+          setLayout({ side: true, sideW: Math.min(Math.max(w, 240), sideMax()) }, true);
+        } else {
+          const h = $('#work').getBoundingClientRect().bottom - e.clientY;
+          if (h < 60) { if (layout().bottom) setLayout({ bottom: false }, true); return; }
+          setLayout({ bottom: true, bottomH: Math.min(Math.max(h, 100), bottomMax()) }, true);
+        }
+      };
+      const up = () => {
+        el.removeEventListener('pointermove', move);
+        el.removeEventListener('pointerup', up);
+        el.removeEventListener('pointercancel', up);
+        el.classList.remove('active');
+        document.body.classList.remove('resizing');
+        setLayout({}); // save once, when the drag ends
+      };
+      el.addEventListener('pointermove', move);
+      el.addEventListener('pointerup', up);
+      el.addEventListener('pointercancel', up);
+    });
+    el.addEventListener('dblclick', () => setLayout(axis === 'x' ? { sideW: LAYOUT_DEFAULT.sideW } : { bottomH: LAYOUT_DEFAULT.bottomH }));
+    el.addEventListener('keydown', (ev) => {
+      const step = ev.shiftKey ? 64 : 16;
+      const L = layout();
+      if (axis === 'x' && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) { ev.preventDefault(); setLayout({ sideW: Math.min(Math.max(L.sideW + (ev.key === 'ArrowRight' ? step : -step), 240), sideMax()) }); }
+      if (axis === 'y' && (ev.key === 'ArrowUp' || ev.key === 'ArrowDown')) { ev.preventDefault(); setLayout({ bottomH: Math.min(Math.max(L.bottomH + (ev.key === 'ArrowUp' ? step : -step), 100), bottomMax()) }); }
+    });
+  }
+  sash($('#sash-side'), 'x');
+  sash($('#sash-bottom'), 'y');
+  window.addEventListener('resize', applyLayout);
+  // Ctrl + mouse wheel zooms, as in VS Code
+  window.addEventListener('wheel', (ev) => {
+    if (!(ev.ctrlKey || ev.metaKey)) return;
+    ev.preventDefault();
+    clearTimeout(window.__zoomWheel);
+    window.__zoomWheel = setTimeout(() => stepZoom(ev.deltaY < 0 ? 1 : -1), 40);
+  }, { passive: false });
 
   async function start() {
     if (disk) {
@@ -1527,8 +1745,21 @@
         document.addEventListener('visibilitychange', () => { if (document.hidden) flush(true); });
       } catch { saved.status = 'error'; }
     } else saved.status = 'error';
+    if (desktop && desktop.setZoom && layout().zoom !== 1) desktop.setZoom(layout().zoom).catch(() => {});
     render();
     if (disk && dirty) flush();
+  }
+  // discover.js (course search filters, recommendations) works from the planner's own helpers and live state
+  if (window.GT_DISCOVER) {
+    window.GT_DISCOVER.init({
+      CAT, DEGREES, MINORS, INFO, ICONS, VIEWS, SEASONS, TC, ID_RE,
+      esc, icon, level, termLabel, course, chip, offeringTag, offeringSummary, seasonIssue, poolMatch, preStatus, describeUnmet, flatLeaves,
+      semList, entryCredits, degree, layout, addCourse, smartAdd, mutate, toast, openCourse, showView, renderPanel,
+      get plan() { return plan; },
+      get ui() { return ui; },
+      get ev() { return lastEval; },
+      get an() { return lastAnalysis; },
+    });
   }
   start();
 })();

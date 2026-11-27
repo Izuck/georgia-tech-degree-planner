@@ -11,19 +11,28 @@
 <body>
 <header id="topbar"></header>
 <div id="layout">
+  <nav id="activity" aria-label="Views"></nav>
   <aside id="sidebar">
-    <nav id="tabs" role="tablist"></nav>
+    <header id="tabs"></header>
     <div id="panel"></div>
   </aside>
-  <main id="main">
-    <section id="issues"></section>
-    <section id="plan"></section>
-    <footer id="foot">
-      Unofficial planning tool. Requirements were transcribed from the Georgia Tech catalog and offering history comes from
-      public registration data, so either can be out of date. Confirm with DegreeWorks and your advisor before registering.
-    </footer>
-  </main>
+  <div id="sash-side" class="sash v" role="separator" aria-orientation="vertical" aria-label="Resize the side bar" tabindex="0" title="Drag to resize · double-click to reset"></div>
+  <div id="work">
+    <main id="main">
+      <section id="plan"></section>
+      <footer id="foot">
+        Unofficial planning tool. Requirements were transcribed from the Georgia Tech catalog and offering history comes from
+        public registration data, so either can be out of date. Confirm with DegreeWorks and your advisor before registering.
+      </footer>
+    </main>
+    <div id="sash-bottom" class="sash h" role="separator" aria-orientation="horizontal" aria-label="Resize the Problems panel" tabindex="0" title="Drag to resize · double-click to reset"></div>
+    <section id="bottom" aria-label="Problems">
+      <header id="bottom-head"></header>
+      <div id="issues"></div>
+    </section>
+  </div>
 </div>
+<footer id="statusbar"></footer>
 <div id="trash" aria-hidden="true">Drop here to remove from plan</div>
 <dialog id="modal"></dialog>
 <input type="file" id="importFile" accept="application/json,.json" hidden>

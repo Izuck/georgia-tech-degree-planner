@@ -15,8 +15,9 @@
         "title": "GT Degree Planner",
         "width": 1500,
         "height": 950,
-        "minWidth": 900,
-        "minHeight": 600
+        "minWidth": 720,
+        "minHeight": 480,
+        "dragDropEnabled": false
       }
     ],
     "security": {
@@ -25,8 +26,12 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
-    "icon": ["icons/icon.ico"],
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico"
+    ],
     "publisher": "GT Degree Planner (unofficial student project)",
     "shortDescription": "Unofficial Georgia Tech degree and course planner",
     "longDescription": "Plan a Georgia Tech degree semester by semester: requirements for every major and minor, prerequisite and corequisite checks, and when each course is actually offered. Not affiliated with Georgia Tech.",

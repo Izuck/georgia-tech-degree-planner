@@ -161,6 +161,8 @@ fn main() {
                 let _ = w.set_focus();
             }
         }))
+        // reopen at the size, position and maximized state the window had when it was closed
+        .plugin(tauri_plugin_window_state::Builder::default().build())
         .setup(|app| {
             let dir = match std::env::var_os("GT_PLANNER_DATA") {
                 Some(d) => PathBuf::from(d),

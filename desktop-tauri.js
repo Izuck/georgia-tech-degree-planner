@@ -14,6 +14,8 @@
     saveSync: (store) => { invoke('planner_save', { store }).catch(() => {}); },
     exportPlan: (name, json) => invoke('planner_export', { name, json }),
     openFolder: () => invoke('planner_open_folder'),
+    // zooms the whole window (text, layout and hit-testing together), like a browser's zoom
+    setZoom: (z) => (T.webview && T.webview.getCurrentWebview ? T.webview.getCurrentWebview().setZoom(z) : Promise.reject(new Error('no webview api'))),
   };
 
   // web links (catalog sources) open in the normal browser, never inside the app window
